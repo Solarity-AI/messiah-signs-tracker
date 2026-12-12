@@ -1,0 +1,79 @@
+/* SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com> */
+/* SPDX-License-Identifier: LicenseRef-Solarity-AI-Use */
+/* Look: DESIGN.md. Deep navy canvas, 1 warm gold (Sunlight #FFD166), Newsreader + Manrope, a color world per tradition. */
+:root {
+  --night: #0a1230; --navy: #121d48; --ink: #eef1ff; --muted: #b6bfe6; --sun: #ffd166; --line: rgba(255, 255, 255, .12);
+  --serif: "Newsreader", Georgia, serif; --sans: "Manrope", system-ui, sans-serif; --r: 22px;
+}
+* { box-sizing: border-box; }
+html { background: var(--night); }
+body {
+  margin: 0; color: var(--ink); font: 400 17px/1.65 var(--sans);
+  background: radial-gradient(1200px 700px at 85% -10%, #2a2f7a 0%, transparent 60%),
+              radial-gradient(900px 600px at -10% 30%, #0f3b5c 0%, transparent 60%), var(--night);
+  min-height: 100vh;
+}
+a { color: var(--sun); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding: 28px clamp(20px, 5vw, 72px); }
+.brand { color: var(--ink); text-decoration: none; font: 700 22px var(--serif); }
+.mark { color: var(--sun); }
+nav { display: flex; gap: 24px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+nav a:hover { color: var(--sun); }
+main { max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px) 96px; }
+section { margin-top: 88px; }
+h1, h2, h4 { font-family: var(--serif); line-height: 1.15; }
+h1 { font-size: clamp(36px, 5.4vw, 68px); margin: 16px 0 24px; max-width: 18ch; }
+h2 { font-size: clamp(28px, 3vw, 40px); margin: 0 0 12px; }
+h4 { font-size: 20px; margin: 32px 0 12px; }
+.hero { margin-top: 48px; padding: clamp(32px, 5vw, 72px); border-radius: 32px;
+  background: linear-gradient(135deg, #1b2a6b 0%, #14224f 45%, #3a2c12 130%); border: 1px solid var(--line); }
+.hero.small h1 { font-size: clamp(32px, 4vw, 52px); }
+.eyebrow { margin: 0; color: var(--sun); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+.lede { font-size: clamp(18px, 1.6vw, 21px); color: var(--muted); max-width: 62ch; margin: 0; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 48px; }
+.stats div { background: rgba(255, 255, 255, .07); border-radius: 18px; padding: 22px 24px; }
+.stats b, .tile b { display: block; font: 700 40px/1 var(--serif); color: var(--sun); }
+.stats small, .tile small { color: var(--muted); font-weight: 600; }
+.hint { color: var(--muted); margin: 0 0 28px; }
+.worlds { display: grid; gap: 20px; }
+.world { border-radius: var(--r); background: linear-gradient(120deg, var(--deep), var(--mid)); border: 1px solid var(--line); overflow: hidden; }
+.world > summary { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 24px; padding: 26px 30px; cursor: pointer; list-style: none; }
+.world > summary::-webkit-details-marker { display: none; }
+.emblem { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font: 700 24px var(--serif);
+  color: var(--deep); background: var(--accent); box-shadow: 0 0 0 6px rgba(255, 255, 255, .08); }
+.world-name { display: block; font: 700 26px/1.2 var(--serif); }
+.world-figure { display: block; color: rgba(255, 255, 255, .78); }
+.tiles { display: flex; gap: 12px; }
+.tile { background: rgba(0, 0, 0, .22); border-radius: 14px; padding: 10px 16px; text-align: center; min-width: 96px; }
+.tile b { font-size: 28px; color: var(--accent); }
+.state { padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: 14px; white-space: nowrap; background: rgba(0, 0, 0, .25); }
+.state-wait { color: var(--sun); }
+.state-live { color: var(--accent); }
+.world-body { padding: 8px 30px 30px; background: rgba(0, 0, 0, .18); }
+.empty { color: rgba(255, 255, 255, .82); margin: 20px 0 0; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+.legend { list-style: none; padding: 0; margin: 24px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.legend li { background: rgba(255, 255, 255, .06); border-radius: 16px; padding: 18px 20px; display: grid; gap: 10px; }
+.legend span:not(.chip) { color: var(--muted); }
+.chip { display: inline-flex; gap: 8px; align-items: center; width: fit-content; padding: 6px 12px; border-radius: 999px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+.chip-documented { background: #1f6b4a; } .chip-partial { background: #2d5f8f; } .chip-trend { background: #2b6f78; }
+.chip-disputed { background: #8a5a12; } .chip-not_observed { background: #3b4470; } .chip-after_other_signs { background: #4b3f8a; }
+.chip-not_testable { background: #4a4f5e; }
+.sign { margin-top: 14px; background: rgba(0, 0, 0, .2); border-radius: 16px; }
+.sign > summary { display: flex; justify-content: space-between; gap: 16px; padding: 16px 20px; cursor: pointer; }
+.sign-body { padding: 0 20px 20px; }
+blockquote { margin: 12px 0; padding: 12px 18px; border-left: 3px solid var(--accent); background: rgba(255, 255, 255, .05); border-radius: 0 12px 12px 0; }
+cite { color: var(--muted); font-size: 14px; }
+.prose { display: grid; gap: 18px; }
+.card { background: rgba(255, 255, 255, .06); border: 1px solid var(--line); border-radius: var(--r); padding: 8px 28px 20px; }
+.card > summary { font: 700 22px var(--serif); padding: 16px 0; cursor: pointer; }
+footer { max-width: 1240px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 72px) 64px; color: var(--muted); border-top: 1px solid var(--line); font-size: 15px; }
+@media (max-width: 760px) {
+  .world > summary { grid-template-columns: auto 1fr; gap: 16px; padding: 22px 20px; }
+  .tiles, .state { grid-column: 1 / -1; }
+  .world-body { padding: 8px 20px 24px; }
+  th, td { padding: 10px 8px; }
+}
