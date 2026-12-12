@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
+#
+# The 7 traditions of version 1, in build order. Each source is a file pinned to a commit so quotes can be
+# checked word for word. A source with `commit: null` is not pinned yet; its tradition cannot publish records.
+# Licenses: owner decision 2026-12-12 (legal advice received): source texts may be reused with attribution.
+
+traditions:
+  - code: ISL-SUN
+    name: Sunni Islam
+    figure: The Mahdi and the return of Jesus (Isa)
+    order: 1
+    sources:
+      - id: quran-ar-uthmani
+        work: Quran (Arabic, Uthmani script, Tanzil)
+        repo: risan/quran-json
+        commit: 6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123
+        path: data/tanzil/uthmani.json
+        format: quran-tanzil
+        license: Tanzil text, verbatim copies allowed with attribution (tanzil.net)
+      - id: quran-en-saheeh
+        work: Quran (English, Saheeh International, via QuranEnc)
+        repo: risan/quran-json
+        commit: 6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123
+        path: data/quranenc/english_saheeh.json
+        format: quran-tanzil
+        license: QuranEnc translation, reuse with attribution (owner decision 2026-12-12)
+      - &hadith
+        id: hadith-bukhari
+        work: Sahih al-Bukhari
+        repo: AhmedBaset/hadith-json
+        commit: 70b83d6d21995bb32f8d7271cd75501be5a922a7
+        path: db/by_book/the_9_books/bukhari.json
+        format: hadith-json
+        license: No license file; owner decision 2026-12-12 (legal advice received)
+      - { <<: *hadith, id: hadith-muslim, work: Sahih Muslim, path: db/by_book/the_9_books/muslim.json }
+      - { <<: *hadith, id: hadith-abudawud, work: Sunan Abi Dawud, path: db/by_book/the_9_books/abudawud.json }
+      - { <<: *hadith, id: hadith-tirmidhi, work: Jami at-Tirmidhi, path: db/by_book/the_9_books/tirmidhi.json }
+      - { <<: *hadith, id: hadith-nasai, work: Sunan an-Nasai, path: db/by_book/the_9_books/nasai.json }
+      - { <<: *hadith, id: hadith-ibnmajah, work: Sunan Ibn Majah, path: db/by_book/the_9_books/ibnmajah.json }
+      - { <<: *hadith, id: hadith-ahmad, work: Musnad Ahmad, path: db/by_book/the_9_books/ahmed.json }
+
+  - code: CHR
+    name: Christianity
+    figure: The Second Coming of Christ
+    order: 2
+    sources:
+      - { id: bible-kjv, work: Bible (King James Version), repo: scrollmapper/bible_databases, commit: null, path: null, format: pending, license: Public domain (KJV) }
+
+  - code: JUD
+    name: Judaism
+    figure: The Messiah (Mashiach) and the messianic age
+    order: 3
+    sources:
+      - { id: sefaria, work: Tanakh and Talmud (Sefaria export), repo: Sefaria/Sefaria-Export, commit: null, path: null, format: pending, license: "Per text in Sefaria; owner decision 2026-12-12" }
+
+  - code: ISL-SHI
+    name: Shia Islam (Twelver)
+    figure: The return of the Twelfth Imam (al-Mahdi)
+    order: 4
+    sources:
+      - { id: shia-hadith, work: Al-Kafi and Kitab al-Ghayba, repo: null, commit: null, path: null, format: pending, license: To be found in phase 5 }
+
+  - code: HIN
+    name: Hinduism
+    figure: Kalki, the final avatar of Vishnu
+    order: 5
+    sources:
+      - { id: puranas, work: "Vishnu, Bhagavata and Kalki Puranas", repo: null, commit: null, path: null, format: pending, license: To be found in phase 5 }
+
+  - code: BUD
+    name: Buddhism
+    figure: Maitreya, the future Buddha
+    order: 6
+    sources:
+      - { id: suttacentral, work: Pali Canon (SuttaCentral bilara-data), repo: suttacentral/bilara-data, commit: null, path: null, format: pending, license: "Per text in SuttaCentral; owner decision 2026-12-12" }
+
+  - code: ZOR
+    name: Zoroastrianism
+    figure: The Saoshyant and Frashokereti (the final renovation)
+    order: 7
+    sources:
+      - { id: avesta, work: "Avesta and Pahlavi texts (Bundahishn, Zand-i Wahman Yasn)", repo: null, commit: null, path: null, format: pending, license: To be found in phase 5 }

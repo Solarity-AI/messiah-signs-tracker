@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
+# GitHub-hosted runners only: this repo is public, so self-hosted runners would run fork code on owner machines.
+name: validate
+on:
+  pull_request:
+    paths: ["data/**", "schemas/**", "corpus/**", "pipeline/**", ".github/workflows/validate.yml"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python pipeline/validate.py --selftest

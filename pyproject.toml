@@ -1,0 +1,11 @@
+[project]
+name = "messiah-signs-tracker"
+version = "0.1.0"
+description = "Neutral, source-checked comparison of the end-times signs of 7 religious traditions"
+license = { text = "SEE LICENSE IN LICENSE" }
+authors = [{ name = "Solarity AI LLC", email = "hello@solarityai.com" }]
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4", "PyYAML>=6"]
+
+[project.urls]
+Homepage = "https://solarityai.com"

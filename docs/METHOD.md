@@ -1,0 +1,63 @@
+# Method: how a sign gets its status
+
+This page is the rule book for every record on the site. A record that breaks a rule here is not published.
+
+## 1. Stance
+
+The site is a neutral evidence audit. It reports what each tradition's own texts say and what the historical record shows.
+
+It never states or implies that any religion, prophecy or messianic claim is true or false.
+
+"Matches the wording" means only that: an event fits the words of the text. It does not mean a prophecy was fulfilled.
+
+## 2. The 7 statuses
+
+| Status | Label on the site | When it applies |
+| --- | --- | --- |
+| `documented` | Documented match | Independent historical sources record an event that matches every element of the text's wording |
+| `partial` | Partial match | Sources record an event that matches some, but not all, elements of the wording |
+| `trend` | Measurable trend | A measurable trend matching the wording exists, with a named data source and its numbers |
+| `disputed` | Disputed | Adherents claim a match, but scholars of that tradition disagree on the reading or the event |
+| `not_observed` | Not observed | No documented event matches the wording |
+| `after_other_signs` | Placed later by the text | The text itself places the sign after other signs that are not observed (for example after the messianic figure appears) |
+| `not_testable` | Not testable | The wording is symbolic, supernatural or undated, so no evidence can confirm or rule it out |
+
+Each record carries exactly 1 status, its evidence (sources with links) and 1 neutral sentence explaining why.
+
+## 3. Sources
+
+1. The sign's wording must be quoted from a primary text of that tradition (scripture, canonical hadith, Talmud, Purana, sutta, Avesta).
+
+2. Every quote must match the pinned source file word for word. The only allowed differences are Unicode normalization (NFC), whitespace, and Arabic or Hebrew diacritics. Any other difference rejects the record.
+
+3. Every record names the work, the edition or translation, the exact location (chapter and verse, or collection and hadith number) and the source URL.
+
+4. Historical evidence must come from sources independent of the claim: encyclopedias, peer-reviewed work, official statistics, or reputable news archives. Never a single blog or a devotional site alone.
+
+5. Hadith grading follows the grading given in the source collection or a named scholar; the record names it. A weak (da'if) or fabricated (mawdu') hadith is listed only with its grading shown.
+
+## 4. Wording rules
+
+- Present tense, third person, no adjectives that judge ("clearly", "miraculously", "sadly").
+
+- Attribute every belief: "Sunni sources describe…", never "The Mahdi will…".
+
+- Never name a living person as a claimed messiah or as the fulfilment of a sign. Such a record stops the pipeline until the owner decides.
+
+## 5. Review
+
+1. OpenAI deep research proposes candidate signs, quotes and evidence. Its output is unverified and stays out of `data/`.
+
+2. `pipeline/validate.py` checks every quote against the pinned source files and the schema.
+
+3. Claude audits each status against this page.
+
+4. The owner signs off each tradition before it is published. Scholar review is planned later.
+
+## 6. When the process stops and asks the owner
+
+- A source's license forbids reuse.
+
+- A record would name a living person as a claimed messiah.
+
+- Scholars dispute the method itself for a tradition (for example whether its texts make predictions at all).

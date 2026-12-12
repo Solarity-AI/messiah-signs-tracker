@@ -1,0 +1,10 @@
+{
+  "note": "Owner cap 2026-12-12: $50 for all OpenAI research. Paid from the $199.32 OpenAI API credit grant that expires 2026-12-28. reservePerRunUsd is held for each run in flight; raise capUsd only with the owner's OK.",
+  "capUsd": 50,
+  "reservePerRunUsd": 4,
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "window": "8h",
+  "maxToolCalls": 80,
+  "maxOutputTokens": 120000
+}

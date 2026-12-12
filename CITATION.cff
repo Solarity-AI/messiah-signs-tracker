@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Messiah Signs Tracker"
+type: dataset
+authors:
+  - name: "Solarity AI LLC"
+    website: "https://solarityai.com"
+repository-code: "https://github.com/Solarity-AI/messiah-signs-tracker"
+license-url: "https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/LICENSE"

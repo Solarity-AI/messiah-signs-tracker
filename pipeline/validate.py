@@ -1,0 +1,135 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
+"""Check data/: the traditions list, every sign record, and every quote word for word against corpus/.
+
+Usage: python pipeline/validate.py [--selftest]
+Exit code 0 when everything passes. Rules: docs/METHOD.md section 3.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+import yaml
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parent.parent
+G, R, X = "\x1b[32m", "\x1b[31m", "\x1b[0m"
+
+# Allowed differences only: Unicode NFC, whitespace, Arabic and Hebrew diacritics (METHOD.md 3.2).
+_MARKS = re.compile("[֑-ׇؐ-ًؚ-ٰٟۖ-ۭـ]")
+_SPACE = re.compile(r"\s+")
+
+
+def normalize(text: str) -> str:
+    text = unicodedata.normalize("NFC", text)
+    text = _MARKS.sub("", text)
+    return _SPACE.sub(" ", text).strip()
+
+
+def quote_matches(quote: str, texts: list[str]) -> bool:
+    q = normalize(quote)
+    return any(q in normalize(t) for t in texts)
+
+
+def load_schema(name: str) -> Draft202012Validator:
+    return Draft202012Validator(json.loads((ROOT / "schemas" / name).read_text(encoding="utf-8")))
+
+
+def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: Path) -> list[str]:
+    errors: list[str] = []
+    sign_schema = load_schema("sign.schema.json")
+    sources = {s["id"]: (code, s) for code, t in traditions.items() for s in t["sources"]}
+    corpus_cache: dict[str, dict] = {}
+    seen: set[str] = set()
+    for fname, records in records_by_file.items():
+        for rec in records:
+            rid = rec.get("id", "?")
+            for e in sign_schema.iter_errors(rec):
+                errors.append(f"{fname} {rid}: schema: {e.message}")
+            if rid in seen:
+                errors.append(f"{fname} {rid}: duplicate id")
+            seen.add(rid)
+            if rec.get("tradition") not in traditions:
+                errors.append(f"{fname} {rid}: unknown tradition {rec.get('tradition')}")
+            if not str(rid).startswith(f"{rec.get('tradition')}-"):
+                errors.append(f"{fname} {rid}: id does not start with its tradition code")
+            for q in rec.get("quotes", []):
+                sid = q.get("source_id")
+                if sid not in sources or sources[sid][0] != rec.get("tradition"):
+                    errors.append(f"{fname} {rid}: source {sid} is not a source of {rec.get('tradition')}")
+                    continue
+                if sources[sid][1]["commit"] is None:
+                    errors.append(f"{fname} {rid}: source {sid} is not pinned yet")
+                    continue
+                if sid not in corpus_cache:
+                    path = corpus_dir / f"{sid}.json"
+                    if not path.exists():
+                        errors.append(f"{fname} {rid}: corpus/{sid}.json missing (run fetch_corpus.py)")
+                        continue
+                    corpus_cache[sid] = json.loads(path.read_text(encoding="utf-8"))
+                corpus = corpus_cache[sid]
+                if corpus.get("commit") != sources[sid][1]["commit"]:
+                    errors.append(f"{fname} {rid}: corpus/{sid}.json is from another commit (run fetch_corpus.py --force)")
+                    continue
+                texts = corpus["entries"].get(q.get("locator", ""))
+                if texts is None:
+                    errors.append(f"{fname} {rid}: {sid} has no passage at {q.get('locator')}")
+                elif not quote_matches(q.get("text", ""), texts):
+                    errors.append(f"{fname} {rid}: quote does not match {sid} {q.get('locator')} word for word")
+    return errors
+
+
+def load_traditions() -> tuple[dict, list[str]]:
+    raw = yaml.safe_load((ROOT / "data" / "traditions.yaml").read_text(encoding="utf-8"))
+    errors = [f"traditions.yaml: {e.message}" for e in load_schema("traditions.schema.json").iter_errors(raw)]
+    trads = {t["code"]: t for t in raw.get("traditions", [])}
+    ids = [s["id"] for t in trads.values() for s in t["sources"]]
+    errors += [f"traditions.yaml: duplicate source id {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    return trads, errors
+
+
+def selftest(traditions: dict) -> list[str]:
+    """Prove the quote check accepts a true quote and rejects a changed one (needs corpus/quran-ar-uthmani.json)."""
+    base = {
+        "id": "ISL-SUN-999", "tradition": "ISL-SUN", "title": "Self-test record", "status": "not_testable",
+        "status_reason": "Self-test only, never published.", "evidence": [],
+        "review": {"research_run": None, "claude_audit": None, "owner_signoff": None},
+    }
+    good = dict(base, quotes=[{"source_id": "quran-ar-uthmani", "locator": "1:2", "text": "ٱلحمد لله رب ٱلعلمين"}])
+    bad = dict(base, quotes=[{"source_id": "quran-ar-uthmani", "locator": "1:2", "text": "ٱلحمد لله رب ٱلناس"}])
+    errs = []
+    if check({"selftest": [good]}, traditions, ROOT / "corpus"):
+        errs.append("selftest: a true quote (1:2 without diacritics) was rejected")
+    if not check({"selftest": [bad]}, traditions, ROOT / "corpus"):
+        errs.append("selftest: a changed quote was accepted")
+    return errs
+
+
+def main() -> int:
+    traditions, errors = load_traditions()
+    records_by_file = {}
+    for f in sorted((ROOT / "data" / "signs").glob("*.json")):
+        data = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(data, list):
+            errors.append(f"{f.name}: must hold a JSON array of sign records")
+            continue
+        records_by_file[f.name] = data
+    errors += check(records_by_file, traditions, ROOT / "corpus")
+    if "--selftest" in sys.argv:
+        errors += selftest(traditions)
+    count = sum(len(v) for v in records_by_file.values())
+    for e in errors:
+        print(f"{R}❌ {e}{X}")
+    if errors:
+        print(f"{R}❌ {len(errors)} problems in {count} records{X}")
+        return 1
+    print(f"{G}✅ {len(traditions)} traditions, {count} records, every quote matches its source{X}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
