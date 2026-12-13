@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import test from 'node:test';
-import { parseLedger, reservation, responseJson, spent, themedStage, unpricedFailureProof, usageOf, withinCap } from './deep_research.mjs';
+import { knownEventInventory, parseLedger, reservation, responseJson, spent, themedStage, unpricedFailureProof, usageOf, withinCap } from './deep_research.mjs';
 
 const history = readFileSync(new URL('../research/ledger.csv', import.meta.url), 'utf8');
 
@@ -123,6 +123,34 @@ test('repeat passes use one base theme and preserve their pass number', () => {
   assert.deepEqual(themedStage('more-major-10'), {theme: 'major', pass: '10'});
   assert.equal(themedStage('more-social-1'), null);
   assert.equal(themedStage('more-unknown-2'), null);
+});
+
+test('themed prompts exclude every grouped event and only accept compatible reviewed snapshots', t => {
+  const root = mkdtempSync(join(tmpdir(), 'tracker-inventory-'));
+  t.after(() => rmSync(root, {force: true, recursive: true}));
+  const stored = join(root, 'data', 'signs', 'CHR.json');
+  const staged = join(root, 'raw', 'reviewed-catalog', 'CHR.json');
+  mkdirSync(join(root, 'data', 'signs'), {recursive: true});
+  mkdirSync(join(root, 'raw', 'reviewed-catalog'), {recursive: true});
+  const event = (id, title, locator) => ({id, title, tradition: 'CHR',
+    quotes: [{work: 'Work', locator, text: 'omit quotation text'}], evidence: [{claim: 'omit evidence'}]});
+  const primary = event('CHR-001', 'First event', '1');
+  const alias = event('CHR-002', 'Second event', '2');
+  const group = {...primary, related_signs: [primary, alias]};
+  const addition = event('CHR-003', 'Third event', '3');
+  const save = (path, rows) => writeFileSync(path, JSON.stringify(rows));
+  const inventory = () => knownEventInventory('CHR', root);
+  save(stored, [group]);
+  assert.deepEqual(inventory().split('\n').slice(1), ['CHR-001 First event | Work 1', 'CHR-002 Second event | Work 2']);
+  save(staged, [group, addition]);
+  const expected = inventory();
+  assert.match(expected, /CHR-003 Third event \| Work 3/);
+  assert.doesNotMatch(expected, /omit quotation text|omit evidence/);
+  save(stored, [group, addition]);
+  save(staged, [group]);
+  assert.equal(inventory(), expected);
+  save(staged, [{...group, evidence: []}]);
+  assert.throws(inventory, /conflicts/);
 });
 
 test('HTTP and parser failures never expose response bodies', async () => {
