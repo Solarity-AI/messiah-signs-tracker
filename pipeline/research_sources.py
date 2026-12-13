@@ -19,7 +19,8 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_BYTES = 88000
+MAX_BYTES = 280_000
+MAX_PASSAGES = 280
 THEMES = {
     "minor": "before precede signs tribulation turmoil trial spread cease multiply increase scarcity deception famine discord",
     "major": "coming advent revealer return resurrection appearance judgment renew kingdom arise king conquer deliver gather",
@@ -412,22 +413,32 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
     if baseline:
         result["instructions"] = result["instructions"].replace("Do not reuse a sign already published.", "Inventory and evidence stages may revisit previously published signs.")
     rows = candidates(code, theme, tradition["sources"], [] if baseline else records)
-    for limit in (6, 15, 45):
+    seen_sections = set()
+    # Round-robin by work: a large edition can fill unused slots only after other
+    # works have had a chance. The final round is useful for single-work traditions.
+    for limit in (6, 18, 48, MAX_PASSAGES):
         for _, _, item in rows:
             lookup = item.get("corpus_locator", item["locator"])
-            group = (urlunsplit(urlsplit(lookup)._replace(fragment="")) if lookup.startswith("https:")
-                     else item["source_id"] + ":" + lookup.split(":")[0].split(" ")[0])
+            sid = item["source_id"]
+            if lookup.startswith("https:"):
+                group = urlunsplit(urlsplit(lookup)._replace(fragment=""))
+            elif sid in {"bible-kjv", "tanakh-jps1917"}:
+                group = sid + ":" + lookup.rsplit(" ", 1)[0]
+            else:
+                group = sid
+            section = (sid, lookup, item["locator"])
             fingerprint = normalized(item["excerpt"])
-            if groups[group] >= limit or fingerprint in seen:
+            if groups[group] >= limit or section in seen_sections or fingerprint in seen:
                 continue
             size = len(json.dumps(item, ensure_ascii=False).encode("utf-8")) + 2
             if size > remaining:
                 continue
             result["passages"].append(item)
             seen.add(fingerprint)
+            seen_sections.add(section)
             groups[group] += 1
             remaining -= size
-            if len(seen) >= 120:
+            if len(seen) >= MAX_PASSAGES:
                 return result
     return result
 
