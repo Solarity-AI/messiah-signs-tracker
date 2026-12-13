@@ -50,20 +50,19 @@ def collect_urls(signs_dir: Path) -> dict[str, dict]:
     """Map every evidence and passage URL to its kinds and the places that use it ("CHR-001 evidence[0]")."""
     urls: dict[str, dict] = {}
     for f in sorted(signs_dir.glob("*.json")):
-        for rec in json.loads(f.read_text(encoding="utf-8")):
-            rid = rec.get("id", "?")
-            fields = [("passage", "quotes", q) for q in rec.get("quotes", [])]
-            fields += [("evidence", "evidence", e) for e in rec.get("evidence", [])]
-            counters: dict[str, int] = defaultdict(int)
-            for kind, field, item in fields:
-                i = counters[field]
-                counters[field] += 1
-                url = (item.get("url") or "").strip()
-                if not url:
-                    continue
-                entry = urls.setdefault(url, {"kinds": set(), "used_by": []})
-                entry["kinds"].add(kind)
-                entry["used_by"].append(f"{rid} {field}[{i}]")
+        for group in json.loads(f.read_text(encoding="utf-8")):
+            # The canonical record contains the union. Historical member IDs still
+            # identify their original evidence on the public sign page.
+            aliases = [member for member in group.get("related_signs", []) if member["id"] != group["id"]]
+            for rec in (group, *aliases):
+                for kind, field in (("passage", "quotes"), ("evidence", "evidence")):
+                    for i, item in enumerate(rec.get(field, [])):
+                        url = (item.get("url") or "").strip()
+                        if not url:
+                            continue
+                        entry = urls.setdefault(url, {"kinds": set(), "used_by": []})
+                        entry["kinds"].add(kind)
+                        entry["used_by"].append(f"{rec['id']} {field}[{i}]")
     return urls
 
 
@@ -325,6 +324,20 @@ def selftest() -> list[str]:
     finally:
         server.shutdown()
     errs = []
+    from tempfile import TemporaryDirectory
+
+    with TemporaryDirectory() as scratch:
+        signs = Path(scratch)
+        passage = {"url": base + "/ok"}
+        evidence = {"url": base + "/moved"}
+        original = {"id": "TST-001", "quotes": [passage]}
+        alias = {"id": "TST-002", "evidence": [evidence]}
+        group = {**original, "evidence": [evidence], "related_signs": [original, alias]}
+        (signs / "TST.json").write_text(json.dumps([group]), encoding="utf-8")
+        usages = collect_urls(signs)
+        if (usages[base + "/moved"]["used_by"] != ["TST-001 evidence[0]", "TST-002 evidence[0]"]
+                or usages[base + "/ok"]["used_by"] != ["TST-001 quotes[0]"]):
+            errs.append("selftest: merged-record URLs must list canonical and historical citations once")
     got = {e["url"]: e for e in report["urls"]}
     for u, cls in expect.items():
         if got[u]["class"] != cls:
