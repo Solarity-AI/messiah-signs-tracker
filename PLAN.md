@@ -6,30 +6,34 @@
 Primary passages → dated or pinned texts → checked catalog → public tracker
 ```
 
-The site publishes 426 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
+The site publishes 459 records across 7 traditions. 1 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
-| Sunni Islam | 54 | 46 |
-| Christianity | 61 | 39 |
+| Sunni Islam | 66 | 34 |
+| Christianity | 63 | 37 |
 | Judaism | 89 | 11 |
-| Shia Islam (Twelver) | 82 | 18 |
+| Shia Islam (Twelver) | 100 | 0 |
 | Hinduism | 56 | 44 |
 | Buddhism | 52 | 48 |
-| Zoroastrianism | 32 | 68 |
+| Zoroastrianism | 33 | 67 |
 
-The project ledger records $47.14. The owner counted $50 toward the $100 cap when research resumed. With $9.60 in subsequent charges, $59.60 counts toward the cap. The ledger includes 45 completed themed passes.
+The project ledger records $52.49 in known charges. The $100 cap includes the owner’s $50 opening balance and $14.95 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $69.95. The ledger includes 54 completed themed passes.
 
-| Tradition | Resumed research (USD) | All ledger entries (USD) |
+| Tradition | Known resumed charges (USD) | All known charges (USD) |
 | --- | ---: | ---: |
-| Sunni Islam | 1.944268 | 7.634874 |
-| Christianity | 1.470182 | 5.601978 |
+| Sunni Islam | 3.872376 | 9.562982 |
+| Christianity | 2.068696 | 6.200492 |
 | Judaism | 1.699222 | 6.708028 |
-| Shia Islam (Twelver) | 2.277798 | 12.404354 |
-| Hinduism | 0.635258 | 5.837376 |
-| Buddhism | 0.845462 | 5.152108 |
-| Zoroastrianism | 0.727102 | 3.799784 |
-| Total | 9.599292 | 47.138502 |
+| Shia Islam (Twelver) | 4.575496 | 14.702052 |
+| Hinduism | 0.838886 | 6.041004 |
+| Buddhism | 0.968846 | 5.275492 |
+| Zoroastrianism | 0.922926 | 3.995608 |
+| Total | 14.946448 | 52.485658 |
+
+| Tradition | Unpriced failed requests | Reservation held (USD) |
+| --- | ---: | ---: |
+| Judaism | 1 | 5.00 |
 
 ## 2. Five-minute summary
 
