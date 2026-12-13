@@ -173,7 +173,115 @@ def parse_web_pages(raw: dict) -> dict[str, list[str]]:
     return out
 
 
-PARSERS = {"web-snapshot": parse_web_snapshot, "quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json, "bible-scrollmapper": parse_bible_scrollmapper,
+_ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+# Index section headings (accents removed) of the 3 Avesta volumes -> book name; unlisted sections are skipped.
+_SBE_BOOKS = {"vendidad": "Vendidad", "sirozahs": "Sirozah", "yasts": "Yasht", "nyayis": "Nyayis",
+              "the gathas": "Yasna", "the yasna": "Yasna", "visparad": "Visparad", "afrinagan": "Afrinagan", "the gahs": "Gah"}
+_SBE_BARE = {"Vendidad", "Yasht", "Yasna"}  # each volume's main book also gets bare "19:92" keys, as research cites them
+
+
+def _roman(s: str) -> int:
+    vals = [_ROMAN[c] for c in s]
+    return sum(-v if i + 1 < len(vals) and v < vals[i + 1] else v for i, v in enumerate(vals))
+
+
+def _ascii(s: str) -> str:
+    import unicodedata
+
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def _sbe_text(html_part: str) -> str:
+    """Visible text of page markup: inline tags removed with no space, so "Astva<I>t</I>" stays 1 word."""
+    from html import unescape
+
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", "", html_part))).strip()
+
+
+def _add_chapter(out: dict[str, list[str]], label: str, body: str) -> None:
+    """Add 1 translated chapter (HTML with footnotes and page numbers already removed) as verse entries
+    ("Yasht 19:92", plus bare "19:92" for a main book) and 1 whole-chapter entry ("Yasht 19").
+
+    A paragraph opening with "22." or "22 (46)." starts verse 22; the paragraphs after it, such as the rest of a
+    verse split by a page break, join it. Centred paragraphs (headings, speaker names) are left out.
+    """
+    paras = [_sbe_text(p.group(2)) for p in re.finditer(r"(?is)<p([^>]*)>(.*?)</p>", body) if "center" not in p.group(1).lower()]
+    verses: dict[int, list[str]] = {}
+    cur = None
+    for t in filter(None, paras):
+        v = re.match(r"(\d+)(?:\s*\(\d+[a-z]?\))?\.\s*(.*)", t)
+        if v:
+            cur = int(v.group(1))
+            verses.setdefault(cur, []).append(v.group(2))
+        elif cur is not None:
+            verses[cur].append(t)
+    book, chap = label.rsplit(" ", 1)
+    for n, texts in verses.items():
+        out[f"{label}:{n}"] = [" ".join(texts)]
+    if book in _SBE_BARE:
+        for n, texts in verses.items():
+            out.setdefault(f"{chap}:{n}", [" ".join(texts)])
+    out[label] = [" ".join(" ".join(t) for t in verses.values())]
+    if book in _SBE_BARE:
+        # Research cites short spans ("19:89–90"). A formula repeated in several verses (Yasht 19:12 and 19:90)
+        # would otherwise land on its first copy, so spans of 2-3 verses get their own entries, listed last.
+        for n in sorted(verses):
+            for m in (n + 1, n + 2):
+                if all(k in verses for k in range(n, m + 1)):
+                    out.setdefault(f"{chap}:{n}–{m}", [" ".join(" ".join(verses[k]) for k in range(n, m + 1))])
+
+
+def parse_sacred_texts_sbe(raw: dict) -> dict[str, list[str]]:
+    """Sacred Books of the East volumes from archive.sacred-texts.com, 1 chapter per page (see _add_chapter).
+
+    Only translated chapters are kept: introductions, contents and footnotes are dropped, and so are footnote
+    markers and printed page numbers. The title page's public-domain and attribution notice is kept as entry
+    "notice", as sacred-texts asks.
+    """
+    from html import unescape
+
+    out: dict[str, list[str]] = {}
+    pages: list[tuple[str, str]] = []  # (file, chapter label) in the index's order
+    section = ""
+    for m in re.finditer(r'(?is)<h3[^>]*>(.*?)</h3>|<a\s+href="(sbe\d+\.htm)">(.*?)</a>', raw.get("index.htm", "")):
+        if m.group(1) is not None:
+            section = _SBE_BOOKS.get(_ascii(unescape(_sbe_text(m.group(1)))).lower().strip(), "")
+            continue
+        num = re.match(r"(?:(?:Fargard|Yasna|Yast)\s+)?([IVXLC]+)\b", _ascii(_sbe_text(m.group(3))))
+        if section and num:
+            pages.append((m.group(2), f"{section} {_roman(num.group(1))}"))
+    first = min((k for k in raw if re.fullmatch(r"sbe\d+\.htm", k)), default=None)
+    note = re.search(r"(?is)Scanned and proofed.*?all copies\.", _sbe_text(raw[first])) if first else None
+    if note:
+        out["notice"] = [note.group(0)]
+    for file, label in pages:
+        if label in out or file not in raw:
+            continue  # a chapter listed twice keeps its first page
+        body = re.split(r'(?i)<a\s+name="fn_|<h3[^>]*>\s*footnotes', raw[file])[0]
+        body = re.sub(r'(?is)(?:&nbsp;|\s)*(?:<a\s+name="fr_[^"]*">\s*</a>\s*)?<a\s+href="#fn_[^"]*">.*?</a>', "", body)
+        body = re.sub(r'(?is)<a\s+name="page_[^"]*">.*?</a>|\[paragraph continues\]\s*', "", body)
+        _add_chapter(out, label, body)
+    return out
+
+
+def parse_wikisource(raw: dict) -> dict[str, list[str]]:
+    """Wikisource chapters, keyed "<page title>@<revision id>" (see _add_chapter); footnotes and page numbers dropped.
+
+    Only "Fargard" pages (the Vendidad) are mapped to a book so far; each page's header records its edition year.
+    """
+    out: dict[str, list[str]] = {}
+    for key, page in raw.items():
+        m = re.search(r"Fargard ([IVXLC]+)$", key.split("@")[0])
+        if not m:
+            continue
+        body = re.split(r'(?i)<div[^>]+class="[^"]*\breflist|id="Footnotes"', page)[0]
+        body = re.sub(r'(?is)(?:&#160;|\s)*<sup[^>]*class="reference"[^>]*>.*?</sup>', "", body)
+        body = re.sub(r'(?is)<span[^>]*class="pagenum[^"]*"[^>]*>.*?</span>', "", body)
+        _add_chapter(out, f"Vendidad {_roman(m.group(1))}", body)
+    return out
+
+
+PARSERS = {"web-snapshot": parse_web_snapshot, "sacred-texts-sbe": parse_sacred_texts_sbe, "wikisource": parse_wikisource, "quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json, "bible-scrollmapper": parse_bible_scrollmapper,
            "bilara": parse_bilara, "sefaria-api": parse_sefaria_books, "thaqalayn-json": parse_thaqalayn,
            "sefaria-talmud": parse_sefaria_talmud, "cbeta-tei": parse_cbeta_tei, "web-pages": parse_web_pages}
 TEXT_FORMATS = {"cbeta-tei"}  # raw files that are not JSON
@@ -256,6 +364,41 @@ def download_web_pages(source: dict) -> bytes:
     return json.dumps({u: _page_text(u) for u in urls}, ensure_ascii=False, sort_keys=True).encode("utf-8")
 
 
+def download_sacred_texts(source: dict) -> bytes:
+    """A dated copy of 1 sacred-texts volume (`path`: its folder, e.g. "zor/sbe23"): the index and every page it lists.
+
+    archive.sacred-texts.com serves the original static pages; a failed page stops the fetch.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    base = f"https://archive.sacred-texts.com/{source['path'].strip('/')}/"
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) research corpus snapshot", "Accept": "text/html"}
+
+    def get(name: str) -> tuple[str, str]:
+        with urllib.request.urlopen(urllib.request.Request(base + name, headers=headers), timeout=90) as r:
+            return name, r.read().decode("utf-8", "replace")
+
+    index = get("index.htm")[1]
+    names = list(dict.fromkeys(re.findall(r'(?i)href="(sbe\d+\.htm)"', index)))
+    with ThreadPoolExecutor(4) as pool:
+        pages = dict(pool.map(get, names))
+    pages["index.htm"] = index
+    print(f"   {len(pages)} pages saved from {base}")
+    return json.dumps(pages, ensure_ascii=False, sort_keys=True).encode("utf-8")
+
+
+def download_wikisource(source: dict) -> bytes:
+    """Wikisource pages pinned to revisions (`path`: "<title>@<revision id>", comma separated), as rendered HTML."""
+    pages = {}
+    for item in [p.strip() for p in source["path"].split(",") if p.strip()]:
+        revid = item.rsplit("@", 1)[1]
+        req = urllib.request.Request(f"https://en.wikisource.org/w/api.php?action=parse&oldid={revid}&prop=text&format=json&formatversion=2",
+                                     headers={"User-Agent": "research-corpus-snapshot/1.0"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            pages[item] = json.loads(r.read())["parse"]["text"]
+    return json.dumps(pages, ensure_ascii=False, sort_keys=True).encode("utf-8")
+
+
 def fetch(source: dict, force: bool) -> bool:
     target = CORPUS / f"{source['id']}.json"
     if source["commit"] is None or source["format"] == "pending":
@@ -272,6 +415,10 @@ def fetch(source: dict, force: bool) -> bool:
             body = download_sefaria(source)
         elif source["format"] == "web-pages":
             body = download_web_pages(source)
+        elif source["format"] == "wikisource":
+            body = download_wikisource(source)
+        elif source["format"] == "sacred-texts-sbe":
+            body = download_sacred_texts(source)
         elif source["format"] == "web-snapshot":
             body = download_web_snapshot(source)
         else:
