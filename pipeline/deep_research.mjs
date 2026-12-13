@@ -13,6 +13,7 @@ import { homedir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { isDeepStrictEqual } from 'node:util';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => join(ROOT, ...a);
@@ -174,6 +175,38 @@ function tradition(code) {
   return { code, name: t.name, figure: t.figure, sources: sources.join('\n') };
 }
 
+// Staged records only identify events to exclude from a themed pass. Publication,
+// source packet construction, and quote verification all use their normal inputs.
+export function knownEventInventory(code, root = ROOT) {
+  const load = path => JSON.parse(readFileSync(path, 'utf8'));
+  const stored = load(join(root, 'data', 'signs', code + '.json'));
+  const overlayPath = join(root, 'raw', 'reviewed-catalog', code + '.json');
+  const staged = existsSync(overlayPath) ? load(overlayPath) : stored;
+  if (!Array.isArray(stored) || !Array.isArray(staged)) throw new Error('Invalid known-event catalog for ' + code);
+  const [prefix, records] = stored.length <= staged.length ? [stored, staged] : [staged, stored];
+  if (prefix !== records && !prefix.every((record, index) => isDeepStrictEqual(record, records[index]))) {
+    throw new Error('Reviewed catalog conflicts with the stored catalog for ' + code);
+  }
+  const seen = new Set();
+  const lines = ['Known events for duplicate checks only. Use the source material for citations.'];
+  for (const group of records) {
+    const members = group.related_signs ?? [group];
+    if (!Array.isArray(members) || !members.some(member => member.id === group.id)) {
+      throw new Error('Invalid grouped record in known-event catalog for ' + code);
+    }
+    for (const member of members) {
+      if (member.tradition !== code || !member.id?.startsWith(code + '-') || seen.has(member.id) ||
+          !member.title || !Array.isArray(member.quotes)) {
+        throw new Error('Invalid or duplicate event in known-event catalog for ' + code);
+      }
+      seen.add(member.id);
+      const references = member.quotes.map(q => q.work + ' ' + (q.cited_locator || q.locator));
+      lines.push(member.id + ' ' + member.title + ' | ' + references.join(' / '));
+    }
+  }
+  return lines.join('\n');
+}
+
 function promptText(code, stage) {
   const template = stageFile(stage);
   const t = tradition(code);
@@ -184,8 +217,7 @@ function promptText(code, stage) {
     focus = THEMES[themed.theme];
     if (themed.theme === 'schools') focus += ': ' + SCHOOL_TARGETS[code];
     if (themed.pass !== '1') focus += `. Follow-up pass ${themed.pass}: check different primary passages for events absent from the updated catalog`;
-    const records = JSON.parse(readFileSync(P('data', 'signs', code + '.json'), 'utf8'));
-    prev = records.map(s => s.id + ' ' + s.title + ' | ' + s.quotes.map(q => q.work + ' ' + (q.cited_locator || q.locator)).join(' / ')).join('\n');
+    prev = knownEventInventory(code);
   } else if (Number(stage) > 1) {
     const f = P('research', `${code}-stage-${stage - 1}.json`);
     if (!existsSync(f)) throw new Error(`stage ${stage} needs research/${code}-stage-${stage - 1}.json (collect stage ${stage - 1} first)`);
