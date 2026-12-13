@@ -103,6 +103,30 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
     return errors
 
 
+def check_audits(audits_by_file: dict[str, list], records_by_file: dict[str, list[dict]]) -> list[str]:
+    """data/audit/<CODE>.json: schema, ids of that tradition only, once each, and every id a real sign."""
+    errors: list[str] = []
+    schema = load_schema("audit.schema.json")
+    known = {r.get("id") for recs in records_by_file.values() for r in recs}
+    for fname, entries in audits_by_file.items():
+        code = fname.removesuffix(".json")
+        for e in schema.iter_errors(entries):
+            errors.append(f"audit/{fname}: schema: {e.message}")
+        if not isinstance(entries, list):
+            continue
+        seen: set[str] = set()
+        for entry in entries:
+            rid = entry.get("id", "?") if isinstance(entry, dict) else "?"
+            if not str(rid).startswith(f"{code}-") or not str(rid)[len(code) + 1:].isdigit():
+                errors.append(f"audit/{fname} {rid}: id is not a {code} sign")
+            if rid in seen:
+                errors.append(f"audit/{fname} {rid}: audited twice")
+            seen.add(rid)
+            if rid not in known:
+                errors.append(f"audit/{fname} {rid}: no sign with this id in data/signs/")
+    return errors
+
+
 def load_traditions() -> tuple[dict, list[str]]:
     raw = yaml.safe_load((ROOT / "data" / "traditions.yaml").read_text(encoding="utf-8"))
     errors = [f"traditions.yaml: {e.message}" for e in load_schema("traditions.schema.json").iter_errors(raw)]
@@ -126,6 +150,17 @@ def selftest(traditions: dict) -> list[str]:
         errs.append("selftest: a true quote (1:2 without diacritics) was rejected")
     if not check({"selftest": [bad]}, traditions, ROOT / "corpus"):
         errs.append("selftest: a changed quote was accepted")
+    signs = {"selftest": [dict(good)]}
+    ok_audit = [{"id": "ISL-SUN-999", "new_status": "not_observed", "reason": "No documented event matches the wording.",
+                 "audit_date": "2026-12-12"}]
+    bad_audit = [{"id": "ISL-SUN-998", "new_status": "fulfilled", "audit_date": "12/12/2026"},
+                 {"id": "CHR-001", "audit_date": "2026-12-12"}]
+    if check_audits({"ISL-SUN.json": ok_audit}, signs):
+        errs.append("selftest: a valid audit file was rejected")
+    found = "\n".join(check_audits({"ISL-SUN.json": bad_audit}, signs))
+    for needle in ("fulfilled", "audit_date", "no sign with this id", "not a ISL-SUN sign", "is not valid under any"):
+        if needle not in found:
+            errs.append(f"selftest: an invalid audit file passed without a '{needle}' error")
     return errs
 
 
@@ -139,6 +174,9 @@ def main() -> int:
             continue
         records_by_file[f.name] = data
     errors += check(records_by_file, traditions, ROOT / "corpus")
+    audits = {f.name: json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "data" / "audit").glob("*.json"))}
+    errors += [f"audit/{n}: unknown tradition code" for n in audits if n.removesuffix(".json") not in traditions]
+    errors += check_audits(audits, records_by_file)
     if "--selftest" in sys.argv:
         errors += selftest(traditions)
     count = sum(len(v) for v in records_by_file.values())
