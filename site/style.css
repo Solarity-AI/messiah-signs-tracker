@@ -202,7 +202,7 @@ cite { color: #c9d0f0; font-size: 15px; }
 .tcol li a:hover { color: var(--sun); }
 .tcol .chip { font-size: 13px; padding: 4px 10px; }
 .tcol .hint { margin: 0; font-size: 15px; }
-.rule { margin: 20px 0 0; color: var(--muted); font-size: 15px; }
+.rule { margin: 20px 0 0; color: var(--muted); font-size: 15px; max-width: 90ch; }
 .rule q { color: var(--ink); }
 @media (max-width: 1100px) { .ttiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
