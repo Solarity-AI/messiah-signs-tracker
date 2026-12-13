@@ -11,6 +11,7 @@ import json
 import re
 import sys
 import unicodedata
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -122,7 +123,7 @@ def check_audits(audits_by_file: dict[str, list], records_by_file: dict[str, lis
     """data/audit/<CODE>.json: schema, ids of that tradition only, once each, and every id a real sign."""
     errors: list[str] = []
     schema = load_schema("audit.schema.json")
-    known = {r.get("id") for recs in records_by_file.values() for r in recs}
+    known = {r["id"]: r for recs in records_by_file.values() for r in recs if isinstance(r.get("id"), str)}
     for fname, entries in audits_by_file.items():
         code = fname.removesuffix(".json")
         for e in schema.iter_errors(entries):
@@ -131,14 +132,22 @@ def check_audits(audits_by_file: dict[str, list], records_by_file: dict[str, lis
             continue
         seen: set[str] = set()
         for entry in entries:
-            rid = entry.get("id", "?") if isinstance(entry, dict) else "?"
-            if not str(rid).startswith(f"{code}-") or not str(rid)[len(code) + 1:].isdigit():
+            if not isinstance(entry, dict) or not isinstance(entry.get("id"), str):
+                continue  # The schema reports invalid entries and identifiers.
+            rid = entry["id"]
+            if not rid.startswith(f"{code}-") or not rid[len(code) + 1:].isdigit():
                 errors.append(f"audit/{fname} {rid}: id is not a {code} sign")
             if rid in seen:
                 errors.append(f"audit/{fname} {rid}: audited twice")
             seen.add(rid)
             if rid not in known:
                 errors.append(f"audit/{fname} {rid}: no sign with this id in data/signs/")
+            elif entry.get("new_status") and entry["new_status"] != known[rid].get("status") and not entry.get("reason"):
+                errors.append(f"audit/{fname} {rid}: a changed status needs a replacement rationale")
+            try:
+                date.fromisoformat(entry["audit_date"])
+            except (ValueError, KeyError, TypeError):
+                errors.append(f"audit/{fname} {rid}: audit_date must be a calendar date")
     return errors
 
 
@@ -172,6 +181,10 @@ def selftest(traditions: dict) -> list[str]:
                  {"id": "CHR-001", "audit_date": "2026-12-12"}]
     if check_audits({"ISL-SUN.json": ok_audit}, signs):
         errs.append("selftest: a valid audit file was rejected")
+    missing_reason = [{"id": "ISL-SUN-999", "new_status": "not_observed", "audit_date": "2026-02-30"}]
+    reasons = " ".join(check_audits({"ISL-SUN.json": missing_reason}, signs))
+    if "replacement rationale" not in reasons or "calendar date" not in reasons:
+        errs.append("selftest: an audit passed with no rationale or an impossible date")
     found = "\n".join(check_audits({"ISL-SUN.json": bad_audit}, signs))
     for needle in ("fulfilled", "audit_date", "no sign with this id", "not a ISL-SUN sign", "is not valid under any"):
         if needle not in found:
