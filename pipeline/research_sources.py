@@ -19,6 +19,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 import yaml
 import sefaria_segments
+import sign_groups
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 280_000
@@ -199,10 +200,15 @@ def page_passages(url, text):
                 if match:
                     yield f"{int(book[1])}.{chapter}.{match[2]}", match[1]
         return
-    if parts.hostname == "84000.co" and "toh199" in parts.path:
-        translation = text.split("c. Colophon")[0]
-        for ref, section in numbered_sections(translation, r"(?<!\S)(1\.\d+)\s{2,}"):
-            for excerpt in web_chunks(re.split(r"\s+c\.\s+Colophon", section)[0]):
+    if parts.hostname == "84000.co" and parts.path.rstrip("/") == "/translation/toh199":
+        colophon = re.search(r"(?<!\S)c\.\s+Colophon\b", text)
+        if not colophon:
+            return
+        sections = list(numbered_sections(text[:colophon.start()], r"(?<!\S)(1\.\d+)\s{2,}"))
+        if [ref for ref, _ in sections] != [f"1.{n}" for n in range(1, 37)]:
+            return
+        for ref, section in sections:
+            for excerpt in web_chunks(section):
                 yield "Toh 199 §" + ref, excerpt
         return
     if parts.hostname in {"www.avesta.org", "avesta.org"}:
@@ -472,10 +478,21 @@ def packet(code, theme, fetch_evidence=False, baseline=False, stage=None):
     if baseline:
         result["instructions"] = result["instructions"].replace("Do not reuse a sign already published.", "Inventory and evidence stages may revisit previously published signs.")
     rows = candidates(code, theme, tradition["sources"], [] if baseline else records)
+    if not baseline:
+        # The importer groups records by a printed passage within a work. A page
+        # containing many passages can still contribute its other sections.
+        catalogued = {key for group in records for event in sign_groups.events(group)
+                      for q in event["quotes"] if q.get("verification") == "matched"
+                      for key in sign_groups.bibliographic_keys(q)}
+        rows = [(score, tie, item) for score, tie, item in rows
+                if catalogued.isdisjoint(sign_groups.bibliographic_keys(
+                    {**item, "corpus_locator": item.get("corpus_locator", item["locator"])}))]
     seen_sections = set()
     # Round-robin by work: a large edition can fill unused slots only after other
     # works have had a chance. The final round is useful for single-work traditions.
-    for limit in (6, 18, 48, MAX_PASSAGES):
+    for limit in (6, 18, 48, MAX_PASSAGES, None):
+        if limit is None and baseline:
+            break
         for _, _, item in rows:
             lookup = item.get("corpus_locator", item["locator"])
             sid = item["source_id"]
@@ -487,7 +504,14 @@ def packet(code, theme, fetch_evidence=False, baseline=False, stage=None):
                 group = sid
             section = (sid, lookup, item["locator"])
             fingerprint = normalized(item["excerpt"])
-            if groups[group] >= limit or section in seen_sections or fingerprint in seen or fingerprint in covered:
+            if fingerprint in seen or fingerprint in covered:
+                continue
+            if limit is None:
+                # Keep the existing diverse prefix, then use the same ranked rows
+                # to fill free space with further excerpts of represented sections.
+                if section not in seen_sections:
+                    continue
+            elif groups[group] >= limit or section in seen_sections:
                 continue
             size = len(json.dumps(item, ensure_ascii=False).encode("utf-8")) + 2
             if size > remaining:
