@@ -1,0 +1,290 @@
+{
+  "ISL-SHI-001": {
+    "https://doi.org/10.1017/S1356186317000141": {
+      "precision": "year",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "132"
+        }
+      ],
+      "from": "https://doi.org/10.1017/S1356186317000141",
+      "stated_as": "the counterrevolutionary revolt of Abū Muḥammad al-Sufyānī in 132 ah",
+      "circa": false
+    }
+  },
+  "ISL-SHI-002": {
+    "https://www.abc.net.au/religion/meet-shia-islams-latest-claimant-of-messiah/10959614": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.abc.net.au/religion/meet-shia-islams-latest-claimant-of-messiah/10959614"
+      ]
+    },
+    "https://iasj.rdd.edu.iq/journals/uploads/2025/02/01/54ace04bf7f89b93d3845b066028d725.pdf#page=2": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://iasj.rdd.edu.iq/journals/uploads/2025/02/01/54ace04bf7f89b93d3845b066028d725.pdf#page=2"
+      ],
+      "unreadable": "page file missing (fetch timed out, 0 chars)"
+    }
+  },
+  "ISL-SHI-003": {
+    "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
+      ]
+    }
+  },
+  "ISL-SHI-004": {
+    "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/": {
+      "start": "683",
+      "precision": "year",
+      "stated_as": "The Syrian army in the historical campaign of 683 reached Mecca and besieged it",
+      "circa": false,
+      "from": "note"
+    },
+    "https://almuslih.org/wp-content/uploads/2024/11/Donner-F-Muhammad-and-the-Believers-min.pdf#page=202": {
+      "start": "683-09",
+      "precision": "month",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "early 64"
+        }
+      ],
+      "from": "https://almuslih.org/wp-content/uploads/2024/11/Donner-F-Muhammad-and-the-Believers-min.pdf#page=202",
+      "stated_as": "Mecca was besieged for several weeks (early 64/September 683)",
+      "circa": false
+    }
+  },
+  "ISL-SHI-005": {
+    "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/": {
+      "start": "762",
+      "precision": "year",
+      "stated_as": "echoing the messianic rebellion and death in 762 of the Hasanid Moḥammad b. ʿAbd-Allāh, surnamed al-Nafs al-Zakiya",
+      "circa": false,
+      "from": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+    },
+    "https://najafdesertlibrary.com/book/تاريخ-الغيبة-الصغرى/v/2/p/510": {
+      "start": "762",
+      "precision": "year",
+      "from": "note",
+      "stated_as": "Muhammad al-Sadr considers the rebel killed in 762 a possible referent",
+      "circa": false
+    },
+    "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185"
+      ]
+    }
+  },
+  "ISL-SHI-006": {
+    "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/": {
+      "start": "874",
+      "end": "940",
+      "precision": "year",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "260 – 329"
+        }
+      ],
+      "stated_as": "Upon the death of his father in 260/874, the twelfth Imam entered his first occultation while still a child, later termed the Minor Occultation ( al-ḡaybat al-ṣoḡrā ), which lasted 70 lunar years, i.e., until 329/940.",
+      "circa": false,
+      "from": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+    }
+  },
+  "ISL-SHI-007": {
+    "https://www.iranicaonline.org/articles/eschatology-iii/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/eschatology-iii/"
+      ]
+    }
+  },
+  "ISL-SHI-008": {
+    "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/": {
+      "start": "811",
+      "end": "813",
+      "precision": "year",
+      "stated_as": [
+        "The stage was now set for a fierce civil war between the two brothers, which erupted in 811.",
+        "Baghdad fell, and Amin surrendered but was murdered on Ṭāher’s orders on the night of 24-25 September 813."
+      ],
+      "circa": false,
+      "from": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/"
+    }
+  },
+  "ISL-SHI-009": {
+    "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
+      ]
+    }
+  },
+  "ISL-SHI-010": {
+    "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8": {
+      "start": "747-06-15",
+      "end": "749",
+      "precision": "day",
+      "end_precision": "year",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "1 Shawwal 129 – 132"
+        }
+      ],
+      "stated_as": [
+        "in villages outside Marw on 1 Shawwal 129/15 June 747",
+        "culminating with that of Kufa in 132/749"
+      ],
+      "circa": false,
+      "from": "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8"
+    }
+  },
+  "ISL-SHI-011": {
+    "https://www.nasa.gov/science-research/heliophysics/nasa-satellites-ready-when-stars-and-planets-align/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.nasa.gov/science-research/heliophysics/nasa-satellites-ready-when-stars-and-planets-align/"
+      ]
+    },
+    "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
+      ]
+    }
+  },
+  "ISL-SHI-012": {
+    "https://factcheck.afp.com/nasa-refutes-it-confirmed-possibility-sun-rising-west": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://factcheck.afp.com/nasa-refutes-it-confirmed-possibility-sun-rising-west"
+      ]
+    }
+  },
+  "ISL-SHI-013": {
+    "https://www.worldbank.org/en/brief/2020/10/01/faqs-kenya-locust-response-project": {
+      "start": "2019-12-28",
+      "end": "2020-04",
+      "precision": "day",
+      "end_precision": "month",
+      "from": "https://www.worldbank.org/en/brief/2020/10/01/faqs-kenya-locust-response-project",
+      "stated_as": "Swarms started crossing the border into Kenya from Ethiopia and Somalia on 28 December 2019 and have since spread to 28 counties. The infestation poses a risk to food security, undermining economic growth. The next generation started forming swarms in April 2020",
+      "circa": false
+    }
+  },
+  "ISL-SHI-014": {
+    "https://www.iranicaonline.org/articles/eschatology-iii/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/eschatology-iii/"
+      ]
+    }
+  },
+  "ISL-SHI-015": {
+    "https://www.iranicaonline.org/articles/raja/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/raja/"
+      ]
+    }
+  },
+  "ISL-SHI-016": {
+    "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+      ]
+    },
+    "https://al-islam.org/ar/al-imam-al-mahdi-just-leader-humanity-ibrahim-amini/chapter-10-residence-twelfth-imam": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://al-islam.org/ar/al-imam-al-mahdi-just-leader-humanity-ibrahim-amini/chapter-10-residence-twelfth-imam"
+      ]
+    }
+  },
+  "ISL-SHI-017": {
+    "https://doi.org/10.1515/9783110209709.293": {
+      "start": "1219",
+      "end": "1258",
+      "precision": "year",
+      "from": "https://doi.org/10.1515/9783110209709.293",
+      "stated_as": "the Mongol invasions, which started (at least from the Muslim point of view) in 1219, when Ghenghis Khan conquered the area of Transoxiania, and culminated with the destruction of Baghdad and the murder of the caliph in 1258",
+      "circa": false
+    }
+  },
+  "ISL-SHI-018": {
+    "https://katalog.isam.org.tr/veriler/maddebasligi/maddebasligi/1F/DKM040003.pdf#page=2": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://katalog.isam.org.tr/veriler/maddebasligi/maddebasligi/1F/DKM040003.pdf#page=2"
+      ],
+      "unreadable": "page file missing (fetch timed out, 0 chars)"
+    }
+  },
+  "ISL-SHI-019": {
+    "https://www.iranicaonline.org/articles/raja/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/raja/"
+      ]
+    }
+  },
+  "ISL-SHI-021": {
+    "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
+      ]
+    }
+  },
+  "ISL-SHI-042": {
+    "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8": {
+      "start": "747-06-15",
+      "end": "749",
+      "precision": "day",
+      "end_precision": "year",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "1 Shawwal 129 – 132"
+        }
+      ],
+      "stated_as": [
+        "in villages outside Marw on 1 Shawwal 129/15 June 747",
+        "culminating with that of Kufa in 132/749"
+      ],
+      "circa": false,
+      "from": "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8"
+    },
+    "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/": {
+      "start": "813",
+      "end": "833",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+      "stated_as": "d. near Tarsus in July-August 833), the seventh Abbasid caliph (r. 813-33"
+    }
+  }
+}

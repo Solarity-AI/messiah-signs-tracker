@@ -1,0 +1,335 @@
+{
+  "CHR-001": {
+    "https://hansard.parliament.uk/Commons/1939-08-24/debates/50fe91c4-54cd-441c-9573-6dea0f05e385/InternationalSituation": {
+      "start": "1939-08-24",
+      "precision": "day",
+      "circa": false,
+      "from": "note",
+      "stated_as": "On August 24, 1939, the British prime minister reported German troop movements toward Poland"
+    },
+    "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates": {
+      "start": "1939-09-01",
+      "end": "1939-09-03",
+      "precision": "day",
+      "circa": false,
+      "from": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+      "stated_as": "September 1, 1939 Germany invades Poland , initiating World War II in Europe . September 3, 1939 Honoring their guarantee of Poland’s borders, Great Britain and France declare war on Germany."
+    }
+  },
+  "CHR-002": {
+    "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900": {
+      "points": [
+        "1960-05-22",
+        "1964-03-28"
+      ],
+      "precision": "day",
+      "stated_as": "9.5 Bio-Bio, Chile Valdivia Earthquake 1960-05-22 19:11 38.14°S 73.41°W Kanamori & Anderson, 1975 2. 9.2 Southern Alaska 1964 Great Alaska Earthquake, Prince William Sound Earthquake, Good Friday Earthquake 1964-03-28",
+      "circa": false,
+      "from": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900"
+    }
+  },
+  "CHR-003": {
+    "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no": {
+      "points": [
+        "2011",
+        "2017"
+      ],
+      "precision": "year",
+      "stated_as": "the declaration of Famine in Somalia in 2011 and in South Sudan in 2017",
+      "circa": false,
+      "from": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no"
+    }
+  },
+  "CHR-004": {
+    "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article": {
+      "points": [
+        "1918",
+        "1957",
+        "1968"
+      ],
+      "precision": "year",
+      "stated_as": "Three worldwide (pandemic) outbreaks of influenza occurred in the 20th century: in 1918, 1957, and 1968.",
+      "circa": false,
+      "from": "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article"
+    }
+  },
+  "CHR-005": {
+    "https://doi.org/10.1017/S0028688524000213": {
+      "start": "70",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "Roman forces encircled Jerusalem during the siege of 70 CE"
+    },
+    "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/": {
+      "start": "70",
+      "precision": "year",
+      "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+      "circa": false,
+      "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+    }
+  },
+  "CHR-006": {
+    "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/": {
+      "start": "70",
+      "precision": "year",
+      "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+      "circa": false,
+      "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+    },
+    "https://hadashot.iaa.org.il/report_detail_eng.aspx?id=1738": {
+      "start": "70",
+      "precision": "year",
+      "circa": false,
+      "from": "https://hadashot.iaa.org.il/report_detail_eng.aspx?id=1738",
+      "stated_as": "Destruction of the Second Temple in 70 CE"
+    }
+  },
+  "CHR-007": {
+    "https://brill.com/view/journals/vc/76/2/article-p202_4.pdf": {
+      "start": "112",
+      "precision": "year",
+      "circa": true,
+      "from": "note",
+      "stated_as": "Around 112 CE, Pliny reported to Trajan"
+    }
+  },
+  "CHR-008": {
+    "https://www.cdamm.org/articles/early-jewish-sign-prophets": {
+      "start": "45",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
+      "stated_as": "Theudas (45 CE; Josephus, Jewish Antiquities 20.97–98; Acts 5:36)"
+    }
+  },
+  "CHR-009": {
+    "https://doi.org/10.1017/S0080440124000136": {
+      "start": "635",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "The Xi’an inscription erected in 781 recounts the arrival of Christian missionaries and their texts in Tang China in 635."
+    },
+    "https://www.pewresearch.org/religious-landscape-study/2011/12/19/global-christianity-exec/": {
+      "start": "2010",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.pewresearch.org/religious-landscape-study/2011/12/19/global-christianity-exec/",
+      "stated_as": "there are 2.18 billion Christians of all ages around the world, representing nearly a third of the estimated 2010 global population"
+    }
+  },
+  "CHR-010": {
+    "https://www.newadvent.org/cathen/01046a.htm": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.newadvent.org/cathen/01046a.htm"
+      ]
+    },
+    "https://www.galaxie.com/article/bbr21-4-02": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.galaxie.com/article/bbr21-4-02"
+      ],
+      "unreadable": "short journal preview (2972 chars), first pages only"
+    }
+  },
+  "CHR-011": {
+    "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/": {
+      "start": "70",
+      "precision": "year",
+      "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+      "circa": false,
+      "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+    }
+  },
+  "CHR-012": {
+    "https://www.cdamm.org/articles/little-apocalypse": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/little-apocalypse"
+      ]
+    },
+    "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/": {
+      "start": "2024-04-08",
+      "precision": "day",
+      "circa": false,
+      "from": "note",
+      "stated_as": "NASA documents the April 8, 2024 solar eclipse"
+    }
+  },
+  "CHR-013": {
+    "https://www.cdamm.org/articles/little-apocalypse": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/little-apocalypse"
+      ]
+    }
+  },
+  "CHR-014": {
+    "https://www.cdamm.org/articles/1-thessalonians": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/1-thessalonians"
+      ]
+    }
+  },
+  "CHR-015": {
+    "https://www.cdamm.org/articles/1-thessalonians": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/1-thessalonians"
+      ]
+    }
+  },
+  "CHR-016": {
+    "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-christianity/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-christianity/"
+      ]
+    },
+    "https://www.cdamm.org/articles/2-thessalonians": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/2-thessalonians"
+      ]
+    }
+  },
+  "CHR-017": {
+    "https://www.cdamm.org/articles/2-thessalonians": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/2-thessalonians"
+      ]
+    }
+  },
+  "CHR-018": {
+    "https://www.cdamm.org/articles/2-thessalonians": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/2-thessalonians"
+      ]
+    }
+  },
+  "CHR-019": {
+    "https://www.nature.com/articles/s41586-023-06137-x": {
+      "start": "1949",
+      "end": "2019",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.nature.com/articles/s41586-023-06137-x",
+      "stated_as": "These items were administered over a 70-year span from 1949 to 2019."
+    }
+  },
+  "CHR-020": {
+    "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/": {
+      "start": "70",
+      "precision": "year",
+      "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+      "circa": false,
+      "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+    }
+  },
+  "CHR-021": {
+    "https://api.pageplace.de/preview/DT0400.9783110247718_A15626471/preview-9783110247718_A15626471.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://api.pageplace.de/preview/DT0400.9783110247718_A15626471/preview-9783110247718_A15626471.pdf"
+      ]
+    }
+  },
+  "CHR-022": {
+    "https://www.pewresearch.org/wp-content/uploads/sites/7/2006/10/pentecostals-topline-06.pdf": {
+      "start": "2006",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.pewresearch.org/wp-content/uploads/sites/7/2006/10/pentecostals-topline-06.pdf",
+      "stated_as": "PEW FORUM: 10 NATION SURVEY OF RENEWALISTS (2006)"
+    }
+  },
+  "CHR-023": {
+    "https://www.simonandschuster.biz/books/Why-I-Am-Not-a-Christian/Bertrand-Russell/9780671203238": {
+      "start": "1927",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "In his 1927 lecture Why I Am Not a Christian, Russell challenged"
+    }
+  },
+  "CHR-024": {
+    "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23"
+      ]
+    }
+  },
+  "CHR-025": {
+    "https://ora.ox.ac.uk/objects/uuid%3A57efe3b3-7c61-412f-9001-5269860a896d": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://ora.ox.ac.uk/objects/uuid%3A57efe3b3-7c61-412f-9001-5269860a896d"
+      ]
+    }
+  },
+  "CHR-026": {
+    "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23"
+      ]
+    }
+  },
+  "CHR-027": {
+    "https://doi.org/10.1177/003463730910600109": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://doi.org/10.1177/003463730910600109"
+      ],
+      "unreadable": "restricted-access abstract page only (6120 chars)"
+    }
+  },
+  "CHR-028": {
+    "https://www.cdamm.org/articles/armageddon": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/armageddon"
+      ]
+    }
+  },
+  "CHR-040": {
+    "https://www.cdamm.org/articles/early-jewish-sign-prophets": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/early-jewish-sign-prophets"
+      ]
+    }
+  },
+  "CHR-043": {
+    "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23"
+      ]
+    }
+  }
+}

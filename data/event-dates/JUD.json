@@ -1,0 +1,259 @@
+{
+  "JUD-001": {
+    "https://bam.sites.uiowa.edu/faq/who-was-final-king-of-judah": {
+      "start": "-586",
+      "precision": "year",
+      "circa": false,
+      "from": "https://bam.sites.uiowa.edu/faq/who-was-final-king-of-judah",
+      "stated_as": "Nebuchadnezzar II destroyed Jerusalem and Solomon’s Temple in 586 BCE"
+    },
+    "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false"
+      ],
+      "unreadable": "403 login/bot wall, 264 chars"
+    }
+  },
+  "JUD-002": {
+    "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora": {
+      "start": "-454",
+      "end": "-403",
+      "precision": "year",
+      "circa": true,
+      "from": "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora",
+      "stated_as": "Dating between about 454 and 403 b.c. (approximately 150 years after the beginning of the exile), the documents describe the business activities of the well-to-do Murashu family"
+    },
+    "https://www.pewresearch.org/religion/2024/08/19/jewish-migrants-around-the-world/": {
+      "start": "1990",
+      "end": "2020",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "Israel’s foreign-born Jewish population grew from 1.3 million in 1990 to 1.5 million in 2020"
+    }
+  },
+  "JUD-003": {
+    "https://doi.org/10.1017/S0017816024000099": {
+      "start": "132",
+      "end": "135",
+      "precision": "year",
+      "circa": true,
+      "from": "https://doi.org/10.1017/S0017816024000099",
+      "stated_as": "The Second Jewish Revolt against Rome (132–135/6 CE) led to the emergence of a short-lived independent Jewish state"
+    },
+    "https://apnews.com/article/israel-passover-prayer-jerusalem-blessing-b1f34bcf1c7f7e3be336c2200ba1011d": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://apnews.com/article/israel-passover-prayer-jerusalem-blessing-b1f34bcf1c7f7e3be336c2200ba1011d"
+      ]
+    }
+  },
+  "JUD-004": {
+    "https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states": {
+      "start": "2025",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "UCDP counted eight interstate armed conflicts in 2025"
+    }
+  },
+  "JUD-005": {
+    "https://doi.org/10.1017/CHOL9780521772488.042": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://doi.org/10.1017/CHOL9780521772488.042"
+      ],
+      "unreadable": "Cambridge chapter landing page, first paragraph only"
+    },
+    "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/"
+      ]
+    }
+  },
+  "JUD-006": {
+    "https://www.brandeis.edu/jewish-experience/holidays-religious-traditions/2022/march/elijah-passover-matt.html": {
+      "start": "1050",
+      "precision": "century",
+      "circa": false,
+      "label": "11th century",
+      "from": "https://www.brandeis.edu/jewish-experience/holidays-religious-traditions/2022/march/elijah-passover-matt.html",
+      "stated_as": "It wasn't even until the 11th century that the Passover tradition of welcoming Elijah appears in the historical record."
+    }
+  },
+  "JUD-007": {
+    "https://www.archives.gov/milestone-documents/press-release-announcing-us-recognition-of-israel": {
+      "start": "1948-05-14",
+      "precision": "day",
+      "circa": false,
+      "time": "midnight",
+      "from": "https://www.archives.gov/milestone-documents/press-release-announcing-us-recognition-of-israel",
+      "stated_as": "At midnight on May 14, 1948, the Provisional Government of Israel proclaimed a new State of Israel. On that same date, the United States recognized"
+    },
+    "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3627929.html": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3627929.html"
+      ],
+      "unreadable": "publisher book description only (4982 chars)"
+    }
+  },
+  "JUD-008": {
+    "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/": {
+      "start": "2024-10",
+      "end": "2024-11",
+      "precision": "month",
+      "circa": false,
+      "from": "note",
+      "stated_as": "classified famine in Zamzam, Abu Shouk and Al Salam camps and in the Western Nuba Mountains during October–November 2024"
+    }
+  },
+  "JUD-009": {
+    "https://www.saet.ac.uk/Judaism/Teshuva": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.saet.ac.uk/Judaism/Teshuva"
+      ]
+    }
+  },
+  "JUD-010": {
+    "https://hts.org.za/index.php/hts/article/view/4541/9541": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://hts.org.za/index.php/hts/article/view/4541/9541"
+      ]
+    }
+  },
+  "JUD-011": {
+    "https://www.mdpi.com/2077-1444/10/4/233": {
+      "start": "-168",
+      "end": "-164",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.mdpi.com/2077-1444/10/4/233",
+      "stated_as": "the persecution of the people of Judea by the Syrian king Antiochus Epiphanes in the years 168–164 BCE, which gave rise to the Maccabean revolt"
+    }
+  },
+  "JUD-012": {
+    "https://www.openu.ac.il/personal_sites/download/ora-limor/Bartal_Vorholt.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.openu.ac.il/personal_sites/download/ora-limor/Bartal_Vorholt.pdf"
+      ]
+    }
+  },
+  "JUD-013": {
+    "https://doi.org/10.1093/mj/6.2.197": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://doi.org/10.1093/mj/6.2.197"
+      ],
+      "unreadable": "journal abstract page only (4646 chars)"
+    }
+  },
+  "JUD-014": {
+    "https://www.mdpi.com/2072-4292/10/10/1615": {
+      "start": "2017",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.mdpi.com/2072-4292/10/10/1615",
+      "stated_as": "one experimental vineyard in Israel during the 2017 growing season"
+    }
+  },
+  "JUD-015": {
+    "https://www.nature.com/articles/s41586-023-06137-x": {
+      "start": "1949",
+      "end": "2019",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.nature.com/articles/s41586-023-06137-x",
+      "stated_as": "These items were administered over a 70-year span from 1949 to 2019."
+    }
+  },
+  "JUD-016": {
+    "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false"
+      ],
+      "unreadable": "403 login/bot wall, 264 chars"
+    },
+    "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/"
+      ],
+      "unreadable": "403 bot wall, 263 chars"
+    }
+  },
+  "JUD-017": {
+    "https://www.nasa.gov/image-article/blood-moon-lunar-eclipse/": {
+      "start": "2025-03-14",
+      "precision": "day",
+      "circa": false,
+      "from": "https://www.nasa.gov/image-article/blood-moon-lunar-eclipse/",
+      "stated_as": "Sandusky, OH on March 14, 2025"
+    }
+  },
+  "JUD-018": {
+    "https://apnews.com/article/israel-hamas-war-ceasefire-evangelical-christians-00fff736eb6fdb37b23d1c327f12a81e": {
+      "start": "2025-10",
+      "precision": "month",
+      "circa": false,
+      "from": "note",
+      "stated_as": "gathered in Jerusalem for Sukkot in October 2025"
+    }
+  },
+  "JUD-019": {
+    "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false"
+      ],
+      "unreadable": "403 login/bot wall, 264 chars"
+    },
+    "https://herzl.haifa.ac.il/images/Item_31267259_20191022091116.pdf": {
+      "start": "1904-07-03",
+      "precision": "day",
+      "other_calendars": [
+        {
+          "calendar": "AM",
+          "text": "20 Tamuz 5664"
+        }
+      ],
+      "stated_as": "20 Tamuz 5664 (July 3, 1904), Theodor Herzl died suddenly",
+      "circa": false,
+      "from": "https://herzl.haifa.ac.il/images/Item_31267259_20191022091116.pdf"
+    }
+  },
+  "JUD-020": {
+    "https://publishing.cdlib.org/ucpressebooks/public/book/hellenistic-history-and-culture.html": {
+      "precision": "era",
+      "circa": false,
+      "from": "https://publishing.cdlib.org/ucpressebooks/public/book/hellenistic-history-and-culture.html",
+      "stated_as": "The fateful day of the “abomination of desolation,” probably the introduction of a pagan altar into the Temple at Jerusalem, was the fifteenth day of Kislev, December of 167.",
+      "label": "the fifteenth day of Kislev, December of 167"
+    },
+    "https://www.mdpi.com/2077-1444/10/4/233": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.mdpi.com/2077-1444/10/4/233"
+      ]
+    }
+  }
+}

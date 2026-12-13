@@ -1,0 +1,213 @@
+{
+  "BUD-001": {
+    "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=7": {
+      "start": "250",
+      "precision": "century",
+      "circa": false,
+      "from": "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=7",
+      "stated_as": "belonging to the 3rd century CE, unearthed at the site of Kanaganahalli (Karnataka, India)"
+    },
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212345": {
+      "start": "1997-08-04",
+      "precision": "day",
+      "circa": false,
+      "from": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212345",
+      "stated_as": "Jeanne Calment died on 4 August 1997 aged 122 years, 164 days"
+    }
+  },
+  "BUD-002": {
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212345": {
+      "start": "1997-08-04",
+      "precision": "day",
+      "circa": false,
+      "from": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212345",
+      "stated_as": "Jeanne Calment died on 4 August 1997 aged 122 years, 164 days"
+    },
+    "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf#page=2": {
+      "start": "1995",
+      "end": "2024",
+      "precision": "year",
+      "circa": false,
+      "from": "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf#page=2",
+      "stated_as": "Globally, life expectancy at birth reached 73.3 years in 2024, an increase of 8.4 years since 1995"
+    }
+  },
+  "BUD-003": {
+    "https://www.mdpi.com/2077-1444/17/3/345": {
+      "start": "1306",
+      "end": "1333",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.mdpi.com/2077-1444/17/3/345",
+      "stated_as": "it attributes the murals to the expansion under Grags pa rgyal mtshan (1306–1333) rather than a later period. Furthermore, their precise date likely falls after Butön Rinpoche assumed the role of abbort in 1320."
+    }
+  },
+  "BUD-004": {
+    "https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/GurvenKaplan2007pdr.pdf#page=29": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/GurvenKaplan2007pdr.pdf#page=29"
+      ]
+    }
+  },
+  "BUD-005": {
+    "https://ucdp.uu.se/downloads/ged/ged241.pdf": {
+      "start": "1989-01-01",
+      "end": "2023-12-31",
+      "precision": "day",
+      "circa": false,
+      "from": "https://ucdp.uu.se/downloads/ged/ged241.pdf",
+      "stated_as": "GED 24.1 is a global dataset that covers the world between 1989-01-01 and 2023-12- 31."
+    }
+  },
+  "BUD-006": {
+    "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf#page=24": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf#page=24"
+      ]
+    }
+  },
+  "BUD-007": {
+    "https://www.unesco.org/en/articles/47-cities-join-unesco-creative-cities-network": {
+      "start": "2015-12-11",
+      "precision": "day",
+      "stated_as": "Paris, 11 December 2015 – UNESCO Director-General, Irina Bokova, has announced the designation of 47 cities from 33 countries as new members of the UNESCO Creative Cities Network",
+      "circa": false,
+      "from": "https://www.unesco.org/en/articles/47-cities-join-unesco-creative-cities-network"
+    },
+    "https://www.mdpi.com/2077-1444/17/3/345": {
+      "start": "1306",
+      "end": "1333",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.mdpi.com/2077-1444/17/3/345",
+      "stated_as": "it attributes the murals to the expansion under Grags pa rgyal mtshan (1306–1333) rather than a later period. Furthermore, their precise date likely falls after Butön Rinpoche assumed the role of abbort in 1320."
+    }
+  },
+  "BUD-008": {
+    "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=7": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=7"
+      ]
+    }
+  },
+  "BUD-009": {
+    "https://www.mdpi.com/2077-1444/15/3/254": {
+      "precision": "era",
+      "circa": false,
+      "label": "Northern Wei period",
+      "from": "https://www.mdpi.com/2077-1444/15/3/254",
+      "stated_as": "within the central portion of Cave 133 at Maiji Mountain from the Northern Wei period"
+    }
+  },
+  "BUD-010": {
+    "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=18": {
+      "start": "650",
+      "precision": "century",
+      "circa": false,
+      "from": "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=18",
+      "stated_as": "in the mid-7th century King Mu (武王; r. 600–641) of Paekche built a Mirŭk Monastery"
+    }
+  },
+  "BUD-011": {
+    "https://www.journals.uchicago.edu/doi/10.1086/701478": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.journals.uchicago.edu/doi/10.1086/701478"
+      ],
+      "unreadable": "403 bot wall, 273 chars"
+    }
+  },
+  "BUD-012": {
+    "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024.pdf#page=154": {
+      "start": "2023",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "recorded an active food-processing market for salt in 2023"
+    }
+  },
+  "BUD-013": {
+    "https://www.uu.se/en/press/press-releases/2025/2025-06-11-ucdp-sharp-increase-in-conflicts-and-wars": {
+      "start": "2024",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.uu.se/en/press/press-releases/2025/2025-06-11-ucdp-sharp-increase-in-conflicts-and-wars",
+      "stated_as": "UCDP recorded 61 active conflicts involving at least one state in 2024"
+    }
+  },
+  "BUD-014": {
+    "https://www.who.int/en/news-room/fact-sheets/detail/stroke": {
+      "start": "2021",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.who.int/en/news-room/fact-sheets/detail/stroke",
+      "stated_as": "In 2021, there were 11.9 million new cases of stroke."
+    }
+  },
+  "BUD-015": {
+    "https://www.mdpi.com/2077-1444/15/3/254": {
+      "precision": "era",
+      "circa": false,
+      "label": "Northern Wei period",
+      "from": "https://www.mdpi.com/2077-1444/15/3/254",
+      "stated_as": "within the central portion of Cave 133 at Maiji Mountain from the Northern Wei period"
+    }
+  },
+  "BUD-016": {
+    "https://tricycle.org/magazine/death-dharma-prophecy/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://tricycle.org/magazine/death-dharma-prophecy/"
+      ]
+    }
+  },
+  "BUD-017": {
+    "https://whc.unesco.org/en/list/1502/": {
+      "start": "1250",
+      "precision": "century",
+      "circa": false,
+      "from": "https://whc.unesco.org/en/list/1502/",
+      "stated_as": "before the sack and abandonment of Nalanda in the 13th Century"
+    }
+  },
+  "BUD-018": {
+    "https://religiousstudies.stanford.edu/publications/pratyutpanna-samadhi-sutra-surangama-samadhi-sutra": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://religiousstudies.stanford.edu/publications/pratyutpanna-samadhi-sutra-surangama-samadhi-sutra"
+      ]
+    },
+    "https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures": {
+      "start": "1250",
+      "precision": "century",
+      "circa": false,
+      "from": "https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures",
+      "stated_as": "Carved onto 81,258 wooden printing blocks in the 13th century"
+    }
+  },
+  "BUD-019": {
+    "https://science.nasa.gov/solar-system/solar-system-facts/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://science.nasa.gov/solar-system/solar-system-facts/"
+      ]
+    },
+    "https://doi.org/10.1093/oxfordhb/9780195170498.003.9": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://doi.org/10.1093/oxfordhb/9780195170498.003.9"
+      ]
+    }
+  }
+}

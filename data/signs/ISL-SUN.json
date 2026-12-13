@@ -32,7 +32,15 @@
         "claim": "Günther distinguishes the hadith account from Quran 43:61, whose pronoun has been read as referring either to Jesus or to the Quran itself.",
         "source": "Sebastian Günther, The Oxford Handbook of Qur'anic Studies, p. 475",
         "url": "https://doi.org/10.1093/oxfordhb/9780199698646.013.11",
-        "date": "2020"
+        "date": "2020",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://doi.org/10.1093/oxfordhb/9780199698646.013.11"
+          ],
+          "unreadable": "page is a bot-verification wall (264 chars)"
+        }
       }
     ],
     "review": {
@@ -76,7 +84,14 @@
         "claim": "Van Donzel and Schmidt trace the tradition in which Gog and Magog appear after Jesus overcomes the Dajjal; they distinguish this narrative from historical attempts to locate the barrier.",
         "source": "Emeri van Donzel and Andrea Schmidt, Gog and Magog in Early Eastern Christian and Islamic Sources",
         "url": "https://almuslih.org/wp-content/uploads/2024/11/Van-Donzel-E-and-Schmidt-A-%E2%80%93-Gog-and-Magog-.pdf#page=97",
-        "date": "2009"
+        "date": "2009",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://almuslih.org/wp-content/uploads/2024/11/Van-Donzel-E-and-Schmidt-A-%E2%80%93-Gog-and-Magog-.pdf#page=97"
+          ]
+        }
       }
     ],
     "review": {
@@ -120,7 +135,15 @@
         "claim": "Günther identifies the creature's speech about belief in revelation as the distinctive feature of this Quranic sign.",
         "source": "Sebastian Günther, The Oxford Handbook of Qur'anic Studies, p. 475",
         "url": "https://doi.org/10.1093/oxfordhb/9780199698646.013.11",
-        "date": "2020"
+        "date": "2020",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://doi.org/10.1093/oxfordhb/9780199698646.013.11"
+          ],
+          "unreadable": "page is a bot-verification wall (264 chars)"
+        }
       }
     ],
     "review": {
@@ -164,7 +187,14 @@
         "claim": "Toelle documents both interpretations in classical commentary, including their different explanations of what people would see.",
         "source": "Heidi Toelle, “Smoke,” Encyclopaedia of the Qurʾān, vol. 5, pp. 64–65",
         "url": "https://almuslih.org/wp-content/uploads/2014/12/McAuliffe-J-Encyclopaedia-5.pdf#page=69",
-        "date": "2006"
+        "date": "2006",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://almuslih.org/wp-content/uploads/2014/12/McAuliffe-J-Encyclopaedia-5.pdf#page=69"
+          ]
+        }
       }
     ],
     "review": {
@@ -208,13 +238,28 @@
         "claim": "NASA lunar scientist Brad Bailey distinguished the religious account from the absence of scientific evidence that the Moon physically split and reassembled.",
         "source": "NASA Lunar Science Institute, archived response",
         "url": "https://perma.cc/PK8G-THFP",
-        "date": "2010"
+        "date": "2010",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://perma.cc/PK8G-THFP"
+          ],
+          "unreadable": "page file is a corrupted compressed download and the raw HTML is a Cloudflare 'Just a moment' bot wall"
+        }
       },
       {
         "claim": "AFP traced a frequently offered photograph to a lunar fault system, not a fracture encircling the Moon.",
         "source": "Agence France-Presse",
         "url": "https://factcheck.afp.com/doc.afp.com.328Y6DA",
-        "date": "2022"
+        "date": "2022",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://factcheck.afp.com/doc.afp.com.328Y6DA"
+          ]
+        }
       }
     ],
     "review": {
@@ -259,13 +304,27 @@
         "claim": "Algar traces reports identifying Ibn Sayyad with the Dajjal and others that leave his identity unresolved.",
         "source": "Hamid Algar, “Dajjāl,” Encyclopaedia Iranica",
         "url": "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/",
-        "date": "1993"
+        "date": "1993",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+          ]
+        }
       },
       {
         "claim": "A study of the commentaries distinguishes scholars who accepted the identification from those who rejected it.",
         "source": "Journal of Hadith Studies, Universiti Sains Islam Malaysia",
         "url": "https://journalofhadith.usim.edu.my/index.php/johs/article/view/446",
-        "date": "2026"
+        "date": "2026",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://journalofhadith.usim.edu.my/index.php/johs/article/view/446"
+          ]
+        }
       }
     ],
     "review": {
@@ -310,7 +369,14 @@
         "claim": "NASA explains that Earth's eastward rotation produces the observed daily east-to-west motion of the Sun across the sky.",
         "source": "NASA Science, Eclipses Frequently Asked Questions",
         "url": "https://science.nasa.gov/eclipses/faq/",
-        "date": "2024-04-01"
+        "date": "2024-04-01",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://science.nasa.gov/eclipses/faq/"
+          ]
+        }
       }
     ],
     "review": {
@@ -355,7 +421,14 @@
         "claim": "Stowasser describes a Sunni account identifying the prayer leader as the Mahdi, a detail that goes beyond the wording of these two reports.",
         "source": "Barbara Freyer Stowasser, “The End Is Near,” Yale Council on Middle East Studies",
         "url": "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -400,7 +473,14 @@
         "claim": "Stowasser locates Damascus and Lydda in the Sunni narrative and describes the encounter as following the Dajjal's rise.",
         "source": "Barbara Freyer Stowasser, “The End Is Near,” Yale Council on Middle East Studies",
         "url": "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -445,7 +525,15 @@
         "claim": "New York building plans and contemporary records show rival developers altering skyscraper designs to surpass one another in height in 1929–1931.",
         "source": "New York City Department of Records and Information Services, “Race to the Top”",
         "url": "https://www.archives.nyc/blog/2024/10/25/race-to-the-top",
-        "date": "2024-10-25"
+        "date": "2024-10-25",
+        "event_date": {
+          "start": "1929",
+          "end": "1931",
+          "precision": "year",
+          "from": "note",
+          "stated_as": "rival developers altering skyscraper designs to surpass one another in height in 1929–1931",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -490,7 +578,21 @@
         "claim": "Urban traces the rise of concubine-born caliphs and distinguishes the legal standing of an acknowledged freeborn child from that of the enslaved mother.",
         "source": "Elizabeth Urban, Conquered Populations in Early Islam, chapter 5",
         "url": "https://doi.org/10.1515/9781474423229-008",
-        "date": "2020"
+        "date": "2020",
+        "event_date": {
+          "start": "750",
+          "precision": "century",
+          "circa": false,
+          "label": "mid-second/eighth century",
+          "other_calendars": [
+            {
+              "calendar": "AH",
+              "text": "mid-second century"
+            }
+          ],
+          "from": "https://doi.org/10.1515/9781474423229-008",
+          "stated_as": "the rise of  the concubine-born caliph in the mid-second/eighth century"
+        }
       }
     ],
     "review": {
@@ -535,7 +637,20 @@
         "claim": "Field mapping places lava from the historically documented 1256 eruption at Harrat Rahat less than eight kilometres from the center of Medina.",
         "source": "Joel E. Robinson and Drew T. Downs, U.S. Geological Survey",
         "url": "https://doi.org/10.3133/pp1862R",
-        "date": "2023"
+        "date": "2023",
+        "event_date": {
+          "start": "1256",
+          "precision": "year",
+          "other_calendars": [
+            {
+              "calendar": "AH",
+              "text": "654"
+            }
+          ],
+          "from": "https://doi.org/10.3133/pp1862R",
+          "stated_as": "the only confirmed historically documented eruption, which occurred in 1256 C.E. (654 A.H.)",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -580,7 +695,14 @@
         "claim": "UN humanitarian coordinators reported reduced Euphrates water levels in Syria after visits to the Tishreen and Tabqa dams; their statement concerns water supply and electricity.",
         "source": "United Nations in Syria",
         "url": "https://syria.un.org/en/137869-essential-services-syria-joint-statement",
-        "date": "2021"
+        "date": "2021",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://syria.un.org/en/137869-essential-services-syria-joint-statement"
+          ]
+        }
       }
     ],
     "review": {
@@ -625,7 +747,15 @@
         "claim": "NASA's 2019 Global Landslide Catalog map contains 11,033 reported rainfall-triggered landslides from 2007–2019 alone; it records physical events, not a distinctive group of three.",
         "source": "NASA Goddard Space Flight Center, Global Landslide Catalog",
         "url": "https://svs.gsfc.nasa.gov/4710/",
-        "date": "2019"
+        "date": "2019",
+        "event_date": {
+          "start": "2007",
+          "end": "2019",
+          "precision": "year",
+          "from": "https://svs.gsfc.nasa.gov/4710/",
+          "stated_as": "11,033 reported landslides triggered by rainfall for the period 2007-2019",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -670,7 +800,14 @@
         "claim": "Stowasser distinguishes the final gathering in anticipation of judgment from earlier events within human history.",
         "source": "Barbara Freyer Stowasser, “The End Is Near,” Yale Council on Middle East Studies",
         "url": "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -715,7 +852,14 @@
         "claim": "Kapteijns documents Muhammad Ahmad's declaration, his following, and the scholars who denied his claim on textual grounds.",
         "source": "Lidwien Kapteijns, Oxford Dictionary of National Biography",
         "url": "https://doi.org/10.1093/ref:odnb/59564",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "start": "1881",
+          "precision": "year",
+          "from": "note",
+          "stated_as": "Followers accepted Muhammad Ahmad's 1881 Mahdi claim in Sudan",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -760,7 +904,14 @@
         "claim": "Stowasser documents justice as the defining expectation and notes that other Sunni reports assign different lengths to the reign.",
         "source": "Barbara Freyer Stowasser, “The End Is Near,” Yale Council on Middle East Studies",
         "url": "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -795,7 +946,14 @@
         "claim": "The Metropolitan Museum's historical chronology places Muhammad's death in 632 CE, before the succession of the first caliphs.",
         "source": "The Metropolitan Museum of Art, “The Art of the Umayyad Period”",
         "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
-        "date": "2001"
+        "date": "2001",
+        "event_date": {
+          "start": "632",
+          "precision": "year",
+          "from": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
+          "stated_as": "After the death of Muhammad in 632, a series of four caliphs",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -830,7 +988,14 @@
         "claim": "Schick places Jerusalem's negotiated surrender during the Muslim conquest of Byzantine Palestine, probably in 638 CE, while noting uncertainty about the exact year.",
         "source": "Robert Schick, The Christian Communities of Palestine from Byzantine to Islamic Rule",
         "url": "https://doi.org/10.1017/9783959940931.005",
-        "date": "2021"
+        "date": "2021",
+        "event_date": {
+          "start": "638",
+          "precision": "year",
+          "circa": true,
+          "from": "note",
+          "stated_as": "negotiated surrender during the Muslim conquest of Byzantine Palestine, probably in 638 CE"
+        }
       }
     ],
     "review": {
@@ -865,7 +1030,21 @@
         "claim": "Dols traces the accounts of mass mortality among the troops at Amwas, near ancient Emmaus, and distinguishes the reported death toll from direct observation.",
         "source": "Michael Dols, The Black Death in the Middle East, pp. 20–25; Fordham Internet History Sourcebooks",
         "url": "https://sourcebooks.fordham.edu/source/dols-plagueofamwas.asp",
-        "date": "1977"
+        "date": "1977",
+        "event_date": {
+          "start": "638",
+          "end": "639",
+          "precision": "year",
+          "circa": true,
+          "other_calendars": [
+            {
+              "calendar": "AH",
+              "text": "17 or 18"
+            }
+          ],
+          "from": "https://sourcebooks.fordham.edu/source/dols-plagueofamwas.asp",
+          "stated_as": "it struck severely the Arab army at `Amwas, ancient Emmaus, in 17/638 or 18/639"
+        }
       }
     ],
     "review": {
@@ -900,7 +1079,14 @@
         "claim": "Stowasser places loss of knowledge and the rise of ignorance among signs that Sunni compilers use to assess their communities' religious condition.",
         "source": "Barbara Freyer Stowasser, “The End Is Near,” Yale Council on Middle East Studies",
         "url": "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -935,7 +1121,14 @@
         "claim": "WHO estimated that 43.8% of the world's population aged 15 or older had consumed alcohol in the preceding year in 2019; this is a prevalence estimate, not evidence of an upward trend.",
         "source": "World Health Organization, Global Status Report on Alcohol and Health and Treatment of Substance Use Disorders, table 2.2",
         "url": "https://iris.who.int/bitstream/handle/10665/377960/9789240096745-eng.pdf#page=54",
-        "date": "2024"
+        "date": "2024",
+        "event_date": {
+          "start": "2019",
+          "precision": "year",
+          "from": "note",
+          "stated_as": "had consumed alcohol in the preceding year in 2019",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -970,7 +1163,14 @@
         "claim": "USGS found that a rise in its worldwide catalog totals disappeared above magnitude 5 in the period examined; its network had become much better at detecting small earthquakes.",
         "source": "U.S. Geological Survey, Hawaiian Volcano Observatory",
         "url": "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise",
-        "date": "2002-03-14"
+        "date": "2002-03-14",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise"
+          ]
+        }
       }
     ],
     "review": {
@@ -1005,13 +1205,27 @@
         "claim": "Lake sediments, fossils, and archaeological sites document recurrent prehistoric wet phases in Arabia associated with grasslands, lakes, and rivers.",
         "source": "Huw S. Groucutt and colleagues, Nature",
         "url": "https://www.nature.com/articles/s41586-021-03863-y",
-        "date": "2021"
+        "date": "2021",
+        "event_date": {
+          "precision": "era",
+          "circa": true,
+          "label": "approximately 400, 300, 200, 130–75 and 55 thousand years ago",
+          "from": "https://www.nature.com/articles/s41586-021-03863-y",
+          "stated_as": "coinciding with brief ‘green’ windows of reduced aridity approximately 400, 300, 200, 130–75 and 55 thousand years ago"
+        }
       },
       {
         "claim": "Researchers reconstructed an ancient lake and river system in the Rub' al Khali while describing the present peninsula as predominantly arid to hyperarid.",
         "source": "Communications Earth & Environment, “Monsoonal imprint on late Quaternary landscapes of the Rub’ al Khali Desert”",
         "url": "https://www.nature.com/articles/s43247-025-02224-1",
-        "date": "2025"
+        "date": "2025",
+        "event_date": {
+          "precision": "era",
+          "circa": true,
+          "label": "Holocene Humid Period",
+          "from": "https://www.nature.com/articles/s43247-025-02224-1",
+          "stated_as": "During the peak of the Holocene Humid Period or before, intense rainfall reactivated alluvial floodplains"
+        }
       }
     ],
     "review": {
@@ -1046,7 +1260,14 @@
         "claim": "Hegghammer and Lacroix document the group's intention to proclaim a Mahdi at the specified site and its expectation of an approaching army, distinguishing those expectations from the siege that occurred.",
         "source": "Thomas Hegghammer and Stéphane Lacroix, International Journal of Middle East Studies",
         "url": "https://doi.org/10.1017/S0020743807002553",
-        "date": "2007"
+        "date": "2007",
+        "event_date": {
+          "start": "1979-11",
+          "precision": "month",
+          "from": "https://doi.org/10.1017/S0020743807002553",
+          "stated_as": "The storming of the Mecca mosque by Juhayman al-ʿUtaybi and his fellow rebels in November 1979",
+          "circa": false
+        }
       }
     ],
     "review": {
@@ -1389,7 +1610,14 @@
         "claim": "Algar describes a tradition of three years of worsening drought and crop loss before the Dajjal; his comparative account attests the circulation of the motif, not its occurrence or the soundness of Ibn Majah's transmission.",
         "source": "Hamid Algar, “Dajjāl,” Encyclopaedia Iranica",
         "url": "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/",
-        "date": "1993"
+        "date": "1993",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+          ]
+        }
       }
     ],
     "review": {
@@ -1592,7 +1820,14 @@
         "claim": "Algar identifies burning water and fire with the effect of cold water as an example of the inversion of the natural order attributed to the Dajjal.",
         "source": "Hamid Algar, “Dajjāl,” Encyclopaedia Iranica",
         "url": "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/",
-        "date": "1993"
+        "date": "1993",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+          ]
+        }
       }
     ],
     "review": {

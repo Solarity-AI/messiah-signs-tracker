@@ -31,13 +31,28 @@
         "claim": "On August 24, 1939, the British prime minister reported German troop movements toward Poland and warned Parliament of imminent war.",
         "source": "UK Parliament, Hansard",
         "url": "https://hansard.parliament.uk/Commons/1939-08-24/debates/50fe91c4-54cd-441c-9573-6dea0f05e385/InternationalSituation",
-        "date": "1939-08-24"
+        "date": "1939-08-24",
+        "event_date": {
+          "start": "1939-08-24",
+          "precision": "day",
+          "circa": false,
+          "from": "note",
+          "stated_as": "On August 24, 1939, the British prime minister reported German troop movements toward Poland"
+        }
       },
       {
         "claim": "Germany invaded Poland on September 1, 1939; Britain and France declared war on Germany on September 3.",
         "source": "United States Holocaust Memorial Museum",
         "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
-        "date": "2021-11-15"
+        "date": "2021-11-15",
+        "event_date": {
+          "start": "1939-09-01",
+          "end": "1939-09-03",
+          "precision": "day",
+          "circa": false,
+          "from": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+          "stated_as": "September 1, 1939 Germany invades Poland , initiating World War II in Europe . September 3, 1939 Honoring their guarantee of Poland’s borders, Great Britain and France declare war on Germany."
+        }
       }
     ],
     "review": {
@@ -80,7 +95,17 @@
         "claim": "USGS lists the 1960 Valdivia earthquake in Chile at magnitude 9.5 and the 1964 southern Alaska earthquake at magnitude 9.2.",
         "source": "U.S. Geological Survey",
         "url": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900",
-        "date": "2019-06-26"
+        "date": "2019-06-26",
+        "event_date": {
+          "points": [
+            "1960-05-22",
+            "1964-03-28"
+          ],
+          "precision": "day",
+          "stated_as": "9.5 Bio-Bio, Chile Valdivia Earthquake 1960-05-22 19:11 38.14°S 73.41°W Kanamori & Anderson, 1975 2. 9.2 Southern Alaska 1964 Great Alaska Earthquake, Prince William Sound Earthquake, Good Friday Earthquake 1964-03-28",
+          "circa": false,
+          "from": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900"
+        }
       }
     ],
     "review": {
@@ -123,7 +148,17 @@
         "claim": "The World Food Programme identifies both famine declarations as based on Integrated Food Security Phase Classification assessments.",
         "source": "World Food Programme",
         "url": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no",
-        "date": "2019-04-25"
+        "date": "2019-04-25",
+        "event_date": {
+          "points": [
+            "2011",
+            "2017"
+          ],
+          "precision": "year",
+          "stated_as": "the declaration of Famine in Somalia in 2011 and in South Sudan in 2017",
+          "circa": false,
+          "from": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no"
+        }
       }
     ],
     "review": {
@@ -157,7 +192,18 @@
         "claim": "The historical review identifies worldwide influenza outbreaks in 1918, 1957 and 1968 and distinguishes them from more limited epidemics.",
         "source": "Emerging Infectious Diseases, U.S. Centers for Disease Control and Prevention",
         "url": "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article",
-        "date": "2006"
+        "date": "2006",
+        "event_date": {
+          "points": [
+            "1918",
+            "1957",
+            "1968"
+          ],
+          "precision": "year",
+          "stated_as": "Three worldwide (pandemic) outbreaks of influenza occurred in the 20th century: in 1918, 1957, and 1968.",
+          "circa": false,
+          "from": "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article"
+        }
       }
     ],
     "review": {
@@ -191,13 +237,27 @@
         "claim": "Drawing on Josephus and excavation reports, van Kooten distinguishes the Roman wall encircling the city from the city’s own defensive walls.",
         "source": "George van Kooten, New Testament Studies",
         "url": "https://doi.org/10.1017/S0028688524000213",
-        "date": "2025"
+        "date": "2025",
+        "event_date": {
+          "start": "70",
+          "precision": "year",
+          "circa": false,
+          "from": "note",
+          "stated_as": "Roman forces encircled Jerusalem during the siege of 70 CE"
+        }
       },
       {
         "claim": "Geva describes the burning of Jerusalem, dismantling of the Temple and destruction of residential quarters under Titus in 70 CE.",
         "source": "Hillel Geva, Biblical Archaeology Review",
         "url": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/",
-        "date": "1997"
+        "date": "1997",
+        "event_date": {
+          "start": "70",
+          "precision": "year",
+          "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+          "circa": false,
+          "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+        }
       }
     ],
     "review": {
@@ -231,13 +291,27 @@
         "claim": "Geva distinguishes the dismantling of the Temple from damage to the wider city and describes fallen blocks from the Temple Mount wall.",
         "source": "Hillel Geva, Biblical Archaeology Review",
         "url": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/",
-        "date": "1997"
+        "date": "1997",
+        "event_date": {
+          "start": "70",
+          "precision": "year",
+          "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+          "circa": false,
+          "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+        }
       },
       {
         "claim": "Excavators documented collapsed masonry as well as surviving arches associated with access to the Temple Mount.",
         "source": "Israel Antiquities Authority, Hadashot Arkheologiyot",
         "url": "https://hadashot.iaa.org.il/report_detail_eng.aspx?id=1738",
-        "date": "2011"
+        "date": "2011",
+        "event_date": {
+          "start": "70",
+          "precision": "year",
+          "circa": false,
+          "from": "https://hadashot.iaa.org.il/report_detail_eng.aspx?id=1738",
+          "stated_as": "Destruction of the Second Temple in 70 CE"
+        }
       }
     ],
     "review": {
@@ -280,7 +354,14 @@
         "claim": "Around 112 CE, Pliny reported to Trajan how he handled denunciations and punished people who persisted in identifying themselves as Christians.",
         "source": "Michael Peter Hanaghan, Vigiliae Christianae, on Pliny’s Letters 10.96–97",
         "url": "https://brill.com/view/journals/vc/76/2/article-p202_4.pdf",
-        "date": "2022"
+        "date": "2022",
+        "event_date": {
+          "start": "112",
+          "precision": "year",
+          "circa": true,
+          "from": "note",
+          "stated_as": "Around 112 CE, Pliny reported to Trajan"
+        }
       }
     ],
     "review": {
@@ -314,7 +395,14 @@
         "claim": "Johnson distinguishes the claims of first-century Jewish prophets from Josephus’s judgments about them; Theudas, for example, promised to part the Jordan.",
         "source": "Nathan C. Johnson, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
-        "date": "2021-12-08"
+        "date": "2021-12-08",
+        "event_date": {
+          "start": "45",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
+          "stated_as": "Theudas (45 CE; Josephus, Jewish Antiquities 20.97–98; Acts 5:36)"
+        }
       }
     ],
     "review": {
@@ -348,13 +436,27 @@
         "claim": "The Xi’an inscription erected in 781 recounts the arrival of Christian missionaries and their texts in Tang China in 635.",
         "source": "Krisztina Ilko, Transactions of the Royal Historical Society",
         "url": "https://doi.org/10.1017/S0080440124000136",
-        "date": "2024-10-03"
+        "date": "2024-10-03",
+        "event_date": {
+          "start": "635",
+          "precision": "year",
+          "circa": false,
+          "from": "note",
+          "stated_as": "The Xi’an inscription erected in 781 recounts the arrival of Christian missionaries and their texts in Tang China in 635."
+        }
       },
       {
         "claim": "Pew estimated Christian populations across 232 countries and territories; its measure was religious affiliation, not exposure to preaching.",
         "source": "Pew Research Center",
         "url": "https://www.pewresearch.org/religious-landscape-study/2011/12/19/global-christianity-exec/",
-        "date": "2011-12-19"
+        "date": "2011-12-19",
+        "event_date": {
+          "start": "2010",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.pewresearch.org/religious-landscape-study/2011/12/19/global-christianity-exec/",
+          "stated_as": "there are 2.18 billion Christians of all ages around the world, representing nearly a third of the estimated 2010 global population"
+        }
       }
     ],
     "review": {
@@ -397,13 +499,28 @@
         "claim": "Gigot records competing Christian identifications involving Roman standards, the Zealots and Caligula’s proposed statue.",
         "source": "Francis Gigot, The Catholic Encyclopedia",
         "url": "https://www.newadvent.org/cathen/01046a.htm",
-        "date": "1907"
+        "date": "1907",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.newadvent.org/cathen/01046a.htm"
+          ]
+        }
       },
       {
         "claim": "Snow reviews proposals involving the Roman army or an image and argues instead that Mark’s parallel passage concerns the conduct of Temple leaders.",
         "source": "Robert S. Snow, Bulletin for Biblical Research",
         "url": "https://www.galaxie.com/article/bbr21-4-02",
-        "date": "2011"
+        "date": "2011",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.galaxie.com/article/bbr21-4-02"
+          ],
+          "unreadable": "short journal preview (2972 chars), first pages only"
+        }
       }
     ],
     "review": {
@@ -446,7 +563,14 @@
         "claim": "Geva records killing, captivity and the devastation of residential Jerusalem in 70 CE, providing a historical comparison rather than a ranking of all disasters.",
         "source": "Hillel Geva, Biblical Archaeology Review",
         "url": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/",
-        "date": "1997"
+        "date": "1997",
+        "event_date": {
+          "start": "70",
+          "precision": "year",
+          "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+          "circa": false,
+          "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+        }
       }
     ],
     "review": {
@@ -489,13 +613,27 @@
         "claim": "Bahr explains how scholars read the parallel imagery in Mark against earlier prophetic language rather than as a catalogue of astronomical observations.",
         "source": "Lynne Moss Bahr, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/little-apocalypse",
-        "date": "2024-09-23"
+        "date": "2024-09-23",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/little-apocalypse"
+          ]
+        }
       },
       {
         "claim": "NASA documents the April 8, 2024 solar eclipse as the Moon blocking the Sun along a path across North America.",
         "source": "NASA",
         "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/",
-        "date": "2024-04-08"
+        "date": "2024-04-08",
+        "event_date": {
+          "start": "2024-04-08",
+          "precision": "day",
+          "circa": false,
+          "from": "note",
+          "stated_as": "NASA documents the April 8, 2024 solar eclipse"
+        }
       }
     ],
     "review": {
@@ -538,7 +676,14 @@
         "claim": "Bahr traces the Gospel’s cloud imagery to Daniel 7 and distinguishes the historical destruction of the Temple from the expectation of the Son of Man’s appearance.",
         "source": "Lynne Moss Bahr, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/little-apocalypse",
-        "date": "2024-09-23"
+        "date": "2024-09-23",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/little-apocalypse"
+          ]
+        }
       }
     ],
     "review": {
@@ -581,7 +726,14 @@
         "claim": "Tooth explains that Paul addresses concern about deceased believers’ participation in the return and gives their resurrection priority over the meeting of the living.",
         "source": "Sydney E. Tooth, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/1-thessalonians",
-        "date": "2023-01-11"
+        "date": "2023-01-11",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/1-thessalonians"
+          ]
+        }
       }
     ],
     "review": {
@@ -624,7 +776,14 @@
         "claim": "Tooth distinguishes Paul’s explicit order of events from the debated question of where the assembled believers go after meeting the Lord.",
         "source": "Sydney E. Tooth, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/1-thessalonians",
-        "date": "2023-01-11"
+        "date": "2023-01-11",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/1-thessalonians"
+          ]
+        }
       }
     ],
     "review": {
@@ -667,13 +826,27 @@
         "claim": "In Spain, 36% of adults surveyed said they were raised Christian but no longer identified as Christian; that percentage is of all adults, not just those raised Christian.",
         "source": "Pew Research Center",
         "url": "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-christianity/",
-        "date": "2025-03-26"
+        "date": "2025-03-26",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-christianity/"
+          ]
+        }
       },
       {
         "claim": "Tooth explains that the Greek term translated as falling away can denote political revolt or religious rebellion, depending on context.",
         "source": "Sydney E. Tooth, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/2-thessalonians",
-        "date": "2023-01-19"
+        "date": "2023-01-19",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/2-thessalonians"
+          ]
+        }
       }
     ],
     "review": {
@@ -716,7 +889,14 @@
         "claim": "Tooth documents the Reformation identification, discusses Antiochus IV and Caligula as possible historical models, and distinguishes literary influence from the identification of a historical individual.",
         "source": "Sydney E. Tooth, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/2-thessalonians",
-        "date": "2023-01-19"
+        "date": "2023-01-19",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/2-thessalonians"
+          ]
+        }
       }
     ],
     "review": {
@@ -750,7 +930,14 @@
         "claim": "Tooth documents interpretations ranging from the Roman Empire or emperor to God or an angel and explains the passage’s shift between impersonal and personal wording.",
         "source": "Sydney E. Tooth, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/2-thessalonians",
-        "date": "2023-01-19"
+        "date": "2023-01-19",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/2-thessalonians"
+          ]
+        }
       }
     ],
     "review": {
@@ -793,7 +980,15 @@
         "claim": "Researchers found a belief in moral decline in at least 60 nations, while respondents’ assessments of their contemporaries did not show a corresponding decline over time.",
         "source": "Adam M. Mastroianni and Daniel T. Gilbert, Nature",
         "url": "https://www.nature.com/articles/s41586-023-06137-x",
-        "date": "2023"
+        "date": "2023",
+        "event_date": {
+          "start": "1949",
+          "end": "2019",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.nature.com/articles/s41586-023-06137-x",
+          "stated_as": "These items were administered over a 70-year span from 1949 to 2019."
+        }
       }
     ],
     "review": {
@@ -827,7 +1022,14 @@
         "claim": "Geva describes Roman rule after the siege, including the killing of inhabitants and the enslavement of some survivors.",
         "source": "Hillel Geva, Biblical Archaeology Review",
         "url": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/",
-        "date": "1997"
+        "date": "1997",
+        "event_date": {
+          "start": "70",
+          "precision": "year",
+          "stated_as": "The Romans destroyed Jerusalem at the end of the summer of 70 C.E. Under the command of the Roman general Titus, they burned the city and dismantled the Temple",
+          "circa": false,
+          "from": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/"
+        }
       }
     ],
     "review": {
@@ -870,7 +1072,14 @@
         "claim": "Streett reconstructs the dispute from the letter’s account of people who left and examines the limits of inferring the opponents’ beliefs from their critic’s words.",
         "source": "Daniel R. Streett, They Went Out from Us, De Gruyter",
         "url": "https://api.pageplace.de/preview/DT0400.9783110247718_A15626471/preview-9783110247718_A15626471.pdf",
-        "date": "2011"
+        "date": "2011",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://api.pageplace.de/preview/DT0400.9783110247718_A15626471/preview-9783110247718_A15626471.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -913,7 +1122,14 @@
         "claim": "Pew’s ten-country survey asked respondents about experiences they understood as gifts of the Spirit, including direct revelation from God.",
         "source": "Pew Research Center, Spirit and Power survey questionnaire and results",
         "url": "https://www.pewresearch.org/wp-content/uploads/sites/7/2006/10/pentecostals-topline-06.pdf",
-        "date": "2006"
+        "date": "2006",
+        "event_date": {
+          "start": "2006",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.pewresearch.org/wp-content/uploads/sites/7/2006/10/pentecostals-topline-06.pdf",
+          "stated_as": "PEW FORUM: 10 NATION SURVEY OF RENEWALISTS (2006)"
+        }
       }
     ],
     "review": {
@@ -947,7 +1163,14 @@
         "claim": "In his 1927 lecture Why I Am Not a Christian, Russell challenged the expectation that the return would occur within the lifetimes of Jesus’s original hearers.",
         "source": "Bertrand Russell, lecture reprinted by Simon & Schuster",
         "url": "https://www.simonandschuster.biz/books/Why-I-Am-Not-a-Christian/Bertrand-Russell/9780671203238",
-        "date": "1927"
+        "date": "1927",
+        "event_date": {
+          "start": "1927",
+          "precision": "year",
+          "circa": false,
+          "from": "note",
+          "stated_as": "In his 1927 lecture Why I Am Not a Christian, Russell challenged"
+        }
       }
     ],
     "review": {
@@ -990,7 +1213,14 @@
         "claim": "Martin reads the four riders as figures for conquest, warfare, famine or poverty, and death within Revelation’s first cycle of visions.",
         "source": "Dale B. Martin, Open Yale Courses, Apocalyptic and Resistance",
         "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23",
-        "date": "2009"
+        "date": "2009",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23"
+          ]
+        }
       }
     ],
     "review": {
@@ -1033,7 +1263,14 @@
         "claim": "Turner documents these rival identifications and the disagreement over whether 1,260 days should mean days, years or a symbolic period.",
         "source": "Seth Turner, Revelation 11:1–13: History of Interpretation, University of Oxford",
         "url": "https://ora.ox.ac.uk/objects/uuid%3A57efe3b3-7c61-412f-9001-5269860a896d",
-        "date": "2005"
+        "date": "2005",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://ora.ox.ac.uk/objects/uuid%3A57efe3b3-7c61-412f-9001-5269860a896d"
+          ]
+        }
       }
     ],
     "review": {
@@ -1076,7 +1313,14 @@
         "claim": "Martin situates the beast imagery in a critique of Roman imperial power and discusses traditions about Nero’s return as one historical background.",
         "source": "Dale B. Martin, Open Yale Courses, Apocalyptic and Resistance",
         "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23",
-        "date": "2009"
+        "date": "2009",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23"
+          ]
+        }
       }
     ],
     "review": {
@@ -1119,7 +1363,15 @@
         "claim": "May identifies countermarked Roman coins circulating in Asia as a possible source of the imagery, not evidence of a compulsory mark on buyers’ bodies.",
         "source": "David M. May, Review & Expositor",
         "url": "https://doi.org/10.1177/003463730910600109",
-        "date": "2009-02-01"
+        "date": "2009-02-01",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://doi.org/10.1177/003463730910600109"
+          ],
+          "unreadable": "restricted-access abstract page only (6120 chars)"
+        }
       }
     ],
     "review": {
@@ -1162,7 +1414,14 @@
         "claim": "The dictionary distinguishes historical Megiddo from Revelation’s gathering place and describes both geographic and symbolic interpretations.",
         "source": "Centre for the Critical Study of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/armageddon",
-        "date": "2021-01-15"
+        "date": "2021-01-15",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/armageddon"
+          ]
+        }
       }
     ],
     "review": {
@@ -1529,7 +1788,14 @@
         "claim": "Johnson reads Daniel 7’s four beasts as kingdoms and distinguishes the withdrawal of their power from the grant of authority to the human-like figure.",
         "source": "Nathan C. Johnson, Critical Dictionary of Apocalyptic and Millenarian Movements",
         "url": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
-        "date": "2021-12-08"
+        "date": "2021-12-08",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.cdamm.org/articles/early-jewish-sign-prophets"
+          ]
+        }
       }
     ],
     "review": {
@@ -1635,7 +1901,14 @@
         "claim": "Martin places the four angels and four winds in the interval after the sixth seal and before the seventh; his discussion concerns the order of the visions, not a recorded weather event.",
         "source": "Dale B. Martin, Open Yale Courses, Apocalyptic and Resistance",
         "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23",
-        "date": "2009"
+        "date": "2009",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23"
+          ]
+        }
       }
     ],
     "review": {

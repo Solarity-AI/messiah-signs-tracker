@@ -229,3 +229,37 @@ cite { color: #c9d0f0; font-size: 15px; }
 /* Long source names and links wrap instead of widening a card past the screen. */
 .prose > *, .worlds > *, .results > * { min-width: 0; }
 td, cite, blockquote p, .sign-body li { overflow-wrap: anywhere; }
+
+/* Event dates: when each evidence item's event happened, as its note or source states it. */
+.dchip { display: inline-flex; gap: 6px; align-items: center; width: fit-content; padding: 4px 12px; border-radius: 999px;
+  background: rgba(255, 209, 102, .16); border: 1px solid rgba(255, 209, 102, .45); color: var(--sun);
+  font: 800 14px var(--sans); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dchip .sep { opacity: .7; white-space: pre; }
+.dchip-none { background: transparent; border: 1px dashed rgba(182, 191, 230, .45); color: var(--muted); font-weight: 700; }
+.evlist { list-style: none; padding: 0; display: grid; gap: 14px; }
+.evlist li { display: grid; gap: 10px; justify-items: start; padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, .05); }
+.when { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0 0 18px; font: 800 20px var(--sans); color: var(--sun); }
+.when b { font: 800 13px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+.when .wd { display: inline-flex; flex-wrap: wrap; gap: 2px 12px; }
+.when > .sep { color: var(--muted); }
+.when .wd .sep { display: none; }
+.when .wd span { white-space: nowrap; }
+.when .wd span + span { color: var(--muted); font-weight: 700; }
+.when .none { color: var(--muted); font-weight: 700; font-size: 17px; }
+.evtable td:first-child { width: 30%; }
+.evtable td small { display: block; margin-top: 8px; color: #c9d0f0; font-size: 14px; line-height: 1.5; }
+.evtable td:nth-child(2) { width: 26%; }
+.asstated { font-style: italic; }
+@media (max-width: 760px) {
+  .evtable thead { display: none; }
+  .evtable tr, .evtable td, .evtable td:nth-child(n) { display: block; width: auto; }
+  .evtable td:first-child { width: auto; padding-bottom: 0; border-bottom: 0; }
+  .evtable td + td { border-bottom: 0; padding-top: 6px; }
+  .evtable tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .dchip { white-space: normal; flex-wrap: wrap; border-radius: 14px; row-gap: 2px; }
+  .dchip span { white-space: nowrap; }
+  .dchip .sep { display: none; }
+  .dchip { padding: 6px 12px; }
+}
+@media (min-width: 1900px) { .dchip { font-size: 15px; } .when { font-size: 22px; } }
+td .vchip { margin-top: 0; }

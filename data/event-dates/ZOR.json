@@ -1,0 +1,196 @@
+{
+  "ZOR-001": {
+    "https://www.iranicaonline.org/articles/saosyant/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/saosyant/"
+      ]
+    }
+  },
+  "ZOR-002": {
+    "https://www.iranicaonline.org/articles/eschatology-i/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/eschatology-i/"
+      ]
+    },
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Prologue%2A.html": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Prologue%2A.html"
+      ]
+    }
+  },
+  "ZOR-003": {
+    "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+      ]
+    }
+  },
+  "ZOR-004": {
+    "https://www.iranicaonline.org/articles/eschatology-i/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/eschatology-i/"
+      ]
+    }
+  },
+  "ZOR-005": {
+    "https://www.iranicaonline.org/articles/eschatology-i/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/eschatology-i/"
+      ]
+    }
+  },
+  "ZOR-006": {
+    "https://www.iranicaonline.org/articles/saosyant/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/saosyant/"
+      ]
+    }
+  },
+  "ZOR-007": {
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/": {
+      "start": "-720",
+      "end": "2015",
+      "precision": "year",
+      "circa": false,
+      "from": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/",
+      "stated_as": "Measurement of the Earth's rotation: 720 BC to AD 2015"
+    }
+  },
+  "ZOR-008": {
+    "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-i-in-zoroastrianism/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-i-in-zoroastrianism/"
+      ]
+    }
+  },
+  "ZOR-009": {
+    "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+      ]
+    }
+  },
+  "ZOR-010": {
+    "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+      ]
+    }
+  },
+  "ZOR-011": {
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47"
+      ]
+    }
+  },
+  "ZOR-012": {
+    "https://www.iranicaonline.org/articles/eschatology-i/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/eschatology-i/"
+      ]
+    }
+  },
+  "ZOR-013": {
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47"
+      ]
+    }
+  },
+  "ZOR-014": {
+    "https://doi.org/10.1163/157006798X00115": {
+      "start": "747",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "The Abbasid movement arose in Khorasan in 747 CE"
+    }
+  },
+  "ZOR-015": {
+    "https://www.iranicaonline.org/articles/atas-fire/": {
+      "precision": "era",
+      "label": "after the Arab conquest",
+      "stated_as": "In Iran the spread of Islam after the Arab conquest led to the extinction of most sacred fires during the next 600 years",
+      "circa": false,
+      "from": "https://www.iranicaonline.org/articles/atas-fire/"
+    }
+  },
+  "ZOR-016": {
+    "https://science.nasa.gov/solar-system/meteors-meteorites/leonids/": {
+      "start": "1966",
+      "precision": "year",
+      "circa": false,
+      "from": "https://science.nasa.gov/solar-system/meteors-meteorites/leonids/",
+      "stated_as": "Viewers in 1966 experienced a spectacular Leonid storm"
+    },
+    "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+      ]
+    }
+  },
+  "ZOR-017": {
+    "https://www.fao.org/4/x7009e/pays/ira0004e.htm": {
+      "start": "1999",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.fao.org/4/x7009e/pays/ira0004e.htm",
+      "stated_as": "Below-normal rainfall follows a devastating drought in 1999 which seriously reduced domestic production of the main staples wheat and barley"
+    }
+  },
+  "ZOR-018": {
+    "https://oulurepo.oulu.fi/handle/10024/45367": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://oulurepo.oulu.fi/handle/10024/45367"
+      ],
+      "unreadable": "repository abstract only, cut off; record years not in it"
+    },
+    "https://www.mdpi.com/2071-1050/16/3/1326": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.mdpi.com/2071-1050/16/3/1326"
+      ]
+    }
+  },
+  "ZOR-019": {
+    "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+      ]
+    }
+  }
+}

@@ -17,6 +17,9 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from event_dates import check_event_date  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 G, R, X = "\x1b[32m", "\x1b[31m", "\x1b[0m"
 
@@ -75,6 +78,12 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
                 errors.append(f"{fname} {rid}: unknown tradition {rec.get('tradition')}")
             if not str(rid).startswith(f"{rec.get('tradition')}-"):
                 errors.append(f"{fname} {rid}: id does not start with its tradition code")
+            for ev in rec.get("evidence", []):
+                if "event_date" not in ev:  # The site shows "date not checked yet"; never block a deploy on it.
+                    continue
+                for msg in check_event_date(ev["event_date"], (rec.get("status_reason", ""), ev.get("claim", "")),
+                                            ev.get("url", "")):
+                    errors.append(f"{fname} {rid}: event date of {ev.get('url')}: {msg}")
             for q in rec.get("quotes", []):
                 sid = q.get("source_id")
                 # Owner 2026-12-12: unchecked quotes may publish, labelled; only a quote marked "matched" must match.
@@ -170,6 +179,26 @@ def selftest(traditions: dict) -> list[str]:
     good = dict(base, quotes=[{"source_id": "quran-ar-uthmani", "locator": "1:2", "text": "ٱلحمد لله رب ٱلعلمين"}])
     bad = dict(base, quotes=[{"source_id": "quran-ar-uthmani", "locator": "1:2", "text": "ٱلحمد لله رب ٱلناس"}])
     errs = []
+    # Event dates: a date written in the note passes; a date the note does not state, or a CE year
+    # that is not written in the quoted words (a derived or guessed date), fails.
+    url = "https://example.org/history"
+    note = "The movement raised black banners near Merv in 747 and advanced from Khurasan to Kufa by 749."
+    dated = dict(base, status_reason=note, quotes=good["quotes"], evidence=[{
+        "claim": "A historian traces the campaign.", "source": "Example", "url": url,
+        "event_date": {"start": "747", "end": "749", "precision": "year", "circa": False, "from": "note",
+                       "stated_as": "near Merv in 747 and advanced from Khurasan to Kufa by 749"}}])
+    guessed = json.loads(json.dumps(dated))
+    guessed["evidence"][0]["event_date"].update(start="746", stated_as="near Merv in 747")
+    elsewhere = json.loads(json.dumps(dated))
+    elsewhere["evidence"][0]["event_date"]["from"] = "https://example.org/another-page"
+    unstated = dict(dated, evidence=[dict(dated["evidence"][0], event_date={"not_stated": True, "checked": ["note", url]})])
+    if check({"selftest": [dated]}, traditions, ROOT / "corpus") or check({"selftest": [unstated]}, traditions, ROOT / "corpus"):
+        errs.append("selftest: a stated event date or an explicit 'not stated' was rejected")
+    inferred = json.loads(json.dumps(dated))
+    inferred["evidence"][0]["event_date"].update(start="-747", end="-749")
+    for name, rec in (("a guessed year", guessed), ("a date from another page", elsewhere), ("an inferred BCE era", inferred)):
+        if not check({"selftest": [rec]}, traditions, ROOT / "corpus"):
+            errs.append(f"selftest: an event date with {name} was accepted")
     if check({"selftest": [good]}, traditions, ROOT / "corpus"):
         errs.append("selftest: a true quote (1:2 without diacritics) was rejected")
     if not check({"selftest": [bad]}, traditions, ROOT / "corpus"):

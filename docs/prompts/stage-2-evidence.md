@@ -32,7 +32,7 @@ For every sign, find what the independent historical record shows, then propose 
       "key": "the stage 1 key",
       "status": "documented | partial | trend | disputed | not_observed | after_other_signs | not_testable",
       "status_reason": "1 neutral sentence, at most 40 words",
-      "evidence": [ { "claim": "what the source shows", "source": "publisher or author", "url": "https://...", "date": "YYYY or YYYY-MM-DD" } ]
+      "evidence": [ { "claim": "what the source shows", "source": "publisher or author", "url": "https://...", "date": "when the source was published, YYYY or YYYY-MM-DD", "event_date": {"start": "YYYY, YYYY-MM or YYYY-MM-DD (BCE as -YYYY)", "end": "optional, same form", "precision": "day | month | year | decade | century | era", "circa": false, "other_calendars": [{"calendar": "AH", "text": "only if the source states it"}], "from": "the evidence url", "stated_as": "the exact words on that page that state the date"} } ]
     }
   ],
   "flags": ["anything that needs the owner"]
