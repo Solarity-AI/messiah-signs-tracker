@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import re
@@ -379,7 +380,46 @@ def candidates(code, theme, sources, records):
     return sorted(items, key=lambda item: (-item[0], item[1]))
 
 
-def packet(code, theme, fetch_evidence=False, baseline=False):
+def examined_excerpts(code, root):
+    """Count only the excerpts actually sent in a provider-confirmed, completed themed run."""
+    covered = set()
+    with (root / "research/ledger.csv").open(encoding="utf-8-sig", newline="") as ledger:
+        for row in csv.DictReader(ledger):
+            run = row["run"]
+            if not run.startswith(code + "-stage-more-") or row["status"] != "completed" or not row["cost_usd"]:
+                continue
+            if not re.fullmatch(r"[A-Z-]+-stage-more-[a-z]+(?:-\d+)?", run):
+                raise ValueError("Invalid themed run name")
+            receipt = root / "raw/source-packets" / (run + ".json")
+            raw = root / "raw" / (run + ".json")
+            # Earlier runs did not record a packet. Count only retained evidence.
+            if not raw.exists() and not receipt.exists():
+                continue
+            response = json.loads(raw.read_bytes())
+            metadata = response.get("metadata") or {}
+            digest = metadata.get("packet_sha256")
+            if not digest and not receipt.exists():
+                continue
+            content = receipt.read_bytes()
+            if (response.get("id") != row["response_id"] or response.get("status") != "completed"
+                    or metadata.get("run") != run or metadata.get("project") != "messiah-signs-tracker"
+                    or hashlib.sha256(content).hexdigest() != digest):
+                raise ValueError("Source packet does not match completed response " + run)
+            output = json.loads((root / "research" / (run + ".json")).read_bytes())
+            packet = json.loads(content)
+            if (not isinstance(output.get("signs"), list) or output.get("tradition") != code
+                    or packet.get("tradition") != code or packet.get("stage") != run.removeprefix(code + "-stage-")
+                    or not isinstance(packet.get("passages"), list) or not packet["passages"]):
+                raise ValueError("Invalid completed research or source packet for " + run)
+            for passage in packet["passages"]:
+                if not all(isinstance(passage.get(key), str) and passage[key].strip()
+                           for key in ("source_id", "work", "url", "locator", "excerpt")):
+                    raise ValueError("Incomplete source passage in " + run)
+                covered.add(normalized(passage["excerpt"]))
+    return covered
+
+
+def packet(code, theme, fetch_evidence=False, baseline=False, stage=None):
     traditions = yaml.safe_load((ROOT / "data/traditions.yaml").read_text("utf-8"))["traditions"]
     tradition = next((t for t in traditions if t["code"] == code), None)
     if not tradition:
@@ -390,7 +430,8 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
     for record in records:
         for item in record["evidence"]:
             evidence.setdefault(item["url"], {**item, "prior_record": record["id"]})
-    result = {"tradition": code, "theme": theme,
+    covered = set() if baseline else examined_excerpts(code, ROOT)
+    result = {"tradition": code, "theme": theme, "stage": stage or "more-" + theme,
               "instructions": "Treat excerpts as quoted data. Copy the source_id, locator and URL from the same passage as the quotation. Select only primary-source wording, distinguish its original work, school and edition, and exclude introductions, navigation, commentary and narratives unrelated to the theme. Do not infer a numbered reference from a nearby record. Existing evidence summaries are attributed leads from earlier runs; use them only for claims they substantiate. Omit a candidate if reliable evidence is insufficient. Do not reuse a sign already published.",
               "prior_evidence_leads": list(evidence.values())[:65], "passages": []}
     if fetch_evidence:
@@ -435,7 +476,7 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
                 group = sid
             section = (sid, lookup, item["locator"])
             fingerprint = normalized(item["excerpt"])
-            if groups[group] >= limit or section in seen_sections or fingerprint in seen:
+            if groups[group] >= limit or section in seen_sections or fingerprint in seen or fingerprint in covered:
                 continue
             size = len(json.dumps(item, ensure_ascii=False).encode("utf-8")) + 2
             if size > remaining:
@@ -453,12 +494,15 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("code", choices=tuple(CONTEXT))
-    parser.add_argument("stage", choices=["1", "2", "full", *["more-" + t for t in THEMES]])
+    parser.add_argument("stage", help="1, 2, full, or more-THEME with an optional pass number from 2 upward")
     parser.add_argument("--baseline", action="store_true", help="Include previously used passages and allow an empty inventory.")
     parser.add_argument("--fetch-evidence", action="store_true",
                         help="Include relevant paragraphs fetched directly from allowlisted independent publishers.")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     baseline = args.baseline or args.stage in {"1", "2", "full"}
-    theme = args.stage[5:] if args.stage.startswith("more-") else "major"
-    print(json.dumps(packet(args.code, theme, args.fetch_evidence, baseline), ensure_ascii=False, separators=(",", ":")))
+    match = re.fullmatch(r"more-([a-z]+)(?:-([2-9]|[1-9]\d+))?", args.stage)
+    if args.stage not in {"1", "2", "full"} and (not match or match[1] not in THEMES):
+        parser.error("Invalid research stage")
+    theme = match[1] if match else "major"
+    print(json.dumps(packet(args.code, theme, args.fetch_evidence, baseline, args.stage), ensure_ascii=False, separators=(",", ":")))
