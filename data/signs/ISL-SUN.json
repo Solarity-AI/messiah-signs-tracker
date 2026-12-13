@@ -3251,5 +3251,201 @@
     },
     "category": "social",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-063",
+    "tradition": "ISL-SUN",
+    "title": "The Dajjal stops outside Medina and cannot enter",
+    "summary": "Al-Bukhari’s report from Abu Saʿid al-Khudri places the Dajjal on barren ground outside Medina and says the city’s entrances are forbidden to him.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "1814",
+        "text": "Ad-Dajjal will come and it will be forbidden for him to pass through the entrances of \nMedina. He will land in some of the salty barren areas (outside) Medina",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "1814"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent evidence identifies an arrival outside Medina corresponding to this account.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-064",
+    "tradition": "ISL-SUN",
+    "title": "People compete in building mosques",
+    "summary": "In a report from Anas ibn Malik, Ibn Majah names competition over mosque building as a sign preceding the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah",
+        "locator": "473",
+        "text": "The Hour will not begin until the people compete in (building) mosques.",
+        "verification": "matched",
+        "grading": "Sahih (Darussalam).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/ibnmajah.json",
+        "corpus_locator": "473"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The historical evidence reviewed here does not establish the particular rivalry over mosque construction described in the report.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-065",
+    "tradition": "ISL-SUN",
+    "title": "Barefoot, unclothed people become chiefs",
+    "summary": "Al-Bukhari’s account of Gabriel’s questions describes people previously barefoot and unclothed becoming chiefs as a portent of the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "4571",
+        "text": "when the bare-footed naked people become the chiefs of the people, that will be of its portents.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "4571"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source documents both the described circumstances of a group and its subsequent accession to leadership.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-066",
+    "tradition": "ISL-SUN",
+    "title": "Believers’ dreams seldom fail to come true",
+    "summary": "Al-Bukhari’s report from Abu Huraira associates the approach of the Day of Resurrection with the reliability of believers’ dreams. This prediction is in the saying attributed to Muhammad, before Ibn Sirin’s comments on kinds of dreams.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "6757",
+        "text": "When the Day of Resurrection approaches, the dreams of a believer will hardly \nfail to come true",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "6757"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The wording specifies neither the period to sample nor how to decide that a dream came true or how few failures count as “hardly.”",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-067",
+    "tradition": "ISL-SUN",
+    "title": "No one on earth says “Allah, Allah”",
+    "summary": "Muslim transmits a report from Anas that places the cessation of the spoken invocation “Allah, Allah” before the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "282",
+        "text": "The Hour (Resurrection) will not occur until 'Allah, Allah' is not said on earth.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "282"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document the worldwide cessation of this invocation.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-068",
+    "tradition": "ISL-SUN",
+    "title": "Abraham is the first to be clothed at the resurrection",
+    "summary": "In Ibn ʿAbbas’s report in al-Bukhari, Muhammad describes people being gathered unclothed and singles out Abraham as the first person to receive clothing.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "4534",
+        "text": "The first man who will be dressed on the Day of Resurrection, will be Abraham.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "4534"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The narration first describes the gathering of people without clothing and then identifies Abraham as the first to be dressed.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-069",
+    "tradition": "ISL-SUN",
+    "title": "Angels bring Hell with seventy thousand bridles",
+    "summary": "In Muslim’s report from ʿAbdullah ibn Masʿud, Muhammad describes Hell being brought on the Day of Judgment. The number seventy thousand applies both to the bridles and to the angels drawing each one.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "6985",
+        "text": "Hell would be brought on that day (the Day of Judgment) with seventy thousand bridles, and seventy thousand angels dragging each bridle.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "6985"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The counts describe angels and Hell in a scene of divine judgment, not quantities independently measurable in a historical event.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_099c514c21a85013006b1e1aeb21f087d19156aa69f78bf21a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]

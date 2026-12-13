@@ -2636,5 +2636,86 @@
     },
     "category": "social",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-061",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa attributes infant deaths in Kali to the ruler’s sins",
+    "summary": "In Taylor’s translation, the Vaiṣṇava Viṣṇu Purāṇa links infant deaths during Kali to what the text calls the sovereign’s sins.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.40",
+        "text": "infants will perish on account of the sovereign’s sins.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Infant deaths can be recorded, but mortality records cannot establish the passage’s attribution of those deaths to a sovereign’s sins.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0027f0a7309eb818006b1e1b8154cc87d19aa75800fdd05e89",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-062",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa says what pains the “false, impure and shameless” will flourish",
+    "summary": "In Taylor’s translation, the Viṣṇu Purāṇa describes the age of Kali as a time when things that cause pain to those the text calls “false, impure and shameless” will flourish.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.57",
+        "text": "All that causes pain to false, impure and shameless men will flourish in the age of Kali.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse specifies neither which causes of pain to track nor how to determine that they flourish.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0027f0a7309eb818006b1e1b8154cc87d19aa75800fdd05e89",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-063",
+    "tradition": "HIN",
+    "title": "The spread of what the text calls heresy measures Kali’s progress",
+    "summary": "In Wilson’s translation of the Vaiṣṇava Viṣṇu Purāṇa, Maitreya is told that the wise estimate how far Kali has advanced by how widely teachings the text regards as heretical have spread.",
+    "quotes": [
+      {
+        "source_id": "vishnu-purana-wilson",
+        "work": "Vishnu Purana, H. H. Wilson translation (1840)",
+        "locator": "Book VI, chapter I",
+        "text": "In proportion as heresy extends, so, Maitreya, shall the progress of the Kali age be estimated by the wise.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116062.html",
+        "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116062.html"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage offers a religious criterion for judging Kali’s progress, not an independent measure against which the proposed proportion could be tested.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0027f0a7309eb818006b1e1b8154cc87d19aa75800fdd05e89",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

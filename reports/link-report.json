@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-13T03:03:34Z",
-  "total": 434,
+  "total": 450,
   "counts": {
-    "ok": 381,
+    "ok": 397,
     "redirected": 20,
     "blocked": 33,
     "dead": 0
@@ -193,7 +193,9 @@
         "ISL-SHI-046 quotes[0]",
         "ISL-SHI-047 quotes[0]",
         "ISL-SHI-055 quotes[0]",
-        "ISL-SHI-078 quotes[0]"
+        "ISL-SHI-078 quotes[0]",
+        "ISL-SHI-084 quotes[0]",
+        "ISL-SHI-086 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -437,7 +439,9 @@
         "ZOR-012 quotes[2]",
         "ZOR-012 quotes[3]",
         "ZOR-024 quotes[1]",
-        "ZOR-024 quotes[2]"
+        "ZOR-024 quotes[2]",
+        "ZOR-029 quotes[0]",
+        "ZOR-030 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -449,7 +453,9 @@
         "passage"
       ],
       "used_by": [
-        "ZOR-021 quotes[0]"
+        "ZOR-021 quotes[0]",
+        "ZOR-030 quotes[1]",
+        "ZOR-031 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -462,7 +468,9 @@
       ],
       "used_by": [
         "ZOR-025 quotes[0]",
-        "ZOR-026 quotes[0]"
+        "ZOR-026 quotes[0]",
+        "ZOR-032 quotes[0]",
+        "ZOR-032 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -474,7 +482,8 @@
         "passage"
       ],
       "used_by": [
-        "ZOR-027 quotes[0]"
+        "ZOR-027 quotes[0]",
+        "ZOR-033 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -909,7 +918,11 @@
       ],
       "used_by": [
         "ISL-SUN-053 quotes[0]",
-        "ISL-SUN-056 quotes[0]"
+        "ISL-SUN-056 quotes[0]",
+        "ISL-SUN-063 quotes[0]",
+        "ISL-SUN-065 quotes[0]",
+        "ISL-SUN-066 quotes[0]",
+        "ISL-SUN-068 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -928,7 +941,8 @@
         "ISL-SUN-042 quotes[0]",
         "ISL-SUN-047 quotes[0]",
         "ISL-SUN-049 quotes[0]",
-        "ISL-SUN-057 quotes[0]"
+        "ISL-SUN-057 quotes[0]",
+        "ISL-SUN-064 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -950,7 +964,9 @@
         "ISL-SUN-058 quotes[0]",
         "ISL-SUN-060 quotes[0]",
         "ISL-SUN-061 quotes[0]",
-        "ISL-SUN-062 quotes[0]"
+        "ISL-SUN-062 quotes[0]",
+        "ISL-SUN-067 quotes[0]",
+        "ISL-SUN-069 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1698,7 +1714,9 @@
         "HIN-057 quotes[1]",
         "HIN-058 quotes[0]",
         "HIN-059 quotes[0]",
-        "HIN-060 quotes[0]"
+        "HIN-060 quotes[0]",
+        "HIN-061 quotes[0]",
+        "HIN-062 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -2837,6 +2855,19 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/22/2/10/4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-085 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/22/2/10/46",
       "kinds": [
         "passage"
@@ -2847,6 +2878,32 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/10/84",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-093 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/10/9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-087 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/22/2/12/19",
@@ -2885,6 +2942,32 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/22/2/13/42",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-094 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/13/44",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-091 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/22/2/14/5",
       "kinds": [
         "passage"
@@ -2909,6 +2992,19 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/22/2/14/67",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-089 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/22/2/14/7",
       "kinds": [
         "passage"
@@ -2931,6 +3027,32 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/20/2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-090 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/20/4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-096 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/27/1/28/9",
@@ -2979,6 +3101,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/15",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-083 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/27/1/51/18",
@@ -3030,6 +3165,19 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/27/1/51/32",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-095 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/27/1/51/4",
       "kinds": [
         "passage"
@@ -3072,6 +3220,19 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/27/1/52/16",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-097 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/27/1/52/2",
       "kinds": [
         "passage"
@@ -3084,6 +3245,32 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/52/22",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-098 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/25/5",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-092 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/39/2/31/16",
@@ -3112,6 +3299,32 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/33/8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-092 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/54/22",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-088 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:21:21Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/39/2/54/3",
@@ -4169,7 +4382,8 @@
         "ISL-SHI-005 evidence[0]",
         "ISL-SHI-004 evidence[0]",
         "ISL-SHI-006 evidence[0]",
-        "ISL-SHI-069 evidence[0]"
+        "ISL-SHI-069 evidence[0]",
+        "ISL-SHI-093 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -5960,6 +6174,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116062.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-063 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:22:59Z"
     },
     {
       "url": "https://www.worldbank.org/en/brief/2020/10/01/faqs-kenya-locust-response-project",
