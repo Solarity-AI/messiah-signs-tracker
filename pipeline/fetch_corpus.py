@@ -432,6 +432,12 @@ def fetch(source: dict, force: bool) -> bool:
             return True
     url = f"https://raw.githubusercontent.com/{source['repo']}/{source['commit']}/{source['path']}"
     try:
+        if source["format"] == "zoroastrian-print":
+            from zoroastrian_print import fetch as fetch_print
+
+            count = fetch_print(source, target)
+            print(f"{G}✅ {source['id']}: {count} sections from the verified original print scan{X}")
+            return True
         if source["format"] in ("sefaria-api", "sefaria-talmud"):
             body = download_sefaria(source)
         elif source["format"] == "web-pages":

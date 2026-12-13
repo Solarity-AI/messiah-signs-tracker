@@ -293,6 +293,10 @@ def candidates(code, theme, sources, records):
     items = []
     for source in sources:
         sid = source["id"]
+        if code == "ZOR" and (source["format"] == "sacred-texts-sbe" or source["repo"] in {
+            "archive.sacred-texts.com", "sacred-texts.com", "www.sacred-texts.com", "avesta.org", "www.avesta.org",
+        }):
+            continue
         path = ROOT / "corpus" / (sid + ".json")
         if not path.exists() or sid == "quran-ar-uthmani" or (code == "CHR" and sid == "web-chr"):
             continue
@@ -312,7 +316,7 @@ def candidates(code, theme, sources, records):
                 continue
             if source["format"] == "cbeta-tei" and not re.fullmatch(r"\d{4}[abc]\d{2}", loc):
                 continue
-            url = entry_url(source, loc, corpus_url)
+            url = corpus.get("entry_urls", {}).get(loc) or entry_url(source, loc, corpus_url)
             if is_page:
                 host = urlsplit(url).hostname or ""
                 if code == "ZOR" and host in {"sacred-texts.com", "www.sacred-texts.com", "archive.sacred-texts.com",
@@ -350,7 +354,7 @@ def candidates(code, theme, sources, records):
                     marker_count += 1
                 section = ((code == "CHR" and CHRISTIAN_SECTIONS.search(loc))
                            or (code == "JUD" and JEWISH_SECTIONS.search(loc))
-                           or (code == "ZOR" and ref.startswith("Bahman Yasht ")))
+                           or (code == "ZOR" and (ref.startswith("Bahman Yasht ") or source["format"] == "zoroastrian-print")))
                 if not (marker_count or section or is_page or sid == "dn26-sujato"):
                     continue
                 topical = len(set(m.group().lower() for m in terms.finditer(excerpt)))
@@ -395,8 +399,11 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
         relevant = sorted(evidence.values(), key=lambda item: -len(set(theme_terms.findall(
             (item.get("claim", "") + " " + item.get("source", "") + " " + item["url"]).lower()))))
         selected = [item["url"] for item in relevant if approved_url(item["url"])][:9]
-        overview = ("https://www.iranicaonline.org/articles/denkard/" if code == "ZOR"
+        overview = ("https://www.iranicaonline.org/articles/eschatology-i/" if code == "ZOR"
                     else "https://www.cdamm.org/articles/apocalypticism")
+        if code == "ZOR":
+            selected += ["https://www.iranicaonline.org/articles/frasokrti/",
+                         "https://www.iranicaonline.org/articles/zamyad-yast/"]
         selected = list(dict.fromkeys([*selected, overview]))
         traditions_in_overview = {"BUD": r"buddhis|buddha|maitreya|metteyya", "HIN": r"hindu|kali yuga",
                                   "JUD": r"jewish|judaism", "CHR": r"christian|christ|gospel|revelation",
