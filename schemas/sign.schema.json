@@ -5,53 +5,183 @@
   "description": "1 end-times sign of 1 tradition, with its quoted source and its status. Rules: docs/METHOD.md.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "tradition", "title", "quotes", "status", "status_reason", "evidence", "review"],
+  "required": [
+    "id",
+    "tradition",
+    "title",
+    "quotes",
+    "status",
+    "status_reason",
+    "evidence",
+    "review"
+  ],
   "properties": {
-    "id": { "type": "string", "pattern": "^[A-Z]{3}(-[A-Z]{3})?-[0-9]{3}$", "description": "Tradition code plus a 3-digit number, e.g. ISL-SUN-001" },
-    "tradition": { "type": "string", "pattern": "^[A-Z]{3}(-[A-Z]{3})?$" },
-    "title": { "type": "string", "minLength": 3, "maxLength": 120 },
-    "summary": { "type": "string", "maxLength": 600 },
-    "category": { "enum": ["natural", "social", "moral", "political", "religious", "cosmic", "figure"] },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}(-[A-Z]{3})?-[0-9]{3}$",
+      "description": "Tradition code plus a 3-digit number, e.g. ISL-SUN-001"
+    },
+    "tradition": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}(-[A-Z]{3})?$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "category": {
+      "enum": [
+        "natural",
+        "social",
+        "moral",
+        "political",
+        "religious",
+        "cosmic",
+        "figure"
+      ]
+    },
     "quotes": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["source_id", "locator", "text"],
+        "required": [
+          "source_id",
+          "locator",
+          "text"
+        ],
         "properties": {
-          "source_id": { "type": "string", "description": "A source id from data/traditions.yaml" },
-          "locator": { "type": "string", "description": "Chapter:verse for scripture, the hadith number in its book for hadith, e.g. 18:94 or 7121" },
-          "text": { "type": "string", "minLength": 3, "description": "The exact passage, or an exact substring of it" },
-          "grading": { "type": "string", "description": "Hadith grading and who gave it, e.g. sahih (al-Albani)" },
-          "url": { "type": "string", "format": "uri" }
+          "source_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "A source id from data/traditions.yaml, or null when the text is not pinned"
+          },
+          "locator": {
+            "type": "string",
+            "description": "Chapter:verse for scripture, the hadith number in its book for hadith, e.g. 18:94 or 7121"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 3,
+            "description": "The exact passage, or an exact substring of it"
+          },
+          "grading": {
+            "type": "string",
+            "description": "Hadith grading and who gave it, e.g. sahih (al-Albani)"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "work": {
+            "type": "string"
+          },
+          "verification": {
+            "enum": [
+              "matched",
+              "unmatched",
+              "not_checked"
+            ],
+            "description": "matched: equals the pinned text word for word; unmatched: the pinned text differs at that locator; not_checked: no pinned text yet"
+          }
         }
       }
     },
-    "status": { "enum": ["documented", "partial", "trend", "disputed", "not_observed", "after_other_signs", "not_testable"] },
-    "status_reason": { "type": "string", "minLength": 10, "maxLength": 400 },
+    "status": {
+      "enum": [
+        "documented",
+        "partial",
+        "trend",
+        "disputed",
+        "not_observed",
+        "after_other_signs",
+        "not_testable"
+      ]
+    },
+    "status_reason": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 400
+    },
     "evidence": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["claim", "source", "url"],
+        "required": [
+          "claim",
+          "source",
+          "url"
+        ],
         "properties": {
-          "claim": { "type": "string" },
-          "source": { "type": "string" },
-          "url": { "type": "string", "format": "uri" },
-          "date": { "type": "string" }
+          "claim": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "date": {
+            "type": "string"
+          }
         }
       }
     },
     "review": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["research_run", "claude_audit", "owner_signoff"],
+      "required": [
+        "research_run",
+        "claude_audit",
+        "owner_signoff"
+      ],
       "properties": {
-        "research_run": { "type": ["string", "null"], "description": "OpenAI response id that proposed it" },
-        "claude_audit": { "type": ["string", "null"], "description": "Date of the Claude audit, YYYY-MM-DD" },
-        "owner_signoff": { "type": ["string", "null"], "description": "Date of the owner's sign-off, YYYY-MM-DD" }
+        "research_run": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "OpenAI response id that proposed it"
+        },
+        "claude_audit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date of the Claude audit, YYYY-MM-DD"
+        },
+        "owner_signoff": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date of the owner's sign-off, YYYY-MM-DD"
+        }
+      }
+    },
+    "verification": {
+      "enum": [
+        "matched",
+        "partly_matched",
+        "unmatched",
+        "not_checked"
+      ]
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
       }
     }
   }

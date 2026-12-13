@@ -3,7 +3,7 @@
 """Build the static site into site/dist/ from data/ (no packages beyond PyYAML).
 
 Usage: python site/build.py
-Only checked records in data/signs/ are shown; unverified research never reaches the site.
+Every record in data/signs/ is shown, each quote with its check label (owner decision 2026-12-12).
 """
 from __future__ import annotations
 
@@ -48,8 +48,7 @@ def load() -> tuple[list[dict], dict[str, list[dict]]]:
     signs: dict[str, list[dict]] = {t["code"]: [] for t in trads}
     for f in sorted((ROOT / "data" / "signs").glob("*.json")):
         for rec in json.loads(f.read_text(encoding="utf-8")):
-            if rec.get("review", {}).get("owner_signoff"):
-                signs.setdefault(rec["tradition"], []).append(rec)
+            signs.setdefault(rec["tradition"], []).append(rec)
     return sorted(trads, key=lambda t: t["order"]), signs
 
 
@@ -58,14 +57,31 @@ def chip(code: str) -> str:
     return f'<span class="chip chip-{code}"><span aria-hidden="true">{icon}</span> {e(label)}</span>'
 
 
+VCHIP = {
+    "matched": ("v-ok", "✓ Quote matches the source text"),
+    "partly_matched": ("v-part", "◐ Some quotes match the source text"),
+    "unmatched": ("v-bad", "⚠ Quote differs from the source text"),
+    "not_checked": ("v-wait", "⏳ Quote not yet checked"),
+}
+
+
+def vchip(v: str) -> str:
+    cls, label = VCHIP.get(v, VCHIP["not_checked"])
+    return f'<span class="vchip {cls}">{e(label)}</span>'
+
+
 def sign_card(s: dict) -> str:
     quotes = "".join(
-        f'<blockquote><p>{e(q["text"])}</p><cite>{e(q["source_id"])} · {e(q["locator"])}</cite></blockquote>' for q in s["quotes"]
+        f'<blockquote><p>{e(q["text"])}</p><cite>{e(q.get("work") or q["source_id"] or "")} · {e(q["locator"])}'
+        f'{" · " + e(q["grading"]) if q.get("grading") else ""}'
+        f'{" · <a href=" + chr(34) + e(q["url"]) + chr(34) + " rel=noopener>source</a>" if q.get("url") else ""}</cite>'
+        f'{vchip(q.get("verification", "not_checked"))}</blockquote>'
+        for q in s["quotes"]
     )
     ev = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>: {e(x["claim"])}</li>' for x in s["evidence"])
     return (
         f'<details class="sign"><summary><span class="sign-title">{e(s["title"])}</span>{chip(s["status"])}</summary>'
-        f'<div class="sign-body">{quotes}<p class="reason">{e(s["status_reason"])}</p>'
+        f'<div class="sign-body"><p class="sum">{e(s.get("summary", ""))}</p>{quotes}<p class="reason">{e(s["status_reason"])}</p>'
         f'{"<h4>Evidence</h4><ul>" + ev + "</ul>" if ev else ""}</div></details>'
     )
 
@@ -77,15 +93,15 @@ def tradition_card(t: dict, signs: list[dict]) -> str:
     for s in signs:
         counts[s["status"]] = counts.get(s["status"], 0) + 1
     state = (
-        f'<span class="state state-live">✓ {len(signs)} checked signs</span>'
+        f'<span class="state state-live">✓ {len(signs)} signs · {sum(1 for x in signs if x.get("verification") == "matched")} quote-matched</span>'
         if signs
-        else '<span class="state state-wait">⏳ Research in progress</span>'
+        else '<span class="state state-wait">⏳ Research running now</span>'
     )
     sources = "".join(
         f'<tr><td>{e(s["work"])}</td><td>{"✓ Pinned" if s["commit"] else "○ Not yet"}</td></tr>' for s in t["sources"]
     )
     body = "".join(sign_card(s) for s in signs) or (
-        '<p class="empty">No sign is published until every quote matches its source word for word and the review is signed off.</p>'
+        '<p class="empty">The research run for this tradition is in progress. Its signs appear here the moment it finishes.</p>'
     )
     return f"""
 <details class="world" style="--deep:{deep};--mid:{mid};--accent:{accent}" id="{t['code'].lower()}">
@@ -128,7 +144,7 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
   <p class="eyebrow">7 traditions · 1 method · every quote checked</p>
   <h1>What do the world's religions say comes before the end?</h1>
   <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes every sign word for word from its source, and rates each one against the historical record.</p>
-  <div class="stats"><div><b>7</b><small>traditions</small></div><div><b>{total}</b><small>checked signs</small></div><div><b>{pinned}</b><small>source texts pinned</small></div><div><b>7</b><small>evidence statuses</small></div></div>
+  <div class="stats"><div><b>7</b><small>traditions</small></div><div><b>{total}</b><small>signs listed</small></div><div><b>{pinned}</b><small>source texts pinned</small></div><div><b>7</b><small>evidence statuses</small></div></div>
 </section>
 <section><h2>The 7 traditions</h2><p class="hint">Open a tradition to see its signs and source texts.</p><div class="worlds">{worlds}</div></section>
 <section><h2>How each sign is rated</h2><ul class="legend">{legend}</ul>
@@ -141,16 +157,17 @@ def method() -> str:
     rows = "".join(f"<tr><td>{chip(c)}</td><td>{e(d)}</td></tr>" for c, _, _, d in STATUSES)
     main = f"""
 <section class="hero small"><p class="eyebrow">Method</p><h1>How a sign gets its status</h1>
-<p class="lede">The rules every record follows. A record that breaks 1 of them is not published.</p></section>
+<p class="lede">The rules every record follows, and how each quote is checked.</p></section>
 <section class="prose">
 <details class="card" open><summary>Stance: a neutral evidence audit</summary><p>The site reports what each tradition's texts say and what historians record. It never states or implies that any religion, prophecy or messianic claim is true or false, and it never names a living person as a claimed messiah.</p></details>
 <details class="card" open><summary>The 7 statuses</summary><table><thead><tr><th>Status</th><th>When it applies</th></tr></thead><tbody>{rows}</tbody></table></details>
 <details class="card" open><summary>Every quote is checked by a script</summary><table><thead><tr><th>Step</th><th>Rule</th></tr></thead><tbody>
-<tr><td>Find</td><td>AI research proposes signs and the location of each passage, never the quote text</td></tr>
-<tr><td>Quote</td><td>The exact text is taken from a pinned copy of the source, fixed to 1 version with a fingerprint</td></tr>
+<tr><td>Find</td><td>AI deep research proposes each sign, its passages, its status and its evidence</td></tr>
+<tr><td>Quote</td><td>A script compares each quote with a pinned copy of the source, fixed to 1 version with a fingerprint</td></tr>
 <tr><td>Match</td><td>Only spacing, Unicode form and Arabic or Hebrew vowel marks may differ</td></tr>
 <tr><td>Rate</td><td>Each status needs independent historical sources, with links</td></tr>
-<tr><td>Review</td><td>An AI audit, then a human sign-off per tradition; scholar review is planned</td></tr>
+<tr><td>Label</td><td>Every quote shows its check: matches the source text, differs from it, or not yet checked (no pinned text yet)</td></tr>
+<tr><td>Review</td><td>Signs are published as soon as research finishes, then audited and signed off; scholar review is planned</td></tr>
 </tbody></table></details>
 <details class="card"><summary>Full rules and data</summary><p>The complete rule book is <a href="https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/docs/METHOD.md">METHOD.md</a>; every record, source text and check script is in the <a href="https://github.com/Solarity-AI/messiah-signs-tracker">public repository</a>.</p></details>
 </section>"""

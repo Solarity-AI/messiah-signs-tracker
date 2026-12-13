@@ -17,7 +17,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => join(ROOT, ...a);
 const LEDGER = P('research', 'ledger.csv');
 const COLS = ['submitted_at', 'run', 'response_id', 'window', 'status', 'input_tokens', 'cached_tokens', 'output_tokens', 'search_calls', 'cost_usd', 'finished_at'];
-const STAGES = { 1: 'stage-1-inventory.md', 2: 'stage-2-evidence.md' };
+const STAGES = { 1: 'stage-1-inventory.md', 2: 'stage-2-evidence.md', full: 'stage-full.md' };
 const budget = JSON.parse(readFileSync(P('pipeline', 'budget.json'), 'utf8'));
 const PRICE = { short: { in: 8, cached: 0.4, out: 40 }, long: { in: 16, cached: 0.8, out: 60 }, longAbove: 272000, search: 0.01 };
 const DISCOUNT = { soonest: 1, '2h': 0.7, '8h': 0.6 };
@@ -55,14 +55,14 @@ function tradition(code) {
   const all = JSON.parse(execFileSync('python', ['-c', py, P('data', 'traditions.yaml')], { encoding: 'utf8' })).traditions;
   const t = all.find(x => x.code === code);
   if (!t) throw new Error(`unknown tradition ${code}`);
-  const sources = t.sources.filter(s => s.commit).map(s => `- ${s.id}: ${s.work} (https://github.com/${s.repo}/blob/${s.commit}/${s.path})`);
+  const sources = t.sources.map(s => `- ${s.id}: ${s.work} ${s.commit ? ` (https://github.com/${s.repo}/blob/${s.commit}/${s.path})` : ' (no pinned file yet: use source_id null and give the URL you read)'}`);
   return { code, name: t.name, figure: t.figure, sources: sources.join('\n') };
 }
 
 function promptText(code, stage) {
   const t = tradition(code);
   let prev = '';
-  if (stage > 1) {
+  if (Number(stage) > 1) {
     const f = P('research', `${code}-stage-${stage - 1}.json`);
     if (!existsSync(f)) throw new Error(`stage ${stage} needs research/${code}-stage-${stage - 1}.json (collect stage ${stage - 1} first)`);
     prev = '```json\n' + readFileSync(f, 'utf8').trim() + '\n```';
@@ -135,11 +135,11 @@ async function collect() {
 const [cmd, a, b] = process.argv.slice(2);
 const flag = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
 try {
-  if (cmd === 'prompt') console.log(promptText(a, Number(b)));
-  else if (cmd === 'submit') await submit(a, Number(b), flag('--window') || budget.window);
+  if (cmd === 'prompt') console.log(promptText(a, b === 'full' ? 'full' : Number(b)));
+  else if (cmd === 'submit') await submit(a, b === 'full' ? 'full' : Number(b), flag('--window') || budget.window);
   else if (cmd === 'collect') {
     let open = await collect();
-    while (process.argv.includes('--wait') && open) { console.log(c.y(`⏳ ${open} still running; next check in 5 min`)); await new Promise(r => setTimeout(r, 300000)); open = await collect(); }
+    while (process.argv.includes('--wait') && open) { console.log(c.y(`⏳ ${open} still running; next check in 1 min`)); await new Promise(r => setTimeout(r, 60000)); open = await collect(); }
     if (!open) console.log(c.g('✅ nothing in flight'));
   } else if (cmd === 'status') {
     const rows = readLedger(); const s = spent(rows);

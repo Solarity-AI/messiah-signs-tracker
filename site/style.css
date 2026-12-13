@@ -77,3 +77,7 @@ footer { max-width: 1240px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 72px)
   .world-body { padding: 8px 20px 24px; }
   th, td { padding: 10px 8px; }
 }
+.vchip { display: inline-block; margin-top: 10px; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+.v-ok { background: #1f6b4a; } .v-part { background: #2d5f8f; } .v-bad { background: #8a3a1e; } .v-wait { background: #3b4470; }
+.sum { color: rgba(255, 255, 255, .86); margin: 4px 0 12px; }
+.reason { font-style: italic; }

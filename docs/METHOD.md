@@ -1,6 +1,6 @@
 # Method: how a sign gets its status
 
-This page is the rule book for every record on the site. A record that breaks a rule here is not published.
+This page is the rule book for every record on the site. Every record shows how far it has been checked.
 
 ## 1. Stance
 
@@ -46,13 +46,13 @@ Each record carries exactly 1 status, its evidence (sources with links) and 1 ne
 
 ## 5. Review
 
-1. OpenAI deep research proposes candidate signs, quotes and evidence. Its output is unverified and stays out of `data/`.
+1. OpenAI deep research proposes signs, quotes, statuses and evidence.
 
-2. `pipeline/validate.py` checks every quote against the pinned source files and the schema.
+2. `pipeline/import_research.py` compares every quote with the pinned source files and labels it: matches, differs, or not yet checked (no pinned text yet). Owner decision 2026-12-12: signs publish at once with these labels; the site shows each label.
 
 3. Claude audits each status against this page.
 
-4. The owner signs off each tradition before it is published. Scholar review is planned later.
+4. The owner checks each tradition on the live site and signs it off. Scholar review is planned later.
 
 ## 6. When the process stops and asks the owner
 

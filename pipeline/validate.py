@@ -59,6 +59,9 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
                 errors.append(f"{fname} {rid}: id does not start with its tradition code")
             for q in rec.get("quotes", []):
                 sid = q.get("source_id")
+                # Owner 2026-12-12: unchecked quotes may publish, labelled; only a quote marked "matched" must match.
+                if q.get("verification", "matched") != "matched":
+                    continue
                 if sid not in sources or sources[sid][0] != rec.get("tradition"):
                     errors.append(f"{fname} {rid}: source {sid} is not a source of {rec.get('tradition')}")
                     continue
