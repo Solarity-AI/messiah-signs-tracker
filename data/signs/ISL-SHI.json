@@ -4160,5 +4160,155 @@
     },
     "category": "figure",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-099",
+    "tradition": "ISL-SHI",
+    "title": "Very hot weather precedes the appearance",
+    "summary": "Al-Nuʿmani transmits a saying attributed to Ali al-Rida that uses the word bayooh for something preceding al-Mahdi’s appearance. The narrator, Ahmad ibn Muhammad ibn Abi Nasr, explains how he learned the word’s meaning from a speaker who used it of a hot day. The pilgrimage is the setting of that explanation, not a stated location for the sign.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/14/44",
+        "text": "Before this matter (the appearance of al-Mahdi) there will be (bayooh).” I did not know the meaning of (bayooh). When I went to offer the hajj, I heard a nomad saying: “This is a (bayooh) day.” I asked him: “What does (bayooh) mean?” He said: “It means very hot.”",
+        "verification": "matched",
+        "grading": "No grade or grader stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/14/44",
+        "corpus_locator": "22/2/14/44"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The gloss gives no temperature, location, duration or interval by which to distinguish the sign from other hot weather.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03abccf688a7ceb3006b1e1d439a8887d19a551c03e6c8b31d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-100",
+    "tradition": "ISL-SHI",
+    "title": "Al-Saduq records a reading of Quran 6:158 about faith first acquired at the advent",
+    "summary": "Al-Saduq transmits a reading attributed to Jaʿfar al-Sadiq that applies Qur’an 6:158 to the advent of al-Qa’im. In this reading, the advent marks a limit on when faith can benefit a soul that had not previously believed or earned good through faith.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/31/52",
+        "text": "On the day when some of the signs of your Lord shall come, its faith shall not profit a soul which did not believe before, or earn good through its faith That it denotes the advent of the awaited Qaim from us.",
+        "verification": "matched",
+        "grading": "No grade or grader stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/31/52",
+        "corpus_locator": "39/2/31/52"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Whether faith benefits a soul in the sense intended by the report is a theological judgment, not an independently measurable outcome.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03abccf688a7ceb3006b1e1d439a8887d19a551c03e6c8b31d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-101",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im waits for believing descendants to be born",
+    "summary": "In al-Saduq’s collection, a report attributed to Jaʿfar al-Sadiq reads the separation in Qur’an 48:25 in terms of future believers among the descendants of unbelievers. It applies the same reasoning to al-Qa’im: his appearance awaits the birth of those whom the report calls God’s trusts.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/51/32",
+        "text": "Had they been widely separated one from another, We would surely have punished those who disbelieved from among them with a painful punishment.",
+        "verification": "matched",
+        "grading": "No grade or grader stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/51/32",
+        "corpus_locator": "39/2/51/32"
+      },
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/51/33",
+        "text": "In the same way the reappearance of our Qaim (a.s.) will not take place till the trusts of Allah do not take birth.",
+        "verification": "matched",
+        "grading": "No grade or grader stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/51/33",
+        "corpus_locator": "39/2/51/33"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Although births can be recorded, the report gives no independent means of identifying the people it calls divine trusts or determining when all have been born.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03abccf688a7ceb3006b1e1d439a8887d19a551c03e6c8b31d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-102",
+    "tradition": "ISL-SHI",
+    "title": "An al-Kafi report describes the Romans handing over Umayyad fugitives",
+    "summary": "Al-Kulayni transmits a reading attributed to Abu Jaʿfar that applies the flight and command to return in Qur’an 21:12–13 to members of the Umayyad clan. In the report they flee Syria when al-Qa’im sends an army, take refuge with the Romans, and are handed over when al-Qa’im’s companions arrive.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kafi-8",
+        "work": "Al-Kafi, volume 8, al-Rawda (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn",
+        "locator": "8/1/15/1",
+        "text": "So they will hand them over. So that is His (azwj) Statement: “[21:13] Flee not, but return to the good things of this life which were given you, and to your homes in order that ye may be called to account”.",
+        "verification": "matched",
+        "grading": "No grade or grader stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/8/1/15/1",
+        "corpus_locator": "8/1/15/1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report places the handover after al-Qa’im’s rising, the flight from Syria and the arrival of his companions among the Romans.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03abccf688a7ceb3006b1e1d439a8887d19a551c03e6c8b31d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-103",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im recites Moses’ words about fleeing in fear",
+    "summary": "Al-Nuʿmani transmits a report attributed to Muhammad al-Baqir in which al-Qaʾim recites Moses’s words from Quran 26:21 at his rising.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/10/51",
+        "text": "When al-Qa’im (as) rises, he will recite, “So I fled from you when I feared you, then my Lord granted me wisdom and made me of the messengers.”",
+        "verification": "matched",
+        "grading": "No grade or grader stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/10/51",
+        "corpus_locator": "22/2/10/51"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records this recitation by al-Qa’im on the occasion specified in the report.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03abccf688a7ceb3006b1e1d439a8887d19a551c03e6c8b31d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

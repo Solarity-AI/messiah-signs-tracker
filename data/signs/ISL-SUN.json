@@ -3447,5 +3447,86 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-070",
+    "tradition": "ISL-SUN",
+    "title": "Ibn Kathir reads Quran 4:159 as belief in Jesus before Jesus dies",
+    "summary": "Ibn Kathir cites a Sunni interpretation of Quran 4:159 in which the People of the Scripture who are alive at Jesus’s return believe in him before his death.",
+    "quotes": [
+      {
+        "source_id": "quran-en-saheeh",
+        "work": "Quran (English, Saheeh International, via QuranEnc)",
+        "locator": "4:159",
+        "text": "And there is none from the People of the Scripture but that he will surely believe in him [i.e., Jesus] before his death.",
+        "verification": "matched",
+        "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "4:159"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Ibn Kathir places this belief after Jesus’s return and before his death; the verse alone does not explicitly mention the return.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir understands the death mentioned in Quran 4:159 as Jesus’s death and cites Abu Malik’s interpretation that this belief follows Jesus’s return.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), English Darussalam edition, commentary on Quran 4:159",
+        "url": "https://quran.com/4:159/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/4:159/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0cf0a93c09892c33006b1e1cf894ac87d1be8b55c2f5d2f01b",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-071",
+    "tradition": "ISL-SUN",
+    "title": "Al-Bukhari describes testimony on Noah’s behalf at the resurrection",
+    "summary": "Al-Bukhari records a Sunni interpretation of the witnesses in Quran 2:143: when Noah’s people deny receiving his message on the Day of Resurrection, Noah names Muhammad and his followers as witnesses. Ibn Kathir uses this report in his commentary on the verse. The testimony is an event at the judgment, not a portent preceding it.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "3201",
+        "text": "Allah will ask Noah, 'Who will stand a witness for you?' He will reply, 'Muhammad and his followers \n(will stand witness for me).'",
+        "verification": "matched",
+        "grading": "Sahih; included by Muhammad ibn Isma'il al-Bukhari in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "3201"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report places this testimony before God at the resurrection, not in a historical proceeding whose witnesses or testimony could be independently checked.",
+    "evidence": [
+      {
+        "claim": "In explaining what it means for the community to be witnesses over mankind in Quran 2:143, Ibn Kathir cites the account of testimony on Noah’s behalf.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), English Darussalam edition, commentary on Quran 2:143",
+        "url": "https://quran.com/2:143/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/2:143/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0cf0a93c09892c33006b1e1cf894ac87d1be8b55c2f5d2f01b",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]
