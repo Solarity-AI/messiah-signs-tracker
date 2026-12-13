@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from event_dates import check_event_date  # noqa: E402
 from validate import load_schema, normalize, quote_matches  # noqa: E402
 from research_sources import page_passages, page_work_names  # noqa: E402
+from sefaria_segments import EDITIONS, page_key  # noqa: E402
 from sign_groups import consolidate, events  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -66,7 +67,7 @@ def page_index(url, body):
     for reference, excerpt in page_passages(url, body):
         sections[words(reference)].append(excerpt)
     address = urlsplit(url)
-    if address.hostname in {"sefaria.org", "www.sefaria.org"}:
+    if address.hostname in {"sefaria.org", "www.sefaria.org"} and page_key(url) not in EDITIONS:
         # The download pipeline fetches this precise two-level reference from the Sefaria texts API.
         reference = unquote(address.path).strip("/").replace("_", " ")
         match = re.fullmatch(r"(.+)\.(\d+[ab]?)\.(\d+)", reference)
