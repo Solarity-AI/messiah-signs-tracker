@@ -41,6 +41,27 @@ class Page(HTMLParser):
 
 
 class StaticPublication(unittest.TestCase):
+    def test_tradition_preview_uses_first_sign_and_its_primary_event_date(self):
+        traditions, catalog = build.load()
+        tradition = traditions[0]
+        first, second = catalog[tradition["code"]][:2]
+        dated = {"start": "1945", "precision": "year", "from": "note", "stated_as": "1945"}
+        other_date = dict(dated, start="1960", stated_as="1960")
+        primary = dict(first, title="A sign & its sources", status="partial",
+                       evidence=[{"event_date": {"not_stated": True}}, {"event_date": dated}])
+        other = dict(second, evidence=[{"event_date": other_date}])
+        group = dict(primary, related_signs=[primary, other], evidence=other["evidence"] + primary["evidence"])
+        card = build.tradition_card(tradition, [group, dict(second, status="partial")])
+        preview = card.split("</details>")[-1]
+        self.assertIn(f'<a href="{build.sign_href(first)}">A sign &amp; its sources</a>', preview)
+        self.assertIn(build.chip("partial"), preview)
+        self.assertIn(build.dchip(dated), preview)
+        self.assertNotIn(build.dchip(other_date), preview)
+
+        primary["evidence"] = [{"event_date": {"not_stated": True}}]
+        self.assertNotIn('class="dchip', build.main_sign_preview(group))
+        self.assertNotIn('class="main-sign"', build.tradition_card(tradition, []))
+
     def test_home_match_cards_follow_the_catalog(self):
         traditions, original = build.load()
         first, second = (t["code"] for t in traditions[:2])
