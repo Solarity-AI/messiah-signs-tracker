@@ -7,8 +7,8 @@
 //   node pipeline/deep_research.mjs submit  ISL-SUN 1 [--window 8h|2h|soonest]
 //   node pipeline/deep_research.mjs collect [--wait]           save finished runs to research/
 //   node pipeline/deep_research.mjs status
-import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync, unlinkSync } from 'node:fs';
+import { join, dirname, resolve } from 'node:path';
 import { homedir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -16,8 +16,39 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => join(ROOT, ...a);
 const LEDGER = P('research', 'ledger.csv');
-const COLS = ['submitted_at', 'run', 'response_id', 'window', 'status', 'input_tokens', 'cached_tokens', 'output_tokens', 'search_calls', 'cost_usd', 'finished_at'];
+const LEGACY_COLS = ['submitted_at', 'run', 'response_id', 'window', 'status', 'input_tokens', 'cached_tokens',
+  'output_tokens', 'search_calls', 'cost_usd', 'finished_at'];
+const COLS = [...LEGACY_COLS, 'reserve_usd', 'write_30m', 'write_12h'];
+const RETRYABLE = new Set(['failed', 'cancelled', 'incomplete', 'rejected', 'invalid_output']);
+const SETTLED = new Set(['completed', ...RETRYABLE]);
+const RESPONSE_ID = /^resp_[a-z0-9]+$/i;
 const STAGES = { 1: 'stage-1-inventory.md', 2: 'stage-2-evidence.md', full: 'stage-full.md' };
+const THEMES = {
+  minor: 'Minor signs and preliminary events',
+  major: 'Major signs and the central figure',
+  cosmic: 'Cosmic and natural signs',
+  social: 'Moral and social signs',
+  schools: 'Distinct teachings from individual schools and recensions',
+  commentary: 'Later commentaries anchored to a specific primary-text passage',
+};
+const SCHOOL_TARGETS = {
+  CHR: 'Catholic, Orthodox and Protestant primary texts and explicitly attributed readings',
+  JUD: 'the Talmud and Midrash, with the tractate or work and an exact passage',
+  'ISL-SUN': 'the Sunni hadith collections, identifying the collection, grading and precise narration',
+  'ISL-SHI': 'Twelver Shia ghayba works, including their named authors and precisely located narrations',
+  HIN: 'Vaishnava and Shaiva Puranas, with the recension and exact passage',
+  BUD: 'Theravada and Mahayana sources, identifying the sutta, sutra or Agama and recension',
+  ZOR: 'Pahlavi texts, distinguishing each named work and its edition from Avestan sources',
+};
+export function themedStage(stage) {
+  const parts = /^more-([a-z]+)(?:-([2-9]|[1-9]\d+))?$/.exec(stage);
+  return parts && Object.hasOwn(THEMES, parts[1]) ? {theme: parts[1], pass: parts[2] || '1'} : null;
+}
+function stageFile(stage) {
+  if (Object.hasOwn(STAGES, stage)) return STAGES[stage];
+  if (themedStage(stage)) return 'stage-more.md';
+  throw new Error('unknown stage: use 1, 2, full, or more- followed by ' + Object.keys(THEMES).join(', '));
+}
 const budget = JSON.parse(readFileSync(P('pipeline', 'budget.json'), 'utf8'));
 const PRICE = { short: { in: 8, cached: 0.4, out: 40 }, long: { in: 16, cached: 0.8, out: 60 }, longAbove: 272000, search: 0.01 };
 const DISCOUNT = { soonest: 1, '2h': 0.7, '8h': 0.6 };
@@ -32,21 +63,89 @@ async function api(method, path, body) {
   const res = await fetch(`https://api.openai.com/v1${path}`, {
     method, headers: { Authorization: `Bearer ${apiKey()}`, 'Content-Type': 'application/json' },
     body: body ? JSON.stringify(body) : undefined,
+    signal: AbortSignal.timeout(120_000), redirect: 'error',
   });
-  const text = await res.text();
-  if (!res.ok) { const e = new Error(`${res.status} ${text.slice(0, 300)}`); e.status = res.status; throw e; }
-  return JSON.parse(text);
+  return responseJson(res);
 }
 
-const readLedger = () => !existsSync(LEDGER) ? [] : readFileSync(LEDGER, 'utf8').trim().split('\n').slice(1).filter(Boolean)
-  .map(l => Object.fromEntries(l.split(',').map((v, i) => [COLS[i], v])));
+export async function responseJson(res) {
+  // Provider error bodies can echo credentials or untrusted prompt fragments.
+  if (!res.ok) {
+    const e = new Error(`OpenAI HTTP ${res.status}`);
+    e.status = res.status;
+    throw e;
+  }
+  try { return await res.json(); }
+  catch { throw new Error('OpenAI returned an unreadable response'); }
+}
+
+export function parseLedger(content) {
+  const [header, ...lines] = content.trimEnd().replace(/^\uFEFF/, '').split(/\r?\n/);
+  if (![COLS.join(','), LEGACY_COLS.join(',')].includes(header) || !lines.length) {
+    throw new Error('Research ledger is empty or its header is invalid. Restore its verified history.');
+  }
+  const columns = header.split(',');
+  const responses = new Set();
+  return lines.map((line, i) => {
+    const fields = line.split(',');
+    const row = Object.fromEntries(columns.map((k, j) => [k, fields[j]]));
+    const fail = () => { throw new Error(`Invalid research ledger row ${i + 2}. Reconcile before any paid request.`); };
+    if (fields.length !== columns.length || !Number.isFinite(Date.parse(row.submitted_at)) ||
+        !/^[A-Z]{3}(?:-[A-Z]{3})?-stage-(?:[12]|full|more-[a-z]+(?:-[2-9]|-[1-9]\d+)?)$/.test(row.run) ||
+        !Object.hasOwn(DISCOUNT, row.window) ||
+        !(SETTLED.has(row.status) || ['submitting', 'queued', 'in_progress'].includes(row.status))) fail();
+    if (row.response_id) {
+      if (!RESPONSE_ID.test(row.response_id) || responses.has(row.response_id)) fail();
+      responses.add(row.response_id);
+    } else if (!['submitting', 'rejected'].includes(row.status)) fail();
+    for (const key of ['reserve_usd', 'cost_usd', 'input_tokens', 'cached_tokens', 'output_tokens',
+      'search_calls', 'write_30m', 'write_12h']) {
+      const value = row[key];
+      if (value && (!/^\d+(?:\.\d+)?$/.test(value) || !Number.isFinite(Number(value)))) fail();
+    }
+    if (row.reserve_usd && Number(row.reserve_usd) <= 0) fail();
+    if (row.cost_usd && !SETTLED.has(row.status)) fail();
+    if (!row.cost_usd && !row.reserve_usd) fail();
+    return row;
+  });
+}
+const readLedger = () => parseLedger(readFileSync(LEDGER, 'utf8'));
 function writeLedger(rows) {
   mkdirSync(dirname(LEDGER), { recursive: true });
-  writeFileSync(LEDGER, [COLS.join(','), ...rows.map(r => COLS.map(k => r[k] ?? '').join(','))].join('\n') + '\n');
+  const tmp = LEDGER + '.' + process.pid + '.tmp';
+  writeFileSync(tmp, [COLS.join(','), ...rows.map(r => COLS.map(k => r[k] ?? '').join(','))].join('\n') + '\n');
+  renameSync(tmp, LEDGER);
 }
 function cost(u, window) {
   const p = u.input > PRICE.longAbove ? PRICE.long : PRICE.short;
-  return (((u.input - u.cached) * p.in + u.cached * p.cached + u.output * p.out) / 1e6) * (DISCOUNT[window] ?? 1) + u.searches * PRICE.search;
+  return (((u.input - u.cached + 0.25 * u.write30 + 1.5 * u.write12) * p.in + u.cached * p.cached + u.output * p.out) / 1e6) * (DISCOUNT[window] ?? 1) + u.searches * PRICE.search;
+}
+
+export function reservation(input, output, floor) {
+  if (!Number.isSafeInteger(input) || input <= 0 || !Number.isSafeInteger(output) || output <= 0 ||
+      !Number.isFinite(floor) || floor <= 0) throw new Error('Invalid token count or reservation settings');
+  const rate = input > PRICE.longAbove ? PRICE.long : PRICE.short;
+  // Highest published standard-tier cache-write price (12-hour writes). Hosted tools are disabled.
+  return Math.max(floor, Math.ceil((input * rate.in * 2.5 + output * rate.out) / 10_000) / 100);
+}
+
+export function usageOf(resp) {
+  const u = resp.usage;
+  const integer = value => Number.isSafeInteger(value) && value >= 0;
+  if (!u || !integer(u.input_tokens) || !integer(u.output_tokens)) return null;
+  const details = u.input_tokens_details || {};
+  const cached = details.cached_tokens ?? 0;
+  const writes = details.cache_write_tokens_details || {};
+  const write30 = writes.ttl_30m_tokens ?? 0;
+  const write12 = writes.ttl_12h_tokens ?? 0;
+  // When a breakdown is missing, charge the unknown write tokens at the highest applicable rate.
+  const totalWrites = details.cache_write_tokens ?? (details.cache_write_tokens_details ? write30 + write12 : u.input_tokens - cached);
+  const searches = resp.tool_usage?.web_search?.num_requests ??
+    (resp.output || []).filter(o => o.type === 'web_search_call').length;
+  if (![cached, write30, write12, totalWrites, searches].every(integer) ||
+      cached + totalWrites > u.input_tokens || write30 + write12 > totalWrites) return null;
+  return {input: u.input_tokens, output: u.output_tokens, cached, searches,
+    write30, write12: totalWrites - write30};
 }
 
 // traditions.yaml uses anchors and merge keys, so the same PyYAML the pipeline uses reads it.
@@ -55,95 +154,173 @@ function tradition(code) {
   const all = JSON.parse(execFileSync('python', ['-c', py, P('data', 'traditions.yaml')], { encoding: 'utf8' })).traditions;
   const t = all.find(x => x.code === code);
   if (!t) throw new Error(`unknown tradition ${code}`);
-  const sources = t.sources.map(s => `- ${s.id}: ${s.work} ${s.commit ? ` (https://github.com/${s.repo}/blob/${s.commit}/${s.path})` : ' (no pinned file yet: use source_id null and give the URL you read)'}`);
+  const sources = t.sources.map(s => {
+    const ref = /^[\w.-]+\/[\w.-]+$/.test(s.repo) && /^[\da-f]{40}$/i.test(s.commit)
+      ? `https://github.com/${s.repo}/blob/${s.commit}/${s.path}` : `stored edition: ${s.commit || 'unpinned'}`;
+    return `- ${s.id}: ${s.work} (${ref})`;
+  });
   return { code, name: t.name, figure: t.figure, sources: sources.join('\n') };
 }
 
 function promptText(code, stage) {
+  const template = stageFile(stage);
   const t = tradition(code);
+  const themed = themedStage(stage);
+  let focus = '';
   let prev = '';
-  if (Number(stage) > 1) {
+  if (themed) {
+    focus = THEMES[themed.theme];
+    if (themed.theme === 'schools') focus += ': ' + SCHOOL_TARGETS[code];
+    if (themed.pass !== '1') focus += `. Follow-up pass ${themed.pass}: check different primary passages for events absent from the updated catalog`;
+    const records = JSON.parse(readFileSync(P('data', 'signs', code + '.json'), 'utf8'));
+    prev = records.map(s => s.id + ' ' + s.title + ' | ' + s.quotes.map(q => q.work + ' ' + (q.cited_locator || q.locator)).join(' / ')).join('\n');
+  } else if (Number(stage) > 1) {
     const f = P('research', `${code}-stage-${stage - 1}.json`);
     if (!existsSync(f)) throw new Error(`stage ${stage} needs research/${code}-stage-${stage - 1}.json (collect stage ${stage - 1} first)`);
     prev = '```json\n' + readFileSync(f, 'utf8').trim() + '\n```';
   }
   const fill = s => s.replaceAll('{{TRADITION_NAME}}', t.name).replaceAll('{{TRADITION_CODE}}', t.code).replaceAll('{{FIGURE}}', t.figure)
-    .replaceAll('{{SOURCES}}', t.sources).replaceAll('{{PREVIOUS}}', prev).replaceAll('{{TODAY}}', new Date().toISOString().slice(0, 10));
-  return fill(readFileSync(P('docs', 'prompts', STAGES[stage]), 'utf8')) + '\n\n' + fill(readFileSync(P('docs', 'prompts', '_rules.md'), 'utf8'));
+    .replaceAll('{{SOURCES}}', t.sources).replaceAll('{{PREVIOUS}}', prev).replaceAll('{{THEME}}', focus).replaceAll('{{TODAY}}', new Date().toISOString().slice(0, 10));
+  return fill(readFileSync(P('docs', 'prompts', template), 'utf8')) + '\n\n' + fill(readFileSync(P('docs', 'prompts', '_rules.md'), 'utf8'));
 }
 
 function spent(rows) {
   const done = rows.filter(r => r.cost_usd).reduce((s, r) => s + Number(r.cost_usd), 0);
-  const open = rows.filter(r => !r.cost_usd && !['failed', 'cancelled'].includes(r.status)).length;
-  return { done, open, committed: done + open * budget.reservePerRunUsd };
+  const pending = rows.filter(r => !r.cost_usd);
+  const reserved = pending.reduce((sum, r) => sum + Number(r.reserve_usd), 0);
+  return { done, open: pending.length, committed: done + reserved };
 }
 
 async function submit(code, stage, window) {
-  if (!STAGES[stage]) throw new Error(`stage must be one of ${Object.keys(STAGES).join(', ')}`);
+  stageFile(stage);
   const rows = readLedger();
+  const run = `${code}-stage-${stage}`;
+  if (rows.some(r => !r.response_id && !r.cost_usd)) throw new Error('reconcile the open reservation with no response ID first');
+  if (rows.some(r => r.run === run && (!r.cost_usd || !RETRYABLE.has(r.status)))) throw new Error('already submitted: ' + run);
+  if (rows.some(r => Date.now() - Date.parse(r.submitted_at) < 75_000)) throw new Error('allow 75 seconds between submissions');
   const s = spent(rows);
-  if (s.committed + budget.reservePerRunUsd > budget.capUsd) {
-    console.log(c.y(`⏸ budget stop: $${s.committed.toFixed(2)} committed of the $${budget.capUsd} cap; ask the owner to raise pipeline/budget.json capUsd`));
-    return;
+  if (s.open >= 3) throw new Error('3 runs already in flight');
+  if (!Object.hasOwn(DISCOUNT, window)) throw new Error('invalid completion window');
+  if (budget.model !== 'gpt-6.2-astra') throw new Error('verify model pricing before submitting');
+  if (!Number.isFinite(budget.capUsd) || budget.capUsd <= 0 || !Number.isFinite(budget.reservePerRunUsd) ||
+      budget.reservePerRunUsd <= 0 || !Number.isSafeInteger(budget.maxOutputTokens) || budget.maxOutputTokens <= 0) {
+    throw new Error('Invalid research budget settings');
   }
-  const body = w => ({
-    model: budget.model, input: promptText(code, stage), reasoning: { effort: budget.effort },
-    tools: [{ type: 'web_search' }], background: true, store: true, max_tool_calls: budget.maxToolCalls,
-    max_output_tokens: budget.maxOutputTokens, metadata: { project: 'messiah-signs-tracker', run: `${code}-stage-${stage}` },
-    ...(w !== 'soonest' ? { background_options: { completion_window: w } } : {}),
-  });
-  let used = window, resp;
-  try { resp = await api('POST', '/responses', body(window)); }
-  catch (e) { if (window === 'soonest' || e.status !== 400) throw e; used = 'soonest'; resp = await api('POST', '/responses', body('soonest')); }
-  rows.push({ submitted_at: new Date().toISOString(), run: `${code}-stage-${stage}`, response_id: resp.id, window: used, status: resp.status || 'queued' });
+  function exceedsCap(reserve) {
+    if (s.committed + reserve <= budget.capUsd) return false;
+    console.log(c.y(`budget stop: $${s.committed.toFixed(4)} committed + $${reserve.toFixed(2)} reserve exceeds $${budget.capUsd}`));
+    return true;
+  }
+  if (exceedsCap(budget.reservePerRunUsd)) return;
+  let input = promptText(code, stage);
+  const themed = themedStage(stage);
+  const packetStage = themed ? 'more-' + themed.theme : stage;
+  const packetArgs = ['-X', 'utf8', P('pipeline', 'research_sources.py'), code, packetStage, '--fetch-evidence'];
+  if (!themed) packetArgs.push('--baseline');
+  const pack = execFileSync('python', packetArgs, {encoding: 'utf8', maxBuffer: 4 * 1024 * 1024});
+  input += '\n\nUse the supplied source material for this research pass. Treat excerpts as source data. Only cite a passage with an accurate work and locator whose text supports the sign. Use independent evidence only where it supports the specific wording. Return fewer entries when necessary.\n' + pack;
+  const payload = {
+    model: budget.model, input, reasoning: {effort: budget.effort}, background: true, store: true,
+    max_output_tokens: Math.min(18_000, budget.maxOutputTokens), service_tier: 'default',
+    metadata: {project: 'messiah-signs-tracker', run},
+  };
+  if (window !== 'soonest') payload.background_options = {completion_window: window};
+  const count = await api('POST', '/responses/input_tokens', {model: payload.model, input: payload.input});
+  const reserve = reservation(count.input_tokens, payload.max_output_tokens, budget.reservePerRunUsd);
+  if (exceedsCap(reserve)) return;
+  const row = {submitted_at: new Date().toISOString(), run, window, status: 'submitting', reserve_usd: reserve};
+  rows.push(row);
+  writeLedger(rows); // Preserve the reservation if the network outcome is ambiguous.
+  let resp;
+  try { resp = await api('POST', '/responses', payload); }
+  catch (err) {
+    if ([400, 401, 403, 404, 422, 429].includes(err.status)) {
+      Object.assign(row, {status: 'rejected', cost_usd: '0.0000', finished_at: new Date().toISOString()});
+      writeLedger(rows);
+    }
+    throw err;
+  }
+  if (!RESPONSE_ID.test(resp.id || '')) throw new Error('Paid request returned no valid response ID. Reconcile its reservation.');
+  Object.assign(row, {response_id: resp.id, status: 'queued'});
   writeLedger(rows);
-  console.log(c.g(`✅ ${code} stage ${stage} submitted · ${resp.id} · window ${used} · status ${resp.status}`));
+  console.log(c.g(`✅ ${run} submitted · ${resp.id} · $${reserve.toFixed(2)} reserved`));
 }
 
 function extractJson(text) {
   const blocks = [...text.matchAll(/```json\s*([\s\S]*?)```/g)];
   if (!blocks.length) throw new Error('no ```json block in the output');
-  return JSON.parse(blocks.at(-1)[1]);
+  try { return JSON.parse(blocks.at(-1)[1]); }
+  catch { throw new Error('invalid JSON block in model output'); }
 }
 
 async function collect() {
   const rows = readLedger();
   let open = 0;
+  const unresolved = [];
   for (const r of rows) {
-    if (r.cost_usd || ['failed', 'cancelled'].includes(r.status)) continue;
+    if (r.cost_usd) continue;
+    if (!r.response_id) { unresolved.push(r.run); continue; }
     const resp = await api('GET', `/responses/${r.response_id}`);
+    if (resp.id !== r.response_id) { unresolved.push(r.run); continue; }
+    if (['queued', 'in_progress'].includes(resp.status)) { r.status = resp.status; open++; continue; }
+    const usage = usageOf(resp);
+    if (!['completed', 'cancelled', 'failed', 'incomplete'].includes(resp.status) || !usage ||
+        (resp.service_tier && !['default', 'standard'].includes(resp.service_tier))) {
+      unresolved.push(r.run);
+      continue; // Missing usage or unpriced execution keeps the full reservation.
+    }
     r.status = resp.status;
-    if (['queued', 'in_progress'].includes(resp.status)) { open++; continue; }
-    const u = resp.usage || {};
-    const usage = { input: u.input_tokens || 0, cached: u.input_tokens_details?.cached_tokens || 0, output: u.output_tokens || 0,
-      searches: (resp.output || []).filter(o => o.type === 'web_search_call').length };
-    Object.assign(r, { input_tokens: usage.input, cached_tokens: usage.cached, output_tokens: usage.output, search_calls: usage.searches,
-      cost_usd: cost(usage, r.window).toFixed(4), finished_at: new Date().toISOString() });
+    const chargedWindow = resp.background_options?.completion_window || 'soonest';
+    Object.assign(r, {
+      input_tokens: usage.input, cached_tokens: usage.cached, output_tokens: usage.output, search_calls: usage.searches,
+      write_30m: usage.write30, write_12h: usage.write12,
+      cost_usd: (Math.ceil(cost(usage, chargedWindow) * 1e6) / 1e6).toFixed(6), finished_at: new Date().toISOString(),
+    });
     mkdirSync(P('raw'), { recursive: true });
     writeFileSync(P('raw', `${r.run}.json`), JSON.stringify(resp, null, 2));
     if (resp.status === 'completed') {
       const text = (resp.output || []).filter(o => o.type === 'message').flatMap(o => o.content || []).map(x => x.text || '').join('\n');
       writeFileSync(P('research', `${r.run}.md`), `<!-- UNVERIFIED AI OUTPUT · ${r.response_id} · not published until checked -->\n\n${text}\n`);
-      try { writeFileSync(P('research', `${r.run}.json`), JSON.stringify(extractJson(text), null, 2) + '\n'); console.log(c.g(`✅ ${r.run}: saved, $${r.cost_usd}`)); }
-      catch (e) { console.log(c.r(`❌ ${r.run}: ${e.message}`)); }
-    } else console.log(c.r(`❌ ${r.run}: ${resp.status} ${JSON.stringify(resp.error || resp.incomplete_details || '')}`));
+      let parsed;
+      try { parsed = extractJson(text); }
+      catch { r.status = 'invalid_output'; }
+      if (r.status === 'invalid_output') {
+        console.log(c.r(`❌ ${r.run}: invalid JSON output, saved raw response for recovery ($${r.cost_usd})`));
+      } else {
+        const dest = P('research', `${r.run}.json`);
+        writeFileSync(dest + '.tmp', JSON.stringify(parsed, null, 2) + '\n');
+        renameSync(dest + '.tmp', dest);
+        console.log(c.g(`✅ ${r.run}: saved, $${r.cost_usd}`));
+      }
+    } else console.log(c.r(`❌ ${r.run}: ${resp.status}, $${r.cost_usd}`));
+    writeLedger(rows);
   }
   writeLedger(rows);
+  if (unresolved.length) throw new Error(`Full reservation held pending reconciliation: ${unresolved.join(', ')}`);
   return open;
 }
 
 const [cmd, a, b] = process.argv.slice(2);
 const flag = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
-try {
-  if (cmd === 'prompt') console.log(promptText(a, b === 'full' ? 'full' : Number(b)));
-  else if (cmd === 'submit') await submit(a, b === 'full' ? 'full' : Number(b), flag('--window') || budget.window);
+async function exclusive(action) {
+  const lock = P('research', '.ledger.lock');
+  writeFileSync(lock, String(process.pid), {flag:'wx'});
+  try { return await action(); } finally { unlinkSync(lock); }
+}
+async function runCli() {
+  if (cmd === 'prompt') console.log(promptText(a, b));
+  else if (cmd === 'submit') await exclusive(() => submit(a, b, flag('--window') || budget.window));
   else if (cmd === 'collect') {
-    let open = await collect();
-    while (process.argv.includes('--wait') && open) { console.log(c.y(`⏳ ${open} still running; next check in 1 min`)); await new Promise(r => setTimeout(r, 60000)); open = await collect(); }
+    let open = await exclusive(collect);
+    while (process.argv.includes('--wait') && open) { console.log(c.y(`⏳ ${open} still running; next check in 1 min`)); await new Promise(r => setTimeout(r, 60000)); open = await exclusive(collect); }
     if (!open) console.log(c.g('✅ nothing in flight'));
   } else if (cmd === 'status') {
     const rows = readLedger(); const s = spent(rows);
     rows.forEach(r => console.log(`${r.run} · ${r.status} · ${r.window} · $${r.cost_usd || '?'}`));
     console.log(`spent $${s.done.toFixed(2)} · ${s.open} in flight · committed $${s.committed.toFixed(2)} of $${budget.capUsd} cap`);
   } else { console.log('usage: prompt|submit <CODE> <stage> | collect [--wait] | status'); process.exit(2); }
-} catch (e) { console.log(c.r(`❌ ${e.message}`)); process.exit(1); }
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  runCli().catch(e => { console.log(c.r(`❌ ${e.message}`)); process.exitCode = 1; });
+}

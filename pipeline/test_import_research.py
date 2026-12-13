@@ -84,6 +84,19 @@ class RepeatedPassTest(unittest.TestCase):
         self.assertEqual(len(records), 2)
         self.assertTrue(any("Wrong verse" in note for note in flags))
 
+    def test_publisher_verse_and_book_must_both_agree(self):
+        url = "https://mechon-mamre.org/p/pt/pt1403.htm"
+        entries = {"web-jud": {url: ["Joel Chapter 3 א 1 The first passage. ב 2 The second passage. ג 3 Another verse."]}}
+        passage = {"source_id": "web-jud", "work": "Joel, JPS 1917", "locator": "Joel 3:2",
+                   "url": url, "quote": "The second passage."}
+        def label(**edits):
+            return importer.verify({**passage, **edits}, {"web-jud"}, entries, strict=True)["verification"]
+        self.assertEqual(label(), "matched")
+        self.assertEqual(label(locator="Joel 3:1"), "unmatched")
+        self.assertEqual(label(work="Ezekiel, JPS 1917"), "unmatched")
+        self.assertEqual(label(locator="Ezekiel 3:2"), "unmatched")
+        self.assertEqual(label(quote="The first passage. … The second passage."), "unmatched")
+
 
 if __name__ == "__main__":
     unittest.main()
