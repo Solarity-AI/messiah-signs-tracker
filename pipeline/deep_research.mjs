@@ -5,7 +5,7 @@
 //
 //   node pipeline/deep_research.mjs prompt  ISL-SUN 1          print the filled prompt
 //   node pipeline/deep_research.mjs submit  ISL-SUN 1 [--window 8h|2h|soonest]
-//   node pipeline/deep_research.mjs collect [--wait]           save finished runs to research/
+//   node pipeline/deep_research.mjs collect [--wait] [--reconcile-holds]  save results, optionally recheck failed requests for usage
 //   node pipeline/deep_research.mjs status
 import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync, unlinkSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
@@ -22,6 +22,7 @@ const LEGACY_COLS = ['submitted_at', 'run', 'response_id', 'window', 'status', '
 const COLS = [...LEGACY_COLS, 'reserve_usd', 'write_30m', 'write_12h'];
 const RETRYABLE = new Set(['failed', 'cancelled', 'incomplete', 'rejected', 'invalid_output']);
 const SETTLED = new Set(['completed', ...RETRYABLE]);
+const FAILED_UNPRICED = 'failed_unpriced';
 const RESPONSE_ID = /^resp_[a-z0-9]+$/i;
 const STAGES = { 1: 'stage-1-inventory.md', 2: 'stage-2-evidence.md', full: 'stage-full.md' };
 const THEMES = {
@@ -94,7 +95,7 @@ export function parseLedger(content) {
     if (fields.length !== columns.length || !Number.isFinite(Date.parse(row.submitted_at)) ||
         !/^[A-Z]{3}(?:-[A-Z]{3})?-stage-(?:[12]|full|more-[a-z]+(?:-[2-9]|-[1-9]\d+)?)$/.test(row.run) ||
         !Object.hasOwn(DISCOUNT, row.window) ||
-        !(SETTLED.has(row.status) || ['submitting', 'queued', 'in_progress'].includes(row.status))) fail();
+        !(SETTLED.has(row.status) || [FAILED_UNPRICED, 'submitting', 'queued', 'in_progress'].includes(row.status))) fail();
     if (row.response_id) {
       if (!RESPONSE_ID.test(row.response_id) || responses.has(row.response_id)) fail();
       responses.add(row.response_id);
@@ -218,7 +219,9 @@ export function spent(rows) {
   if (hold < 0n) throw new Error('Opening balance cannot be below the recorded costs');
   const pending = rows.filter(row => !row.cost_usd);
   const reserved = pending.reduce((sum, row) => sum + microdollars(row.reserve_usd), 0n);
-  return {recorded, hold, committed: recorded + hold + reserved, open: pending.length};
+  const failures = pending.filter(row => row.status === FAILED_UNPRICED);
+  const failedReserve = failures.reduce((sum, row) => sum + microdollars(row.reserve_usd), 0n);
+  return {recorded, hold, failedReserve, committed: recorded + hold + reserved, open: pending.length - failures.length};
 }
 
 export const withinCap = (committed, reserve) => committed + microdollars(reserve) <= microdollars(budget.capUsd);
@@ -303,6 +306,14 @@ function extractJson(text) {
   catch { throw new Error('invalid JSON block in model output'); }
 }
 
+export function unpricedFailureProof(response, expectedId) {
+  if (!RESPONSE_ID.test(expectedId) || response.id !== expectedId || response.status !== 'failed' ||
+      response.usage != null || !['default', 'standard'].includes(response.service_tier)) return null;
+  const safeLabel = value => typeof value === 'string' && /^[a-z][a-z0-9_]{0,79}$/.test(value) ? value : null;
+  return {id: expectedId, status: 'failed', service_tier: safeLabel(response.service_tier),
+    error_code: safeLabel(response.error?.code), usage: null};
+}
+
 async function collect() {
   const rows = readLedger();
   spent(rows); // Verify opening history before updating its ledger.
@@ -310,9 +321,23 @@ async function collect() {
   const unresolved = [];
   for (const r of rows) {
     if (r.cost_usd) continue;
+    const alreadyHeld = r.status === FAILED_UNPRICED;
+    if (alreadyHeld && !process.argv.includes('--reconcile-holds')) continue;
     if (!r.response_id) { unresolved.push(r.run); continue; }
     const resp = await api('GET', `/responses/${r.response_id}`);
     if (resp.id !== r.response_id) { unresolved.push(r.run); continue; }
+    if (alreadyHeld && resp.status !== 'failed') { unresolved.push(r.run); continue; }
+    const proof = unpricedFailureProof(resp, r.response_id);
+    if (proof) {
+      if (!alreadyHeld) {
+        mkdirSync(P('raw'), {recursive: true});
+        writeFileSync(P('raw', r.run + '.unpriced.json'), JSON.stringify(proof, null, 2) + '\n');
+        Object.assign(r, {status: FAILED_UNPRICED, finished_at: new Date().toISOString()});
+        writeLedger(rows);
+        console.log(c.y(`${r.run}: failed without usage; keeping $${r.reserve_usd} reserved`));
+      }
+      continue;
+    }
     if (['queued', 'in_progress'].includes(resp.status)) { r.status = resp.status; open++; continue; }
     const usage = usageOf(resp);
     if (!['completed', 'cancelled', 'failed', 'incomplete'].includes(resp.status) || !usage ||
@@ -368,7 +393,7 @@ async function runCli() {
   } else if (cmd === 'status') {
     const rows = readLedger(); const s = spent(rows);
     rows.forEach(r => console.log(`${r.run} · ${r.status} · ${r.window} · $${r.cost_usd || '?'}`));
-    console.log(`recorded $${dollars(s.recorded)} · opening hold $${dollars(s.hold)} · ${s.open} in flight · committed $${dollars(s.committed)} of $${budget.capUsd} cap`);
+    console.log(`recorded $${dollars(s.recorded)} · opening hold $${dollars(s.hold)} · unpriced failures reserved $${dollars(s.failedReserve)} · ${s.open} in flight · committed $${dollars(s.committed)} of $${budget.capUsd} cap`);
   } else { console.log('usage: prompt|submit <CODE> <stage> | collect [--wait] | status'); process.exit(2); }
 }
 
