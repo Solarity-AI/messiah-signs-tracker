@@ -25,6 +25,7 @@ Each tradition is its own color world: a gradient panel, a round emblem, big num
 | `index.html` | Hero, the 7 tradition worlds, the status legend |
 | `signs.html` | All signs: search, 4 filters, sorting, a count ("12 of 149"), filter state in the address |
 | `sign/<id>.html` | 1 page per sign, in its tradition's color world, with previous and next links |
+| `compare.html` | Shared themes across the 7 traditions, with counts and links |
 | `method.html` | The rules, from docs/METHOD.md |
 
 ## All signs page
@@ -36,3 +37,13 @@ Each tradition is its own color world: a gradient panel, a round emblem, big num
 - Each row: a left bar in its tradition's accent, the title, then status and quote-check chips and 2 numbers (quotes, sources).
 
 - Search ignores case and accents ("sankha" finds "Saṅkha").
+
+## Compare page
+
+- 1 collapsible card per theme. Closed, it shows the theme, its sign count, "in N of 7 traditions" and 7 tiles, 1 per tradition in its color world; a 0 tile is dashed, never hidden.
+
+- Open, it shows 1 column per tradition with each sign linked to its page and its status chip.
+
+- Themes come from fixed word rules in `site/build.py` (`THEMES`), shown under each theme; no hand-picked sign IDs.
+
+- The page says a shared theme is a likeness in wording only, never agreement or fulfilment.
