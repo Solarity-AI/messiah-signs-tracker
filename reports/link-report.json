@@ -910,7 +910,8 @@
         "ISL-SUN-072 quotes[0]",
         "ISL-SUN-073 quotes[0]",
         "ISL-SUN-087 quotes[0]",
-        "ISL-SUN-090 quotes[0]"
+        "ISL-SUN-090 quotes[0]",
+        "ISL-SUN-096 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -933,7 +934,10 @@
         "ISL-SUN-085 quotes[0]",
         "ISL-SUN-089 quotes[0]",
         "ISL-SUN-093 quotes[1]",
-        "ISL-SUN-095 quotes[0]"
+        "ISL-SUN-095 quotes[0]",
+        "ISL-SUN-100 quotes[0]",
+        "ISL-SUN-103 quotes[0]",
+        "ISL-SUN-108 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -955,7 +959,8 @@
         "ISL-SUN-057 quotes[0]",
         "ISL-SUN-064 quotes[0]",
         "ISL-SUN-079 quotes[0]",
-        "ISL-SUN-088 quotes[0]"
+        "ISL-SUN-088 quotes[0]",
+        "ISL-SUN-101 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -993,7 +998,13 @@
         "ISL-SUN-091 quotes[0]",
         "ISL-SUN-092 quotes[0]",
         "ISL-SUN-093 quotes[0]",
-        "ISL-SUN-094 quotes[1]"
+        "ISL-SUN-094 quotes[1]",
+        "ISL-SUN-098 quotes[0]",
+        "ISL-SUN-099 quotes[0]",
+        "ISL-SUN-106 quotes[0]",
+        "ISL-SUN-107 quotes[0]",
+        "ISL-SUN-110 quotes[0]",
+        "ISL-SUN-111 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1023,7 +1034,12 @@
         "ISL-SUN-031 quotes[1]",
         "ISL-SUN-032 quotes[0]",
         "ISL-SUN-048 quotes[0]",
-        "ISL-SUN-050 quotes[0]"
+        "ISL-SUN-050 quotes[0]",
+        "ISL-SUN-097 quotes[0]",
+        "ISL-SUN-102 quotes[0]",
+        "ISL-SUN-104 quotes[0]",
+        "ISL-SUN-105 quotes[0]",
+        "ISL-SUN-109 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1136,7 +1152,30 @@
         "CHR-081 quotes[1]",
         "CHR-081 quotes[2]",
         "CHR-082 quotes[0]",
-        "CHR-083 quotes[0]"
+        "CHR-083 quotes[0]",
+        "CHR-084 quotes[0]",
+        "CHR-085 quotes[0]",
+        "CHR-086 quotes[0]",
+        "CHR-087 quotes[0]",
+        "CHR-088 quotes[0]",
+        "CHR-089 quotes[0]",
+        "CHR-090 quotes[0]",
+        "CHR-091 quotes[0]",
+        "CHR-092 quotes[0]",
+        "CHR-092 quotes[1]",
+        "CHR-093 quotes[0]",
+        "CHR-094 quotes[0]",
+        "CHR-094 quotes[1]",
+        "CHR-095 quotes[0]",
+        "CHR-096 quotes[0]",
+        "CHR-097 quotes[0]",
+        "CHR-098 quotes[0]",
+        "CHR-098 quotes[1]",
+        "CHR-099 quotes[0]",
+        "CHR-100 quotes[0]",
+        "CHR-101 quotes[0]",
+        "CHR-102 quotes[0]",
+        "CHR-103 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1786,7 +1825,10 @@
         "HIN-065 quotes[0]",
         "HIN-066 quotes[0]",
         "HIN-067 quotes[0]",
-        "HIN-068 quotes[0]"
+        "HIN-068 quotes[0]",
+        "HIN-069 quotes[0]",
+        "HIN-070 quotes[0]",
+        "HIN-071 quotes[0]"
       ],
       "status": 200,
       "class": "ok",

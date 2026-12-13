@@ -4259,5 +4259,453 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-096",
+    "tradition": "ISL-SUN",
+    "title": "Beasts keep watch from dawn to sunrise on Fridays",
+    "summary": "In Abu Dawud’s Sunni collection, Abu Hurayrah reports that the Last Hour will fall on a Friday. The report describes a recurring response among animals: they keep watch on Friday mornings for fear of the Hour. It excepts humans and jinn.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud",
+        "locator": "1047",
+        "text": "On Friday every beast is on the lookout from dawn to sunrise in fear of the Last Hour, but not jinn and men",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/abudawud.json",
+        "corpus_locator": "1047"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Animal activity at dawn can be observed, but it cannot establish that the animals are anticipating the Last Hour.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9a7b00e5d97ffb006b1e284020d087d183c9c5dd9045e5e1",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-097",
+    "tradition": "ISL-SUN",
+    "title": "The heaven splits apart at the resurrection",
+    "summary": "Al-Tirmidhi transmits a report from Ibn Umar that identifies two Quranic chapter openings about the splitting of heaven as descriptions of the Day of Resurrection.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi",
+        "locator": "3417",
+        "text": "‘When the heaven is cleft sunder (Infatarat) and ‘When the heaven is split asunder.’",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "3417"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report places the splitting of heaven at the resurrection without giving an independently observable test of that setting.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9a7b00e5d97ffb006b1e284020d087d183c9c5dd9045e5e1",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-098",
+    "tradition": "ISL-SUN",
+    "title": "The earth becomes a single loaf for the people of Paradise",
+    "summary": "In Sahih Muslim, Abu Sa'id al-Khudri reports that on the Day of Resurrection the earth becomes one loaf, which Allah turns in His hand as a traveler turns bread. The report identifies the loaf as a feast for the people of Paradise.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "6883",
+        "text": "the earth would turn to be one single bread on the Day of Resurrection and the Almighty would turn it in His hand as one of you turns a loaf while on a journey. It would be a feast arranged in the honour of the people of Paradise.",
+        "verification": "matched",
+        "grading": "Sahih (Muslim ibn al-Hajjaj).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "6883"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report locates the transformation at the resurrection and identifies the loaf by its purpose as a feast in the hereafter, beyond historical verification.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9a7b00e5d97ffb006b1e284020d087d183c9c5dd9045e5e1",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-099",
+    "tradition": "ISL-SUN",
+    "title": "The day of judgment spans fifty thousand years",
+    "summary": "In Muslim’s collection, Abu Huraira reports that judgment is pronounced during a day described as fifty thousand years long.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "2175",
+        "text": "during a day the extent of which would be fifty thousand years, until judgment is pronounced among servants",
+        "verification": "matched",
+        "grading": "Sahih (Muslim ibn al-Hajjaj).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "2175"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The interval is defined by divine judgment at the resurrection, not by endpoints that can be measured in a historical chronology.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9a7b00e5d97ffb006b1e284020d087d183c9c5dd9045e5e1",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-100",
+    "tradition": "ISL-SUN",
+    "title": "Al-Bukhari describes pregnancy loss and a child’s greying hair at the summons to Adam",
+    "summary": "Al-Bukhari transmits Abu Sa'id al-Khudri’s account of Allah telling Adam how many of his descendants to set apart for the Fire. The report places universal pregnancy loss and a child’s hair turning grey at that same moment.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "4535",
+        "text": "Allah will say, 'Out of each thousand, take out 999.' At that time every pregnant female \nshall drop her load (have a miscarriage) and a child will have grey hair.",
+        "verification": "matched",
+        "grading": "Sahih (Muhammad ibn Isma'il al-Bukhari).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "4535"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The words “At that time” place the bodily changes in the narrative immediately after Allah answers Adam, rather than presenting them as a present-day medical trend.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9a7b00e5d97ffb006b1e284020d087d183c9c5dd9045e5e1",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-101",
+    "tradition": "ISL-SUN",
+    "title": "People from the east prepare the way for the Mahdi’s rule",
+    "summary": "Ibn Majah transmits a report, graded weak by Darussalam, that describes people arriving from the east and preparing the way for the Mahdi’s rule.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah",
+        "locator": "3825",
+        "text": "People will come from the east,\npaving the way for Mahdi,\" meaning, for his rule.",
+        "verification": "matched",
+        "grading": "Da‘if (weak), Darussalam grading.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/ibnmajah.json",
+        "corpus_locator": "3825"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not independently identify a group from the east that prepared the rule described in this narration.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-102",
+    "tradition": "ISL-SUN",
+    "title": "Predators, personal belongings and a person’s thigh speak",
+    "summary": "In al-Tirmidhi’s report from Abu Sa‘id al-Khudri, predators address people, a man’s whip and sandal speak to him, and his thigh tells him what happened to his family. The report groups these signs of speech together before the Hour; it does not describe the catalogued creature emerging from the earth.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi",
+        "locator": "2249",
+        "text": "The Hour will not be established until predators speak to people and until the tip of a man's whip and the straps on his sandal speak to him, and his thigh informs him of what occurred with his family after him.",
+        "verification": "matched",
+        "grading": "Hasan gharib, al-Tirmidhi.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "2249"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report describes speech by animals, objects and a body part as an end-time sign, without an independent test of the reported supernatural events.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-103",
+    "tradition": "ISL-SUN",
+    "title": "Muhammad’s followers closely imitate earlier nations",
+    "summary": "In al-Bukhari’s report from Abu Huraira, Muhammad predicts that his followers will copy earlier nations. When his listeners ask whether he means the Persians and Byzantines, the report gives an affirmative rhetorical answer; it does not predict their conquest in this passage.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "7041",
+        "text": "The Hour will not be established till my followers copy the deeds of the previous \nnations and follow them very closely, span by span, and cubit by cubit (i.e., inch by inch).",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "7041"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The narration names the peoples being imitated but gives neither a set of deeds to compare nor a criterion for deciding when the resemblance is close enough.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-104",
+    "tradition": "ISL-SUN",
+    "title": "A group within the community continues despite abandonment",
+    "summary": "Al-Tirmidhi transmits a saying that a group within Muhammad’s community will continue to receive help until the Hour. The identification of that group as the people of hadith is ‘Ali ibn al-Madini’s reading, transmitted by Muhammad ibn Isma‘il, not part of the saying attributed to Muhammad.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi",
+        "locator": "2260",
+        "text": "There will never cease to be a group in my Ummah who will be helped(by Allah), they will not be harmed by those who forsake them until the Hour is established.\" Muhammad bin Isma'il said: \"Ali bin Al-Madini said: 'They are the people of Hadith.",
+        "verification": "matched",
+        "grading": "Hasan sahih, al-Tirmidhi, for the prophetic report.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "2260"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The saying attributes the group’s endurance to divine help, while the identification supplied by Ibn al-Madini is an interpretation rather than an independent test of that help.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-105",
+    "tradition": "ISL-SUN",
+    "title": "Al-Tirmidhi reports a limit on the benefit of faith first adopted after three signs",
+    "summary": "Al-Tirmidhi’s report from Abu Huraira names the Dajjal, the Beast and the western sunrise in a saying about the consequence for someone who did not believe beforehand. The distinct event is the loss of benefit from newly adopted faith, not another appearance of any of the three signs.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi",
+        "locator": "3156",
+        "text": "There are three, for which when they appear, a soul will not benefit by its faith, if it did not believe before the Signs: Ad-Dajjal, the Beast, and the rising of the sun from its setting place",
+        "verification": "matched",
+        "grading": "Sahih, Darussalam grading.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "3156"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The narration expressly contrasts faith held before the named signs with faith that brings no benefit when they appear, without giving an order among the three.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-106",
+    "tradition": "ISL-SUN",
+    "title": "Muslim’s report describes people being assembled on their faces at the resurrection",
+    "summary": "Muslim’s report from Anas ibn Malik records a question about how nonbelievers can be assembled on their faces at the resurrection. Muhammad’s reported answer compares this with their ability to walk on their feet.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "6911",
+        "text": "Is He Who is powerful to make them walk on their feet not powerful enough to make them (crawl) upon their faces on the Day of Resurrection?",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "6911"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report concerns the manner of assembly at the resurrection, not a movement attributed to people during ordinary life.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-107",
+    "tradition": "ISL-SUN",
+    "title": "Faces, hands and feet shine from ablution",
+    "summary": "Muslim transmits a report from Abu Huraira that connects washing before prayer with brightness of the face, hands and feet at the resurrection.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "485",
+        "text": "You shall have your faces hands and feet bright on the Day of Resurrection because of your perfect ablution.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "485"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The brightness attributed to ablution is expressly a mark at the resurrection, not an observable effect of washing in this life.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-108",
+    "tradition": "ISL-SUN",
+    "title": "Cases of bloodshed are decided first among people",
+    "summary": "Al-Bukhari transmits a saying from Abd Allah that gives cases of bloodshed priority when disputes between people are judged at the resurrection.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "6610",
+        "text": "The first cases to be decided among the people (on the Day of Resurrection) will \nbe those of blood-shed.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "6610"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The specified priority belongs to divine judgment among the resurrected and cannot be established from the order of cases in human courts.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-109",
+    "tradition": "ISL-SUN",
+    "title": "The Black Stone testifies for those who touched it in truth",
+    "summary": "In al-Tirmidhi’s narration from Ibn ‘Abbas, the Black Stone is raised with sight and speech and bears witness for those who touched it in truth.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi",
+        "locator": "963",
+        "text": "Allah will raise it on the Day of Resurrection with two eyes by which it sees and a tongue that it speaks with, testifying to whoever touched it in truth.",
+        "verification": "matched",
+        "grading": "Hasan, al-Tirmidhi.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "963"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The claimed testimony takes place at the resurrection; evidence that pilgrims touch the Stone would not establish that testimony.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-110",
+    "tradition": "ISL-SUN",
+    "title": "Muhammad reserves a prayer to intercede for his community",
+    "summary": "Muslim’s narration from Abu Huraira distinguishes Muhammad’s reserved prayer from prayers already made by other prophets. It describes intercession on the Day of Resurrection for members of his community who die without associating anything with Allah, subject to Allah’s will.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "397",
+        "text": "I have, however, reserved my prayer for the intercession of my Ummah on the Day of Resurrection, and it would be granted, if Allah so willed, in case of everyone amongst my Ummah provided he dies without associating anything with Allah.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "397"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Muslim’s report makes the granting of the reserved prayer conditional on divine will at the resurrection.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-111",
+    "tradition": "ISL-SUN",
+    "title": "The keeper of Paradise opens the gate first for Muhammad",
+    "summary": "In Muslim’s report from Anas ibn Malik, Muhammad describes asking for the gate of Paradise to be opened. The keeper asks his identity and explains that he was ordered not to open it for anyone before Muhammad.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "392",
+        "text": "the keeper would say: Who art thou? I would say: Muhammad. He would then say: It is for thee that I have been ordered, and not to open it for anyone before thee.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "392"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The keeper’s order concerns admission to Paradise on the Day of Resurrection, not a sequence of admissions in historical time.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08e0d5449153454b006b1e296ce1cc87d1925b013a2c4ac131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
   }
 ]

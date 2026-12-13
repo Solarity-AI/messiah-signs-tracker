@@ -3356,5 +3356,572 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "CHR-084",
+    "tradition": "CHR",
+    "title": "At the second trumpet, something like a burning mountain is cast into the sea",
+    "summary": "Revelation compares what is cast into the sea to a mountain on fire. John describes a third of the sea becoming blood.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 8:8",
+        "text": "And the second angel sounded, and as it were a great mountain burning with fire was cast into the sea: and the third part of the sea became blood;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 8:8"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The verse places the impact and the change in the sea after the second angel sounds.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-085",
+    "tradition": "CHR",
+    "title": "At the third trumpet, a burning star falls on rivers and springs",
+    "summary": "John sees a star burning like a lamp fall on a third of the rivers and on the springs when the third angel sounds a trumpet.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 8:10",
+        "text": "And the third angel sounded, and there fell a great star from heaven, burning as it were a lamp, and it fell upon the third part of the rivers, and upon the fountains of waters;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 8:10"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The third angel sounds before the star falls on the waters in John's account.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-086",
+    "tradition": "CHR",
+    "title": "Voices, thunder, lightning and an earthquake follow the casting of a censer",
+    "summary": "In Revelation, an angel fills a censer with fire from the altar and casts it to earth. John describes voices, thunder, lightning and an earthquake following that action.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 8:5",
+        "text": "And the angel took the censer, and filled it with fire of the altar, and cast it into the earth: and there were voices, and thunderings, and lightnings, and an earthquake.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 8:5"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The verse places the voices and physical disturbances after the angel casts the fire-filled censer to earth.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-087",
+    "tradition": "CHR",
+    "title": "The two witnesses can withhold rain while they prophesy",
+    "summary": "Revelation attributes to the two witnesses the power to prevent rain during the period of their prophecy.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 11:6",
+        "text": "These have power to shut heaven, that it rain not in the days of their prophecy:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 11:6"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A record of absent rainfall could establish a drought but could not by itself test the witnesses' stated power to cause it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-088",
+    "tradition": "CHR",
+    "title": "The second beast makes fire descend in public view",
+    "summary": "Revelation portrays the beast from the earth performing wonders before people, including making fire come down from heaven.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 13:13",
+        "text": "And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 13:13"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent account in the supplied evidence documents both the public descent of fire and the beast's role in bringing it down.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-089",
+    "tradition": "CHR",
+    "title": "The dragon sweeps a third of the stars to earth with its tail",
+    "summary": "In Revelation’s vision of the woman and the dragon, the dragon’s tail sweeps a third of the stars of heaven down to earth.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 12:4",
+        "text": "And his tail drew the third part of the stars of heaven, and did cast them to the earth:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 12:4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse depicts an action by the visionary dragon without identifying an astronomical observation by which to test it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-090",
+    "tradition": "CHR",
+    "title": "An angel descends clothed in a cloud with a rainbow on its head",
+    "summary": "John sees a descending angel surrounded by a cloud, with a rainbow on its head, a face compared to the sun and feet compared to pillars of fire.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 10:1",
+        "text": "And I saw another mighty angel come down from heaven, clothed with a cloud: and a rainbow was upon his head, and his face was as it were the sun, and his feet as pillars of fire:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 10:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The cloud and rainbow describe the angel John sees rather than a weather event the passage asks observers to identify.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-091",
+    "tradition": "CHR",
+    "title": "John sees a new heaven and a new earth with no sea",
+    "summary": "After the first heaven and earth pass away, John sees a new heaven and a new earth. He says that the sea is gone.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 21:1",
+        "text": "And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 21:1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "John says the first heaven and earth have already passed away when he sees the new heaven and earth without a sea.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-092",
+    "tradition": "CHR",
+    "title": "Zephaniah's warning extends to land animals, birds and fish",
+    "summary": "Zephaniah presents the Lord as announcing destruction that reaches people and animals on land, birds in the sky and fish in the sea. The chapter places the warning in the setting of the approaching day of the Lord.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Zephaniah 1:3",
+        "text": "I will consume man and beast; I will consume the fowls of the heaven, and the fishes of the sea,",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Zephaniah 1:3"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Zephaniah 1:14",
+        "text": "The great day of the Lord is near, it is near, and hasteth greatly,",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Zephaniah 1:14"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source identifies a single event matching the warning across people, land animals, birds and fish.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0dfa761bc1813538006b1e27f55efc87d1afe6f29317379dc7",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-093",
+    "tradition": "CHR",
+    "title": "At his coming, the Son of man is ashamed of those who were ashamed of him",
+    "summary": "In Mark’s account, Jesus says that the Son of man will be ashamed of those who are ashamed of him and his words. The verse places that response at his coming with the holy angels.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 8:38",
+        "text": "Whosoever therefore shall be ashamed of me and of my words in this adulterous and sinful generation; of him also shall the Son of man be ashamed, when he cometh in the glory of his Father with the holy angels.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 8:38"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Mark describes the Son of man’s response to a person’s shame but gives no outward act by which that response could be independently verified.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-094",
+    "tradition": "CHR",
+    "title": "The Lord shortens the days of affliction for the elect",
+    "summary": "After describing the severity of the affliction, Mark attributes a limit on its duration to the Lord. The stated reason for shortening it is the sake of the elect; without that limit, the passage says, no one would survive.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:19",
+        "text": "For in those days shall be affliction, such as was not from the beginning of the creation which God created unto this time, neither shall be.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:19"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:20",
+        "text": "And except that the Lord had shortened those days, no flesh should be saved: but for the elect’s sake, whom he hath chosen, he hath shortened the days.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:20"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Mark gives no original duration against which to measure the shortening, and the claim about what would have happened without it is counterfactual.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-095",
+    "tradition": "CHR",
+    "title": "The beast in Daniel’s vision is killed and its body given to the fire",
+    "summary": "Daniel describes watching the beast after hearing the horn speak. The beast is killed and its body given to the fire.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Daniel 7:11",
+        "text": "I beheld then because of the voice of the great words which the horn spake: I beheld even till the beast was slain, and his body destroyed, and given to the burning flame.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Daniel 7:11"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Daniel hears the horn speak and watches until the beast is killed, giving a sequence within the vision rather than a date for a historical event.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-096",
+    "tradition": "CHR",
+    "title": "A beast with seven heads and ten horns rises from the sea",
+    "summary": "In John’s vision, a beast with seven heads and ten horns rises from the sea. The horns carry crowns and the heads bear a blasphemous name.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 13:1",
+        "text": "And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 13:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Revelation depicts the figure as a many-headed beast. This verse gives no independent criterion for identifying a historical counterpart to its emergence from the sea.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-097",
+    "tradition": "CHR",
+    "title": "The Lamb stands on Mount Sion with 144,000 bearing his Father’s name",
+    "summary": "John sees the Lamb standing on Mount Sion with 144,000 people whose foreheads bear the name of the Lamb’s Father.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 14:1",
+        "text": "And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty and four thousand, having his Father’s name written in their foreheads.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 14:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A count of people on a mountain cannot independently identify the visionary Lamb or establish the divine identity of the name on their foreheads.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-098",
+    "tradition": "CHR",
+    "title": "Those victorious over the beast sing the song of Moses and the Lamb",
+    "summary": "John describes people who have overcome the beast standing on a sea of glass with harps. They sing the song of Moses and the Lamb.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 15:2",
+        "text": "them that had gotten the victory over the beast, and over his image, and over his mark, and over the number of his name, stand on the sea of glass, having the harps of God.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 15:2"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 15:3",
+        "text": "And they sing the song of Moses the servant of God, and the song of the Lamb, saying, Great and marvellous are thy works, Lord God Almighty;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 15:3"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "John identifies the singers as people who already “had gotten the victory” before he describes their singing.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-099",
+    "tradition": "CHR",
+    "title": "The first vial brings a grievous sore on those bearing the mark or worshipping the image",
+    "summary": "In Revelation, the first angel pours a vial on the earth. Painful sores then afflict people who bear the beast’s mark or worship its image.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 16:2",
+        "text": "And the first went, and poured out his vial upon the earth; and there fell a noisome and grievous sore upon the men which had the mark of the beast, and upon them which worshipped his image.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 16:2"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The sore follows the pouring of the first vial and strikes people described as already bearing the mark or worshipping the image.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-100",
+    "tradition": "CHR",
+    "title": "Three frog-like spirits emerge from the dragon, beast and false prophet",
+    "summary": "John sees three spirits resembling frogs emerge from the mouths of the dragon, the beast and the false prophet.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 16:13",
+        "text": "And I saw three unclean spirits like frogs come out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 16:13"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Resemblance to frogs is a feature of John’s vision, not an independent criterion for identifying an unclean spirit or its source.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-101",
+    "tradition": "CHR",
+    "title": "The ten horns turn against the woman and burn her",
+    "summary": "In John’s vision, the ten horns on the beast turn against the woman, strip her and burn her with fire.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 17:16",
+        "text": "And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 17:16"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse describes the attackers as horns and their target as a woman without supplying a criterion for matching the attack to a particular historical destruction.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-102",
+    "tradition": "CHR",
+    "title": "The second death has no power over those in the first resurrection",
+    "summary": "Revelation states that those who share in the first resurrection are beyond the power of what the text calls the second death.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 20:6",
+        "text": "Blessed and holy is he that hath part in the first resurrection: on such the second death hath no power,",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 20:6"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse states a limit on the power of the second death, not an observable test for whether a person is exempt from it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-103",
+    "tradition": "CHR",
+    "title": "Only those written in the Lamb’s book of life enter the city",
+    "summary": "John describes entry into the New Jerusalem as restricted to those written in the Lamb’s book of life.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 21:27",
+        "text": "And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 21:27"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The stated condition depends on an inscription in the Lamb’s book, for which the passage provides no independent means of inspection.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_00605b55f52eec4b006b1e292204c887d1bc356db8c3c8dcc5",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]
