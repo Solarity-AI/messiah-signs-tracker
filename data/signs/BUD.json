@@ -56,8 +56,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the title’s identification of Maitreya as the next Buddha to the discourse, which places him in the 80,000-year era, while the dated sculpture attests to the tradition about him."
     },
     "category": "figure",
     "verification": "matched"
@@ -120,8 +121,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The verified lifespan record and the UN population estimates measure different things, and neither reports a generation living for either duration given in the texts."
     },
     "category": "natural",
     "verification": "matched"
@@ -170,8 +172,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame Saṅkha’s reign and renunciation as the discourse’s account, flag the unchecked Maitreyavyākaraṇa quotation, and qualify the mural dating because Jia gives 1306–1333 for the expansion and places the artwork probably after 1320."
     },
     "category": "political",
     "verification": "partly_matched"
@@ -220,8 +223,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Gurven and Kaplan report ages at adult death well beyond ten in the populations studied without assigning a single observation year to the combined estimate."
     },
     "category": "natural",
     "verification": "matched"
@@ -271,8 +275,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The codebook dates coverage of organized violence from 1989 through 2023, so identify that range as the dataset’s coverage and the seven days as the duration in the texts."
     },
     "category": "social",
     "verification": "matched"
@@ -321,8 +326,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The discourse puts the vow after the seven-day violence, while the UN report addresses drivers of population longevity and cannot identify those survivors."
     },
     "category": "moral",
     "verification": "matched"
@@ -376,8 +382,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The UNESCO date pertains to Varanasi’s designation and the mural dates to its portrayal of Ketumatī, with 1306–1333 denoting the expansion and the artwork placed probably after 1320."
     },
     "category": "political",
     "verification": "matched"
@@ -425,8 +432,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute Maitreya’s descent and birth to the Maitreyavyākaraṇa in the title and retain the unchecked label on the seven-steps quotation, since the linked survey concerns devotion to Maitreya."
     },
     "category": "figure",
     "verification": "partly_matched"
@@ -466,8 +474,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame awakening beneath the tree as the Chinese sūtra’s account in the title, and identify the reading of the Northern Wei figure as the study authors’ interpretation, which supplies no independent measure of awakening."
     },
     "category": "figure",
     "verification": "matched"
@@ -515,8 +524,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the assemblies to the texts, flag the unchecked verse for the congregation size and preserve the source’s mid-seventh-century qualifier for the monastery that represents the gatherings."
     },
     "category": "religious",
     "verification": "partly_matched"
@@ -557,8 +567,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute “wholesome” and “disrespect” to the discourse in the title and replace “otherwise functioning moral community” with a description of what the ethnographic study actually measured."
     },
     "category": "moral",
     "verification": "matched"
@@ -598,8 +609,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The USGS food-market observation in 2023 is relevant to salt availability, while the disappearance of six flavors is placed in the unobserved ten-year-lifespan era."
     },
     "category": "social",
     "verification": "matched"
@@ -648,8 +660,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the peace accompanying Maitreya as the Chinese text’s description, since the conflict count measures armed conflict in 2024 and supplies no harvest or historical advent date."
     },
     "category": "social",
     "verification": "matched"
@@ -698,8 +711,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The WHO stroke estimate pertains to 2021 and the texts place their different lists of afflictions in the long-life era."
     },
     "category": "natural",
     "verification": "matched"
@@ -739,8 +753,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the robe transfer to the sūtra in the title, and describe the Northern Wei cave scene as the authors’ proposed reading, since their study also reports other identifications of the image."
     },
     "category": "religious",
     "verification": "matched"
@@ -780,8 +795,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Present “counterfeit” and “true” as the discourse’s terms in the title, since tracing changes to a teaching cannot establish its spiritual authenticity."
     },
     "category": "religious",
     "verification": "matched"
@@ -821,8 +837,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute “corrupt,” “virtuous” and the expulsion in the rationale to the Chinese text, since the thirteenth-century evidence documents the sack and abandonment of Nālandā."
     },
     "category": "religious",
     "verification": "matched"
@@ -884,8 +901,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The Stanford entry and the evidence note both date the surviving translated volume to 1998, so its publication as evidence of survival has a stated year."
     },
     "category": "religious",
     "verification": "matched"
@@ -947,8 +965,9 @@
     ],
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "NASA’s description of the solar system addresses the observable sequence, while Nattier’s discussion concerns how Buddhist texts distinguish cosmic cycles from the loss of a teaching."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -983,7 +1002,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1010,8 +1029,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "DN 26 places the king’s refusal of aid after the reported loss of the wheel and locates this spread of poverty and theft among people said to live 80,000 years, with no independent event source attached."
         },
         "category": "social",
         "verification": "matched"
@@ -1037,8 +1057,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The broader context in DN 26:13–14 places the spread of swords after the ruler’s response to theft in the unobserved 80,000-year generation, with no independent historical identification."
         },
         "category": "social",
         "verification": "matched"
@@ -1066,8 +1087,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "DN 26:14–15 places the lie after the generation’s stated lifespan fell to 40,000 years, a more specific unobserved antecedent than the spread of killing alone."
     },
     "category": "moral",
     "verification": "matched"
@@ -1093,8 +1115,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "DN 26:15–16 places the account of backbiting in the unobserved 20,000-year generation and supplies no independent record of the sequence."
     },
     "category": "moral",
     "verification": "matched"
@@ -1120,8 +1143,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute “sexual misconduct” to the sutta in the title and identify the preceding decline to a 10,000-year lifespan in DN 26:16–17 as the unobserved condition for this episode."
     },
     "category": "moral",
     "verification": "matched"
@@ -1142,12 +1166,12 @@
         "corpus_locator": "https://84000.co/translation/toh199"
       }
     ],
-    "status": "after_other_signs",
-    "status_reason": "Section 1.23 places these observances after the Thus-Gone One’s nirvāṇa and attributes them to some attendants rather than to society as a whole.",
+    "status": "not_observed",
+    "status_reason": "The sūtra describes identifiable acts of keeping vows and tending stūpas after the Buddha’s passing, but no independent account links those acts to the members of his retinue described here.",
     "evidence": [],
     "review": {
       "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -1183,8 +1207,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "DN 26:9 places the king’s decision immediately after news of the heavenly wheel’s disappearance, while the advisers’ report is internal to the narrative and no historical source is attached."
     },
     "category": "political",
     "verification": "matched"
@@ -1205,12 +1230,12 @@
         "corpus_locator": "dn26:17.10"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source records widespread desire and ill will in the same population as the stated decline in both lifespan and beauty.",
+    "status": "after_other_signs",
+    "status_reason": "DN 26:17 places the spread of desire and ill will among children said to live 2,500 years after the preceding 5,000-year generation, for which the record cites no independent demographic evidence.",
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -1232,12 +1257,12 @@
         "corpus_locator": "dn26:17.13"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source documents the prevalence of wrong view in the sutta’s sense together with both stated changes.",
+    "status": "after_other_signs",
+    "status_reason": "DN 26:17 attributes what the discourse calls “wrong view” to children said to live 1,000 years after the preceding 2,500-year generation, a sequence for which no demographic record is cited.",
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -1259,12 +1284,12 @@
         "corpus_locator": "https://84000.co/translation/toh199"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence contains no independent record of the bodily radiance described at Kapāli.",
+    "status": "not_testable",
+    "status_reason": "The sūtra describes light from Maitreya’s body reaching from Kapāli to the Heaven of Joy, a destination for which the passage supplies no independent means of observation.",
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -1291,8 +1316,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the heavenly rebirth to the sūtra in the title and cite §§1.20–21, which explicitly place it after Maitreya’s reported radiance at Kapāli, a more specific unobserved sign than death alone."
     },
     "category": "figure",
     "verification": "matched"
@@ -1327,7 +1353,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -1354,8 +1380,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute the jewel-colored marks to the sūtra in the title, since their manifestation is described in a heavenly realm and the record cites no earthly observation."
         },
         "category": "figure",
         "verification": "matched"
@@ -1381,8 +1408,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Frame the gods’ irreversible attainment in the title as the sūtra’s account, for which its passage gives no independent measure."
         },
         "category": "religious",
         "verification": "matched"
@@ -1405,12 +1433,12 @@
         "corpus_locator": "https://84000.co/translation/toh199"
       }
     ],
-    "status": "after_other_signs",
-    "status_reason": "The sūtra places the vision after the Buddha’s nirvāṇa and explicitly makes it follow the prescribed contemplations.",
+    "status": "not_testable",
+    "status_reason": "The sūtra presents the god and lotus in the title as a contemplative vision, whose divine identification cannot be established independently by confirming that someone undertook the prescribed practice.",
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -1446,8 +1474,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the welcome by gods in the title to the Tibetan sūtra, which depicts a reception after death in Tuṣita and supplies no independent test for it."
     },
     "category": "religious",
     "verification": "matched"
@@ -1468,12 +1497,12 @@
         "corpus_locator": "dn26:26.1"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source identifies Mahāpanāda’s post and records Saṅkha ordering it raised.",
+    "status": "after_other_signs",
+    "status_reason": "DN 26:24–26 places the raising of the post in Saṅkha’s reign in the unobserved long-life era following the text’s account of Metteyya’s appearance.",
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -1500,8 +1529,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The Tibetan sūtra places the prophecy after Maitreya’s awakening and supplies no independent evidence that this sequence took place."
     },
     "category": "religious",
     "verification": "matched"
@@ -1527,8 +1557,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the numbered spiritual attainments as the sūtra’s account in the title, since the named number of gateways cannot be checked by counting independently observable events."
     },
     "category": "figure",
     "verification": "matched"
@@ -1554,8 +1585,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The source attributes the promise of purification to the sūtra and gives no independent test for whether prior misdeeds are purified."
     },
     "category": "religious",
     "verification": "matched"
@@ -1581,8 +1613,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The title describes a promise and the cited sūtra supplies its wording, without identifying an independent way to trace a practitioner through successive rebirths."
     },
     "category": "religious",
     "verification": "matched"
@@ -1608,8 +1641,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the wheel’s power to mark kingship to the discourse in the title and identify the source for the rationale’s reference to depictions, since no independent evidence is attached."
     },
     "category": "political",
     "verification": "matched"
@@ -1644,8 +1678,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Describe the wheel’s retreat as a warning interpreted by Daḷhanemi in the discourse, since the record supplies no independent account of its movement or of his remaining lifespan."
     },
     "category": "political",
     "verification": "matched"
@@ -1680,8 +1715,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The text reports an observable change of royal policy, but the evidence list supplies no independent record identifying the king or documenting his treatment of thieves."
     },
     "category": "political",
     "verification": "matched"
@@ -1707,8 +1743,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The sutta supplies the account of rainfall ceasing before further suns appear, but the evidence list supplies no independent observations on that scale."
     },
     "category": "natural",
     "verification": "matched"
@@ -1743,8 +1780,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the disappearance of the heavenly wheel as DN 26’s account and identify its reported earlier retreat as the unobserved sign that precedes the disappearance."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1770,8 +1808,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the flower shower to the Tibetan sūtra in the title, since the passage locates it at Śrāvastī but the record supplies no independent observation there."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1806,8 +1845,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the crowns’ transformation into palaces to the Tibetan sūtra in the title, since the passage locates it in a divine realm without an independent test."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1833,8 +1873,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the trees’ speech to the sūtra in the title, since the passage concerns intelligible teachings in a divine palace and cites no independently observable counterpart."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1869,8 +1910,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the jewels as a sign of merit in the Tibetan narrative, since the appearance and its connection to Laodubati’s merit have no independent test in the account."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1905,7 +1947,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -1932,8 +1974,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute the seven circuits to the Tibetan account in the title, since the passage places the incense cloud at a heavenly palace and supplies no terrestrial observation."
         },
         "category": "cosmic",
         "verification": "matched"
@@ -1959,8 +2002,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute the teaching jewels to the Tibetan account in the title, since the source places the episode in a divine realm."
         },
         "category": "cosmic",
         "verification": "matched"

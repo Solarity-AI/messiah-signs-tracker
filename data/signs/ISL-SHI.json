@@ -46,8 +46,8 @@
         "corpus_locator": "https://thaqalayn.com/hadith/27/1/51/18"
       }
     ],
-    "status": "partial",
-    "status_reason": "A Syrian rebel known as al-Sufyani led an uprising in 132 AH, but the historical account does not identify his revolt with the described campaign against the Imam’s followers.",
+    "status": "not_observed",
+    "status_reason": "Shaddel links the Sufyani tradition to Abu Muhammad Ziyad’s revolt in 132 AH, while the historical account gives no evidence of his army carrying out the attack on Medina described by al-Nuʿmani.",
     "evidence": [
       {
         "claim": "The study identifies Abu Muhammad Ziyad as an early Sufyani claimant and distinguishes his anti-Abbasid revolt from later accounts of the end-times figure.",
@@ -109,7 +109,7 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -142,8 +142,8 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
           }
         ],
-        "status": "partial",
-        "status_reason": "A Syrian rebel known as al-Sufyani led an uprising in 132 AH, but the historical account does not identify his revolt with the described campaign against the Imam’s followers.",
+        "status": "not_observed",
+        "status_reason": "Shaddel links the Sufyani tradition to Abu Muhammad Ziyad’s revolt in 132 AH, while the historical account gives no evidence of his army carrying out the attack on Medina described by al-Nuʿmani.",
         "evidence": [
           {
             "claim": "The study identifies Abu Muhammad Ziyad as an early Sufyani claimant and distinguishes his anti-Abbasid revolt from later accounts of the end-times figure.",
@@ -166,7 +166,7 @@
         ],
         "review": {
           "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "figure",
@@ -244,7 +244,7 @@
         ],
         "review": {
           "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "figure",
@@ -372,7 +372,7 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -438,8 +438,9 @@
         ],
         "review": {
           "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Pargoo places Ahmad al-Hassan’s public claim after the 2003 invasion, a relative date for the claim rather than the date of a Yamani appearance."
         },
         "category": "figure",
         "verification": "matched"
@@ -484,8 +485,9 @@
         ],
         "review": {
           "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Bosworth gives the night of 24–25 September 813 for al-Amin’s death, which should be distinguished from al-Ma’mun’s accession when specifying the endpoint of the war."
         },
         "category": "political",
         "verification": "matched"
@@ -526,8 +528,9 @@
         ],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The quoted report is cited without a grade or a named grader in the supplied edition."
         },
         "category": "religious",
         "verification": "matched"
@@ -549,12 +552,12 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "The supplied evidence about claims to the title of Yamani does not document the general prohibition on weapons sales described here.",
+        "status": "after_other_signs",
+        "status_reason": "Al-Nuʿmani makes the weapons prohibition conditional on the Yamani’s rising, and reports about a modern claimant to that title give no independent account of the prohibition.",
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "political",
@@ -608,8 +611,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the identification of the Imam by a heavenly voice to the reports in the heading, since the cited scholarship documents the tradition."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -631,8 +635,8 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The Syrian army in the historical campaign of 683 reached Mecca and besieged it; no independent account located records an army swallowed at al-Bayda.",
+    "status": "after_other_signs",
+    "status_reason": "Al-Nuʿmani places the sinking after al-Qa’im flees to Mecca and the pursuers reach al-Bayda, whereas the Syrian army in the historical campaign of 683 reached Mecca and besieged it.",
     "evidence": [
       {
         "claim": "Amir-Moezzi connects the circulation of the swallowing narrative with Ibn al-Zubayr’s conflict with Yazid, not with a recorded loss of the army.",
@@ -669,7 +673,7 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -718,8 +722,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Label 874–940 as the chronology assigned to the Minor Occultation in Twelver tradition and distinguish it from the historical succession crisis."
     },
     "category": "religious",
     "verification": "matched"
@@ -760,7 +765,7 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -802,7 +807,7 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -855,8 +860,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Jiwa dates the raising of the banners outside Marw to 15 June 747, so retain that source’s attribution rather than presenting an exact day as agreed across histories."
     },
     "category": "political",
     "verification": "matched"
@@ -910,7 +916,7 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -952,8 +958,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "AFP dates NASA’s reply about the claimed western sunrise to 20 February 2019, which dates the correspondence rather than an astronomical reversal."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -996,8 +1003,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The World Bank dates entry into Kenya to 28 December 2019 and formation of new swarms to April 2020, without identifying April as the end of the outbreak."
     },
     "category": "natural",
     "verification": "matched"
@@ -1038,8 +1046,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame Jesus’s descent and prayer in the title as al-Saduq’s account, since Iranica documents the expectation within the tradition."
     },
     "category": "figure",
     "verification": "matched"
@@ -1080,8 +1089,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the return of the dead in the heading to the teaching of rajʿa, for which the cited survey records different interpretations."
     },
     "category": "religious",
     "verification": "matched"
@@ -1135,8 +1145,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Use the term “deceiver” as a description attributed to the reports and keep Ibn Sayyad’s contested identification distinct from it."
     },
     "category": "figure",
     "verification": "matched"
@@ -1188,8 +1199,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Cook’s dates belong to the Mongol campaigns to which some writers applied this imagery, without dating a release of Gog and Magog."
     },
     "category": "figure",
     "verification": "matched"
@@ -1231,8 +1243,9 @@
     ],
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The date check reports that the scholarly entry could not be retrieved, so it does not establish that the source gives no date."
     },
     "category": "figure",
     "verification": "matched"
@@ -1313,7 +1326,7 @@
     ],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -1365,8 +1378,9 @@
         ],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The quoted report is cited without a grade or a named grader in the supplied edition."
         },
         "category": "figure",
         "verification": "matched"
@@ -1393,8 +1407,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The movement of al-Hasani’s troops is attributed to the report, with no historical source identifying this particular military action (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "political",
         "verification": "matched"
@@ -1421,8 +1436,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The source places the three named armies after the ruin of Sham, a particular sequence for which no historical evidence is attached (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "political",
         "verification": "matched"
@@ -1449,8 +1465,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The cited report makes the transformation conditional on surviving the sinking, with no independent account identifying those survivors (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "religious",
         "verification": "matched"
@@ -1489,8 +1506,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report supplies the order of assembly and homage but the record gives no independent account identifying the prior assembly (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "figure",
     "verification": "matched"
@@ -1517,8 +1535,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The cited report describes the hand while the evidence list contains no independent observation of it (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1555,7 +1574,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -1583,8 +1602,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The account of an eastern fire gives direction and duration, while the record links no dated observations of the phenomenon (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "cosmic",
         "verification": "matched"
@@ -1611,8 +1631,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The rationale invokes Abbasid succession history but the evidence list is empty and the rider’s announcement at Arafat has no historical citation here (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "political",
         "verification": "matched"
@@ -1656,12 +1677,12 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No independent source supplied documents an earthquake in Sham with the stated death toll and the subsequent events specified in the report.",
+    "status": "partial",
+    "status_reason": "Jonas Borsch documents the earthquake at Antioch in the northern Levant in 526 and examines uncertainty about its mortality, while the evidence does not establish al-Nuʿmani’s full death toll and sequence (https://doi.org/10.1525/sla.2023.7.2.201).",
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1684,12 +1705,12 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "No independent source supplied documents an earthquake in Sham with the stated death toll and the subsequent events specified in the report.",
+        "status": "partial",
+        "status_reason": "Jonas Borsch documents the earthquake at Antioch in the northern Levant in 526 and examines uncertainty about its mortality, while the evidence does not establish al-Nuʿmani’s full death toll and sequence (https://doi.org/10.1525/sla.2023.7.2.201).",
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "natural",
@@ -1717,8 +1738,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The primary report places the riders after the earthquake, while the record links no independent account identifying their arrival (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "political",
         "verification": "matched"
@@ -1745,8 +1767,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The sinking of Harasta follows the terror in the cited text, with no historical comparison documenting that prerequisite (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "natural",
         "verification": "matched"
@@ -1775,8 +1798,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record cites no independent evidence identifying the figure from Kufa and connecting him to the killing of the delegation (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "figure",
     "verification": "matched"
@@ -1803,8 +1827,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report places the hunger before the rising and the terror after it, so the later status applies to the terror alone and neither event has an independent source here (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -1826,12 +1851,12 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent record connects both forms of mortality to the appearance described, and the report gives no place or date for identifying a particular episode.",
+    "status": "not_testable",
+    "status_reason": "The passage pairs deaths from fighting and plague without specifying the place, interval or scale by which an observer could distinguish the episode from other periods of war and disease.",
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1859,8 +1884,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report supplies the three-place itinerary and the record lacks a source documenting one fire along that route (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "natural",
     "verification": "matched"
@@ -1882,12 +1908,12 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence does not identify a particular war of Qays as the one described in this report.",
+    "status": "partial",
+    "status_reason": "Hugh Kennedy documents Qays participation in the battle of Marj Rahit in 684, while al-Nuʿmani’s report gives no opponent or site that would identify that battle with the one it describes (The Origins of the Qays-Yaman Dispute in Bilad al-Sham).",
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -1915,8 +1941,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The evidence list contains neither a genealogy for the banner bearer nor an independent account of its handover (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "figure",
     "verification": "matched"
@@ -1973,7 +2000,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -2001,8 +2028,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The longer report also gives a relative interval of 150 years, which belongs to the text and supplies no independently established calendar date for the merchants’ numbers or profits (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "social",
         "verification": "matched"
@@ -2029,8 +2057,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The record offers no lending data or independent commentary defining which practices fall under the report’s term for usury (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "moral",
         "verification": "matched"
@@ -2057,8 +2086,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The source describes a change in family relations, without a linked independent reference establishing the scope of denial of kinship (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "social",
         "verification": "matched"
@@ -2085,8 +2115,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report describes a perception of the crescent and the record supplies no measurement or observations tied to a particular sighting (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "cosmic",
         "verification": "matched"
@@ -2115,8 +2146,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The cited text links low yield to blessing, while there is no independently identified harvest or geographic comparator in the record (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "natural",
     "verification": "matched"
@@ -2143,8 +2175,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The text names two figures but the record cites no independent history documenting both risings in the specified setting (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "figure",
     "verification": "matched"
@@ -2176,8 +2209,8 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "partial",
-    "status_reason": "The supplied scholarship supports the Abbasids’ rise and subsequent rule, but does not independently trace the entire sequence beginning with internal Umayyad disagreement.",
+    "status": "documented",
+    "status_reason": "Histories of the Third Fitna document the Umayyad succession struggle, weakening of the dynasty and Abbasid takeover in the order described in this clause (A Generational Explanation of the Third Fitna, in Between Rebels and Rulers in the Early Islamicate World, https://doi.org/10.3366/jj.17381659).",
     "evidence": [
       {
         "claim": "Jiwa traces the account of the Abbasid movement from the raising of its banners outside Merv to the capture of Kufa, distinguishing the campaign from its literary presentation.",
@@ -2220,7 +2253,7 @@
     ],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -2243,8 +2276,8 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
           }
         ],
-        "status": "partial",
-        "status_reason": "The supplied scholarship supports the Abbasids’ rise and subsequent rule, but does not independently trace the entire sequence beginning with internal Umayyad disagreement.",
+        "status": "documented",
+        "status_reason": "Histories of the Third Fitna document the Umayyad succession struggle, weakening of the dynasty and Abbasid takeover in the order described in this clause (A Generational Explanation of the Third Fitna, in Between Rebels and Rulers in the Early Islamicate World, https://doi.org/10.3366/jj.17381659).",
         "evidence": [
           {
             "claim": "Jiwa traces the account of the Abbasid movement from the raising of its banners outside Merv to the capture of Kufa, distinguishing the campaign from its literary presentation.",
@@ -2287,7 +2320,7 @@
         ],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "political",
@@ -2310,12 +2343,12 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
           }
         ],
-        "status": "after_other_signs",
-        "status_reason": "The report places the wider disagreement after the Abbasids’ internal dispute and the decline of their state.",
+        "status": "not_testable",
+        "status_reason": "The preceding Abbasid civil war is historically attested, but the report identifies neither the populations meant by east and west nor a conflict by which their disagreement could be tested.",
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "political",
@@ -2355,7 +2388,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -2383,8 +2416,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Al-Qa’im’s stop outside Mecca precedes the petition within the report, with no independent source for that stop or the subsequent homage (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "religious",
         "verification": "matched"
@@ -2411,8 +2445,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The killing follows al-Hasani’s rising in the cited report, while the record supplies no independent evidence of the rising or the killing (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "political",
         "verification": "matched"
@@ -2441,8 +2476,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The text refers to all classes without defining them, and the record cites no historical scheme against which universal participation in rule could be counted (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "political",
     "verification": "matched"
@@ -2469,8 +2505,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record gives the two endpoints but cites no historical source identifying a particular killing between them (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -2497,8 +2534,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report ties rule of the five districts to the preceding rising and fighting, for which no independent campaign history is attached (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "political",
     "verification": "matched"
@@ -2525,8 +2563,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The named place can be identified with historical Circesium, but the record cites no independent account of a battle there between the two named parties (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "political",
     "verification": "matched"
@@ -2553,8 +2592,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record gives no observation date, sky positions or independent astronomical identification for this configuration (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2581,8 +2621,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The account links two successive years, while the record supplies no harvest evidence and no independent identification of the reappearance the next year (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "natural",
     "verification": "matched"
@@ -2609,8 +2650,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record cites no independently documented famine in Kufa with mortality assessed by the allegiance of the victims (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "natural",
     "verification": "matched"
@@ -2632,12 +2674,12 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source records the summons; animals feeding on remains would not by itself document the call.",
+    "status": "not_testable",
+    "status_reason": "The report attributes the summons to a heavenly caller, a source that observations of sound or of animals feeding cannot independently identify.",
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -2680,12 +2722,12 @@
         "corpus_locator": "27/1/52/2"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source records an illumination at al-Qa’im’s rising that removes people’s need for sunlight.",
+    "status": "after_other_signs",
+    "status_reason": "Al-Tusi’s report makes this illumination conditional on al-Qa’im’s rising, and the specific reference to sunlight in the heading follows the English translation’s interpretation of what people no longer need.",
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -2718,12 +2760,12 @@
             "corpus_locator": "39/2/31/31"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "No supplied independent source records an illumination at al-Qa’im’s rising that removes people’s need for sunlight.",
+        "status": "after_other_signs",
+        "status_reason": "Al-Tusi’s report makes this illumination conditional on al-Qa’im’s rising, and the specific reference to sunlight in the heading follows the English translation’s interpretation of what people no longer need.",
         "evidence": [],
         "review": {
           "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "cosmic",
@@ -2751,8 +2793,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Keep the claim attributed to al-Tusi’s report and distinguish the English edition’s “each person” from the Arabic reference to a man fathering sons (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "natural",
         "verification": "matched"
@@ -2781,8 +2824,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The rainfall and plant growth are attributed to the Mahdi’s advent in the report, with no independent basis given for attaching that purpose to weather or vegetation data (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "natural",
     "verification": "matched"
@@ -2809,8 +2853,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The journey after the rising is explicit in the primary source, while the record lists no independent account of fountains at each stop (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "natural",
     "verification": "matched"
@@ -2837,8 +2882,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the response of the sun and moon to al-Tusi’s report in the title, since the record supplies no observable criterion for identifying a reply (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2895,7 +2941,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2923,8 +2969,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report lists smoke before Judgment Day but gives no identifying characteristics or independent comparison by which to select one occurrence (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "natural",
         "verification": "matched"
@@ -2951,8 +2998,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The primary report gives a direction without a reference point, and the record lists no geological observation identifying the rupture (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "natural",
         "verification": "matched"
@@ -2974,12 +3022,12 @@
             "corpus_locator": "27/1/51/4"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "No supplied independent source identifies a rupture in the Arabian Gulf corresponding to this event.",
+        "status": "not_testable",
+        "status_reason": "The English translation gives the Arabian Gulf while the cited Arabic names the Arabian Peninsula and lists Jesus’s descent before both sinkings, with no specific site or time by which this sinking could be identified.",
         "evidence": [],
         "review": {
           "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "natural",
@@ -3007,8 +3055,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute “sea of Adn” to the English translation, since the Arabic refers to the depths of Aden and the record cites no independently identified fire (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "natural",
         "verification": "matched"
@@ -3037,8 +3086,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the heading’s labels “liars” and “the truthful” to the report, which supplies no independent measure of the described change in trust (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "moral",
     "verification": "matched"
@@ -3085,7 +3135,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -3113,8 +3163,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report describes an attitude toward killing, while the record lists no independently measured attitude or comparison population (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "moral",
         "verification": "matched"
@@ -3141,8 +3192,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The source supplies the judgment of prevalence and the record gives no independent definition, population or time series to evaluate it (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "moral",
         "verification": "matched"
@@ -3169,8 +3221,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report supplies the designation “wicked” and the record cites no independent source establishing which speakers were feared or how widely (the excerpt also lacks an attributed hadith grading)."
         },
         "category": "social",
         "verification": "matched"
@@ -3210,8 +3263,9 @@
     ],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Iranica dates the delegate’s reported letter in Twelver tradition to 329 AH/940 CE, a date for that tradition about the letter rather than for a change of heart (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "moral",
     "verification": "matched"
@@ -3259,8 +3313,9 @@
     ],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The empty date-check list leaves the date unverified, and the article concerns the motif of sifting rather than an observed change in membership (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "moral",
     "verification": "matched"
@@ -3287,8 +3342,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the characterization of the brothers’ conduct as oppression to the report in the heading, as no independently identified episode is cited (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "moral",
     "verification": "matched"
@@ -3310,12 +3366,12 @@
         "corpus_locator": "8/1/254/1"
       }
     ],
-    "status": "after_other_signs",
-    "status_reason": "The report makes the people’s greed a response to the clan’s disagreement in ISL-SHI-008; evidence of a dynastic dispute alone would not establish that motive.",
+    "status": "not_testable",
+    "status_reason": "The report attributes greed to the public following a dynastic split, but historical evidence of the split alone cannot measure that motive.",
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -3353,8 +3409,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record lists no independent price or food-security evidence identifying the affected believers in the setting of the reports (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3381,8 +3438,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record lacks an independently identified community and evidence for both its loss of standing and its loss of support (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3409,8 +3467,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The two sanctuaries are named within the report, while the record contains no independent account linking recourse to them with the specified preceding events (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3437,8 +3496,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report makes the bounty outside Kufa the condition for the neighbor’s betrayal, and the evidence list names no independent source for the bounty (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3465,8 +3525,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record cites no survey or personal testimony identifying the group or extent of the despair described in the source (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3493,8 +3554,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The primary account includes an unnamed transmitter, while the record cites no independent testimony from the twelve or from people who rejected their reports (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3521,8 +3583,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The primary report places the cursing after the harm and appearance of the banner, a sequence for which no independent source is supplied (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3544,8 +3607,8 @@
         "corpus_locator": "22/2/12/19"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "Scholarship documents the expectation of a youthful appearance, not an independently observed rejection for that reason.",
+    "status": "after_other_signs",
+    "status_reason": "Al-Nuʿmani’s report places the rejection at al-Qa’im’s rising, while Poonawala records youthful appearance as an expectation and supplies no historical date for such an encounter.",
     "evidence": [
       {
         "claim": "Poonawala records the Imami description of the Mahdi as old in years but young in appearance.",
@@ -3560,7 +3623,7 @@
     ],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -3588,8 +3651,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Al-Qa’im’s rising is the condition for the distribution in the text, and the record supplies no independent evidence identifying a distribution by that figure (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"
@@ -3616,8 +3680,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report associates relocation with al-Qa’im’s entry into Kufa, while the record provides no independent source linking a migration to that entry (the excerpt also lacks an attributed hadith grading)."
     },
     "category": "social",
     "verification": "matched"

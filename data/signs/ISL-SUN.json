@@ -45,8 +45,9 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the return and the description of Jesus as a just judge to the Sunni texts in the heading, and cite page 475 of Günther’s Oxford Handbook chapter for the reading of the Qur’anic pronoun."
     },
     "category": "figure",
     "verification": "matched"
@@ -129,7 +130,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -180,7 +181,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "figure",
@@ -232,7 +233,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "figure",
@@ -399,7 +400,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -451,8 +452,9 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Günther discusses the creature’s message on page 475 of The Oxford Handbook of Qur’anic Studies, a more specific citation than the restricted chapter link."
         },
         "category": "figure",
         "verification": "matched"
@@ -516,8 +518,9 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute “deceiver” in the heading to the hadith and distinguish that description from the contested identification of Ibn Sayyad."
         },
         "category": "figure",
         "verification": "matched"
@@ -569,7 +572,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "natural",
@@ -621,7 +624,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "cosmic",
@@ -674,7 +677,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -739,8 +742,9 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "AFP dates the lunar-fault photograph to May 1969 and NASA’s response to 2010, dates for the evidence about the photograph and the scientific response rather than for the reported splitting."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -814,7 +818,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -866,7 +870,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "cosmic",
@@ -908,8 +912,9 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The USGS comparison includes its 2001 catalog, which can date that observation without dating an increase in earthquake frequency."
         },
         "category": "natural",
         "verification": "matched"
@@ -962,7 +967,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -1055,7 +1060,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1108,7 +1113,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "social",
@@ -1167,8 +1172,9 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Urban dates the rise of concubine-born caliphs to the middle of the eighth century, a qualification lost in the displayed century."
         },
         "category": "social",
         "verification": "matched"
@@ -1227,7 +1233,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1260,8 +1266,8 @@
         "corpus_locator": "7093"
       }
     ],
-    "status": "partial",
-    "status_reason": "Falling Euphrates water levels are documented, but the sources reviewed record neither an exposed mountain of gold nor a fight over it with the stated death toll.",
+    "status": "not_observed",
+    "status_reason": "The UN describes low water observed at the Syrian dams in June 2021, while the hadith specifies exposed gold and the cited evidence documents neither gold nor fighting over it.",
     "evidence": [
       {
         "claim": "UN humanitarian coordinators reported reduced Euphrates water levels in Syria after visits to the Tishreen and Tabqa dams; their statement concerns water supply and electricity.",
@@ -1279,7 +1285,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1331,8 +1337,9 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The heading should attribute the Mahdi’s lineage to the hadith and preserve the distinction between Muhammad Ahmad’s claim and the reported objections to it."
     },
     "category": "figure",
     "verification": "matched"
@@ -1383,8 +1390,9 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The hadith describes the move from oppression to justice and should be named in the heading as the source of those judgments."
     },
     "category": "political",
     "verification": "matched"
@@ -1478,7 +1486,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -1520,7 +1528,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "religious",
@@ -1562,7 +1570,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "political",
@@ -1611,8 +1619,9 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Dols gives 638 or 639 as alternative years for the outbreak at Amwas, while the displayed range implies a continuous interval."
         },
         "category": "natural",
         "verification": "matched"
@@ -1678,7 +1687,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -1720,7 +1729,7 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "religious",
@@ -1762,8 +1771,9 @@
         ],
         "review": {
           "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "WHO’s figure dates the prevalence measurement to 2019, while the degree of frequency is an English translation gloss and a single measurement cannot establish an increase."
         },
         "category": "moral",
         "verification": "matched"
@@ -1787,8 +1797,8 @@
         "corpus_locator": "2223"
       }
     ],
-    "status": "partial",
-    "status_reason": "Ancient Arabian grasslands and waterways establish the earlier landscape implied by the word 'reverts,' not a later return to that landscape across Arabia.",
+    "status": "not_observed",
+    "status_reason": "The geological studies date past wet phases in Arabia, while the report describes a return to meadows and rivers for which neither study identifies a matching later event.",
     "evidence": [
       {
         "claim": "Lake sediments, fossils, and archaeological sites document recurrent prehistoric wet phases in Arabia associated with grasslands, lakes, and rivers.",
@@ -1819,7 +1829,7 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1861,8 +1871,9 @@
     ],
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Hegghammer and Lacroix identify Muhammad al-Qahtani as the man Juhayman’s group proclaimed Mahdi and date the mosque seizure to 20 November 1979, details the account can preserve without identifying him as the figure in the hadith."
     },
     "category": "political",
     "verification": "matched"
@@ -1889,8 +1900,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The hadith describes a payer unable to find a recipient, while the record links no independent account of alms distribution under the stated conditions."
     },
     "category": "social",
     "verification": "matched"
@@ -1927,7 +1939,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1955,8 +1967,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The evidence list contains no independent account tracing one tribulation across the households specified in the report."
         },
         "category": "social",
         "verification": "matched"
@@ -1983,8 +1996,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Al-Bukhari supplies the order of the treaty and the mobilization, with no independent account of the prior tribulation or the eighty banners."
         },
         "category": "political",
         "verification": "matched"
@@ -2023,7 +2037,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -2051,8 +2065,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report gives no benchmark for time passing quickly and the record cites no independent study of how this expression is read."
         },
         "category": "cosmic",
         "verification": "matched"
@@ -2074,12 +2089,12 @@
             "corpus_locator": "1008"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "The supplied material contains no comparable homicide figures for a defined population and period from which to establish an increase.",
+        "status": "not_testable",
+        "status_reason": "Homicide rates can be measured for a defined population and period, but the hadith specifies neither a population nor a baseline by which an increase could be identified as this sign.",
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "social",
@@ -2119,7 +2134,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -2147,8 +2162,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report names zina, but the record supplies no independent study defining a population or measure for its prevalence."
         },
         "category": "moral",
         "verification": "matched"
@@ -2175,8 +2191,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report describes both a sex ratio and personal support, while the record has no independent demographic or household source for that combination."
         },
         "category": "social",
         "verification": "matched"
@@ -2220,12 +2237,12 @@
         "corpus_locator": "4253"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source documents thirty distinct individuals in the community and a claim to prophethood by each.",
+    "status": "partial",
+    "status_reason": "Al Makin documents accounts of Musaylima claiming prophethood, while that example alone cannot establish the community membership or total of thirty specified by Abu Dawud (https://www.nli.org.il/en/books/NNL_ALEPH990047648790205171/NLI).",
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -2248,12 +2265,12 @@
             "corpus_locator": "4253"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "No supplied independent source documents thirty distinct individuals in the community and a claim to prophethood by each.",
+        "status": "partial",
+        "status_reason": "Al Makin documents accounts of Musaylima claiming prophethood, while that example alone cannot establish the community membership or total of thirty specified by Abu Dawud (https://www.nli.org.il/en/books/NNL_ALEPH990047648790205171/NLI).",
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "religious",
@@ -2281,8 +2298,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The description of affiliation and worship comes from the report, without independent historical evidence identifying the tribes and the practices involved."
         },
         "category": "religious",
         "verification": "matched"
@@ -2309,8 +2327,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The primary report supplies the endpoint of continued fighting, and the record gives no independent source that can assess persistence up to that endpoint."
         },
         "category": "political",
         "verification": "matched"
@@ -2339,8 +2358,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record links no pilgrimage history distinguishing an interruption of the Hajj from the abandonment described in the report."
     },
     "category": "religious",
     "verification": "matched"
@@ -2381,7 +2401,7 @@
     ],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2409,8 +2429,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report supplies the participants and manner of entry, while the record links no independent account identifying the city or documenting that combination."
     },
     "category": "political",
     "verification": "matched"
@@ -2432,12 +2453,12 @@
         "corpus_locator": "7105"
       }
     ],
-    "status": "after_other_signs",
-    "status_reason": "The report explicitly places the conquest of Rome after those of Arabia and Persia and before the encounter with the Dajjal.",
+    "status": "partial",
+    "status_reason": "OpenStax documents early Muslim campaigns in Arabia, Persia and Byzantine territories, while the historical evidence does not establish the full sequence or the encounter with the Dajjal (https://openstax.org/books/world-history-volume-1/pages/11-2-the-arab-islamic-conquests-and-the-first-islamic-states).",
     "evidence": [],
     "review": {
       "research_run": "resp_0cb9b65d36dccbc9006b1dfb009be887d1821e150fd234b86e",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -2485,7 +2506,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0cb9b65d36dccbc9006b1dfb009be887d1821e150fd234b86e",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2513,8 +2534,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0cb9b65d36dccbc9006b1dfb009be887d1821e150fd234b86e",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The account of Gog and Magog’s drinking is also numbered Ibn Majah 4081, a useful locator for checking the stated al-Albani grading."
         },
         "category": "natural",
         "verification": "matched"
@@ -2541,8 +2563,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0cb9b65d36dccbc9006b1dfb009be887d1821e150fd234b86e",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Ibn Majah 4081 supplies the complete context for the rain in this weak report, while the record contains no independent account of the preceding encounter."
         },
         "category": "natural",
         "verification": "matched"
@@ -2569,8 +2592,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0cb9b65d36dccbc9006b1dfb009be887d1821e150fd234b86e",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The transformation follows the rain in the fuller text of the weak report also numbered Ibn Majah 4081, with no independent historical evidence for that sequence."
         },
         "category": "cosmic",
         "verification": "matched"
@@ -2599,8 +2623,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Keep the sentence describing the army’s sinking explicitly within Umm Salama’s account, the only source listed for the sequence."
     },
     "category": "natural",
     "verification": "matched"
@@ -2641,7 +2666,7 @@
     ],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2669,8 +2694,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The hadith supplies the order and the comparison of days, while no independent source identifies the Dajjal’s stay."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2697,8 +2723,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report supplies the sequence involving the mountain and the arrows, with no separate evidence identifying the earlier event."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2725,8 +2752,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The cited report places the deaths after Gog and Magog emerge, and the record lists no independent evidence for the preceding encounter."
     },
     "category": "natural",
     "verification": "matched"
@@ -2748,12 +2776,12 @@
         "corpus_locator": "2308"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence does not document the described fruit and milk yields, including a pomegranate whose skin shelters the group that eats it.",
+    "status": "after_other_signs",
+    "status_reason": "Al-Tirmidhi places the exceptional yields after the cleansing rain in the account of Gog and Magog, a sequence for which the record lists no independent historical match.",
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2781,8 +2809,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The order of abundance and the wind is supported by the cited report, with no independent account of the preceding abundance as described."
     },
     "category": "natural",
     "verification": "matched"
@@ -2804,12 +2833,12 @@
         "corpus_locator": "3252"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied evidence identifies a recorded earthquake with the Hour itself; earthquake counts relevant to ISL-SUN-023 do not establish that identification.",
+    "status": "not_testable",
+    "status_reason": "The report links the earthquake to the Hour without supplying a distinguishing feature by which an earthquake in a seismic record could be identified with that occasion.",
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2846,8 +2875,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The heading should attribute the folding of the heavens to the cited accounts of divine action on the Day of Resurrection."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2874,8 +2904,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The trumpet interval precedes the water and regrowth in the cited report, the only source listed for the sequence."
     },
     "category": "natural",
     "verification": "matched"
@@ -2907,12 +2938,12 @@
         "corpus_locator": "7027"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied evidence documents the sun drawing near to the gathered people; the reported change is in distance, not the direction of sunrise in ISL-SUN-007.",
+    "status": "after_other_signs",
+    "status_reason": "Al-Bukhari describes the sun drawing near once people have gathered, and Muslim locates that gathering on the Day of Resurrection, which neither citation independently documents as a historical event.",
     "evidence": [],
     "review": {
       "research_run": "resp_0205e128fe814bd8006b1e0282508c87d1b1a2174f7c50d175",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -2950,7 +2981,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -2978,8 +3009,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The report gives no measurable threshold for the extent of trade, and its grading should identify the edition or assessor for the parallel numbering in al-Nasa’i 4456."
         },
         "category": "social",
         "verification": "matched"
@@ -3006,8 +3038,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "No independent account of a search for a scribe is cited, and the source-specific grading can be checked against the parallel numbering in al-Nasa’i 4456."
         },
         "category": "social",
         "verification": "matched"
@@ -3036,8 +3069,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The title should frame departure from faith as the report’s assessment, since public speech alone cannot establish the inward condition described."
     },
     "category": "moral",
     "verification": "matched"
@@ -3064,8 +3098,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the description of people as increasingly stingy to the Ibn Majah report in the heading."
     },
     "category": "moral",
     "verification": "matched"
@@ -3092,8 +3127,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record cites a report of a caliph giving by the handful, with no independent source identifying a ruler and documenting that practice in the stated setting."
     },
     "category": "social",
     "verification": "matched"
@@ -3120,8 +3156,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The rationale invokes the surrender of Jerusalem but provides no historical citation for the conditions of Jerusalem and Yathrib at the same time."
     },
     "category": "social",
     "verification": "matched"
@@ -3148,8 +3185,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report describes both inheritance and reactions to spoils, while the record lists no historical source documenting the two social consequences together."
     },
     "category": "social",
     "verification": "matched"
@@ -3176,8 +3214,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report gives the sequence at Constantinople, with no independent source identifying the preceding campaign as the one described."
     },
     "category": "social",
     "verification": "matched"
@@ -3204,8 +3243,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The report gives a majority criterion but the record lists no demographic source identifying whom to count as Romans or when the comparison could be made."
     },
     "category": "social",
     "verification": "matched"

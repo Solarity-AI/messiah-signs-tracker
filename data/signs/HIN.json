@@ -43,8 +43,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute Kalki’s birth in Shambhala to the Purāṇas in the title, since Barua describes an expectation and the recurring lunar day does not identify a year or an individual as an avatar."
     },
     "category": "figure",
     "verification": "matched"
@@ -94,8 +95,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the decline of religious duty as the Purāṇas’ description and distinguish the study’s US survey window of 1949–2019 from its 1996–2007 window for 59 other countries."
     },
     "category": "moral",
     "verification": "matched"
@@ -144,8 +146,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The judgment date concerns forfeiture, and the Abacha case provides evidence of plunder by particular officials without measuring its prevalence among rulers."
     },
     "category": "political",
     "verification": "matched"
@@ -227,7 +230,7 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -278,8 +281,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute the ride to the Bhāgavata Purāṇa in the title, since 1880–1890 dates the painting of Kalki on Devadatta and does not date the ride."
         },
         "category": "figure",
         "verification": "matched"
@@ -329,8 +333,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute “false kings” and the purifying wind to the Bhāgavata account, since the 1880–1890 painting documents reception of the narrative rather than the depicted campaign."
         },
         "category": "religious",
         "verification": "matched"
@@ -382,8 +387,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the description “age of righteousness” to the Purāṇas in the title, since the sources place the new age after Kalki’s intervention and the scholarship concerns interpretations of that cycle."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -455,7 +461,7 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -505,8 +511,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "UNESCO reports both lost and surviving branches of Vedic chanting, supporting a partial loss while leaving the end-of-age disappearance undocumented."
         },
         "category": "religious",
         "verification": "matched"
@@ -547,8 +554,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The 1960–2020 observations support a decrease in some populations, chiefly fish, while the passage describes a reduction in every creature’s size."
         },
         "category": "natural",
         "verification": "matched"
@@ -613,8 +621,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The foraging account supports a partial match, but distinguish the drought in 1876–1877 from the southern Indian famine that Mishra and colleagues date to 1876–1878."
     },
     "category": "natural",
     "verification": "matched"
@@ -664,8 +673,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Barani’s account supports flight into forests under revenue pressure and the note qualifies the dating as approximate, while the other circumstances in the verses lack corroboration."
     },
     "category": "political",
     "verification": "matched"
@@ -800,7 +810,7 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -850,8 +860,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The clothing experiment measures the effect of apparent wealth on perceived competence, offering limited evidence about social evaluation without testing birth, moral character or exclusivity."
         },
         "category": "social",
         "verification": "matched"
@@ -901,8 +912,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The SEC dates public disclosure of the alleged fraud to January 2009 and its announcement of the charges and agreed settlement to April 5, 2011, so the displayed date needs an event label."
         },
         "category": "moral",
         "verification": "matched"
@@ -951,8 +963,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Pinch’s early-twentieth-century example concerns a contested claim to Kshatriya status, so preserve that date qualifier and cite Borayin Larios’s Embodying the Vedas on the thread as a marker among Brahmins."
         },
         "category": "religious",
         "verification": "matched"
@@ -993,8 +1006,9 @@
         ],
         "review": {
           "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The dated judicial dataset supports influence on decisions in the cases studied, while the passage makes the stronger claim that power alone determines justice."
         },
         "category": "political",
         "verification": "matched"
@@ -1045,8 +1059,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The age distribution is dated to July 1, 2022 and includes people above both stated upper limits, without using a life-expectancy average as a substitute for maximum age."
     },
     "category": "natural",
     "verification": "matched"
@@ -1110,8 +1125,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The ephemeris and lunar-mansion boundaries support shared occupancy under the stated convention, while the quoted passages differ on simultaneous entry and the positions do not date a world age."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1160,8 +1176,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the return of Devapi and Maru to the texts in the title, since the eighth-century panels attest to depictions and the enthronement is placed after Kalki’s appearance."
     },
     "category": "political",
     "verification": "matched"
@@ -1215,8 +1232,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Donahue and the Paston letter support the specified practice among eligible partners, with the legal-history source giving a starting period of the late twelfth century rather than that whole century."
     },
     "category": "social",
     "verification": "matched"
@@ -1257,8 +1275,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The 2017–2018 survey addresses elder abuse and neglect, while the evidence does not cover the other family members or motive specified in the passage."
     },
     "category": "social",
     "verification": "matched"
@@ -1298,8 +1317,9 @@
     ],
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The OECD–FAO chapter reports cow milk as the largest share but does not attach a specific observation year to that species breakdown."
     },
     "category": "natural",
     "verification": "matched"
@@ -1325,8 +1345,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the identification of Kṛṣṇa’s heavenly departure with the beginning of Kali to the Viṣṇu Purāṇa in the title, since the verse supplies no independent means of dating that identification."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1352,8 +1373,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the omens and coronation as the Purāṇa’s account in the title, since the text places them after Kṛṣṇa’s departure and the record supplies no independent historical evidence."
     },
     "category": "political",
     "verification": "matched"
@@ -1379,8 +1401,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the title’s increase in Kali’s influence to the Viṣṇu Purāṇa, since the passage provides no independent measure of that influence or historical evidence beyond the cited text."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1406,8 +1429,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The Purāṇa names Sumitra, but the record lacks an independent genealogy that establishes the termination of this particular royal line."
     },
     "category": "political",
     "verification": "matched"
@@ -1428,12 +1452,12 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence on the transmission of Vedic chanting does not establish that students have ceased living with their gurus.",
+    "status": "partial",
+    "status_reason": "Larios reports Maharashtra Vedic schools where teachers live apart from their students as well as schools where they live together, documenting separate residence in some settings without establishing a general change over time (Embodying the Vedas, pp. 134–135, https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/36/2020715436/2020715436.pdf#page=150).",
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1460,8 +1484,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The verse identifies a social criterion for scriptural recognition, but no independent evidence is attached for a community accepting a text solely because someone calls it scripture."
     },
     "category": "religious",
     "verification": "matched"
@@ -1487,8 +1512,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Only the Purāṇic verse is attached, with no independent record that the disappearance of garment ornaments coincided with hairstyle becoming the sole criterion for beauty."
     },
     "category": "social",
     "verification": "matched"
@@ -1514,8 +1540,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record has no linked history of noble appointments or evidence that personal connections displaced descent, and the judicial study mentioned in the rationale measures a different outcome."
     },
     "category": "political",
     "verification": "matched"
@@ -1541,8 +1568,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The quoted wording includes boys and uninitiated pupils, but the evidence list is empty and the chanting account mentioned in the rationale does not establish that pupils were uninitiated."
     },
     "category": "religious",
     "verification": "matched"
@@ -1577,7 +1605,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1604,8 +1632,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The Purāṇa supplies the flax wording, but this record lacks independent production or garment data establishing a majority share."
         },
         "category": "social",
         "verification": "matched"
@@ -1631,8 +1660,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The record provides the śamī passage but no independent tree census or other abundance data supporting the claimed predominance."
         },
         "category": "natural",
         "verification": "matched"
@@ -1660,8 +1690,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the title’s comparison of merit across ages as Vyāsa’s teaching in the Purāṇa, since the intervals are given explicitly but the merit has no independent unit of measurement."
     },
     "category": "religious",
     "verification": "matched"
@@ -1682,12 +1713,12 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent evidence places the two stars in Maghā at an independently established time for Parīkṣit.",
+    "status": "not_testable",
+    "status_reason": "The Purāṇa treats the alignment in Maghā as a marker of Kali’s onset, but the record provides neither an independently dated reign of Parīkṣit nor an observable test for the beginning of the religious age.",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -1714,8 +1745,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record lacks an independent genealogy for Kṣemaka’s branch, so the claim of termination rests on the Purāṇic account."
     },
     "category": "political",
     "verification": "matched"
@@ -1736,12 +1768,12 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied independent sources do not establish Śipraka’s service to Suśarman, his overthrow of that ruler and his accession.",
+    "status": "partial",
+    "status_reason": "Inscriptions attest a ruler named Simuka or Chimuka, whom Andrew Ollett associates with the Purāṇa’s Śipraka, without documenting the overthrow of Suśarman (Language of the Snakes, appendix A, https://webfiles.ucpress.edu/oa/9780520968813_WEB.pdf#page=205).",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -1763,12 +1795,12 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied famine evidence does not document both the grain yield and the stated condition of fruit at the onset described in the verse.",
+    "status": "partial",
+    "status_reason": "Mishra and colleagues document crop failure in southern India in 1876, supporting the poor-harvest element without establishing the condition of fruit or the onset of Kali (https://doi.org/10.1029/2018GL081477).",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1790,12 +1822,12 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No independent birth record in the supplied material establishes the ages of both parents as specified.",
+    "status": "partial",
+    "status_reason": "The American Historical Association reports a historian’s account of a five-year-old giving birth in Peru in 1939, which supports the maternal-age element without establishing the age of the father (https://www.historians.org/perspectives-article/true-crime-meets-history-reflections-from-aha20-january-2021/).",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1822,8 +1854,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "No independent evidence compares the treatment of parents and in-laws in this record, and elder neglect alone would not establish the preference described."
     },
     "category": "social",
     "verification": "matched"
@@ -1849,8 +1882,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Present pride “counting as riches” as the Purāṇa’s assessment in the title, since the verse gives no independent threshold for wealth or pride and the record supplies no historical measure."
     },
     "category": "social",
     "verification": "matched"
@@ -1876,8 +1910,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The summary attributes the judgment about spending to the Purāṇa, and the cited verse provides no way to establish that households have no concerns beyond their possessions."
     },
     "category": "moral",
     "verification": "matched"
@@ -1903,8 +1938,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the limitation of initiation to atonement to the Purāṇa in the title, since the verse describes a spiritual effect without an independent test."
     },
     "category": "religious",
     "verification": "matched"
@@ -1930,8 +1966,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Present the equivalence of spiritual rewards as a Vaiṣṇava teaching in the title, since the passage offers no independent measure for comparing rewards across ages."
     },
     "category": "religious",
     "verification": "matched"
@@ -1957,8 +1994,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the ending of Kali’s faults on remembering Viṣṇu to the Purāṇa in the title, since the passage describes a spiritual effect without an independent test."
     },
     "category": "religious",
     "verification": "matched"
@@ -1984,8 +2022,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Present Śinīka’s hearing of the work at the end of Kali as the text’s prediction in the title, since no independent source for that telling is attached."
     },
     "category": "religious",
     "verification": "matched"
@@ -2026,8 +2065,9 @@
     ],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute cosmic dissolution to Brahmā as the Purāṇa’s teaching in the title, since the scholarly source distinguishes cosmic cycles without identifying an observable divine cause."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2053,8 +2093,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The verse specifies an alignment and its duration, but the record supplies neither a corresponding observational series nor a historical astronomical reconstruction."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2100,8 +2141,9 @@
     ],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The cosmology reference distinguishes the length of cycles and offers no independent record of a global drought, while its event-date field remains unchecked."
     },
     "category": "natural",
     "verification": "matched"
@@ -2145,8 +2187,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the emergence of seven suns from the rays to the Viṣṇu Purāṇa in the title, since the passage supplies a sequence following Viṣṇu’s taking up of the waters and no historical occurrence is cited."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2181,8 +2224,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the ascent of the fire into the heavens as the Purāṇa’s description in the title, since the preceding burning of the lower realms is part of the text’s sequence and no independent observation is attached."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2226,8 +2270,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the flooding of the threefold universe to the Purāṇa in the title, since the stated rains follow the cosmic fire and the record lacks an independent account of that sequence."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2262,8 +2307,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Present the wind from Viṣṇu’s breath as the Purāṇa’s account in the title, since the passage places it after the cosmic flood and provides the duration within the narrative."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2307,8 +2353,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the transfer of the elements’ defining qualities as the Purāṇa’s account in the title, since the verses give no independent criterion for observing that transfer."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2334,8 +2381,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the cosmic egg’s dissolution to the Purāṇa in the title, since the passage describes outer waters that the cited evidence cannot independently identify."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2361,8 +2409,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The rationale mentions historical sources but the record lists only the Purāṇic verse and supplies no independent account connecting a ruler’s behavior with a change among residents."
     },
     "category": "social",
     "verification": "matched"
@@ -2388,8 +2437,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the judgment that fasting, austerities and donations count as virtue to the Purāṇa in the title, since the verse supplies no independent measure of virtue."
     },
     "category": "moral",
     "verification": "matched"
@@ -2415,8 +2465,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Frame the title’s generalization about wives’ motives as the Purāṇa’s portrayal, since no independent evidence connects the departure, choice of a second spouse and motive described here."
     },
     "category": "social",
     "verification": "matched"
@@ -2446,12 +2497,12 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source records forest ascetics taking villagers’ food.",
+    "status": "partial",
+    "status_reason": "Hausner describes itinerant sādhus receiving food for blessings or village rites, supporting the village food exchange without establishing that the recipients lived in forests (Wandering with Sadhus, pp. 35–36, https://iupress.org/9780253116857/wandering-with-sadhus/).",
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -2473,12 +2524,12 @@
             "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "No supplied independent source records forest ascetics taking villagers’ food.",
+        "status": "partial",
+        "status_reason": "Hausner describes itinerant sādhus receiving food for blessings or village rites, supporting the village food exchange without establishing that the recipients lived in forests (Wandering with Sadhus, pp. 35–36, https://iupress.org/9780253116857/wandering-with-sadhus/).",
         "evidence": [],
         "review": {
           "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "social",
@@ -2505,8 +2556,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The verse concerns a mendicant’s emotional attachment, but no independent interview or testimony of feelings toward relatives and friends is attached."
         },
         "category": "social",
         "verification": "matched"
@@ -2534,8 +2586,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The text names the occupations, but no independent occupational histories are attached showing a change from farming or trade into artisan work among the specified group."
     },
     "category": "social",
     "verification": "matched"
@@ -2572,8 +2625,9 @@
     ],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The note explicitly dates the revenue campaigns to around 1332–1334 despite the unchecked date field, and the Barani account does not identify grain-rich destinations or famine as a cause of this flight."
     },
     "category": "social",
     "verification": "matched"

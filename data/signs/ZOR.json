@@ -43,8 +43,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the savior’s identity at Lake Kasaoya to the hymns in the heading and name the translations of the two web-sourced passages."
     },
     "category": "figure",
     "verification": "matched"
@@ -106,8 +107,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Name the editions behind the Yasht and Dadestan-i Denig quotations so readers can distinguish the witnesses to this sequence."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -156,8 +158,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The two work labels distinguish the hymn and the Indian recension but omit the editions used for the quotations about immortality."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -178,8 +181,8 @@
         "corpus_locator": "https://www.avesta.org/ka/yt19sbe.htm"
       }
     ],
-    "status": "not_testable",
-    "status_reason": "The passage describes spiritual beings losing their power; the end of a particular conflict would not establish that claim.",
+    "status": "after_other_signs",
+    "status_reason": "In the Zamyad Yasht’s account of Astvat-ereta’s emergence and companions in 19:92–96, Wrath retreats before those companions and Angra Mainyu loses power.",
     "evidence": [
       {
         "claim": "Shaked notes that accounts differ over whether Ahriman ceases to exist, while agreeing that he loses the power to cause harm.",
@@ -197,7 +200,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -247,8 +250,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The primary work labels identify the Yasna and Indian Bundahishn, but their translations need to be named for comparison of the molten-metal descriptions."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -288,8 +292,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The Greater Bundahishn is the source of the birth account in the second sentence, which should retain that attribution and identify the translation."
     },
     "category": "figure",
     "verification": "matched"
@@ -319,8 +324,8 @@
         "corpus_locator": "https://www.avesta.org/denkard/dk7.html"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "Historical astronomical records show variations in day length, not the sun remaining at noon for ten or more days.",
+    "status": "after_other_signs",
+    "status_reason": "Chapter 33 of the Greater Bundahishn links the successive standstills to the appearances of Ushedar, Ushedarmah and Soshyant, and the cited astronomical evidence does not identify that sequence.",
     "evidence": [
       {
         "claim": "Eclipse and stellar-occultation observations spanning 720 BCE to 2015 CE give an average change in day length of about 1.8 milliseconds per century.",
@@ -339,7 +344,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -380,8 +385,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute Peshotan’s return and restoration of worship in the second sentence to the Zand-i Wahman Yasn."
     },
     "category": "figure",
     "verification": "matched"
@@ -430,8 +436,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for the Denkard’s account of survivors leaving the enclosure, since the Vendidad supplies the winter account."
     },
     "category": "natural",
     "verification": "matched"
@@ -480,8 +487,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the source and translation for Keresasp’s return in the second sentence, since the texts do not all order his return and Soshyant’s appearance alike."
     },
     "category": "figure",
     "verification": "matched"
@@ -521,8 +529,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The quotation names the Indian recension but omits the translation underlying the ten-year interval without food."
     },
     "category": "natural",
     "verification": "matched"
@@ -599,7 +608,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -640,8 +649,9 @@
         ],
         "review": {
           "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute the classifications of the dead to the Greater Bundahishn in the second sentence and identify the translation used for the assembly."
         },
         "category": "religious",
         "verification": "matched"
@@ -696,8 +706,9 @@
         ],
         "review": {
           "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The Iranica item has an empty date-check list and concerns an interpretation of the sequence, for which the text’s three days and nights supply a duration rather than a historical date."
         },
         "category": "religious",
         "verification": "matched"
@@ -739,7 +750,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -780,8 +791,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Iranica dates the raising of black banners near Marv to June 747, so the evidence and its date should name that act rather than date the origins of the whole Abbasid movement."
     },
     "category": "political",
     "verification": "matched"
@@ -821,8 +833,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Boyce describes a period of six hundred years following the conquest, a duration lost from the era label and insufficient to infer exact endpoints."
     },
     "category": "religious",
     "verification": "matched"
@@ -875,7 +888,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",
@@ -925,7 +938,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -980,8 +993,9 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The named studies support a measured decline in their samples, but the observation windows for individual stations and springs should be checked in their tables and kept distinct from projected dates."
     },
     "category": "natural",
     "verification": "matched"
@@ -1021,7 +1035,7 @@
     ],
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1057,8 +1071,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_09dde41d48809931006b1e058c94a087d1964667db25bb4338",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The primary chapter supplies the order of the requests to earth, water, plants and fire, with no independent evidence for a historical occurrence."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1079,12 +1094,12 @@
         "corpus_locator": "Bundahis XXX.17"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence contains no independent record of two groups of fifteen coming to assist Sôshyans as described.",
+    "status": "after_other_signs",
+    "status_reason": "Chapter XXX of the Indian Bundahishn places the fifteen men and fifteen young women among Sôshyans’s helpers in the renovation, after his arrival.",
     "evidence": [],
     "review": {
       "research_run": "resp_09dde41d48809931006b1e058c94a087d1964667db25bb4338",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "figure",
@@ -1122,8 +1137,9 @@
     ],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The title should attribute the effect of the Saoshyant’s gaze to the verse, which supplies the theological claim."
     },
     "category": "figure",
     "verification": "matched"
@@ -1149,8 +1165,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The passage supplies the sequence of bodily restoration and assignment to one class, with no independent event source in the record."
     },
     "category": "religious",
     "verification": "matched"
@@ -1171,12 +1188,12 @@
         "corpus_locator": "Bundahis XXX.23"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence does not document all humanity joining in the specified praise; worship by a congregation alone would not meet the passage’s universal wording.",
+    "status": "after_other_signs",
+    "status_reason": "Chapter XXX of the Indian Bundahishn places humanity’s collective praise after the passage through molten metal and the reunion of the families.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -1198,12 +1215,12 @@
         "corpus_locator": "Bundahis XXX.26"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No independent evidence supplied for this pass records the restoration at age forty of all who had reached adult size.",
+    "status": "after_other_signs",
+    "status_reason": "The Indian Bundahishn assigns age forty to those who formerly attained adult size during the bodily restoration that chapter XXX places after Sôshyans’s arrival.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -1225,12 +1242,12 @@
         "corpus_locator": "Bundahis XXX.27"
       }
     ],
-    "status": "not_testable",
-    "status_reason": "The clause gives no independent criterion for deciding what recompense is suitable to each person’s deeds.",
+    "status": "after_other_signs",
+    "status_reason": "Chapter XXX of the Indian Bundahishn places the distribution of recompense by Sôshyans and his assistants after bodily restoration.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "moral",
@@ -1252,12 +1269,12 @@
         "corpus_locator": "Bundahis XXX.31"
       }
     ],
-    "status": "not_testable",
-    "status_reason": "The stated result is a change in hell itself, for which the passage supplies no independently observable test.",
+    "status": "after_other_signs",
+    "status_reason": "Chapter XXX of the Indian Bundahishn traces the purification of hell to molten metal already produced in the renovation following the fall of Gochihr.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "cosmic",

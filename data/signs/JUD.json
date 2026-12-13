@@ -57,8 +57,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The Iowa account gives the end of Zedekiah’s reign directly, whereas the stored excerpt dates the Temple’s destruction and the Oxford link offers limited access (also identify the edition used for Mishneh Torah, Kings and Wars)."
     },
     "category": "figure",
     "verification": "matched"
@@ -122,8 +123,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The museum’s date range concerns the Murashu archive in Babylonia, while Pew’s dates concern migrant population estimates, so distinguish both from dates of the returns (also identify the edition used for Deuteronomy)."
     },
     "category": "social",
     "verification": "matched"
@@ -186,8 +188,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Bourgel gives an alternative final year for the revolt as 135/6 CE, which the displayed end year of 135 omits, and neither date identifies a rebuilt Temple (also identify the edition used for Mishneh Torah, Kings and Wars)."
     },
     "category": "religious",
     "verification": "matched"
@@ -236,8 +239,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for Isaiah in the passage label."
     },
     "category": "political",
     "verification": "matched"
@@ -300,7 +304,7 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -351,8 +355,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute Elijah’s coming in the title to the texts and distinguish the historical date of the Passover custom from a date of appearance (also identify the edition used for Mishneh Torah, Kings and Wars)."
     },
     "category": "figure",
     "verification": "matched"
@@ -407,8 +412,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the end of foreign rule as a messianic criterion to Shmuel, and identify the relevant pages of Ravitzky’s book for the differing religious interpretations of statehood (also identify the edition used for Berakhot)."
     },
     "category": "political",
     "verification": "matched"
@@ -449,8 +455,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for Mishneh Torah, Kings and Wars in the passage label."
     },
     "category": "social",
     "verification": "matched"
@@ -499,8 +506,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for Sanhedrin in the passage label."
     },
     "category": "religious",
     "verification": "matched"
@@ -549,7 +557,7 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -591,8 +599,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Collins dates the persecution in the setting of Daniel’s vision, so the date label should distinguish the persecution from the awakening of the dead."
     },
     "category": "religious",
     "verification": "matched"
@@ -632,8 +641,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the gathering for judgment in the title to Joel and date Limor’s first attestation of the Kidron identification to the beginning of the fourth century, as she states on page 283 (also identify the edition used for Joel)."
     },
     "category": "religious",
     "verification": "matched"
@@ -683,8 +693,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The journal preview does not establish the full interpretation attributed to Kellner, so identify the supporting page or link Maimonides’ own explanation of the animal imagery (also identify the edition used for Mishneh Torah, Kings and Wars)."
     },
     "category": "natural",
     "verification": "matched"
@@ -733,8 +744,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Helman’s study gives 2017 for the commercial vineyards as well as the experimental one, while the stored date excerpt identifies only the experimental vineyard (also identify the edition used for Sanhedrin)."
     },
     "category": "natural",
     "verification": "matched"
@@ -775,8 +787,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for Mishnah Sotah in the passage label."
     },
     "category": "moral",
     "verification": "matched"
@@ -840,8 +853,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The famine assessment supplies an October–November 2024 observation period for the comparison, distinct from the multiyear sequence in the Talmud (also identify the edition used for Sanhedrin)."
     },
     "category": "social",
     "verification": "matched"
@@ -881,8 +895,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for Joel in the passage label."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -931,8 +946,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the edition used for Zechariah in the passage label."
     },
     "category": "religious",
     "verification": "matched"
@@ -992,8 +1008,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The stored date is that of Herzl’s death, while the historical claim concerns Kook’s subsequent use of the mourning motif in his eulogy (also identify the edition used for Sukkah)."
     },
     "category": "figure",
     "verification": "matched"
@@ -1055,8 +1072,9 @@
     ],
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Gruen’s date is a day of Kislev in December for the probable introduction of the altar, so preserve its stated precision without turning the probable identification into certainty or inferring an era from that excerpt alone."
     },
     "category": "religious",
     "verification": "matched"
@@ -1077,12 +1095,12 @@
         "corpus_locator": "Ezekiel 47:9"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied ecological record documents the described river sustaining life wherever it reaches and producing the stated multitude of fish.",
+    "status": "after_other_signs",
+    "status_reason": "Ezekiel 47:1–11 places the recovery of aquatic life downstream of the previously described flow from the sanctuary, while the record cites no evidence identifying such a river and verse 11 exempts the marshes.",
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1109,8 +1127,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record links no geological source documenting the separation of the Mount of Olives in the stated directions and the formation of the valley."
     },
     "category": "natural",
     "verification": "matched"
@@ -1136,8 +1155,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the punishment of the heavenly host to Isaiah in the heading and distinguish that action from a measurable change in the sky."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1163,8 +1183,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The only citation describes the signs in Joel, without an independent source identifying the blood, fire and smoke together in the stated setting."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1199,8 +1220,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The rationale invokes an eclipse without linking any observations, and the cited verse concerns the withdrawal of starlight as well as the sun and moon."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1226,8 +1248,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The title should attribute the voice and cosmic shaking to Joel, since an independently measured earthquake would establish neither the cause nor the stated scope."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1253,8 +1276,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The source names both the sanctuary and the valley of Shittim, while no cited hydrological or historical account traces that route."
     },
     "category": "natural",
     "verification": "matched"
@@ -1293,12 +1317,12 @@
         "corpus_locator": "https://mechon-mamre.org/p/pt/pt1238.htm"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent record documents the collapse of mountains and every wall in Israel in conjunction with the specified invasion.",
+    "status": "after_other_signs",
+    "status_reason": "Ezekiel 38:18–20 places the earthquake and collapse in response to Gog’s invasion, for which the record gives no independently identified historical occurrence.",
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1320,12 +1344,12 @@
         "corpus_locator": "https://mechon-mamre.org/p/pt/pt1238.htm"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent account records all four elements falling on the forces identified in Ezekiel’s oracle.",
+    "status": "after_other_signs",
+    "status_reason": "Ezekiel 38:18–22 sets these judgments against Gog’s forces in response to their invasion, and the record gives no independent account identifying that prerequisite.",
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1352,8 +1376,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The verse identifies the exceptional day with the LORD, while the record links no independent source for an evening that meets its other conditions."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -1379,8 +1404,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Zechariah supplies the two directions and seasons, while the record links no independent water observations tracing both branches from Jerusalem."
     },
     "category": "natural",
     "verification": "matched"
@@ -1406,8 +1432,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "No topographic evidence is attached for changes across the tract from Geba to Rimmon together with a rise in Jerusalem’s relative elevation."
     },
     "category": "natural",
     "verification": "matched"
@@ -1433,8 +1460,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The account in Isaiah is the only citation for both the sea inlet and the sevenfold division that allows the crossing."
     },
     "category": "natural",
     "verification": "matched"
@@ -1487,7 +1515,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -1523,8 +1551,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "Attribute the exaltation of the mountain to Isaiah and Micah in the title, since the texts allow a question of preeminence as well as physical elevation."
         },
         "category": "natural",
         "verification": "matched"
@@ -1559,8 +1588,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The record links the prophetic texts but gives no historical evidence identifying the pilgrimage of all nations in the passages."
         },
         "category": "religious",
         "verification": "matched"
@@ -1588,8 +1618,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "No independent source in the record connects a horn blast with the return of people from both places named by Isaiah."
     },
     "category": "religious",
     "verification": "matched"
@@ -1615,8 +1646,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record provides Isaiah’s image of Jesse’s root without independent evidence for nations seeking the particular figure intended."
     },
     "category": "figure",
     "verification": "matched"
@@ -1642,8 +1674,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The title should attribute the outpouring of divine spirit to Joel, whose account names servants and handmaids without offering an independent test of that claim."
     },
     "category": "religious",
     "verification": "matched"
@@ -1669,8 +1702,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Keep the title’s account of the LORD’s Temple visit attributed to Malachi, the source that places it after the messenger’s preparation."
     },
     "category": "religious",
     "verification": "matched"
@@ -1691,12 +1725,12 @@
         "corpus_locator": "Micah 5:4"
       }
     ],
-    "status": "after_other_signs",
-    "status_reason": "Micah's “When” and “Then” place the raising of the leaders in response to the Assyrian's entry into the land and its palaces.",
+    "status": "partial",
+    "status_reason": "The Metropolitan Museum documents Sennacherib’s attack on Lachish in Judah, matching the incursion in Micah’s wording, while no cited evidence identifies the seven shepherds and eight princes (https://www.metmuseum.org/art/collection/search/323163).",
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -1723,8 +1757,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Zephaniah supplies the locations of the sounds, while the record links no independent account placing all three in a single episode."
     },
     "category": "social",
     "verification": "matched"
@@ -1750,8 +1785,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The verse describes sheltering underground, but no cited independent source connects a particular refuge with the circumstances in Isaiah."
     },
     "category": "social",
     "verification": "matched"
@@ -1777,8 +1813,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The account names two kinds of cult images and their disposal, with no linked archaeological or documentary evidence for that act."
     },
     "category": "religious",
     "verification": "matched"
@@ -1804,8 +1841,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Zechariah describes both horses and riders, while the record cites no independent evidence that both sustained the specified afflictions in the attack."
     },
     "category": "natural",
     "verification": "matched"
@@ -1826,12 +1864,12 @@
         "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied material does not independently record a flight to the valley described as reaching Azel.",
+    "status": "after_other_signs",
+    "status_reason": "In the cited JPS translation, Zechariah 14:4–5 places the flight toward Azel through the valley opened by the preceding split of the Mount of Olives, for which the record cites no geological match.",
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -1858,8 +1896,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record links no independent account identifying the attackers and their turning against one another in the setting of Zechariah’s oracle."
     },
     "category": "social",
     "verification": "matched"
@@ -1894,8 +1933,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Ezekiel supplies the order of Gog’s fall, the marking of bones and burial, while the record has no independent account identifying those events at the named valley."
     },
     "category": "social",
     "verification": "matched"
@@ -1921,8 +1961,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The source specifies both the intended recipients and the purpose of the fountain, with no independent historical evidence attached for that combination."
     },
     "category": "religious",
     "verification": "matched"
@@ -1948,8 +1989,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The primary passage concerns the ark’s place in people’s thoughts and speech, while the record provides no independent source tracing reception or use."
     },
     "category": "religious",
     "verification": "matched"
@@ -1993,7 +2035,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "religious",
@@ -2029,8 +2071,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "No material or historical evidence is linked for the dedicated horse bells and the access to vessels for sacrificial use."
         },
         "category": "religious",
         "verification": "matched"
@@ -2056,8 +2099,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The assessment rests on the cited edition’s reading of the term as a trader, with no translation note or independent account of trading in a functioning sanctuary."
         },
         "category": "religious",
         "verification": "matched"
@@ -2085,8 +2129,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Isaiah describes both new moons and Sabbaths, while the evidence list supplies no attendance data for either observance or its scope."
     },
     "category": "religious",
     "verification": "matched"
@@ -2112,8 +2157,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Micah identifies the ruler’s origin, but the record cites no independent historical evidence for the origin and office of a proposed individual."
     },
     "category": "figure",
     "verification": "matched"
@@ -2139,8 +2185,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "No independent source in the record identifies the ruler, the arrival in Jerusalem and the donkey’s colt together."
     },
     "category": "figure",
     "verification": "matched"
@@ -2166,8 +2213,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The source attributes the ruler’s qualities to divine spirit, a claim for which the record lists no independent historical test or interpretation."
     },
     "category": "figure",
     "verification": "matched"
@@ -2202,8 +2250,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Ezekiel gives the sequence of return and political reunion, while the record lists no historical source identifying the return and subsequent reunification of both kingdoms."
     },
     "category": "political",
     "verification": "matched"
@@ -2229,8 +2278,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute universal divine kingship to Zechariah in the title, since the verse makes a theological claim that a population count cannot test."
     },
     "category": "religious",
     "verification": "matched"
@@ -2256,8 +2306,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Micah depicts instruction coming from Zion, while the record gives no independent study of how a teaching spread or was understood as divine."
     },
     "category": "religious",
     "verification": "matched"
@@ -2283,8 +2334,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Daniel supplies the order of rulers, while the record links no critical history identifying the ten kings or the three displaced rulers."
     },
     "category": "political",
     "verification": "matched"
@@ -2310,8 +2362,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify the opened books in the title as part of Daniel’s vision of a heavenly court, the source of the scene."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2346,8 +2399,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Daniel supplies the judgment and transfer of dominion, while no independent source in the record identifies the judgment as a historical event."
     },
     "category": "political",
     "verification": "matched"
@@ -2373,8 +2427,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute Michael’s action to Daniel in the title, since documenting distress would not identify the actor the passage names."
     },
     "category": "figure",
     "verification": "matched"
@@ -2400,8 +2455,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The heading should attribute the LORD’s combat with Leviathan to Isaiah’s account, which supplies the verse’s religious imagery."
     },
     "category": "cosmic",
     "verification": "matched"
@@ -2427,8 +2483,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The primary text identifies Magog and the isles as targets of fire without a linked independent account identifying that event."
     },
     "category": "natural",
     "verification": "matched"
@@ -2449,12 +2506,12 @@
         "corpus_locator": "https://mechon-mamre.org/p/pt/pt1239.htm"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent account records the summons and gathering on Israel’s mountains in connection with Gog’s defeat.",
+    "status": "after_other_signs",
+    "status_reason": "Ezekiel 39:4 and 39:17–20 make the bodies of Gog’s defeated forces the birds’ and beasts’ food, tying the summons to a defeat for which the record gives no independent historical identification.",
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2490,8 +2547,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute “unclean spirit” to Zechariah in the title, since outward changes in prophetic practice could not independently establish the removal of a spirit."
     },
     "category": "religious",
     "verification": "matched"
@@ -2512,12 +2570,12 @@
         "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence about festival attendance does not document the stipulated absence of rain among the families that did not go.",
+    "status": "after_other_signs",
+    "status_reason": "Zechariah 14:16–19 places the withheld rain in the pilgrimage prescribed for survivors of the attack on Jerusalem, while the record gives no independent evidence of that sequence.",
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "natural",
@@ -2539,12 +2597,12 @@
         "corpus_locator": "Isaiah 60:10"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent account documents both the rebuilding by foreigners and the service of their kings described in the verse.",
+    "status": "partial",
+    "status_reason": "Weksler-Bdolah documents construction of Jerusalem’s walls under Sultan Suleiman, an example of rebuilding under outside rule that does not identify the workers’ ancestry or establish the service of kings described by Isaiah (https://doi.org/10.1515/9781575066592-025).",
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "political",
@@ -2571,8 +2629,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record lacks independent evidence of day-and-night access through Zion’s gates together with the described entry of wealth and rulers."
     },
     "category": "social",
     "verification": "matched"
@@ -2598,8 +2657,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the image of the healing sun to Malachi in the title, since the verse gives no independently observable medical or astronomical criterion."
     },
     "category": "religious",
     "verification": "matched"
@@ -2652,7 +2712,7 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -2679,8 +2739,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The record cites no prices or production series comparing living costs, grape yields and the price of wine in the same place and period."
         },
         "category": "social",
         "verification": "matched"
@@ -2706,8 +2767,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The title appropriately attributes “heresy” to the Mishnah, while the record gives no independent commentary on its meaning or the scope of the claimed absence of rebuke."
         },
         "category": "moral",
         "verification": "matched"
@@ -2728,12 +2790,12 @@
             "corpus_locator": "Mishnah Sotah 9:15"
           }
         ],
-        "status": "not_observed",
-        "status_reason": "No supplied independent source identifies a scholars’ meeting place and documents the use described by the Mishnah.",
+        "status": "not_testable",
+        "status_reason": "“Licentiousness” is the Mishnah translation’s characterization of the meeting place’s use, and the record supplies no criterion by which an observer could independently identify that change.",
         "evidence": [],
         "review": {
           "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-          "claude_audit": null,
+          "claude_audit": "2026-12-12",
           "owner_signoff": null
         },
         "category": "moral",
@@ -2760,8 +2822,9 @@
         "evidence": [],
         "review": {
           "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-          "claude_audit": null,
-          "owner_signoff": null
+          "claude_audit": "2026-12-12",
+          "owner_signoff": null,
+          "audit_note": "The Mishnah describes both itinerant begging and a lack of compassion, while the record lists no independent evidence about the residents or the responses they encountered."
         },
         "category": "social",
         "verification": "matched"
@@ -2798,8 +2861,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Maimonides supplies the order of the king’s establishment and inquiry into lineage, while no independent source identifies that inquiry as a historical event."
     },
     "category": "social",
     "verification": "matched"
@@ -2825,8 +2889,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The account concerns freedom to study Torah, while the record has no independent evidence about coercion across the sages and prophets specified."
     },
     "category": "social",
     "verification": "matched"
@@ -2852,8 +2917,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "No independent allotment records are cited documenting inheritance by lot for resident foreigners with children on the stated terms."
     },
     "category": "social",
     "verification": "matched"
@@ -2883,12 +2949,12 @@
         "corpus_locator": "Ezekiel 36:38"
       }
     ],
-    "status": "not_observed",
-    "status_reason": "The supplied migration figures do not identify ruined settlements, their reconstruction, or their subsequent populations.",
+    "status": "partial",
+    "status_reason": "Geva documents renewed settlement in parts of Jerusalem after its destruction, providing a local comparison with Ezekiel’s broader account of rebuilding and repopulation across the land (https://doi.org/10.1179/0334435514Z.00000000041).",
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -2915,8 +2981,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The assessment refers to vineyards without a linked source, and cultivation alone would not establish the freedom from intimidation described by Micah."
     },
     "category": "social",
     "verification": "matched"
@@ -2942,8 +3009,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "The record cites the proverb in Jeremiah but no independent evidence of its use or disappearance from speech."
     },
     "category": "moral",
     "verification": "matched"
@@ -2969,8 +3037,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the humbling of human pride to Isaiah in the title, since the account supplies a religious appraisal rather than a measurable change in conduct."
     },
     "category": "moral",
     "verification": "matched"
@@ -2996,8 +3065,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Identify “despised” as the characterization in Isaiah, since no independent historical source links a particular servant’s previous status and the royal homage."
     },
     "category": "social",
     "verification": "matched"
@@ -3036,12 +3106,12 @@
         "corpus_locator": "Joel 4:8"
       }
     ],
-    "status": "after_other_signs",
-    "status_reason": "Joel explicitly presents the sale to Sheba as retribution following the earlier sale of Judeans, not as an independently documented transaction.",
+    "status": "not_observed",
+    "status_reason": "Joel describes the sale of Judeans as a past grievance and the sale to Sheba as the response, while the record gives no independent historical evidence for the latter transaction.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
+      "claude_audit": "2026-12-12",
       "owner_signoff": null
     },
     "category": "social",
@@ -3068,8 +3138,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute the LORD’s testimony to Malachi in the title, since wage and rights abuses can be documented independently of the divine act the text describes."
     },
     "category": "moral",
     "verification": "matched"
@@ -3104,8 +3175,9 @@
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
+      "claude_audit": "2026-12-12",
+      "owner_signoff": null,
+      "audit_note": "Attribute “righteous” and “wicked” to Malachi in the title, as the passage supplies both those judgments and the condition preceding the renewed discernment."
     },
     "category": "moral",
     "verification": "matched"

@@ -33,7 +33,7 @@ Each themed pass receives a catalog of known events and excerpts from named edit
 
 The importer distinguishes a match to a specific passage from a hit elsewhere in a book. For newly proposed signs, passages without the required match stay in the research output. The earlier catalog includes 3 Buddhist quotations with known verse numbers and no reusable stored English edition. Their public label is unchecked.
 
-The site offers [search and filters](https://messiah-signs.solarityai.com/signs.html), [cross-tradition comparisons](https://messiah-signs.solarityai.com/compare.html) and individual sign pages. Evidence ratings express the project's published method and never settle a religious claim. 0 complete records have a returned audit. Owner sign-off is recorded separately.
+The site offers [search and filters](https://messiah-signs.solarityai.com/signs.html), [cross-tradition comparisons](https://messiah-signs.solarityai.com/compare.html) and individual sign pages. Evidence ratings express the project's published method and never settle a religious claim. 366 complete records have a returned audit. Owner sign-off is recorded separately.
 
 The [original approved plan](https://github.com/Solarity-AI/messiah-signs-tracker/blob/34dec25dc6b32f0b25fc118d1b9bf350894dacc7/PLAN.md) records the earlier scope and owner decisions.
 

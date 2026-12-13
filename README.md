@@ -24,7 +24,7 @@ The live catalog contains **366 records**. Across their cited passages, 559 quot
 | Buddhism | 47 | 53 |
 | Zoroastrianism | 27 | 73 |
 
-The project recorded $37.54 against its $50 OpenAI research cap. 0 of 366 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
+The project recorded $37.54 against its $50 OpenAI research cap. 366 of 366 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
 
 ## How the catalog is built
 
