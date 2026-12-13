@@ -1,0 +1,438 @@
+[
+  {
+    "id": "JUD-001",
+    "audit_date": "2026-12-12",
+    "reason": "The Iowa account gives the end of Zedekiah’s reign directly, whereas the stored excerpt dates the Temple’s destruction and the Oxford link offers limited access (also identify the edition used for Mishneh Torah, Kings and Wars)."
+  },
+  {
+    "id": "JUD-002",
+    "audit_date": "2026-12-12",
+    "reason": "The museum’s date range concerns the Murashu archive in Babylonia, while Pew’s dates concern migrant population estimates, so distinguish both from dates of the returns (also identify the edition used for Deuteronomy)."
+  },
+  {
+    "id": "JUD-003",
+    "audit_date": "2026-12-12",
+    "reason": "Bourgel gives an alternative final year for the revolt as 135/6 CE, which the displayed end year of 135 omits, and neither date identifies a rebuilt Temple (also identify the edition used for Mishneh Torah, Kings and Wars)."
+  },
+  {
+    "id": "JUD-004",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for Isaiah in the passage label."
+  },
+  {
+    "id": "JUD-005",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "JUD-006",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute Elijah’s coming in the title to the texts and distinguish the historical date of the Passover custom from a date of appearance (also identify the edition used for Mishneh Torah, Kings and Wars)."
+  },
+  {
+    "id": "JUD-007",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the end of foreign rule as a messianic criterion to Shmuel, and identify the relevant pages of Ravitzky’s book for the differing religious interpretations of statehood (also identify the edition used for Berakhot)."
+  },
+  {
+    "id": "JUD-008",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for Mishneh Torah, Kings and Wars in the passage label."
+  },
+  {
+    "id": "JUD-009",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for Sanhedrin in the passage label."
+  },
+  {
+    "id": "JUD-010",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "JUD-011",
+    "audit_date": "2026-12-12",
+    "reason": "Collins dates the persecution in the setting of Daniel’s vision, so the date label should distinguish the persecution from the awakening of the dead."
+  },
+  {
+    "id": "JUD-012",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the gathering for judgment in the title to Joel and date Limor’s first attestation of the Kidron identification to the beginning of the fourth century, as she states on page 283 (also identify the edition used for Joel)."
+  },
+  {
+    "id": "JUD-013",
+    "audit_date": "2026-12-12",
+    "reason": "The journal preview does not establish the full interpretation attributed to Kellner, so identify the supporting page or link Maimonides’ own explanation of the animal imagery (also identify the edition used for Mishneh Torah, Kings and Wars)."
+  },
+  {
+    "id": "JUD-014",
+    "audit_date": "2026-12-12",
+    "reason": "Helman’s study gives 2017 for the commercial vineyards as well as the experimental one, while the stored date excerpt identifies only the experimental vineyard (also identify the edition used for Sanhedrin)."
+  },
+  {
+    "id": "JUD-015",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for Mishnah Sotah in the passage label."
+  },
+  {
+    "id": "JUD-016",
+    "audit_date": "2026-12-12",
+    "reason": "The famine assessment supplies an October–November 2024 observation period for the comparison, distinct from the multiyear sequence in the Talmud (also identify the edition used for Sanhedrin)."
+  },
+  {
+    "id": "JUD-017",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for Joel in the passage label."
+  },
+  {
+    "id": "JUD-018",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for Zechariah in the passage label."
+  },
+  {
+    "id": "JUD-019",
+    "audit_date": "2026-12-12",
+    "reason": "The stored date is that of Herzl’s death, while the historical claim concerns Kook’s subsequent use of the mourning motif in his eulogy (also identify the edition used for Sukkah)."
+  },
+  {
+    "id": "JUD-020",
+    "audit_date": "2026-12-12",
+    "reason": "Gruen’s date is a day of Kislev in December for the probable introduction of the altar, so preserve its stated precision without turning the probable identification into certainty or inferring an era from that excerpt alone."
+  },
+  {
+    "id": "JUD-021",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Ezekiel 47:1–11 places the recovery of aquatic life downstream of the previously described flow from the sanctuary, while the record cites no evidence identifying such a river and verse 11 exempts the marshes."
+  },
+  {
+    "id": "JUD-022",
+    "audit_date": "2026-12-12",
+    "reason": "The record links no geological source documenting the separation of the Mount of Olives in the stated directions and the formation of the valley."
+  },
+  {
+    "id": "JUD-023",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the punishment of the heavenly host to Isaiah in the heading and distinguish that action from a measurable change in the sky."
+  },
+  {
+    "id": "JUD-024",
+    "audit_date": "2026-12-12",
+    "reason": "The only citation describes the signs in Joel, without an independent source identifying the blood, fire and smoke together in the stated setting."
+  },
+  {
+    "id": "JUD-025",
+    "audit_date": "2026-12-12",
+    "reason": "The rationale invokes an eclipse without linking any observations, and the cited verse concerns the withdrawal of starlight as well as the sun and moon."
+  },
+  {
+    "id": "JUD-026",
+    "audit_date": "2026-12-12",
+    "reason": "The title should attribute the voice and cosmic shaking to Joel, since an independently measured earthquake would establish neither the cause nor the stated scope."
+  },
+  {
+    "id": "JUD-027",
+    "audit_date": "2026-12-12",
+    "reason": "The source names both the sanctuary and the valley of Shittim, while no cited hydrological or historical account traces that route."
+  },
+  {
+    "id": "JUD-028",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Ezekiel 38:18–20 places the earthquake and collapse in response to Gog’s invasion, for which the record gives no independently identified historical occurrence."
+  },
+  {
+    "id": "JUD-029",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Ezekiel 38:18–22 sets these judgments against Gog’s forces in response to their invasion, and the record gives no independent account identifying that prerequisite."
+  },
+  {
+    "id": "JUD-030",
+    "audit_date": "2026-12-12",
+    "reason": "The verse identifies the exceptional day with the LORD, while the record links no independent source for an evening that meets its other conditions."
+  },
+  {
+    "id": "JUD-031",
+    "audit_date": "2026-12-12",
+    "reason": "Zechariah supplies the two directions and seasons, while the record links no independent water observations tracing both branches from Jerusalem."
+  },
+  {
+    "id": "JUD-032",
+    "audit_date": "2026-12-12",
+    "reason": "No topographic evidence is attached for changes across the tract from Geba to Rimmon together with a rise in Jerusalem’s relative elevation."
+  },
+  {
+    "id": "JUD-033",
+    "audit_date": "2026-12-12",
+    "reason": "The account in Isaiah is the only citation for both the sea inlet and the sevenfold division that allows the crossing."
+  },
+  {
+    "id": "JUD-034",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the exaltation of the mountain to Isaiah and Micah in the title, since the texts allow a question of preeminence as well as physical elevation."
+  },
+  {
+    "id": "JUD-035",
+    "audit_date": "2026-12-12",
+    "reason": "No independent source in the record connects a horn blast with the return of people from both places named by Isaiah."
+  },
+  {
+    "id": "JUD-036",
+    "audit_date": "2026-12-12",
+    "reason": "The record provides Isaiah’s image of Jesse’s root without independent evidence for nations seeking the particular figure intended."
+  },
+  {
+    "id": "JUD-037",
+    "audit_date": "2026-12-12",
+    "reason": "The title should attribute the outpouring of divine spirit to Joel, whose account names servants and handmaids without offering an independent test of that claim."
+  },
+  {
+    "id": "JUD-038",
+    "audit_date": "2026-12-12",
+    "reason": "Keep the title’s account of the LORD’s Temple visit attributed to Malachi, the source that places it after the messenger’s preparation."
+  },
+  {
+    "id": "JUD-039",
+    "audit_date": "2026-12-12",
+    "new_status": "partial",
+    "reason": "The Metropolitan Museum documents Sennacherib’s attack on Lachish in Judah, matching the incursion in Micah’s wording, while no cited evidence identifies the seven shepherds and eight princes (https://www.metmuseum.org/art/collection/search/323163)."
+  },
+  {
+    "id": "JUD-040",
+    "audit_date": "2026-12-12",
+    "reason": "Zephaniah supplies the locations of the sounds, while the record links no independent account placing all three in a single episode."
+  },
+  {
+    "id": "JUD-041",
+    "audit_date": "2026-12-12",
+    "reason": "The verse describes sheltering underground, but no cited independent source connects a particular refuge with the circumstances in Isaiah."
+  },
+  {
+    "id": "JUD-042",
+    "audit_date": "2026-12-12",
+    "reason": "The account names two kinds of cult images and their disposal, with no linked archaeological or documentary evidence for that act."
+  },
+  {
+    "id": "JUD-043",
+    "audit_date": "2026-12-12",
+    "reason": "Zechariah describes both horses and riders, while the record cites no independent evidence that both sustained the specified afflictions in the attack."
+  },
+  {
+    "id": "JUD-044",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "In the cited JPS translation, Zechariah 14:4–5 places the flight toward Azel through the valley opened by the preceding split of the Mount of Olives, for which the record cites no geological match."
+  },
+  {
+    "id": "JUD-045",
+    "audit_date": "2026-12-12",
+    "reason": "The record links no independent account identifying the attackers and their turning against one another in the setting of Zechariah’s oracle."
+  },
+  {
+    "id": "JUD-046",
+    "audit_date": "2026-12-12",
+    "reason": "Ezekiel supplies the order of Gog’s fall, the marking of bones and burial, while the record has no independent account identifying those events at the named valley."
+  },
+  {
+    "id": "JUD-047",
+    "audit_date": "2026-12-12",
+    "reason": "The source specifies both the intended recipients and the purpose of the fountain, with no independent historical evidence attached for that combination."
+  },
+  {
+    "id": "JUD-048",
+    "audit_date": "2026-12-12",
+    "reason": "The primary passage concerns the ark’s place in people’s thoughts and speech, while the record provides no independent source tracing reception or use."
+  },
+  {
+    "id": "JUD-049",
+    "audit_date": "2026-12-12",
+    "reason": "No material or historical evidence is linked for the dedicated horse bells and the access to vessels for sacrificial use."
+  },
+  {
+    "id": "JUD-050",
+    "audit_date": "2026-12-12",
+    "reason": "The assessment rests on the cited edition’s reading of the term as a trader, with no translation note or independent account of trading in a functioning sanctuary."
+  },
+  {
+    "id": "JUD-051",
+    "audit_date": "2026-12-12",
+    "reason": "The record links the prophetic texts but gives no historical evidence identifying the pilgrimage of all nations in the passages."
+  },
+  {
+    "id": "JUD-052",
+    "audit_date": "2026-12-12",
+    "reason": "Isaiah describes both new moons and Sabbaths, while the evidence list supplies no attendance data for either observance or its scope."
+  },
+  {
+    "id": "JUD-053",
+    "audit_date": "2026-12-12",
+    "reason": "Micah identifies the ruler’s origin, but the record cites no independent historical evidence for the origin and office of a proposed individual."
+  },
+  {
+    "id": "JUD-054",
+    "audit_date": "2026-12-12",
+    "reason": "No independent source in the record identifies the ruler, the arrival in Jerusalem and the donkey’s colt together."
+  },
+  {
+    "id": "JUD-055",
+    "audit_date": "2026-12-12",
+    "reason": "The source attributes the ruler’s qualities to divine spirit, a claim for which the record lists no independent historical test or interpretation."
+  },
+  {
+    "id": "JUD-056",
+    "audit_date": "2026-12-12",
+    "reason": "Ezekiel gives the sequence of return and political reunion, while the record lists no historical source identifying the return and subsequent reunification of both kingdoms."
+  },
+  {
+    "id": "JUD-057",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute universal divine kingship to Zechariah in the title, since the verse makes a theological claim that a population count cannot test."
+  },
+  {
+    "id": "JUD-058",
+    "audit_date": "2026-12-12",
+    "reason": "Micah depicts instruction coming from Zion, while the record gives no independent study of how a teaching spread or was understood as divine."
+  },
+  {
+    "id": "JUD-059",
+    "audit_date": "2026-12-12",
+    "reason": "Daniel supplies the order of rulers, while the record links no critical history identifying the ten kings or the three displaced rulers."
+  },
+  {
+    "id": "JUD-060",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the opened books in the title as part of Daniel’s vision of a heavenly court, the source of the scene."
+  },
+  {
+    "id": "JUD-061",
+    "audit_date": "2026-12-12",
+    "reason": "Daniel supplies the judgment and transfer of dominion, while no independent source in the record identifies the judgment as a historical event."
+  },
+  {
+    "id": "JUD-062",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute Michael’s action to Daniel in the title, since documenting distress would not identify the actor the passage names."
+  },
+  {
+    "id": "JUD-063",
+    "audit_date": "2026-12-12",
+    "reason": "The heading should attribute the LORD’s combat with Leviathan to Isaiah’s account, which supplies the verse’s religious imagery."
+  },
+  {
+    "id": "JUD-064",
+    "audit_date": "2026-12-12",
+    "reason": "The primary text identifies Magog and the isles as targets of fire without a linked independent account identifying that event."
+  },
+  {
+    "id": "JUD-065",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Ezekiel 39:4 and 39:17–20 make the bodies of Gog’s defeated forces the birds’ and beasts’ food, tying the summons to a defeat for which the record gives no independent historical identification."
+  },
+  {
+    "id": "JUD-066",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute “unclean spirit” to Zechariah in the title, since outward changes in prophetic practice could not independently establish the removal of a spirit."
+  },
+  {
+    "id": "JUD-067",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Zechariah 14:16–19 places the withheld rain in the pilgrimage prescribed for survivors of the attack on Jerusalem, while the record gives no independent evidence of that sequence."
+  },
+  {
+    "id": "JUD-068",
+    "audit_date": "2026-12-12",
+    "new_status": "partial",
+    "reason": "Weksler-Bdolah documents construction of Jerusalem’s walls under Sultan Suleiman, an example of rebuilding under outside rule that does not identify the workers’ ancestry or establish the service of kings described by Isaiah (https://doi.org/10.1515/9781575066592-025)."
+  },
+  {
+    "id": "JUD-069",
+    "audit_date": "2026-12-12",
+    "reason": "The record lacks independent evidence of day-and-night access through Zion’s gates together with the described entry of wealth and rulers."
+  },
+  {
+    "id": "JUD-070",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the image of the healing sun to Malachi in the title, since the verse gives no independently observable medical or astronomical criterion."
+  },
+  {
+    "id": "JUD-071",
+    "audit_date": "2026-12-12",
+    "reason": "The record cites no prices or production series comparing living costs, grape yields and the price of wine in the same place and period."
+  },
+  {
+    "id": "JUD-072",
+    "audit_date": "2026-12-12",
+    "reason": "The title appropriately attributes “heresy” to the Mishnah, while the record gives no independent commentary on its meaning or the scope of the claimed absence of rebuke."
+  },
+  {
+    "id": "JUD-073",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "“Licentiousness” is the Mishnah translation’s characterization of the meeting place’s use, and the record supplies no criterion by which an observer could independently identify that change."
+  },
+  {
+    "id": "JUD-074",
+    "audit_date": "2026-12-12",
+    "reason": "The Mishnah describes both itinerant begging and a lack of compassion, while the record lists no independent evidence about the residents or the responses they encountered."
+  },
+  {
+    "id": "JUD-075",
+    "audit_date": "2026-12-12",
+    "reason": "Maimonides supplies the order of the king’s establishment and inquiry into lineage, while no independent source identifies that inquiry as a historical event."
+  },
+  {
+    "id": "JUD-076",
+    "audit_date": "2026-12-12",
+    "reason": "The account concerns freedom to study Torah, while the record has no independent evidence about coercion across the sages and prophets specified."
+  },
+  {
+    "id": "JUD-077",
+    "audit_date": "2026-12-12",
+    "reason": "No independent allotment records are cited documenting inheritance by lot for resident foreigners with children on the stated terms."
+  },
+  {
+    "id": "JUD-078",
+    "audit_date": "2026-12-12",
+    "new_status": "partial",
+    "reason": "Geva documents renewed settlement in parts of Jerusalem after its destruction, providing a local comparison with Ezekiel’s broader account of rebuilding and repopulation across the land (https://doi.org/10.1179/0334435514Z.00000000041)."
+  },
+  {
+    "id": "JUD-079",
+    "audit_date": "2026-12-12",
+    "reason": "The assessment refers to vineyards without a linked source, and cultivation alone would not establish the freedom from intimidation described by Micah."
+  },
+  {
+    "id": "JUD-080",
+    "audit_date": "2026-12-12",
+    "reason": "The record cites the proverb in Jeremiah but no independent evidence of its use or disappearance from speech."
+  },
+  {
+    "id": "JUD-081",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the humbling of human pride to Isaiah in the title, since the account supplies a religious appraisal rather than a measurable change in conduct."
+  },
+  {
+    "id": "JUD-082",
+    "audit_date": "2026-12-12",
+    "reason": "Identify “despised” as the characterization in Isaiah, since no independent historical source links a particular servant’s previous status and the royal homage."
+  },
+  {
+    "id": "JUD-083",
+    "audit_date": "2026-12-12",
+    "new_status": "not_observed",
+    "reason": "Joel describes the sale of Judeans as a past grievance and the sale to Sheba as the response, while the record gives no independent historical evidence for the latter transaction."
+  },
+  {
+    "id": "JUD-084",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the LORD’s testimony to Malachi in the title, since wage and rights abuses can be documented independently of the divine act the text describes."
+  },
+  {
+    "id": "JUD-085",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute “righteous” and “wicked” to Malachi in the title, as the passage supplies both those judgments and the condition preceding the renewed discernment."
+  }
+]

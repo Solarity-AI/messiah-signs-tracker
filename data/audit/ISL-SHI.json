@@ -1,0 +1,425 @@
+[
+  {
+    "id": "ISL-SHI-001",
+    "audit_date": "2026-12-12",
+    "new_status": "not_observed",
+    "reason": "Shaddel links the Sufyani tradition to Abu Muhammad Ziyad’s revolt in 132 AH, while the historical account gives no evidence of his army carrying out the attack on Medina described by al-Nuʿmani."
+  },
+  {
+    "id": "ISL-SHI-002",
+    "audit_date": "2026-12-12",
+    "reason": "Pargoo places Ahmad al-Hassan’s public claim after the 2003 invasion, a relative date for the claim rather than the date of a Yamani appearance."
+  },
+  {
+    "id": "ISL-SHI-003",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the identification of the Imam by a heavenly voice to the reports in the heading, since the cited scholarship documents the tradition."
+  },
+  {
+    "id": "ISL-SHI-004",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Al-Nuʿmani places the sinking after al-Qa’im flees to Mecca and the pursuers reach al-Bayda, whereas the Syrian army in the historical campaign of 683 reached Mecca and besieged it."
+  },
+  {
+    "id": "ISL-SHI-005",
+    "audit_date": "2026-12-12",
+    "new_status": "disputed"
+  },
+  {
+    "id": "ISL-SHI-006",
+    "audit_date": "2026-12-12",
+    "reason": "Label 874–940 as the chronology assigned to the Minor Occultation in Twelver tradition and distinguish it from the historical succession crisis."
+  },
+  {
+    "id": "ISL-SHI-007",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "ISL-SHI-008",
+    "audit_date": "2026-12-12",
+    "reason": "Bosworth gives the night of 24–25 September 813 for al-Amin’s death, which should be distinguished from al-Ma’mun’s accession when specifying the endpoint of the war."
+  },
+  {
+    "id": "ISL-SHI-009",
+    "audit_date": "2026-12-12",
+    "new_status": "not_observed"
+  },
+  {
+    "id": "ISL-SHI-010",
+    "audit_date": "2026-12-12",
+    "reason": "Jiwa dates the raising of the banners outside Marw to 15 June 747, so retain that source’s attribution rather than presenting an exact day as agreed across histories."
+  },
+  {
+    "id": "ISL-SHI-011",
+    "audit_date": "2026-12-12",
+    "new_status": "not_observed"
+  },
+  {
+    "id": "ISL-SHI-012",
+    "audit_date": "2026-12-12",
+    "reason": "AFP dates NASA’s reply about the claimed western sunrise to 20 February 2019, which dates the correspondence rather than an astronomical reversal."
+  },
+  {
+    "id": "ISL-SHI-013",
+    "audit_date": "2026-12-12",
+    "reason": "The World Bank dates entry into Kenya to 28 December 2019 and formation of new swarms to April 2020, without identifying April as the end of the outbreak."
+  },
+  {
+    "id": "ISL-SHI-014",
+    "audit_date": "2026-12-12",
+    "reason": "Frame Jesus’s descent and prayer in the title as al-Saduq’s account, since Iranica documents the expectation within the tradition."
+  },
+  {
+    "id": "ISL-SHI-015",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the return of the dead in the heading to the teaching of rajʿa, for which the cited survey records different interpretations."
+  },
+  {
+    "id": "ISL-SHI-016",
+    "audit_date": "2026-12-12",
+    "reason": "Use the term “deceiver” as a description attributed to the reports and keep Ibn Sayyad’s contested identification distinct from it."
+  },
+  {
+    "id": "ISL-SHI-017",
+    "audit_date": "2026-12-12",
+    "reason": "Cook’s dates belong to the Mongol campaigns to which some writers applied this imagery, without dating a release of Gog and Magog."
+  },
+  {
+    "id": "ISL-SHI-018",
+    "audit_date": "2026-12-12",
+    "reason": "The date check reports that the scholarly entry could not be retrieved, so it does not establish that the source gives no date."
+  },
+  {
+    "id": "ISL-SHI-019",
+    "audit_date": "2026-12-12",
+    "reason": "The quoted report is cited without a grade or a named grader in the supplied edition."
+  },
+  {
+    "id": "ISL-SHI-020",
+    "audit_date": "2026-12-12",
+    "reason": "The report supplies the order of assembly and homage but the record gives no independent account identifying the prior assembly (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-021",
+    "audit_date": "2026-12-12",
+    "reason": "The quoted report is cited without a grade or a named grader in the supplied edition."
+  },
+  {
+    "id": "ISL-SHI-022",
+    "audit_date": "2026-12-12",
+    "reason": "The cited report describes the hand while the evidence list contains no independent observation of it (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-023",
+    "audit_date": "2026-12-12",
+    "reason": "The account of an eastern fire gives direction and duration, while the record links no dated observations of the phenomenon (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-024",
+    "audit_date": "2026-12-12",
+    "reason": "The rationale invokes Abbasid succession history but the evidence list is empty and the rider’s announcement at Arafat has no historical citation here (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-025",
+    "audit_date": "2026-12-12",
+    "new_status": "partial",
+    "reason": "Jonas Borsch documents the earthquake at Antioch in the northern Levant in 526 and examines uncertainty about its mortality, while the evidence does not establish al-Nuʿmani’s full death toll and sequence (https://doi.org/10.1525/sla.2023.7.2.201)."
+  },
+  {
+    "id": "ISL-SHI-026",
+    "audit_date": "2026-12-12",
+    "reason": "The primary report places the riders after the earthquake, while the record links no independent account identifying their arrival (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-027",
+    "audit_date": "2026-12-12",
+    "reason": "The sinking of Harasta follows the terror in the cited text, with no historical comparison documenting that prerequisite (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-028",
+    "audit_date": "2026-12-12",
+    "reason": "The record cites no independent evidence identifying the figure from Kufa and connecting him to the killing of the delegation (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-029",
+    "audit_date": "2026-12-12",
+    "reason": "The movement of al-Hasani’s troops is attributed to the report, with no historical source identifying this particular military action (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-030",
+    "audit_date": "2026-12-12",
+    "reason": "The report places the hunger before the rising and the terror after it, so the later status applies to the terror alone and neither event has an independent source here (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-031",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "The passage pairs deaths from fighting and plague without specifying the place, interval or scale by which an observer could distinguish the episode from other periods of war and disease."
+  },
+  {
+    "id": "ISL-SHI-032",
+    "audit_date": "2026-12-12",
+    "reason": "The report supplies the three-place itinerary and the record lacks a source documenting one fire along that route (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-033",
+    "audit_date": "2026-12-12",
+    "new_status": "partial",
+    "reason": "Hugh Kennedy documents Qays participation in the battle of Marj Rahit in 684, while al-Nuʿmani’s report gives no opponent or site that would identify that battle with the one it describes (The Origins of the Qays-Yaman Dispute in Bilad al-Sham)."
+  },
+  {
+    "id": "ISL-SHI-034",
+    "audit_date": "2026-12-12",
+    "reason": "The evidence list contains neither a genealogy for the banner bearer nor an independent account of its handover (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-035",
+    "audit_date": "2026-12-12",
+    "reason": "The longer report also gives a relative interval of 150 years, which belongs to the text and supplies no independently established calendar date for the merchants’ numbers or profits (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-036",
+    "audit_date": "2026-12-12",
+    "reason": "The record offers no lending data or independent commentary defining which practices fall under the report’s term for usury (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-037",
+    "audit_date": "2026-12-12",
+    "reason": "The source describes a change in family relations, without a linked independent reference establishing the scope of denial of kinship (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-038",
+    "audit_date": "2026-12-12",
+    "reason": "The report describes a perception of the crescent and the record supplies no measurement or observations tied to a particular sighting (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-039",
+    "audit_date": "2026-12-12",
+    "reason": "The cited text links low yield to blessing, while there is no independently identified harvest or geographic comparator in the record (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-040",
+    "audit_date": "2026-12-12",
+    "reason": "The text names two figures but the record cites no independent history documenting both risings in the specified setting (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-041",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Al-Nuʿmani makes the weapons prohibition conditional on the Yamani’s rising, and reports about a modern claimant to that title give no independent account of the prohibition."
+  },
+  {
+    "id": "ISL-SHI-042",
+    "audit_date": "2026-12-12",
+    "new_status": "documented",
+    "reason": "Histories of the Third Fitna document the Umayyad succession struggle, weakening of the dynasty and Abbasid takeover in the order described in this clause (A Generational Explanation of the Third Fitna, in Between Rebels and Rulers in the Early Islamicate World, https://doi.org/10.3366/jj.17381659)."
+  },
+  {
+    "id": "ISL-SHI-043",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "The preceding Abbasid civil war is historically attested, but the report identifies neither the populations meant by east and west nor a conflict by which their disagreement could be tested."
+  },
+  {
+    "id": "ISL-SHI-044",
+    "audit_date": "2026-12-12",
+    "reason": "Al-Qa’im’s stop outside Mecca precedes the petition within the report, with no independent source for that stop or the subsequent homage (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-045",
+    "audit_date": "2026-12-12",
+    "reason": "The killing follows al-Hasani’s rising in the cited report, while the record supplies no independent evidence of the rising or the killing (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-046",
+    "audit_date": "2026-12-12",
+    "reason": "The text refers to all classes without defining them, and the record cites no historical scheme against which universal participation in rule could be counted (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-047",
+    "audit_date": "2026-12-12",
+    "reason": "The record gives the two endpoints but cites no historical source identifying a particular killing between them (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-048",
+    "audit_date": "2026-12-12",
+    "reason": "The source places the three named armies after the ruin of Sham, a particular sequence for which no historical evidence is attached (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-049",
+    "audit_date": "2026-12-12",
+    "reason": "The cited report makes the transformation conditional on surviving the sinking, with no independent account identifying those survivors (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-050",
+    "audit_date": "2026-12-12",
+    "reason": "The report ties rule of the five districts to the preceding rising and fighting, for which no independent campaign history is attached (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-051",
+    "audit_date": "2026-12-12",
+    "reason": "The named place can be identified with historical Circesium, but the record cites no independent account of a battle there between the two named parties (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-052",
+    "audit_date": "2026-12-12",
+    "reason": "The record gives no observation date, sky positions or independent astronomical identification for this configuration (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-053",
+    "audit_date": "2026-12-12",
+    "reason": "The account links two successive years, while the record supplies no harvest evidence and no independent identification of the reappearance the next year (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-054",
+    "audit_date": "2026-12-12",
+    "reason": "The record cites no independently documented famine in Kufa with mortality assessed by the allegiance of the victims (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-055",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "The report attributes the summons to a heavenly caller, a source that observations of sound or of animals feeding cannot independently identify."
+  },
+  {
+    "id": "ISL-SHI-056",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Al-Tusi’s report makes this illumination conditional on al-Qa’im’s rising, and the specific reference to sunlight in the heading follows the English translation’s interpretation of what people no longer need."
+  },
+  {
+    "id": "ISL-SHI-057",
+    "audit_date": "2026-12-12",
+    "reason": "The rainfall and plant growth are attributed to the Mahdi’s advent in the report, with no independent basis given for attaching that purpose to weather or vegetation data (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-058",
+    "audit_date": "2026-12-12",
+    "reason": "The journey after the rising is explicit in the primary source, while the record lists no independent account of fountains at each stop (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-059",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the response of the sun and moon to al-Tusi’s report in the title, since the record supplies no observable criterion for identifying a reply (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-060",
+    "audit_date": "2026-12-12",
+    "reason": "Keep the claim attributed to al-Tusi’s report and distinguish the English edition’s “each person” from the Arabic reference to a man fathering sons (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-061",
+    "audit_date": "2026-12-12",
+    "reason": "The report lists smoke before Judgment Day but gives no identifying characteristics or independent comparison by which to select one occurrence (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-062",
+    "audit_date": "2026-12-12",
+    "reason": "The primary report gives a direction without a reference point, and the record lists no geological observation identifying the rupture (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-063",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "The English translation gives the Arabian Gulf while the cited Arabic names the Arabian Peninsula and lists Jesus’s descent before both sinkings, with no specific site or time by which this sinking could be identified."
+  },
+  {
+    "id": "ISL-SHI-064",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute “sea of Adn” to the English translation, since the Arabic refers to the depths of Aden and the record cites no independently identified fire (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-065",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the heading’s labels “liars” and “the truthful” to the report, which supplies no independent measure of the described change in trust (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-066",
+    "audit_date": "2026-12-12",
+    "reason": "The report describes an attitude toward killing, while the record lists no independently measured attitude or comparison population (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-067",
+    "audit_date": "2026-12-12",
+    "reason": "The source supplies the judgment of prevalence and the record gives no independent definition, population or time series to evaluate it (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-068",
+    "audit_date": "2026-12-12",
+    "reason": "The report supplies the designation “wicked” and the record cites no independent source establishing which speakers were feared or how widely (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-069",
+    "audit_date": "2026-12-12",
+    "reason": "Iranica dates the delegate’s reported letter in Twelver tradition to 329 AH/940 CE, a date for that tradition about the letter rather than for a change of heart (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-070",
+    "audit_date": "2026-12-12",
+    "reason": "The empty date-check list leaves the date unverified, and the article concerns the motif of sifting rather than an observed change in membership (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-071",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the characterization of the brothers’ conduct as oppression to the report in the heading, as no independently identified episode is cited (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-072",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "The report attributes greed to the public following a dynastic split, but historical evidence of the split alone cannot measure that motive."
+  },
+  {
+    "id": "ISL-SHI-073",
+    "audit_date": "2026-12-12",
+    "reason": "The record lists no independent price or food-security evidence identifying the affected believers in the setting of the reports (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-074",
+    "audit_date": "2026-12-12",
+    "reason": "The record lacks an independently identified community and evidence for both its loss of standing and its loss of support (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-075",
+    "audit_date": "2026-12-12",
+    "reason": "The two sanctuaries are named within the report, while the record contains no independent account linking recourse to them with the specified preceding events (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-076",
+    "audit_date": "2026-12-12",
+    "reason": "The report makes the bounty outside Kufa the condition for the neighbor’s betrayal, and the evidence list names no independent source for the bounty (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-077",
+    "audit_date": "2026-12-12",
+    "reason": "The record cites no survey or personal testimony identifying the group or extent of the despair described in the source (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-078",
+    "audit_date": "2026-12-12",
+    "reason": "The primary account includes an unnamed transmitter, while the record cites no independent testimony from the twelve or from people who rejected their reports (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-079",
+    "audit_date": "2026-12-12",
+    "reason": "The primary report places the cursing after the harm and appearance of the banner, a sequence for which no independent source is supplied (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-080",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Al-Nuʿmani’s report places the rejection at al-Qa’im’s rising, while Poonawala records youthful appearance as an expectation and supplies no historical date for such an encounter."
+  },
+  {
+    "id": "ISL-SHI-081",
+    "audit_date": "2026-12-12",
+    "reason": "Al-Qa’im’s rising is the condition for the distribution in the text, and the record supplies no independent evidence identifying a distribution by that figure (the excerpt also lacks an attributed hadith grading)."
+  },
+  {
+    "id": "ISL-SHI-082",
+    "audit_date": "2026-12-12",
+    "reason": "The report associates relocation with al-Qa’im’s entry into Kufa, while the record provides no independent source linking a migration to that entry (the excerpt also lacks an attributed hadith grading)."
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "CHR-001",
+    "audit_date": "2026-12-12",
+    "reason": "The museum dates the invasion and the declarations of war to 1 and 3 September 1939 respectively, so these belong to separate events rather than a continuous interval."
+  },
+  {
+    "id": "CHR-002",
+    "audit_date": "2026-12-12",
+    "new_status": "documented"
+  },
+  {
+    "id": "CHR-003",
+    "audit_date": "2026-12-12",
+    "new_status": "documented"
+  },
+  {
+    "id": "CHR-004",
+    "audit_date": "2026-12-12",
+    "new_status": "documented"
+  },
+  {
+    "id": "CHR-005",
+    "audit_date": "2026-12-12",
+    "new_status": "documented"
+  },
+  {
+    "id": "CHR-006",
+    "audit_date": "2026-12-12",
+    "reason": "The excavation’s Temple-destruction date supplies historical context for the fallen masonry, while Geva provides the direct account of the dismantling."
+  },
+  {
+    "id": "CHR-007",
+    "audit_date": "2026-12-12",
+    "new_status": "partial"
+  },
+  {
+    "id": "CHR-008",
+    "audit_date": "2026-12-12",
+    "new_status": "partial"
+  },
+  {
+    "id": "CHR-009",
+    "audit_date": "2026-12-12",
+    "reason": "The Xi’an inscription distinguishes the mission’s arrival in 635 from the monument’s erection in 781, and the evidence date refers specifically to the arrival."
+  },
+  {
+    "id": "CHR-010",
+    "audit_date": "2026-12-12",
+    "reason": "Gigot dates Caligula’s order for a statue to about 40 CE and distinguishes the order from an installation, so the date belongs only to that proposed identification."
+  },
+  {
+    "id": "CHR-011",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "CHR-012",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs"
+  },
+  {
+    "id": "CHR-013",
+    "audit_date": "2026-12-12",
+    "reason": "The heading should attribute the Son of Man’s appearance in the clouds to Matthew and Revelation, as the summary does."
+  },
+  {
+    "id": "CHR-014",
+    "audit_date": "2026-12-12",
+    "reason": "The title can attribute the raising of the dead at the trumpet to Paul, whose letters supply the claim."
+  },
+  {
+    "id": "CHR-015",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs"
+  },
+  {
+    "id": "CHR-016",
+    "audit_date": "2026-12-12",
+    "reason": "Pew’s report identifies the Spanish result with the Spring 2024 Global Attitudes Survey, which dates the measurement while leaving each respondent’s departure date unknown."
+  },
+  {
+    "id": "CHR-017",
+    "audit_date": "2026-12-12",
+    "reason": "Tooth identifies the Protestant Reformers and names the Westminster Confession as an example, so the evidence date can preserve the named Reformation period for that interpretation."
+  },
+  {
+    "id": "CHR-018",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "CHR-019",
+    "audit_date": "2026-12-12",
+    "reason": "The 1949–2019 interval refers to a survey series in the study and should be distinguished from the separate finding about perceptions across at least 60 nations."
+  },
+  {
+    "id": "CHR-020",
+    "audit_date": "2026-12-12",
+    "new_status": "partial"
+  },
+  {
+    "id": "CHR-021",
+    "audit_date": "2026-12-12",
+    "reason": "The heading should identify “antichrists” as the letter writer’s designation for opponents, as the summary already does."
+  },
+  {
+    "id": "CHR-022",
+    "audit_date": "2026-12-12",
+    "reason": "Pew’s 2006 label dates the survey of reported experiences and supplies no date for the experiences themselves."
+  },
+  {
+    "id": "CHR-023",
+    "audit_date": "2026-12-12",
+    "reason": "The publisher’s excerpt dates Russell’s lecture to 6 March 1927, so the evidence can preserve the stated day."
+  },
+  {
+    "id": "CHR-024",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "CHR-025",
+    "audit_date": "2026-12-12",
+    "reason": "Turner’s Oxford abstract dates the Protestant interpretations it surveys to 1516–1700, which dates those readings and leaves the events in the vision undated."
+  },
+  {
+    "id": "CHR-026",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "CHR-027",
+    "audit_date": "2026-12-12",
+    "reason": "The cited abstract concerns Roman coin marks and supplies historical context, while the record has no independent example of a compulsory bodily mark governing trade."
+  },
+  {
+    "id": "CHR-028",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "CHR-029",
+    "audit_date": "2026-12-12",
+    "new_status": "disputed",
+    "reason": "Matthew 17:10–13 reports the disciples’ identification of Elijah with John the Baptist, while Walter Kaiser’s study of Malachi surveys Christian interpreters who also expect a future forerunner (https://biblicalelearning.org/wp-content/uploads/2022/01/Kaiser-Elijah-Malachi-GTJ.pdf)."
+  },
+  {
+    "id": "CHR-030",
+    "audit_date": "2026-12-12",
+    "new_status": "disputed",
+    "reason": "An early Christian commentary identifies the fourth kingdom as Rome, while another reading identifies it as the Greek empire, a disagreement documented in Church History (https://doi.org/10.1017/S0009640721002158)."
+  },
+  {
+    "id": "CHR-031",
+    "audit_date": "2026-12-12",
+    "reason": "The primary passage supports the description of horns and speech, but the record supplies no commentary on historical identifications of the figure."
+  },
+  {
+    "id": "CHR-032",
+    "audit_date": "2026-12-12",
+    "reason": "The record supplies Revelation’s description of shared authority for one hour, with no independent identification of the ten rulers or the occasion."
+  },
+  {
+    "id": "CHR-033",
+    "audit_date": "2026-12-12",
+    "reason": "Revelation supplies the order of the war and the Lamb’s victory, while John supplies a title and neither citation independently documents the battle."
+  },
+  {
+    "id": "CHR-034",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the judgment of the dead in the title to John’s Gospel, which is the source for both verdicts."
+  },
+  {
+    "id": "CHR-035",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "Revelation describes a healed wound on a figure in a vision and gives no independent way to identify the beast from a reported injury or recovery."
+  },
+  {
+    "id": "CHR-036",
+    "audit_date": "2026-12-12",
+    "reason": "The title should attribute the source of the disciples’ words to Mark’s account, which is the only source listed for that claim."
+  },
+  {
+    "id": "CHR-037",
+    "audit_date": "2026-12-12",
+    "reason": "Luke supplies the saying about the disciples’ longing, while the record gives no independent testimony about their private experience."
+  },
+  {
+    "id": "CHR-038",
+    "audit_date": "2026-12-12",
+    "reason": "Matthew supplies the comparison with the flood and the record gives no historical measure of the foreknowledge at issue."
+  },
+  {
+    "id": "CHR-039",
+    "audit_date": "2026-12-12",
+    "reason": "Micah joins the mountain’s exaltation to the movement of peoples, while the record offers neither independent pilgrimage evidence nor a basis for choosing between physical elevation and preeminence."
+  },
+  {
+    "id": "CHR-040",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "Daniel 7:12 depicts continued life after dominion ends without identifying a historical test for the beasts’ lifespans, and the cited Johnson article concerns Jewish sign prophets rather than this interpretation of Daniel."
+  },
+  {
+    "id": "CHR-041",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Mark 13:19 and 13:24–26 place the shaking of the heavenly powers after the unparalleled distress described in the discourse, for which the record identifies no independent match."
+  },
+  {
+    "id": "CHR-042",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "A red-looking Moon can be observed, but neither Joel nor Acts supplies an astronomical criterion connecting its imagery to the day of the Lord (compare the NASA eclipse evidence in JUD-017)."
+  },
+  {
+    "id": "CHR-043",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs"
+  },
+  {
+    "id": "CHR-044",
+    "audit_date": "2026-12-12",
+    "reason": "Revelation supplies the trumpet sequence, while the record has no independent observation identifying the earlier trumpet events or the specified loss of light."
+  },
+  {
+    "id": "CHR-045",
+    "audit_date": "2026-12-12",
+    "reason": "The primary source calls the woman a figure seen in heaven, a setting the title should attribute to Revelation’s vision."
+  },
+  {
+    "id": "CHR-046",
+    "audit_date": "2026-12-12",
+    "reason": "Revelation supplies the sequence of the fifth bowl and the darkness, with no independent evidence identifying the kingdom or the preceding bowls."
+  },
+  {
+    "id": "CHR-047",
+    "audit_date": "2026-12-12",
+    "reason": "Second Peter gives the textual description, while the record lists no independent source for a corresponding event."
+  },
+  {
+    "id": "CHR-048",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Ezekiel 38:18–20 places the collapse in response to Gog’s invasion, and the record cites no independent account identifying that invasion or linking a measured earthquake to it."
+  },
+  {
+    "id": "CHR-049",
+    "audit_date": "2026-12-12",
+    "reason": "Isaiah describes several conditions on the holy mountain, while the record links no independent observation of the feeding behavior or the absence of harm there."
+  },
+  {
+    "id": "CHR-050",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the city in the title as the city in Revelation’s vision, since the text attributes its illumination to divine glory."
+  },
+  {
+    "id": "CHR-051",
+    "audit_date": "2026-12-12",
+    "reason": "James supplies a reproach addressed to its readers, while the record lists no historical comparison or criterion for identifying the timing of the wealth accumulation."
+  },
+  {
+    "id": "CHR-052",
+    "audit_date": "2026-12-12",
+    "reason": "Luke identifies the occasion as the revelation of the Son of Man, while no independent account of the pair or the occasion is cited."
+  },
+  {
+    "id": "CHR-053",
+    "audit_date": "2026-12-12",
+    "reason": "Hosea supplies the promise and the evidence list is empty despite the rationale’s reference to independent sources about warfare."
+  },
+  {
+    "id": "CHR-054",
+    "audit_date": "2026-12-12",
+    "reason": "Isaiah describes both who is brought and how, while the record cites no historical account of that transport from all nations."
+  },
+  {
+    "id": "CHR-055",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable",
+    "reason": "Zephaniah attributes the punishment to divine action on the Lord’s day without giving an independent way to identify that agency from an episode involving people of the specified ranks or dress."
+  },
+  {
+    "id": "CHR-056",
+    "audit_date": "2026-12-12",
+    "reason": "The primary passage presents Edom’s reversal as divine recompense, while the record supplies no independent source for a historical comparison."
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ZOR-001",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the savior’s identity at Lake Kasaoya to the hymns in the heading and name the translations of the two web-sourced passages."
+  },
+  {
+    "id": "ZOR-002",
+    "audit_date": "2026-12-12",
+    "reason": "Name the editions behind the Yasht and Dadestan-i Denig quotations so readers can distinguish the witnesses to this sequence."
+  },
+  {
+    "id": "ZOR-003",
+    "audit_date": "2026-12-12",
+    "reason": "The two work labels distinguish the hymn and the Indian recension but omit the editions used for the quotations about immortality."
+  },
+  {
+    "id": "ZOR-004",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "In the Zamyad Yasht’s account of Astvat-ereta’s emergence and companions in 19:92–96, Wrath retreats before those companions and Angra Mainyu loses power."
+  },
+  {
+    "id": "ZOR-005",
+    "audit_date": "2026-12-12",
+    "reason": "The primary work labels identify the Yasna and Indian Bundahishn, but their translations need to be named for comparison of the molten-metal descriptions."
+  },
+  {
+    "id": "ZOR-006",
+    "audit_date": "2026-12-12",
+    "reason": "The Greater Bundahishn is the source of the birth account in the second sentence, which should retain that attribution and identify the translation."
+  },
+  {
+    "id": "ZOR-007",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Chapter 33 of the Greater Bundahishn links the successive standstills to the appearances of Ushedar, Ushedarmah and Soshyant, and the cited astronomical evidence does not identify that sequence."
+  },
+  {
+    "id": "ZOR-008",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute Peshotan’s return and restoration of worship in the second sentence to the Zand-i Wahman Yasn."
+  },
+  {
+    "id": "ZOR-009",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the edition used for the Denkard’s account of survivors leaving the enclosure, since the Vendidad supplies the winter account."
+  },
+  {
+    "id": "ZOR-010",
+    "audit_date": "2026-12-12",
+    "reason": "Identify the source and translation for Keresasp’s return in the second sentence, since the texts do not all order his return and Soshyant’s appearance alike."
+  },
+  {
+    "id": "ZOR-011",
+    "audit_date": "2026-12-12",
+    "reason": "The quotation names the Indian recension but omits the translation underlying the ten-year interval without food."
+  },
+  {
+    "id": "ZOR-012",
+    "audit_date": "2026-12-12",
+    "reason": "Attribute the classifications of the dead to the Greater Bundahishn in the second sentence and identify the translation used for the assembly."
+  },
+  {
+    "id": "ZOR-013",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs"
+  },
+  {
+    "id": "ZOR-014",
+    "audit_date": "2026-12-12",
+    "reason": "Iranica dates the raising of black banners near Marv to June 747, so the evidence and its date should name that act rather than date the origins of the whole Abbasid movement."
+  },
+  {
+    "id": "ZOR-015",
+    "audit_date": "2026-12-12",
+    "reason": "Boyce describes a period of six hundred years following the conquest, a duration lost from the era label and insufficient to infer exact endpoints."
+  },
+  {
+    "id": "ZOR-016",
+    "audit_date": "2026-12-12",
+    "new_status": "partial"
+  },
+  {
+    "id": "ZOR-017",
+    "audit_date": "2026-12-12",
+    "new_status": "partial"
+  },
+  {
+    "id": "ZOR-018",
+    "audit_date": "2026-12-12",
+    "reason": "The named studies support a measured decline in their samples, but the observation windows for individual stations and springs should be checked in their tables and kept distinct from projected dates."
+  },
+  {
+    "id": "ZOR-019",
+    "audit_date": "2026-12-12",
+    "new_status": "not_testable"
+  },
+  {
+    "id": "ZOR-020",
+    "audit_date": "2026-12-12",
+    "reason": "The primary chapter supplies the order of the requests to earth, water, plants and fire, with no independent evidence for a historical occurrence."
+  },
+  {
+    "id": "ZOR-021",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Chapter XXX of the Indian Bundahishn places the fifteen men and fifteen young women among Sôshyans’s helpers in the renovation, after his arrival."
+  },
+  {
+    "id": "ZOR-022",
+    "audit_date": "2026-12-12",
+    "reason": "The title should attribute the effect of the Saoshyant’s gaze to the verse, which supplies the theological claim."
+  },
+  {
+    "id": "ZOR-023",
+    "audit_date": "2026-12-12",
+    "reason": "The passage supplies the sequence of bodily restoration and assignment to one class, with no independent event source in the record."
+  },
+  {
+    "id": "ZOR-024",
+    "audit_date": "2026-12-12",
+    "reason": "The Iranica item has an empty date-check list and concerns an interpretation of the sequence, for which the text’s three days and nights supply a duration rather than a historical date."
+  },
+  {
+    "id": "ZOR-025",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Chapter XXX of the Indian Bundahishn places humanity’s collective praise after the passage through molten metal and the reunion of the families."
+  },
+  {
+    "id": "ZOR-026",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "The Indian Bundahishn assigns age forty to those who formerly attained adult size during the bodily restoration that chapter XXX places after Sôshyans’s arrival."
+  },
+  {
+    "id": "ZOR-027",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Chapter XXX of the Indian Bundahishn places the distribution of recompense by Sôshyans and his assistants after bodily restoration."
+  },
+  {
+    "id": "ZOR-028",
+    "audit_date": "2026-12-12",
+    "new_status": "after_other_signs",
+    "reason": "Chapter XXX of the Indian Bundahishn traces the purification of hell to molten metal already produced in the renovation following the fall of Gochihr."
+  }
+]
