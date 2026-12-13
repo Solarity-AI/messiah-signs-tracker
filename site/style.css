@@ -32,7 +32,19 @@ h4 { font-size: 20px; margin: 32px 0 12px; }
 .eyebrow { margin: 0; color: var(--sun); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
 .lede { font-size: clamp(18px, 1.6vw, 21px); color: var(--muted); max-width: 62ch; margin: 0; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 48px; }
-.stats div { background: rgba(255, 255, 255, .07); border-radius: 18px; padding: 22px 24px; }
+.stats > * { background: rgba(255, 255, 255, .07); border-radius: 18px; padding: 22px 24px; }
+.home-stats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+.home-stats > * { display: grid; gap: 8px; align-content: start; justify-items: start; }
+.home-stats a { position: relative; color: var(--ink); text-decoration: none; }
+.home-stats a:is(:hover, :focus-visible) { background: rgba(255, 255, 255, .13); }
+.stat-arrow { position: absolute; right: 18px; top: 16px; color: var(--muted); }
+@media (min-width: 360px) and (max-width: 520px) {
+  .hero:has(.home-stats) { padding-inline: 16px; }
+  .home-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 32px; }
+  .home-stats > * { padding: 16px; }
+  .home-stats .chip { max-width: 100%; white-space: normal; font-size: 13px; line-height: 1.35; padding: 5px 6px; gap: 4px; }
+  .stat-arrow { top: 10px; right: 10px; }
+}
 .stats b, .tile b { display: block; font: 700 40px/1 var(--serif); color: var(--sun); }
 .stats small, .tile small { color: var(--muted); font-weight: 600; }
 .hint { color: var(--muted); margin: 0 0 28px; }

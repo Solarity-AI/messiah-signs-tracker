@@ -41,6 +41,24 @@ class Page(HTMLParser):
 
 
 class StaticPublication(unittest.TestCase):
+    def test_home_match_cards_follow_the_catalog(self):
+        traditions, original = build.load()
+        first, second = (t["code"] for t in traditions[:2])
+        catalog = {
+            first: [dict(original[first][0], status="documented")],
+            second: [dict(original[second][0], status="documented"),
+                     dict(original[second][1], status="trend")],
+        }
+        for last_status, partial_count in (("trend", 0), ("partial", 1)):
+            with self.subTest(partial_count=partial_count):
+                catalog[second][-1]["status"] = last_status
+                home = build.index(traditions, catalog)
+                listing = build.explorer(traditions, catalog)
+                for status, count in (("documented", 2), ("partial", partial_count)):
+                    self.assertIn(f'href="signs.html?status={status}"><b>{count}</b>', home)
+                    label = build.STATUS[status][1]
+                    self.assertIn(f'<option value="{status}">{label} ({count})</option>', listing)
+
     def test_group_alias_and_index(self):
         traditions, original = build.load()
         events = copy.deepcopy(next(signs[:2] for signs in original.values() if len(signs) >= 2))
