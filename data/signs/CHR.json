@@ -2843,5 +2843,392 @@
     },
     "category": "figure",
     "verification": "matched"
+  },
+  {
+    "id": "CHR-067",
+    "tradition": "CHR",
+    "title": "The Son of man sends angels to remove wrongdoers from his kingdom",
+    "summary": "In Matthew’s explanation of the parable of the weeds, the Son of Man sends angels to remove causes of wrongdoing and people who do wrong from his kingdom.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 13:41",
+        "text": "The Son of man shall send forth his angels, and they shall gather out of his kingdom all things that offend, and them which do iniquity;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 13:41"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent source supplied for this pass records angels removing wrongdoers from the Son of man’s kingdom at his direction.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_04f7969ba7ff26b2006b1e22fd962c87d18e51e9a06d048b77",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-068",
+    "tradition": "CHR",
+    "title": "The four creatures and the elders bow before the Lamb when he takes the book",
+    "summary": "In Revelation’s throne vision, John sees a Lamb standing as though slain. When the Lamb takes the book, the four creatures and the twenty-four elders fall down before him.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 5:6",
+        "text": "in the midst of the throne and of the four beasts, and in the midst of the elders, stood a Lamb as it had been slain",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 5:6"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 5:8",
+        "text": "And when he had taken the book, the four beasts and four and twenty elders fell down before the Lamb",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 5:8"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The words “when he had taken the book” place the bowing after the Lamb takes it, rather than at the later opening of its seals.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_04f7969ba7ff26b2006b1e22fd962c87d18e51e9a06d048b77",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-069",
+    "tradition": "CHR",
+    "title": "The rulers agree to give their kingdom to the beast",
+    "summary": "Revelation describes the rulers transferring their kingdom to the beast and attributes their agreement to God.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 17:17",
+        "text": "For God hath put in their hearts to fulfil his will, and to agree, and give their kingdom unto the beast, until the words of God shall be fulfilled.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 17:17"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "None of the supplied independent evidence identifies rulers making the particular transfer of sovereignty described in the verse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_04f7969ba7ff26b2006b1e22fd962c87d18e51e9a06d048b77",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-070",
+    "tradition": "CHR",
+    "title": "The Lord raises his voice before his army",
+    "summary": "Joel describes the Lord uttering his voice before a great army that carries out his word. The verse itself connects this scene to the day of the Lord.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Joel 2:11",
+        "text": "And the Lord shall utter his voice before his army: for his camp is very great: for he is strong that executeth his word: for the day of the Lord is great and very terrible; and who can abide it?",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Joel 2:11"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied records of armies and wars do not document the distinctive element in Joel: the Lord’s voice before his own army.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_04f7969ba7ff26b2006b1e22fd962c87d18e51e9a06d048b77",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-071",
+    "tradition": "CHR",
+    "title": "Silver and gold cannot save the land’s inhabitants on the day of wrath",
+    "summary": "Zephaniah says that people’s silver and gold cannot deliver them on the day of the Lord’s wrath. The passage describes the whole land being consumed.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Zephaniah 1:18",
+        "text": "Neither their silver nor their gold shall be able to deliver them in the day of the Lord’s wrath; but the whole land shall be devoured by the fire of his jealousy:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Zephaniah 1:18"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Evidence that wealth failed to protect people in a disaster would not establish that the disaster was the act of divine wrath specified by Zephaniah.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_04f7969ba7ff26b2006b1e22fd962c87d18e51e9a06d048b77",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-072",
+    "tradition": "CHR",
+    "title": "The disciples’ journey through Israel’s cities remains unfinished",
+    "summary": "In Matthew, Jesus tells persecuted disciples to flee from city to city. He says they will not have completed their journey through Israel’s cities by the time the Son of Man comes.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 10:23",
+        "text": "But when they persecute you in this city, flee ye into another: for verily I say unto you, Ye shall not have gone over the cities of Israel, till the Son of man be come.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 10:23"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent source supplied for this pass establishes how far the disciples had traveled at an event identified as the coming described here.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-073",
+    "tradition": "CHR",
+    "title": "Joel calls for a trumpet alarm in Zion",
+    "summary": "Joel calls for a trumpet alarm on the holy mountain to warn the inhabitants of Zion that the day of the Lord is near.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Joel 2:1",
+        "text": "Blow ye the trumpet in Zion, and sound an alarm in my holy mountain: let all the inhabitants of the land tremble: for the day of the Lord cometh, for it is nigh at hand;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Joel 2:1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "Joel gives an order rather than a report that it was carried out, and no supplied independent record identifies an alarm in Zion on this occasion.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-074",
+    "tradition": "CHR",
+    "title": "Multitudes stand in the valley of decision",
+    "summary": "Joel pictures crowds in the valley of decision and links their presence there to the nearness of the day of the Lord. The passage does not call the place Armageddon or identify the crowds as kings.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Joel 3:14",
+        "text": "Multitudes, multitudes in the valley of decision: for the day of the Lord is near in the valley of decision.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Joel 3:14"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent account supplied for this pass identifies a gathering in the valley described by Joel in connection with that day.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-075",
+    "tradition": "CHR",
+    "title": "A white-robed multitude stands before the Lamb after tribulation",
+    "summary": "John sees a white-robed multitude from many peoples standing before the throne and the Lamb, holding palms. A speaker in the vision identifies them as people who have come through great tribulation.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 7:9",
+        "text": "a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 7:9"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 7:14",
+        "text": "These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 7:14"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The explanation identifies the people standing before the throne as those who have already come out of great tribulation.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-076",
+    "tradition": "CHR",
+    "title": "Seven angels receive seven trumpets",
+    "summary": "In John’s vision, seven angels who stand before God receive trumpets before the trumpet judgments begin.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 8:2",
+        "text": "And I saw the seven angels which stood before God; and to them were given seven trumpets.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 8:2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "John locates the transfer before God and gives no earthly observation by which the giving of the trumpets could be tested.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-077",
+    "tradition": "CHR",
+    "title": "Only the 144,000 can learn a new song",
+    "summary": "Revelation describes singing before the throne and says that only the 144,000 redeemed from the earth can learn the new song.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 14:3",
+        "text": "And they sung as it were a new song before the throne, and before the four beasts, and the elders: and no man could learn that song but the hundred and forty and four thousand, which were redeemed from the earth.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 14:3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage supplies no independent way to identify the redeemed group or test who can learn the song before the throne.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-078",
+    "tradition": "CHR",
+    "title": "Seven angels receive the golden vials of wrath",
+    "summary": "John sees one of the four creatures give seven golden vials to seven angels. A later passage identifies the angels’ vials with the seven last plagues, distinguishing the handover from the plagues themselves.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 15:7",
+        "text": "And one of the four beasts gave unto the seven angels seven golden vials full of the wrath of God",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 15:7"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 21:9",
+        "text": "one of the seven angels which had the seven vials full of the seven last plagues",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 21:9"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The handover takes place within John’s vision, and the text gives no earthly criterion for identifying it independently of the plagues.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-079",
+    "tradition": "CHR",
+    "title": "John sees a woman seated on a scarlet beast",
+    "summary": "An angel offers to show John a woman’s judgment. In the wilderness vision that follows, John sees her seated on a scarlet beast with seven heads and ten horns.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 17:1",
+        "text": "Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 17:1"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 17:3",
+        "text": "So he carried me away in the spirit into the wilderness: and I saw a woman sit upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 17:3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "John identifies this as a sight seen “in the spirit,” and the cited verses give no independent test for matching the woman and her mount to historical figures.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_08d711806d693e57006b1e25064dac87d1b1df6cce95dc928d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
   }
 ]

@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-13T03:03:34Z",
-  "total": 488,
+  "total": 504,
   "counts": {
-    "ok": 430,
+    "ok": 446,
     "redirected": 25,
     "blocked": 33,
     "dead": 0
@@ -1099,7 +1099,24 @@
         "CHR-064 quotes[0]",
         "CHR-065 quotes[0]",
         "CHR-066 quotes[0]",
-        "CHR-066 quotes[1]"
+        "CHR-066 quotes[1]",
+        "CHR-067 quotes[0]",
+        "CHR-068 quotes[0]",
+        "CHR-068 quotes[1]",
+        "CHR-069 quotes[0]",
+        "CHR-070 quotes[0]",
+        "CHR-071 quotes[0]",
+        "CHR-072 quotes[0]",
+        "CHR-073 quotes[0]",
+        "CHR-074 quotes[0]",
+        "CHR-075 quotes[0]",
+        "CHR-075 quotes[1]",
+        "CHR-076 quotes[0]",
+        "CHR-077 quotes[0]",
+        "CHR-078 quotes[0]",
+        "CHR-078 quotes[1]",
+        "CHR-079 quotes[0]",
+        "CHR-079 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -1744,7 +1761,8 @@
         "HIN-059 quotes[0]",
         "HIN-060 quotes[0]",
         "HIN-061 quotes[0]",
-        "HIN-062 quotes[0]"
+        "HIN-062 quotes[0]",
+        "HIN-064 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -2064,7 +2082,9 @@
       "used_by": [
         "BUD-019 quotes[0]",
         "BUD-019 quotes[1]",
-        "BUD-043 quotes[0]"
+        "BUD-043 quotes[0]",
+        "BUD-056 quotes[0]",
+        "BUD-056 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -5797,6 +5817,19 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Daniel.7.23",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-098 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
       "url": "https://www.sefaria.org/Daniel.7.24",
       "kinds": [
         "passage"
@@ -5819,6 +5852,32 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Daniel.8.21",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-099 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Daniel.8.22",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-099 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
     },
     {
       "url": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en",
@@ -6086,6 +6145,19 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Joel.3.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-100 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
       "url": "https://www.sefaria.org/Joel.3.2",
       "kinds": [
         "passage"
@@ -6096,6 +6168,45 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.3.5",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-101 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.4.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-102 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.4.17",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-103 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
     },
     {
       "url": "https://www.sefaria.org/Joel.4.6",
@@ -6134,6 +6245,19 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Joel.4.9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-102 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
       "url": "https://www.sefaria.org/Malachi.3.1",
       "kinds": [
         "passage"
@@ -6170,6 +6294,32 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Malachi.3.19",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-105 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-104 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
       "url": "https://www.sefaria.org/Malachi.3.20",
       "kinds": [
         "passage"
@@ -6180,6 +6330,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.21",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-105 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
     },
     {
       "url": "https://www.sefaria.org/Malachi.3.23-24?with=Abarbanel",
@@ -6204,6 +6367,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-104 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
     },
     {
       "url": "https://www.sefaria.org/Malachi.3.5",
@@ -6363,6 +6539,19 @@
       "checked_at": "2026-12-13T04:34:47Z"
     },
     {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-096 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
       "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.1",
       "kinds": [
         "passage"
@@ -6465,6 +6654,32 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Zechariah.12.7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-097 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.12.8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-097 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
+    },
+    {
       "url": "https://www.sefaria.org/Zechariah.13.1",
       "kinds": [
         "passage"
@@ -6549,6 +6764,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.9.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-095 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:59:23Z"
     },
     {
       "url": "https://www.sefaria.org/Zechariah.9.9",
