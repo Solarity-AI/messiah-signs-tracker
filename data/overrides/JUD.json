@@ -1,0 +1,50 @@
+{
+  "JUD-002": {
+    "passages": {
+      "0": {
+        "quote": "You will be brought together again from all the peoples",
+        "source_id": "web-jud"
+      }
+    }
+  },
+  "JUD-003": {
+    "passages": {
+      "1": {
+        "quote": "builds the Sanctuary in its proper place",
+        "source_id": "web-jud"
+      }
+    }
+  },
+  "JUD-005": {
+    "passages": {
+      "1": {
+        "quote": "That they may all call upon the name of the LORD, To serve Him with one consent.",
+        "source_id": "tanakh-jps1917",
+        "work": "Zephaniah (Jewish Publication Society, 1917)",
+        "locator": "Zephaniah 3:9"
+      }
+    }
+  },
+  "JUD-006": {
+    "passages": {
+      "0": {
+        "quote": "Behold, I will send you Elijah the prophet Before the coming Of the great and terrible day of the LORD.",
+        "source_id": "tanakh-jps1917",
+        "work": "Malachi (Jewish Publication Society, 1917)",
+        "locator": "Malachi 3:23"
+      },
+      "1": {
+        "quote": "There are some Sages who say that Elijah's coming will precede the coming of the Mashiach.",
+        "source_id": "web-jud"
+      }
+    }
+  },
+  "JUD-008": {
+    "passages": {
+      "0": {
+        "source_id": "web-jud",
+        "url": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm"
+      }
+    }
+  }
+}
