@@ -1,6 +1,11 @@
 {
-  "note": "Owner cap 2026-12-12: $50 for all OpenAI research. Paid from the $199.32 OpenAI API credit grant that expires 2026-12-28. reservePerRunUsd is held for each run in flight; raise capUsd only with the owner's OK. Owner 2026-12-12 18:00: all 7 traditions within 3.5 h, so runs use the soonest window (full price), 1 pass per tradition.",
-  "capUsd": 50,
+  "note": "Owner decision 2026-12-12 21:43 sets a $100 project cap and counts $50 toward it at resumption. The opening ledger contains $37.539210 in recorded request costs. The difference is a budget hold with no tradition attribution. Each additional request counts at its reserved maximum until it settles.",
+  "capUsd": 100,
+  "openingBalance": {
+    "usd": 50,
+    "settledRows": 38,
+    "ledgerSha256": "8ea45a7414bf8db04649b2c3fecd6ee489f18747f7a74ae048fe45e30cbd1268"
+  },
   "reservePerRunUsd": 5,
   "model": "gpt-6.2-astra",
   "effort": "high",

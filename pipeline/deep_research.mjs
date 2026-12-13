@@ -12,6 +12,7 @@ import { join, dirname, resolve } from 'node:path';
 import { homedir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => join(ROOT, ...a);
@@ -194,12 +195,34 @@ function promptText(code, stage) {
   return fill(readFileSync(P('docs', 'prompts', template), 'utf8')) + '\n\n' + fill(readFileSync(P('docs', 'prompts', '_rules.md'), 'utf8'));
 }
 
-function spent(rows) {
-  const done = rows.filter(r => r.cost_usd).reduce((s, r) => s + Number(r.cost_usd), 0);
-  const pending = rows.filter(r => !r.cost_usd);
-  const reserved = pending.reduce((sum, r) => sum + Number(r.reserve_usd), 0);
-  return { done, open: pending.length, committed: done + reserved };
+function microdollars(value) {
+  const match = /^(\d+)(?:\.(\d{1,6}))?$/.exec(String(value));
+  if (!match) throw new Error('Invalid dollar amount in research budget or ledger');
+  return BigInt(match[1]) * 1_000_000n + BigInt((match[2] || '').padEnd(6, '0'));
 }
+
+export function spent(rows) {
+  const opening = budget.openingBalance;
+  if (!Number.isSafeInteger(opening?.settledRows) || opening.settledRows <= 0) {
+    throw new Error('Missing settled ledger checkpoint for the research budget');
+  }
+  const prior = rows.slice(0, opening.settledRows);
+  const prefix = [COLS.join(','), ...prior.map(row => COLS.map(k => row[k] ?? '').join(','))].join('\n') + '\n';
+  if (prior.length !== opening.settledRows || prior.some(row => !row.cost_usd) ||
+      createHash('sha256').update(prefix).digest('hex') !== opening.ledgerSha256) {
+    throw new Error('Opening research ledger checkpoint mismatch. Reconcile before continuing.');
+  }
+  const recorded = rows.filter(row => row.cost_usd).reduce((sum, row) => sum + microdollars(row.cost_usd), 0n);
+  const priorRecorded = prior.reduce((sum, row) => sum + microdollars(row.cost_usd), 0n);
+  const hold = microdollars(opening.usd) - priorRecorded;
+  if (hold < 0n) throw new Error('Opening balance cannot be below the recorded costs');
+  const pending = rows.filter(row => !row.cost_usd);
+  const reserved = pending.reduce((sum, row) => sum + microdollars(row.reserve_usd), 0n);
+  return {recorded, hold, committed: recorded + hold + reserved, open: pending.length};
+}
+
+export const withinCap = (committed, reserve) => committed + microdollars(reserve) <= microdollars(budget.capUsd);
+const dollars = amount => (Number(amount) / 1e6).toFixed(6);
 
 async function submit(code, stage, window) {
   stageFile(stage);
@@ -218,8 +241,8 @@ async function submit(code, stage, window) {
     throw new Error('Invalid research budget settings');
   }
   function exceedsCap(reserve) {
-    if (s.committed + reserve <= budget.capUsd) return false;
-    console.log(c.y(`budget stop: $${s.committed.toFixed(4)} committed + $${reserve.toFixed(2)} reserve exceeds $${budget.capUsd}`));
+    if (withinCap(s.committed, reserve)) return false;
+    console.log(c.y(`budget stop: $${dollars(s.committed)} committed + $${reserve.toFixed(2)} reserve exceeds $${budget.capUsd}`));
     return true;
   }
   if (exceedsCap(budget.reservePerRunUsd)) return;
@@ -272,6 +295,7 @@ function extractJson(text) {
 
 async function collect() {
   const rows = readLedger();
+  spent(rows); // Verify opening history before updating its ledger.
   let open = 0;
   const unresolved = [];
   for (const r of rows) {
@@ -334,7 +358,7 @@ async function runCli() {
   } else if (cmd === 'status') {
     const rows = readLedger(); const s = spent(rows);
     rows.forEach(r => console.log(`${r.run} · ${r.status} · ${r.window} · $${r.cost_usd || '?'}`));
-    console.log(`spent $${s.done.toFixed(2)} · ${s.open} in flight · committed $${s.committed.toFixed(2)} of $${budget.capUsd} cap`);
+    console.log(`recorded $${dollars(s.recorded)} · opening hold $${dollars(s.hold)} · ${s.open} in flight · committed $${dollars(s.committed)} of $${budget.capUsd} cap`);
   } else { console.log('usage: prompt|submit <CODE> <stage> | collect [--wait] | status'); process.exit(2); }
 }
 

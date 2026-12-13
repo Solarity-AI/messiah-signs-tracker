@@ -3,9 +3,21 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { parseLedger, reservation, responseJson, themedStage, usageOf } from './deep_research.mjs';
+import { parseLedger, reservation, responseJson, spent, themedStage, usageOf, withinCap } from './deep_research.mjs';
 
 const history = readFileSync(new URL('../research/ledger.csv', import.meta.url), 'utf8');
+
+test('the verified opening ledger counts as $50 with exact settlement and reservations after resumption', () => {
+  const rows = parseLedger(history).slice(0, 38);
+  assert.deepEqual(spent(rows), {recorded: 37_539_210n, hold: 12_460_790n, committed: 50_000_000n, open: 0});
+  const withRuns = spent([...rows, {cost_usd: '0.125001'}, {reserve_usd: '5.00'}]);
+  assert.equal(withRuns.committed, 55_125_001n);
+  assert.equal(withRuns.open, 1);
+  assert.equal(withinCap(withRuns.committed, '44.874999'), true);
+  assert.equal(withinCap(withRuns.committed, '44.875000'), false);
+  assert.throws(() => spent(rows.slice(1)), /checkpoint mismatch/);
+  assert.throws(() => spent([{...rows[0], cost_usd: '0.0001'}, ...rows.slice(1)]), /checkpoint mismatch/);
+});
 
 test('old and current ledger shapes retain paid rows and fail closed on damage', () => {
   assert.ok(parseLedger(history).length >= 1);
