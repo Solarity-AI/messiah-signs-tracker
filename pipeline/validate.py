@@ -95,11 +95,26 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
                 if corpus.get("commit") != sources[sid][1]["commit"]:
                     errors.append(f"{fname} {rid}: corpus/{sid}.json is from another commit (run fetch_corpus.py --force)")
                     continue
-                texts = corpus["entries"].get(q.get("locator", ""))
+                lookup = q.get("corpus_locator", q.get("locator", ""))
+                texts = corpus["entries"].get(lookup)
                 if texts is None:
-                    errors.append(f"{fname} {rid}: {sid} has no passage at {q.get('locator')}")
+                    errors.append(f"{fname} {rid}: {sid} has no passage at {lookup}")
                 elif not quote_matches(q.get("text", ""), texts):
-                    errors.append(f"{fname} {rid}: quote does not match {sid} {q.get('locator')} word for word")
+                    errors.append(f"{fname} {rid}: quote does not match {sid} {lookup} word for word")
+    return errors
+
+
+def check_unique_locators(records_by_file):
+    """Check locations within their cited work; distinct clauses may identify separate events."""
+    errors = []
+    for name, records in records_by_file.items():
+        owners = {}
+        for rec in records:
+            for quote in rec["quotes"]:
+                key = tuple(normalize(quote[field]).casefold() for field in ("work", "locator"))
+                other = owners.setdefault(key, rec["id"])
+                if other != rec["id"]:
+                    errors.append(f"{name}: {other} and {rec['id']} cite the same location in {quote['work']}")
     return errors
 
 
@@ -139,6 +154,8 @@ def main() -> int:
             continue
         records_by_file[f.name] = data
     errors += check(records_by_file, traditions, ROOT / "corpus")
+    if "--unique-locators" in sys.argv:
+        errors += check_unique_locators(records_by_file)
     if "--selftest" in sys.argv:
         errors += selftest(traditions)
     count = sum(len(v) for v in records_by_file.values())

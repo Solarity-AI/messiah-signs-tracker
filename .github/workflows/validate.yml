@@ -4,7 +4,7 @@
 name: validate
 on:
   pull_request:
-    paths: ["data/**", "schemas/**", "corpus/**", "pipeline/**", ".github/workflows/validate.yml"]
+    paths: ["data/**", "schemas/**", "corpus/**", "pipeline/**", "site/**", ".github/workflows/validate.yml"]
 permissions:
   contents: read
 jobs:
@@ -18,3 +18,4 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements.txt
       - run: python pipeline/validate.py --selftest
+      - run: python site/build.py

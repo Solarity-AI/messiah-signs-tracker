@@ -9,7 +9,9 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import shutil
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -65,9 +67,46 @@ VCHIP = {
 }
 
 
+# Record-level quote label: filter option text (the chip text above stays the label on each quote).
+CHECKS = [
+    ("matched", "Quotes match the source"),
+    ("partly_matched", "Some quotes match"),
+    ("unmatched", "Quote differs from the source"),
+    ("not_checked", "Not yet checked"),
+]
+
+CATEGORIES = [
+    ("figure", "Figures"),
+    ("religious", "Religious life"),
+    ("moral", "Morals"),
+    ("social", "Society"),
+    ("political", "Rulers and nations"),
+    ("natural", "Nature and the body"),
+    ("cosmic", "Cosmic signs"),
+]
+CATEGORY = dict(CATEGORIES)
+
+SORTS = [
+    ("", "Tradition order"),
+    ("title", "Title A to Z"),
+    ("status", "Status, as in the method"),
+    ("quotes", "Most quotes first"),
+]
+
+
 def vchip(v: str) -> str:
     cls, label = VCHIP.get(v, VCHIP["not_checked"])
     return f'<span class="vchip {cls}">{e(label)}</span>'
+
+
+def sign_href(s: dict, root: str = "") -> str:
+    return f'{root}sign/{s["id"]}.html'
+
+
+def fold(text: str) -> str:
+    """Lowercase text without accents, so a search for "sankha" finds "Saṅkha"."""
+    norm = unicodedata.normalize("NFKD", text.lower())
+    return " ".join("".join(c for c in norm if not unicodedata.combining(c)).split())
 
 
 def sign_card(s: dict) -> str:
@@ -82,7 +121,8 @@ def sign_card(s: dict) -> str:
     return (
         f'<details class="sign"><summary><span class="sign-title">{e(s["title"])}</span>{chip(s["status"])}</summary>'
         f'<div class="sign-body"><p class="sum">{e(s.get("summary", ""))}</p>{quotes}<p class="reason">{e(s["status_reason"])}</p>'
-        f'{"<h4>Evidence</h4><ul>" + ev + "</ul>" if ev else ""}</div></details>'
+        f'{"<h4>Evidence</h4><ul>" + ev + "</ul>" if ev else ""}'
+        f'<p class="open-page"><a href="{sign_href(s)}">Open the page for this sign →</a></p></div></details>'
     )
 
 
@@ -119,18 +159,19 @@ def tradition_card(t: dict, signs: list[dict]) -> str:
 </details>"""
 
 
-def page(title: str, main: str, desc: str) -> str:
+def page(title: str, main: str, desc: str, root: str = "", script: str = "") -> str:
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><link rel="icon" href="logo.png"></head>
-<body><header class="top"><a class="brand" href="./"><span class="mark" aria-hidden="true">✦</span> Messiah Signs Tracker</a>
-<nav><a href="./">Traditions</a><a href="method.html">Method</a><a href="https://github.com/Solarity-AI/messiah-signs-tracker">Data</a></nav></header>
+<link rel="stylesheet" href="{root}style.css"><link rel="icon" href="{root}logo.png"></head>
+<body><header class="top"><a class="brand" href="{root or './'}"><span class="mark" aria-hidden="true">✦</span> Messiah Signs Tracker</a>
+<nav><a href="{root or './'}">Traditions</a><a href="{root}signs.html">All signs</a><a href="{root}compare.html">Compare</a><a href="{root}method.html">Method</a><a href="https://github.com/Solarity-AI/messiah-signs-tracker">Data</a></nav></header>
 <main>{main}</main>
 <footer><p>A neutral evidence audit. It reports what each tradition's texts say and what the historical record shows; it never says whether any religion is true.</p>
 <p>Made by <a href="https://solarityai.com">Solarity AI</a> · Always Better. © 2026 Solarity AI LLC. Free to use under the <a href="https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/LICENSE">Solarity AI Use License</a>.</p></footer>
+{f'<script src="{root}{script}" defer></script>' if script else ""}
 </body></html>"""
 
 
@@ -144,6 +185,7 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
   <p class="eyebrow">7 traditions · 1 method · every quote checked</p>
   <h1>What do the world's religions say comes before the end?</h1>
   <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes every sign word for word from its source, and rates each one against the historical record.</p>
+  <p class="cta"><a class="button" href="signs.html">Search all {total} signs →</a></p>
   <div class="stats"><div><b>7</b><small>traditions</small></div><div><b>{total}</b><small>signs listed</small></div><div><b>{pinned}</b><small>source texts pinned</small></div><div><b>7</b><small>evidence statuses</small></div></div>
 </section>
 <section><h2>The 7 traditions</h2><p class="hint">Open a tradition to see its signs and source texts.</p><div class="worlds">{worlds}</div></section>
@@ -151,6 +193,228 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
 <p class="hint">"Matches the wording" means an event fits the words of the text, nothing more. <a href="method.html">Read the full method →</a></p></section>"""
     return page("Messiah Signs Tracker: end-times signs of 7 religions, source-checked", main,
                 "A neutral, source-checked comparison of the end-times signs of 7 religious traditions.")
+
+
+def option_list(pairs, counts: dict[str, int], all_label: str) -> str:
+    opts = [f'<option value="">{e(all_label)}</option>']
+    opts += [f'<option value="{e(v)}">{e(label)} ({counts.get(v, 0)})</option>' for v, label in pairs if counts.get(v)]
+    return "".join(opts)
+
+
+def sign_row(s: dict, t: dict, n: int) -> str:
+    deep, mid, accent = WORLDS[s["tradition"]]
+    cat = s.get("category") or ""
+    check = s.get("verification") or "not_checked"
+    words = [s["id"], s["title"], s.get("summary", ""), t["name"], t["figure"], STATUS[s["status"]][1], CATEGORY.get(cat, "")]
+    for q in s["quotes"]:
+        words += [q.get("work") or "", q["locator"], q["text"]]
+    nq, nev = len(s["quotes"]), len(s["evidence"])
+    return (
+        f'<li class="row" style="--deep:{deep};--mid:{mid};--accent:{accent}" data-n="{n}" data-t="{e(s["tradition"])}" '
+        f'data-s="{e(s["status"])}" data-c="{e(cat)}" data-v="{e(check)}" data-q="{nq}" data-title="{e(fold(s["title"]))}" '
+        f'data-text="{e(fold(" ".join(words)))}">'
+        f'<a class="row-link" href="{sign_href(s)}"><span class="row-title">{e(s["title"])}</span>'
+        f'<span class="row-meta"><span class="dot" aria-hidden="true"></span>{e(t["name"])} · {e(s["id"])}'
+        f'{" · " + e(CATEGORY[cat]) if cat in CATEGORY else ""}</span></a>'
+        f'<span class="row-chips">{chip(s["status"])}{vchip(check)}'
+        f'<span class="row-nums"><b>{nq}</b> {"quote" if nq == 1 else "quotes"} · <b>{nev}</b> {"source" if nev == 1 else "sources"}</span></span></li>'
+    )
+
+
+def explorer(trads: list[dict], signs: dict[str, list[dict]]) -> str:
+    by_code = {t["code"]: t for t in trads}
+    flat = [s for t in trads for s in signs.get(t["code"], [])]
+    total = len(flat)
+    count = lambda key, default="": {v: sum(1 for s in flat if (s.get(key) or default) == v) for v in {(s.get(key) or default) for s in flat}}
+    rows = "".join(sign_row(s, by_code[s["tradition"]], i) for i, s in enumerate(flat))
+    main = f"""
+<section class="hero compact"><p class="eyebrow">All signs</p><h1>Search every sign</h1>
+<p class="lede">Filter the {total} signs by tradition, status, category or quote check. The address keeps your filters, so a link shares the same view.</p></section>
+<section class="explorer">
+<form class="filters" id="filters" role="search" aria-label="Search and filter signs" hidden>
+  <label class="f-q"><span>Search</span><input type="search" name="q" placeholder="A word, a name or a verse, e.g. Dajjal or 24:7" autocomplete="off"></label>
+  <details class="more" open><summary>Filters and sorting <span data-active></span></summary><div class="more-grid">
+  <label><span>Tradition</span><select name="tradition">{option_list([(t["code"], t["name"]) for t in trads], count("tradition"), "All 7 traditions")}</select></label>
+  <label><span>Status</span><select name="status">{option_list([(c, l) for c, l, _, _ in STATUSES], count("status"), "All statuses")}</select></label>
+  <label><span>Category</span><select name="category">{option_list(CATEGORIES, count("category"), "All categories")}</select></label>
+  <label><span>Quote check</span><select name="check">{option_list(CHECKS, count("verification", "not_checked"), "All checks")}</select></label>
+  <label><span>Sort by</span><select name="sort">{"".join(f'<option value="{v}">{e(l)}</option>' for v, l in SORTS)}</select></label>
+  </div></details>
+</form>
+<p class="count"><span aria-live="polite"><b data-shown>{total}</b> of {total} signs</span><button type="reset" form="filters" class="button ghost" hidden>Clear filters</button></p>
+<ol class="results">{rows}</ol>
+<p class="none" hidden>No sign matches these filters. <a href="signs.html">Clear filters</a></p>
+</section>"""
+    return page(f"All {total} signs · Messiah Signs Tracker", main,
+                "Search and filter every end-times sign of 7 religious traditions by status, category and quote check.", script="app.js")
+
+
+def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
+    deep, mid, accent = WORLDS[s["tradition"]]
+    code, label, _, desc = STATUS[s["status"]]
+    cat = s.get("category") or ""
+    check = s.get("verification") or "not_checked"
+    quotes = "".join(
+        f'<blockquote><p>{e(q["text"])}</p><cite>{e(q.get("work") or q["source_id"] or "")} · {e(q["locator"])}'
+        f'{" · " + e(q["grading"]) if q.get("grading") else ""}'
+        f'{" · <a href=" + chr(34) + e(q["url"]) + chr(34) + " rel=noopener>source</a>" if q.get("url") else ""}</cite>'
+        f'{vchip(q.get("verification", "not_checked"))}</blockquote>'
+        for q in s["quotes"]
+    )
+    ev = "".join(
+        f'<tr><td><a href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>{"<small>" + e(x["date"]) + "</small>" if x.get("date") else ""}</td>'
+        f'<td>{e(x["claim"])}</td></tr>'
+        for x in s["evidence"]
+    )
+    rv = s.get("review") or {}
+    review = (
+        f'<tr><td>Quote check</td><td>{vchip(check)}</td></tr>'
+        f'<tr><td>Claude audit</td><td>{e(str(rv["claude_audit"])) if rv.get("claude_audit") else "⏳ Not yet audited"}</td></tr>'
+        f'<tr><td>Owner sign-off</td><td>{e(str(rv["owner_signoff"])) if rv.get("owner_signoff") else "⏳ Not yet signed off"}</td></tr>'
+    )
+    trail = "".join(
+        f'<a class="pn {cls}" href="{x["id"]}.html"><small>{word}</small>{e(x["title"])}</a>' if x else '<span></span>'
+        for x, cls, word in ((prev, "prev", "← Previous"), (nxt, "next", "Next →"))
+    )
+    main = f"""
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../signs.html">All signs</a> › <a href="../signs.html?tradition={e(t['code'])}">{e(t['name'])}</a> › <span>{e(s['id'])}</span></nav>
+<section class="hero small sign-hero" style="--deep:{deep};--mid:{mid};--accent:{accent}">
+  <p class="eyebrow">{e(t['name'])}{" · " + e(CATEGORY[cat]) if cat in CATEGORY else ""} · {e(s['id'])}</p>
+  <h1>{e(s['title'])}</h1>
+  <p class="chips">{chip(code)}{vchip(check)}</p>
+  {f'<p class="lede">{e(s["summary"])}</p>' if s.get("summary") else ""}
+</section>
+<section class="prose">
+<div class="card"><h2>Status: {e(label)}</h2><p class="hint">{e(desc)}.</p><p class="reason">{e(s['status_reason'])}</p></div>
+<div class="card" style="--accent:{accent}"><h2>What the texts say</h2>{quotes}</div>
+<div class="card"><h2>Evidence</h2>{f'<table><thead><tr><th>Source</th><th>What it records</th></tr></thead><tbody>{ev}</tbody></table>' if ev else '<p class="hint">No evidence source is listed for this sign yet.</p>'}</div>
+<div class="card"><h2>Review</h2><table><tbody>{review}</tbody></table></div>
+</section>
+<nav class="pager" aria-label="Other signs of {e(t['name'])}">{trail}</nav>"""
+    return page(f"{s['title']} · {t['name']} · Messiah Signs Tracker", main,
+                (s.get("summary") or s["status_reason"])[:300], root="../")
+
+
+# Shared themes for the comparison page. A sign joins a theme when its category is listed or its title (or, for
+# the words marked "title or summary", its summary) contains one of the words: plain rules shown on the page, no hand-picked IDs.
+THEMES = [
+    {
+        "id": "moral-decline", "name": "Moral decline", "icon": "⚖",
+        "intro": "Texts describe injustice, deceit, disrespect or other wrongdoing spreading among people.",
+        "categories": [],
+        "title": ["injustice", "unjust", "deceit", "wrongdoing", "wickedness", "lawlessness", "disrespect",
+                  "corruption", "greed", "plunder", "alcohol"],
+        "summary": [],
+    },
+    {
+        "id": "wars", "name": "Wars and armies", "icon": "⚔",
+        "intro": "Texts describe wars, battles, armies on the move or the end of war.",
+        "categories": [],
+        "title": ["war", "wars", "battle", "army", "armies", "armed", "attack", "attacking", "sword"],
+        "summary": ["war", "wars", "warfare", "battle", "battles", "army", "armies", "armed", "swords", "weapons"],
+    },
+    {
+        "id": "false-messiahs", "name": "False messiahs and deceivers", "icon": "⚠",
+        "intro": "Texts warn of false messiahs, false prophets, antichrists or a great deceiver.",
+        "categories": [],
+        "title": ["false messiah", "false messiahs", "false prophet", "false prophets", "false christs", "rival messiahs",
+                  "antichrist", "antichrists", "dajjal", "deceiver"],
+        "summary": [],
+    },
+    {
+        "id": "cosmic", "name": "Cosmic signs", "icon": "✦",
+        "intro": "Texts describe signs in the sky or a change to the order of the world itself.",
+        "categories": ["cosmic"],
+        "title": ["sun", "suns", "moon", "star", "stars", "eclipse", "eclipses", "sky"],
+        "summary": [],
+    },
+    {
+        "id": "famine-plague-earthquakes", "name": "Famine, plague and earthquakes", "icon": "↯",
+        "intro": "Texts mention famine, disease, failing crops or earthquakes, some of them to say these end.",
+        "categories": [],
+        "title": ["famine", "famines", "drought", "plague", "epidemic", "earthquake", "earthquakes", "locusts", "crops"],
+        "summary": [],
+    },
+    {
+        "id": "dead-rise", "name": "The dead rise", "icon": "☀",
+        "intro": "Texts describe the dead returning to life before or at the end.",
+        "categories": [],
+        "title": ["dead", "risen", "resurrection"],
+        "summary": [],
+    },
+]
+
+
+def _words_rx(words: list[str]) -> re.Pattern | None:
+    return re.compile(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b", re.I) if words else None
+
+
+for _t in THEMES:
+    _t["title_rx"], _t["summary_rx"] = _words_rx(_t["title"]), _words_rx(_t["summary"])
+
+
+def themes_of(s: dict) -> list[str]:
+    out = []
+    for t in THEMES:
+        if (s.get("category") in t["categories"]
+                or (t["title_rx"] and t["title_rx"].search(s["title"]))
+                or (t["summary_rx"] and t["summary_rx"].search(s.get("summary", "")))):
+            out.append(t["id"])
+    return out
+
+
+def theme_card(th: dict, trads: list[dict], signs: dict[str, list[dict]]) -> str:
+    hits = {t["code"]: [s for s in signs.get(t["code"], []) if th["id"] in themes_of(s)] for t in trads}
+    total = sum(len(v) for v in hits.values())
+    present = sum(1 for v in hits.values() if v)
+    tiles, cols = [], []
+    for t in trads:
+        deep, mid, accent = WORLDS[t["code"]]
+        lst = hits[t["code"]]
+        style = f"--deep:{deep};--mid:{mid};--accent:{accent}"
+        tiles.append(f'<span class="ttile{" zero" if not lst else ""}" style="{style}"><b>{len(lst)}</b><small>{e(t["name"])}</small></span>')
+        items = "".join(f'<li><a href="{sign_href(s)}">{e(s["title"])}</a> {chip(s["status"])}</li>' for s in lst)
+        cols.append(
+            f'<div class="tcol" style="{style}"><h4><span class="dot" aria-hidden="true"></span>{e(t["name"])} <small>{len(lst)}</small></h4>'
+            + (f"<ul>{items}</ul>" if lst else '<p class="hint">No sign in the current data matches this theme\'s rule.</p>')
+            + "</div>"
+        )
+    rule = []
+    if th["categories"]:
+        rule.append("its category is " + ", ".join(f"<b>{e(CATEGORY[c])}</b>" for c in th["categories"]))
+    rule.append("its title contains " + ", ".join(f"<q>{e(w)}</q>" for w in th["title"]))
+    if th["summary"]:
+        rule.append("its summary contains " + ", ".join(f"<q>{e(w)}</q>" for w in th["summary"]))
+    return f"""
+<details class="theme" id="{th['id']}">
+  <summary>
+    <span class="theme-head"><span class="theme-icon" aria-hidden="true">{th['icon']}</span><span><span class="theme-name">{e(th['name'])}</span>
+    <span class="theme-sub"><b>{total}</b> signs · in <b>{present}</b> of {len(trads)} traditions</span></span></span>
+    <span class="ttiles">{"".join(tiles)}</span>
+  </summary>
+  <div class="theme-body">
+    <p class="theme-intro">{e(th['intro'])}</p>
+    <div class="tcols">{"".join(cols)}</div>
+    <p class="rule"><b>How signs join this theme:</b> a sign is listed when {" or ".join(rule)} (whole words, any case).</p>
+  </div>
+</details>"""
+
+
+def compare(trads: list[dict], signs: dict[str, list[dict]]) -> str:
+    cards = "".join(theme_card(th, trads, signs) for th in THEMES)
+    total = sum(len(v) for v in signs.values())
+    themed = sum(1 for v in signs.values() for s in v if themes_of(s))
+    main = f"""
+<section class="hero compact hero-split"><div><p class="eyebrow">Compare</p><h1>Shared themes across the 7 traditions</h1>
+<p class="lede">Several traditions describe similar signs: moral decline, wars, false messiahs, signs in the sky. Each theme shows all 7 traditions, how many of their signs fit it, and links to each sign.</p>
+<p class="note">A shared theme is a likeness in wording only; it does not mean the traditions agree or that any sign has come true.</p></div>
+<div class="stats"><div><b>{len(THEMES)}</b><small>shared themes</small></div><div><b>{themed}</b><small>of {total} signs fit 1 or more</small></div></div></section>
+<section class="compare">
+<div class="themes">{cards}</div>
+<p class="hint">Themes are matched by fixed word rules, shown under each theme, so some signs that fit a theme in meaning may not be listed. Open a theme to see its signs.</p>
+</section>"""
+    return page("Compare shared themes · Messiah Signs Tracker", main,
+                "Shared end-times themes across 7 religious traditions: moral decline, wars, false messiahs and cosmic signs, with counts and links.")
 
 
 def method() -> str:
@@ -181,11 +445,22 @@ def main() -> None:
     DIST.mkdir(parents=True)
     (DIST / "index.html").write_text(index(trads, signs), encoding="utf-8")
     (DIST / "method.html").write_text(method(), encoding="utf-8")
+    (DIST / "signs.html").write_text(explorer(trads, signs), encoding="utf-8")
+    (DIST / "compare.html").write_text(compare(trads, signs), encoding="utf-8")
+    (DIST / "sign").mkdir()
+    by_code = {t["code"]: t for t in trads}
+    for code, recs in signs.items():
+        for i, s in enumerate(recs):
+            prev = recs[i - 1] if i > 0 else None
+            nxt = recs[i + 1] if i + 1 < len(recs) else None
+            (DIST / "sign" / f'{s["id"]}.html').write_text(sign_page(s, by_code[code], prev, nxt), encoding="utf-8")
     shutil.copy(ROOT / "site" / "style.css", DIST / "style.css")
+    shutil.copy(ROOT / "site" / "app.js", DIST / "app.js")
     shutil.copy(ROOT / "docs" / "assets" / "solarity-ai-logo.png", DIST / "logo.png")
     (DIST / "CNAME").write_text(DOMAIN + "\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
-    print(f"✅ site built: {len(trads)} traditions, {sum(len(v) for v in signs.values())} signs → site/dist")
+    n = sum(len(v) for v in signs.values())
+    print(f"✅ site built: {len(trads)} traditions, {n} signs, {n} sign pages → site/dist")
 
 
 if __name__ == "__main__":
