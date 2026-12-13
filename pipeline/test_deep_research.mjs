@@ -1,15 +1,19 @@
 // SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
 // SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { spawnSync } from 'node:child_process';
 import test from 'node:test';
-import { parseLedger, reservation, responseJson, spent, themedStage, usageOf, withinCap } from './deep_research.mjs';
+import { parseLedger, reservation, responseJson, spent, themedStage, unpricedFailureProof, usageOf, withinCap } from './deep_research.mjs';
 
 const history = readFileSync(new URL('../research/ledger.csv', import.meta.url), 'utf8');
 
 test('the verified opening ledger counts as $50 with exact settlement and reservations after resumption', () => {
   const rows = parseLedger(history).slice(0, 38);
-  assert.deepEqual(spent(rows), {recorded: 37_539_210n, hold: 12_460_790n, committed: 50_000_000n, open: 0});
+  assert.deepEqual(spent(rows), {recorded: 37_539_210n, hold: 12_460_790n, failedReserve: 0n, committed: 50_000_000n, open: 0});
   const withRuns = spent([...rows, {cost_usd: '0.125001'}, {reserve_usd: '5.00'}]);
   assert.equal(withRuns.committed, 55_125_001n);
   assert.equal(withRuns.open, 1);
@@ -17,6 +21,71 @@ test('the verified opening ledger counts as $50 with exact settlement and reserv
   assert.equal(withinCap(withRuns.committed, '44.875000'), false);
   assert.throws(() => spent(rows.slice(1)), /checkpoint mismatch/);
   assert.throws(() => spent([{...rows[0], cost_usd: '0.0001'}, ...rows.slice(1)]), /checkpoint mismatch/);
+});
+
+test('a provider-confirmed failure without usage preserves its full reserve without occupying a slot', () => {
+  const failure = {id: 'resp_123', status: 'failed', service_tier: 'default', usage: null,
+    error: {code: 'server_is_overloaded', message: 'untrusted error details'}};
+  assert.deepEqual(unpricedFailureProof(failure, failure.id), {
+    id: failure.id, status: failure.status, service_tier: 'default', error_code: failure.error.code, usage: null});
+  assert.equal(unpricedFailureProof(failure, 'resp_456'), null);
+  assert.equal(unpricedFailureProof({...failure, status: 'completed'}, failure.id), null);
+  assert.equal(unpricedFailureProof({...failure, usage: {}}, failure.id), null);
+  const opening = history.trimEnd().split(/\r?\n/).slice(0, 39).join('\n');
+  const row = '2026-12-13T04:35:00.000Z,JUD-stage-more-commentary-2,resp_123,soonest,failed_unpriced,,,,,,,5,,';
+  const validated = parseLedger(opening + '\n' + row);
+  const totals = spent([...validated, {cost_usd: '', reserve_usd: '5', status: 'queued'}]);
+  assert.equal(totals.recorded, 37_539_210n);
+  assert.equal(totals.committed, 60_000_000n);
+  assert.equal(totals.failedReserve, 5_000_000n);
+  assert.equal(totals.open, 1);
+  assert.throws(() => parseLedger(opening + '\n' + row.replace(',5,,', ',,,')));
+  assert.throws(() => parseLedger(opening + '\n' + row.replace('resp_123', '')));
+  assert.throws(() => parseLedger(opening + '\n' + row.replace(',,,,,,,5', ',,,,,0.0000,,5')));
+});
+
+test('collection persists a failed reserve and settles another response in the same invocation', t => {
+  const root = mkdtempSync(join(tmpdir(), 'tracker-collect-'));
+  t.after(() => rmSync(root, {force: true, recursive: true}));
+  mkdirSync(join(root, 'pipeline'));
+  mkdirSync(join(root, 'research'));
+  for (const file of ['deep_research.mjs', 'budget.json']) {
+    copyFileSync(new URL('./' + file, import.meta.url), join(root, 'pipeline', file));
+  }
+  const opening = history.trimEnd().split(/\r?\n/).slice(0, 39);
+  const queued = (run, id) => `2026-12-13T04:35:00.000Z,${run},${id},soonest,queued,,,,,,,5,,`;
+  const ledger = join(root, 'research', 'ledger.csv');
+  writeFileSync(ledger, [...opening, queued('JUD-stage-more-commentary-2', 'resp_123'),
+    queued('ZOR-stage-more-schools-2', 'resp_456')].join('\n') + '\n');
+  const fixture = join(root, 'offline.mjs');
+  writeFileSync(fixture, `globalThis.fetch = async (url, req) => {
+    const id = url.split('/').pop();
+    if (req.method !== 'GET' || !['resp_123', 'resp_456'].includes(id)) throw new Error('Unexpected mock call');
+    const status = id === 'resp_123' ? 'failed' : 'cancelled';
+    const usage = id === 'resp_123' && !process.env.RECONCILED ? null : {input_tokens: 10, output_tokens: 25};
+    return Response.json({id, status, usage, service_tier: 'default', error: {code: 'server_is_overloaded'}});
+  };`);
+  const collect = (...flags) => {
+    const result = spawnSync(process.execPath, ['--import', pathToFileURL(fixture).href,
+      join(root, 'pipeline', 'deep_research.mjs'), 'collect', ...flags],
+      {encoding: 'utf8', env: {...process.env, DEEP_RESEARCH_KEY_FILE: fixture,
+        RECONCILED: flags.includes('--reconcile-holds') ? '1' : ''}});
+    assert.equal(result.status, 0, result.stdout + result.stderr);
+    return parseLedger(readFileSync(ledger, 'utf8'));
+  };
+  const first = collect();
+  assert.equal(first[38].status, 'failed_unpriced');
+  assert.equal(first[38].cost_usd, '');
+  assert.equal(first[39].status, 'cancelled');
+  assert.ok(Number(first[39].cost_usd) > 0);
+  assert.equal(spent(first).failedReserve, 5_000_000n);
+  assert.equal(spent(first).open, 0);
+  const proof = JSON.parse(readFileSync(join(root, 'raw', first[38].run + '.unpriced.json')));
+  assert.equal(proof.id, first[38].response_id);
+  const later = collect('--reconcile-holds');
+  assert.equal(later[38].status, 'failed');
+  assert.ok(Number(later[38].cost_usd) > 0);
+  assert.equal(spent(later).failedReserve, 0n);
 });
 
 test('old and current ledger shapes retain paid rows and fail closed on damage', () => {
