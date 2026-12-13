@@ -2852,5 +2852,86 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-069",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa describes inhabitants of the upper realms retreating to Maharloka",
+    "summary": "The Viṣṇu Purāṇa says that, when the cosmic heat reaches the inhabitants of the upper realms, those permitted to do so seek refuge in Maharloka.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.28",
+        "text": "Beset by heat, the residents of the upper realms, great sage, who are privileged to do so, then retreat to Maharloka.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The verse places the retreat to Maharloka after the heat has reached the residents of the upper realms.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b23178a99b413cc006b1e288c25a487d19e5c35d31bb8caeb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-070",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa describes the air trembling as the world darkens",
+    "summary": "In the Viṣṇu Purāṇa’s account of elemental dissolution, the air itself begins to tremble when the world is dark and fire has merged with air.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.22",
+        "text": "Light grows dim and the element of air begins to tremble when the world is dark, and fire and air are one.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The verse places the onset of trembling at the point when fire and air are already one.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b23178a99b413cc006b1e288c25a487d19e5c35d31bb8caeb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-071",
+    "tradition": "HIN",
+    "title": "In the Viṣṇu Purāṇa, fire absorbs the outer water sheath of the cosmic egg",
+    "summary": "The Viṣṇu Purāṇa distinguishes the fate of the cosmic egg from that of its surrounding sheath: fire absorbs the water sheath, air absorbs fire, and space absorbs air.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.32",
+        "text": "This sheath of water is then absorbed by fire; fire by air, and air by space.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "After the egg dissolves in its surrounding waters, the text turns to what happens to the sheath itself and gives the order of its absorption.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b23178a99b413cc006b1e288c25a487d19e5c35d31bb8caeb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]
