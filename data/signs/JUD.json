@@ -8,18 +8,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Jeremiah",
-        "locator": "Jeremiah 23:5",
+        "locator": "23:5",
         "text": "I will raise unto David a righteous shoot, and he shall reign as king and prosper",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1123.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1123.htm",
+        "corpus_locator": "Jeremiah 23:5"
       },
       {
         "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
-        "locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
+        "locator": "11:1",
         "text": "renew the Davidic dynasty, restoring it to its initial sovereignty.",
         "verification": "matched",
-        "url": "https://www.chabad.org/library/article_cdo/aid/1188356/jewish/Melachim-uMilchamot-Chapter-11.htm"
+        "url": "https://www.chabad.org/library/article_cdo/aid/1188356/jewish/Melachim-uMilchamot-Chapter-11.htm",
+        "corpus_locator": "https://www.chabad.org/library/article_cdo/aid/1188356/jewish/Melachim-uMilchamot-Chapter-11.htm"
       }
     ],
     "status": "not_observed",
@@ -38,13 +40,13 @@
         "date": "2013"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "JUD-002",
@@ -56,17 +58,19 @@
         "source_id": "web-jud",
         "work": "Deuteronomy",
         "locator": "30:3",
-        "text": "You will be brought together again from all the peoples where the ETERNAL your God has scattered you.",
-        "verification": "unmatched",
-        "url": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en"
+        "text": "You will be brought together again from all the peoples",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en",
+        "corpus_locator": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en"
       },
       {
         "source_id": "web-jud",
         "work": "Isaiah",
-        "locator": "https://www.sefaria.org/Isaiah.11.12",
+        "locator": "11:12",
         "text": "And assemble the banished of Israel,\nAnd gather the dispersed of Judah\nFrom the four corners of the earth.",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Isaiah.11.12"
+        "url": "https://www.sefaria.org/Isaiah.11.12",
+        "corpus_locator": "https://www.sefaria.org/Isaiah.11.12"
       }
     ],
     "status": "partial",
@@ -85,13 +89,13 @@
         "date": "2024-08-19"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "JUD-003",
@@ -102,18 +106,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "Ezekiel 37:26",
+        "locator": "37:26",
         "text": "and will set My sanctuary in the midst of them for ever.",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1237.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1237.htm",
+        "corpus_locator": "Ezekiel 37:26"
       },
       {
         "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
         "locator": "11:4",
-        "text": "built the Sanctuary on its site",
-        "verification": "unmatched",
-        "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm"
+        "text": "builds the Sanctuary in its proper place",
+        "verification": "matched",
+        "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
+        "corpus_locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm"
       }
     ],
     "status": "not_observed",
@@ -132,13 +138,13 @@
         "date": "2025-04-16"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "JUD-004",
@@ -149,18 +155,20 @@
       {
         "source_id": "web-jud",
         "work": "Isaiah",
-        "locator": "https://mechon-mamre.org/p/pt/pt1002.htm",
+        "locator": "2:4",
         "text": "nation shall not lift up sword against nation, neither shall they learn war any more.",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1002.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1002.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1002.htm"
       },
       {
         "source_id": "web-jud",
         "work": "Micah",
-        "locator": "https://mechon-mamre.org/p/pt/pt1002.htm",
+        "locator": "4:3",
         "text": "they shall beat their swords into plowshares, and their spears into pruninghooks",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1804.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1804.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1804.htm"
       }
     ],
     "status": "not_observed",
@@ -173,13 +181,13 @@
         "date": "2026-06-09"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "JUD-005",
@@ -190,18 +198,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Isaiah",
-        "locator": "Isaiah 11:9",
+        "locator": "11:9",
         "text": "the earth shall be full of the knowledge of the LORD",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1011.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1011.htm",
+        "corpus_locator": "Isaiah 11:9"
       },
       {
-        "source_id": "web-jud",
-        "work": "Zephaniah",
-        "locator": "3:9",
-        "text": "So that they all invoke GOD by name\nAnd render service with one accord.",
-        "verification": "unmatched",
-        "url": "https://www.sefaria.org/Zephaniah.3.9?lang2=en&no_applink=1&with=all"
+        "source_id": "tanakh-jps1917",
+        "work": "Zephaniah (Jewish Publication Society, 1917)",
+        "locator": "Zephaniah 3:9",
+        "text": "That they may all call upon the name of the LORD, To serve Him with one consent.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zephaniah.3.9?lang2=en&no_applink=1&with=all",
+        "corpus_locator": "Zephaniah 3:9"
       }
     ],
     "status": "not_testable",
@@ -220,13 +230,13 @@
         "date": "2025-06-09"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "JUD-006",
@@ -235,20 +245,22 @@
     "summary": "Malachi says Elijah will come before God’s day and reconcile parents and children. Maimonides reports that some sages place Elijah before the Messiah specifically, without making that sequence binding.",
     "quotes": [
       {
-        "source_id": "web-jud",
-        "work": "Malachi",
-        "locator": "3:23-24",
-        "text": "Lo, I will send the prophet Elijah to you before the coming of the awesome, fearful day of GOD.",
-        "verification": "unmatched",
-        "url": "https://www.sefaria.org/Malachi.3.23-24?with=Abarbanel"
+        "source_id": "tanakh-jps1917",
+        "work": "Malachi (Jewish Publication Society, 1917)",
+        "locator": "Malachi 3:23",
+        "text": "Behold, I will send you Elijah the prophet Before the coming Of the great and terrible day of the LORD.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Malachi.3.23-24?with=Abarbanel",
+        "corpus_locator": "Malachi 3:23"
       },
       {
         "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
         "locator": "12:2",
-        "text": "Some sages say that Elijah will come before the coming of Mashiach.",
-        "verification": "unmatched",
-        "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm"
+        "text": "There are some Sages who say that Elijah's coming will precede the coming of the Mashiach.",
+        "verification": "matched",
+        "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
+        "corpus_locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm"
       }
     ],
     "status": "not_testable",
@@ -261,13 +273,13 @@
         "date": "2022-03-30"
       }
     ],
-    "verification": "unmatched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "JUD-007",
@@ -278,10 +290,11 @@
       {
         "source_id": "web-jud",
         "work": "Babylonian Talmud, Berakhot",
-        "locator": "https://www.sefaria.org/Berakhot.34b?lang2=en",
+        "locator": "34b:20",
         "text": "The only difference between this world and the days of the Messiah is with regard to servitude to foreign kingdoms alone.",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Berakhot.34b?lang2=en"
+        "url": "https://www.sefaria.org/Berakhot.34b?lang2=en",
+        "corpus_locator": "https://www.sefaria.org/Berakhot.34b?lang2=en"
       }
     ],
     "status": "disputed",
@@ -300,13 +313,13 @@
         "date": "1996"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "JUD-008",
@@ -317,10 +330,11 @@
       {
         "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
-        "locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
+        "locator": "12:5",
         "text": "At that time there will be no famines and no wars, no envy and no competition.",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.5?lang=en&lang2=en&ven=english%7CLaws_of_Kings_and_Wars._trans._Reuven_Brauner%2C_2012&with=Sheets"
+        "url": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm",
+        "corpus_locator": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm"
       }
     ],
     "status": "not_observed",
@@ -333,13 +347,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "JUD-009",
@@ -350,18 +364,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Deuteronomy",
-        "locator": "Deuteronomy 30:2",
+        "locator": "30:2",
         "text": "thou and thy children, with all thy heart, and with all thy soul",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt0530.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt0530.htm",
+        "corpus_locator": "Deuteronomy 30:2"
       },
       {
         "source_id": "web-jud",
         "work": "Babylonian Talmud, Sanhedrin",
-        "locator": "https://www.sefaria.org/Sanhedrin.97b",
+        "locator": "97b:14",
         "text": "If the Jewish people repent they are redeemed, and if not they are not redeemed.",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Sanhedrin.97b"
+        "url": "https://www.sefaria.org/Sanhedrin.97b",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.97b"
       }
     ],
     "status": "not_testable",
@@ -374,13 +390,13 @@
         "date": "2024-07-04"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "JUD-010",
@@ -391,18 +407,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "Ezekiel 38:16",
+        "locator": "38:16",
         "text": "thou shalt come up against My people Israel, as a cloud to cover the land",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1238.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1238.htm",
+        "corpus_locator": "Ezekiel 38:16"
       },
       {
         "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "Ezekiel 39:4",
+        "locator": "39:4",
         "text": "Thou shalt fall upon the mountains of Israel, thou, and all thy bands, and the peoples that are with thee",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1239.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1239.htm",
+        "corpus_locator": "Ezekiel 39:4"
       }
     ],
     "status": "not_testable",
@@ -415,13 +433,13 @@
         "date": "2017-06-08"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "JUD-011",
@@ -432,10 +450,11 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Daniel",
-        "locator": "Daniel 12:2",
+        "locator": "12:2",
         "text": "many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to reproaches and everlasting abhorrence.",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt3412.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt3412.htm",
+        "corpus_locator": "Daniel 12:2"
       }
     ],
     "status": "not_testable",
@@ -448,13 +467,13 @@
         "date": "2019-03-28"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "JUD-012",
@@ -465,10 +484,11 @@
       {
         "source_id": "web-jud",
         "work": "Joel",
-        "locator": "https://mechon-mamre.org/p/pt/pt1404.htm",
+        "locator": "4:2",
         "text": "I will gather all nations, and will bring them down into the valley of Jehoshaphat; and I will enter into judgment with them there",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1404.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1404.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1404.htm"
       }
     ],
     "status": "not_testable",
@@ -481,13 +501,13 @@
         "date": "2015"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "JUD-013",
@@ -498,18 +518,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Isaiah",
-        "locator": "Isaiah 11:6",
+        "locator": "11:6",
         "text": "the wolf shall dwell with the lamb",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1011.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1011.htm",
+        "corpus_locator": "Isaiah 11:6"
       },
       {
         "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
-        "locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
+        "locator": "12:1",
         "text": "these words are a metaphor and a parable.",
         "verification": "matched",
-        "url": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm"
+        "url": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm",
+        "corpus_locator": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm"
       }
     ],
     "status": "not_testable",
@@ -522,13 +544,13 @@
         "date": "1986"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "JUD-014",
@@ -539,18 +561,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "Ezekiel 36:8",
+        "locator": "36:8",
         "text": "yield your fruit to My people Israel; for they are at hand to come.",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1236.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1236.htm",
+        "corpus_locator": "Ezekiel 36:8"
       },
       {
         "source_id": "web-jud",
         "work": "Babylonian Talmud, Sanhedrin",
-        "locator": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+        "locator": "98a:3",
         "text": "You have no more explicit manifestation of the end of days than this following phenomenon",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations"
+        "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations"
       }
     ],
     "status": "partial",
@@ -563,13 +587,13 @@
         "date": "2018-10-11"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "JUD-015",
@@ -580,10 +604,11 @@
       {
         "source_id": "web-jud",
         "work": "Mishnah, Sotah",
-        "locator": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts",
+        "locator": "9:15",
         "text": "youths will put old men to shame, the old will stand up in the presence of the young",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts"
+        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts",
+        "corpus_locator": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts"
       }
     ],
     "status": "not_testable",
@@ -596,13 +621,13 @@
         "date": "2023"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "JUD-016",
@@ -613,18 +638,20 @@
       {
         "source_id": "web-jud",
         "work": "Babylonian Talmud, Sanhedrin",
-        "locator": "https://www.sefaria.org/Sanhedrin.97a.2-3",
+        "locator": "97a:2",
         "text": "During the year after the conclusion of the Sabbatical Year, the son of David will come.",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Sanhedrin.97a.2-3"
+        "url": "https://www.sefaria.org/Sanhedrin.97a.2-3",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.97a.2-3"
       },
       {
         "source_id": "web-jud",
         "work": "Babylonian Talmud, Sanhedrin",
-        "locator": "https://talmud-english.com/bavli/sanhedrin/97a",
+        "locator": "97a:3",
         "text": "And furthermore, did they come in this order?",
         "verification": "matched",
-        "url": "https://talmud-english.com/bavli/sanhedrin/97a"
+        "url": "https://talmud-english.com/bavli/sanhedrin/97a",
+        "corpus_locator": "https://talmud-english.com/bavli/sanhedrin/97a"
       }
     ],
     "status": "not_observed",
@@ -643,13 +670,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "JUD-017",
@@ -660,10 +687,11 @@
       {
         "source_id": "web-jud",
         "work": "Joel",
-        "locator": "https://mechon-mamre.org/p/pt/pt1403.htm",
+        "locator": "3:4",
         "text": "The sun shall be turned into darkness, and the moon into blood, before the great and terrible day of the LORD come.",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt1403.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt1403.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1403.htm"
       }
     ],
     "status": "not_testable",
@@ -676,13 +704,13 @@
         "date": "2025-03-14"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "JUD-018",
@@ -693,18 +721,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Zechariah",
-        "locator": "Zechariah 14:2",
+        "locator": "14:2",
         "text": "For I will gather all nations against Jerusalem to battle",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt2314.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "Zechariah 14:2"
       },
       {
         "source_id": "web-jud",
         "work": "Zechariah",
-        "locator": "https://www.sefaria.org/Zechariah.14.16?lang2=en&with=all",
+        "locator": "14:16",
         "text": "All who survive of all those nations that came up against Jerusalem shall make a pilgrimage year by year",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Zechariah.14.16?lang2=en&with=all"
+        "url": "https://www.sefaria.org/Zechariah.14.16?lang2=en&with=all",
+        "corpus_locator": "https://www.sefaria.org/Zechariah.14.16?lang2=en&with=all"
       }
     ],
     "status": "after_other_signs",
@@ -717,13 +747,13 @@
         "date": "2025"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "JUD-019",
@@ -734,10 +764,11 @@
       {
         "source_id": "web-jud",
         "work": "Babylonian Talmud, Sukkah",
-        "locator": "https://www.sefaria.org/Sukkah.52a.2/?lang=bi&ven=english%7CWilliam_Davidson_Edition_-_English&with=Notes",
+        "locator": "52a:2",
         "text": "One said that this eulogy is for Messiah ben Yosef who was killed",
         "verification": "matched",
-        "url": "https://www.sefaria.org/Sukkah.52a.2/?lang=bi&ven=english%7CWilliam_Davidson_Edition_-_English&with=Notes"
+        "url": "https://www.sefaria.org/Sukkah.52a.2/?lang=bi&ven=english%7CWilliam_Davidson_Edition_-_English&with=Notes",
+        "corpus_locator": "https://www.sefaria.org/Sukkah.52a.2/?lang=bi&ven=english%7CWilliam_Davidson_Edition_-_English&with=Notes"
       }
     ],
     "status": "not_testable",
@@ -756,13 +787,13 @@
         "date": "2019-09-20"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "JUD-020",
@@ -773,18 +804,20 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Daniel",
-        "locator": "Daniel 11:31",
+        "locator": "11:31",
         "text": "they shall profane the sanctuary, even the stronghold, and shall take away the continual burnt-offering",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt3411.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt3411.htm",
+        "corpus_locator": "Daniel 11:31"
       },
       {
         "source_id": "tanakh-jps1917",
         "work": "Daniel",
-        "locator": "Daniel 12:11",
+        "locator": "12:11",
         "text": "from the time that the continual burnt-offering shall be taken away",
         "verification": "matched",
-        "url": "https://mechon-mamre.org/p/pt/pt3412.htm"
+        "url": "https://mechon-mamre.org/p/pt/pt3412.htm",
+        "corpus_locator": "Daniel 12:11"
       }
     ],
     "status": "documented",
@@ -803,12 +836,93 @@
         "date": "2019-03-28"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-021",
+    "tradition": "JUD",
+    "title": "Life flourishes wherever the river reaches",
+    "summary": "Ezekiel describes the river’s waters as life-giving: creatures live wherever the waters reach, and fish become numerous. The sign concerns the river’s effect on living things, not merely the appearance of a spring.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Ezekiel, Tanakh, JPS 1917 via Sefaria",
+        "locator": "Ezekiel 47:9",
+        "text": "every living creature wherewith it swarmeth, whithersoever the rivers shall come, shall live; and there shall be a very great multitude of fish;",
+        "verification": "matched",
+        "url": "https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/corpus/tanakh-jps1917.json",
+        "corpus_locator": "Ezekiel 47:9"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied ecological record documents the described river sustaining life wherever it reaches and producing the stated multitude of fish.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-022",
+    "tradition": "JUD",
+    "title": "The Mount of Olives splits to form an east–west valley",
+    "summary": "Zechariah describes the mountain dividing along an east–west line. Its two halves move north and south, opening a great valley between them.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Zechariah, Tanakh, JPS 1917 via Sefaria",
+        "locator": "Zechariah 14:4",
+        "text": "And the mount of Olives shall cleft in the midst thereof Toward the east and toward the west, So that there shall be a very great valley; And half of the mountain shall remove toward the north, And half of it toward the south.",
+        "verification": "matched",
+        "url": "https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/corpus/tanakh-jps1917.json",
+        "corpus_locator": "Zechariah 14:4"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied geological evidence documents the two halves of the Mount of Olives moving apart in the specified directions to form a valley.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-023",
+    "tradition": "JUD",
+    "title": "The heavenly host is punished on high",
+    "summary": "Isaiah distinguishes judgment on the host of heaven from judgment on earthly kings. The cosmic sign concerns the heavenly host, not the gathering of nations for judgment in JUD-012.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Isaiah, Tanakh, JPS 1917 via Sefaria",
+        "locator": "Isaiah 24:21",
+        "text": "That the LORD will punish the host of the high heaven on high, And the kings of the earth upon the earth.",
+        "verification": "matched",
+        "url": "https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/corpus/tanakh-jps1917.json",
+        "corpus_locator": "Isaiah 24:21"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Isaiah does not name an observable astronomical change by which punishment of the heavenly host could be identified.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]

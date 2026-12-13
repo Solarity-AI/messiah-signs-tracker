@@ -8,18 +8,20 @@
       {
         "source_id": "web-zor",
         "work": "Avesta, Frawardin Yasht",
-        "locator": "https://www.avesta.org/ka/yt13sbe.htm",
+        "locator": "13:129",
         "text": "Whose name will be the victorious SAOSHYANT and whose name will be Astvat-ereta.",
         "verification": "matched",
-        "url": "https://www.avesta.org/ka/yt13sbe.htm"
+        "url": "https://www.avesta.org/ka/yt13sbe.htm",
+        "corpus_locator": "https://www.avesta.org/ka/yt13sbe.htm"
       },
       {
         "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
+        "locator": "19:92",
         "text": "Astvat-ereta shall rise up from Lake Kasava",
         "verification": "matched",
-        "url": "https://www.avesta.org/ka/yt19sbe.htm"
+        "url": "https://www.avesta.org/ka/yt19sbe.htm",
+        "corpus_locator": "https://www.avesta.org/ka/yt19sbe.htm"
       }
     ],
     "status": "not_testable",
@@ -32,13 +34,13 @@
         "date": "2000"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ZOR-002",
@@ -49,18 +51,20 @@
       {
         "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
+        "locator": "19:89",
         "text": "when the dead will rise",
         "verification": "matched",
-        "url": "https://www.avesta.org/ka/yt19sbe.htm"
+        "url": "https://www.avesta.org/ka/yt19sbe.htm",
+        "corpus_locator": "https://www.avesta.org/ka/yt19sbe.htm"
       },
       {
         "source_id": "web-zor",
         "work": "Dadestan-i Denig",
-        "locator": "https://avesta.org/pahlavi/dd.htm",
+        "locator": "36:5",
         "text": "the fifty-seven years, which are the period of the raising of the dead",
         "verification": "matched",
-        "url": "https://avesta.org/pahlavi/dd.htm"
+        "url": "https://avesta.org/pahlavi/dd.htm",
+        "corpus_locator": "https://avesta.org/pahlavi/dd.htm"
       }
     ],
     "status": "after_other_signs",
@@ -79,13 +83,13 @@
         "date": "1925"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ZOR-003",
@@ -96,18 +100,20 @@
       {
         "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
+        "locator": "19:89–90",
         "text": "the creation will grow deathless",
         "verification": "matched",
-        "url": "https://www.avesta.org/ka/yt19sbe.htm"
+        "url": "https://www.avesta.org/ka/yt19sbe.htm",
+        "corpus_locator": "https://www.avesta.org/ka/yt19sbe.htm"
       },
       {
         "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "https://avesta.org/pahlavi/bund29.html",
+        "locator": "30:25",
         "text": "all men become immortal",
         "verification": "matched",
-        "url": "https://avesta.org/pahlavi/bund29.html"
+        "url": "https://avesta.org/pahlavi/bund29.html",
+        "corpus_locator": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
     "status": "after_other_signs",
@@ -120,13 +126,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ZOR-004",
@@ -137,10 +143,11 @@
       {
         "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
+        "locator": "19:95–96",
         "text": "Angra Mainyu bows and flees, becoming powerless.",
         "verification": "matched",
-        "url": "https://www.avesta.org/ka/yt19sbe.htm"
+        "url": "https://www.avesta.org/ka/yt19sbe.htm",
+        "corpus_locator": "https://www.avesta.org/ka/yt19sbe.htm"
       }
     ],
     "status": "not_testable",
@@ -153,13 +160,13 @@
         "date": "1998"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ZOR-005",
@@ -170,18 +177,20 @@
       {
         "source_id": "web-zor",
         "work": "Avesta, Yasna",
-        "locator": "https://www.avesta.org/yasna/",
+        "locator": "51:9",
         "text": "by thy red Fire, by the molten metal",
         "verification": "matched",
-        "url": "https://www.avesta.org/yasna/"
+        "url": "https://www.avesta.org/yasna/",
+        "corpus_locator": "https://www.avesta.org/yasna/"
       },
       {
         "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "https://avesta.org/pahlavi/bund29.html",
+        "locator": "30:18–20",
         "text": "all men will pass into that melted metal",
         "verification": "matched",
-        "url": "https://avesta.org/pahlavi/bund29.html"
+        "url": "https://avesta.org/pahlavi/bund29.html",
+        "corpus_locator": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
     "status": "after_other_signs",
@@ -194,13 +203,13 @@
         "date": "1998"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ZOR-006",
@@ -211,10 +220,11 @@
       {
         "source_id": "web-zor",
         "work": "Greater Bundahishn, Iranian recension",
-        "locator": "https://www.avesta.org/mp/grb.pdf",
+        "locator": "33:36–38",
         "text": "will mingle within her body, and she will be pregnant.",
         "verification": "matched",
-        "url": "https://www.avesta.org/pahlavi/grb.pdf"
+        "url": "https://www.avesta.org/pahlavi/grb.pdf",
+        "corpus_locator": "https://www.avesta.org/pahlavi/grb.pdf"
       }
     ],
     "status": "not_testable",
@@ -227,13 +237,13 @@
         "date": "2000"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ZOR-007",
@@ -244,18 +254,20 @@
       {
         "source_id": "web-zor",
         "work": "Greater Bundahishn, Iranian recension",
-        "locator": "https://www.avesta.org/mp/grb.pdf",
+        "locator": "33:29, 32, 34",
         "text": "the sun will stand at the zenith of the sky",
         "verification": "matched",
-        "url": "https://www.avesta.org/pahlavi/grb.pdf"
+        "url": "https://www.avesta.org/pahlavi/grb.pdf",
+        "corpus_locator": "https://www.avesta.org/pahlavi/grb.pdf"
       },
       {
         "source_id": "web-zor",
         "work": "Denkard, Book 7",
-        "locator": "https://www.avesta.org/denkard/dk7.html",
+        "locator": "10:19",
         "text": "for the duration of thirty days and nights",
         "verification": "matched",
-        "url": "https://www.avesta.org/denkard/dk7.html"
+        "url": "https://www.avesta.org/denkard/dk7.html",
+        "corpus_locator": "https://www.avesta.org/denkard/dk7.html"
       }
     ],
     "status": "not_observed",
@@ -268,13 +280,13 @@
         "date": "2016"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ZOR-008",
@@ -285,10 +297,11 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
+        "locator": "3:26–30",
         "text": "a hundred and fifty righteous who are disciples of Pêshyôtanû",
         "verification": "matched",
-        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3"
+        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
+        "corpus_locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3"
       }
     ],
     "status": "not_testable",
@@ -301,13 +314,13 @@
         "date": "1986"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ZOR-009",
@@ -318,18 +331,20 @@
       {
         "source_id": "web-zor",
         "work": "Avesta, Vendidad",
-        "locator": "https://avesta.org/vendidad/vd2sbe.htm",
+        "locator": "2:22–25",
         "text": "the fierce, deadly frost",
         "verification": "matched",
-        "url": "https://avesta.org/vendidad/vd2sbe.htm"
+        "url": "https://avesta.org/vendidad/vd2sbe.htm",
+        "corpus_locator": "https://avesta.org/vendidad/vd2sbe.htm"
       },
       {
         "source_id": "web-zor",
         "work": "Denkard, Book 7",
-        "locator": "https://www.avesta.org/denkard/dk7.html",
+        "locator": "9:3–4",
         "text": "The opening of the enclosure made by Yim",
         "verification": "matched",
-        "url": "https://www.avesta.org/denkard/dk7.html"
+        "url": "https://www.avesta.org/denkard/dk7.html",
+        "corpus_locator": "https://www.avesta.org/denkard/dk7.html"
       }
     ],
     "status": "after_other_signs",
@@ -342,13 +357,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ZOR-010",
@@ -359,18 +374,20 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
+        "locator": "3:56–62",
         "text": "he swallows down one-third of mankind, cattle, sheep, and other creatures",
         "verification": "matched",
-        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3"
+        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
+        "corpus_locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3"
       },
       {
         "source_id": "web-zor",
         "work": "Dadestan-i Denig",
-        "locator": "https://avesta.org/pahlavi/dd.htm",
+        "locator": "36:3",
         "text": "Keresasp the Saman who smites Dahak",
         "verification": "matched",
-        "url": "https://avesta.org/pahlavi/dd.htm"
+        "url": "https://avesta.org/pahlavi/dd.htm",
+        "corpus_locator": "https://avesta.org/pahlavi/dd.htm"
       }
     ],
     "status": "after_other_signs",
@@ -383,13 +400,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ZOR-011",
@@ -400,10 +417,11 @@
       {
         "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "https://avesta.org/pahlavi/bund29.html",
+        "locator": "30:2–3",
         "text": "they remain without food, and do not die",
         "verification": "matched",
-        "url": "https://avesta.org/pahlavi/bund29.html"
+        "url": "https://avesta.org/pahlavi/bund29.html",
+        "corpus_locator": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
     "status": "after_other_signs",
@@ -416,13 +434,13 @@
         "date": "1936"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ZOR-012",
@@ -433,10 +451,11 @@
       {
         "source_id": "web-zor",
         "work": "Greater Bundahishn, Iranian recension",
-        "locator": "https://www.avesta.org/mp/grb.pdf",
+        "locator": "34:9–13",
         "text": "good deeds and evil deeds",
         "verification": "matched",
-        "url": "https://www.avesta.org/mp/grb.pdf"
+        "url": "https://www.avesta.org/mp/grb.pdf",
+        "corpus_locator": "https://www.avesta.org/mp/grb.pdf"
       }
     ],
     "status": "after_other_signs",
@@ -449,13 +468,13 @@
         "date": "1998"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ZOR-013",
@@ -466,10 +485,11 @@
       {
         "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "https://avesta.org/pahlavi/bund29.html",
+        "locator": "30:33",
         "text": "an iceless, slopeless plain",
         "verification": "matched",
-        "url": "https://avesta.org/pahlavi/bund29.html"
+        "url": "https://avesta.org/pahlavi/bund29.html",
+        "corpus_locator": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
     "status": "after_other_signs",
@@ -482,13 +502,13 @@
         "date": "1936"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ZOR-014",
@@ -499,10 +519,11 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
+        "locator": "4:3–7",
         "text": "bear black weapons",
         "verification": "matched",
-        "url": "https://www.avesta.org/pahlavi/vohuman.html"
+        "url": "https://www.avesta.org/pahlavi/vohuman.html",
+        "corpus_locator": "https://www.avesta.org/pahlavi/vohuman.html"
       }
     ],
     "status": "partial",
@@ -515,13 +536,13 @@
         "date": "1998"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "ZOR-015",
@@ -532,10 +553,11 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
+        "locator": "4:31",
         "text": "one fire out of a thousand",
         "verification": "matched",
-        "url": "https://www.avesta.org/pahlavi/vohuman.html"
+        "url": "https://www.avesta.org/pahlavi/vohuman.html",
+        "corpus_locator": "https://www.avesta.org/pahlavi/vohuman.html"
       }
     ],
     "status": "partial",
@@ -548,13 +570,13 @@
         "date": "1987"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ZOR-016",
@@ -565,10 +587,11 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
+        "locator": "7:5–6",
         "text": "a shower of stars will rain from the sky",
         "verification": "matched",
-        "url": "https://www.avesta.org/pahlavi/vohuman.html"
+        "url": "https://www.avesta.org/pahlavi/vohuman.html",
+        "corpus_locator": "https://www.avesta.org/pahlavi/vohuman.html"
       }
     ],
     "status": "partial",
@@ -587,13 +610,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ZOR-017",
@@ -604,18 +627,20 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
+        "locator": "4:18",
         "text": "eight will fail",
         "verification": "matched",
-        "url": "https://www.avesta.org/pahlavi/vohuman.html"
+        "url": "https://www.avesta.org/pahlavi/vohuman.html",
+        "corpus_locator": "https://www.avesta.org/pahlavi/vohuman.html"
       },
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+        "locator": "2:31",
         "text": "in ten cases seven will diminish",
         "verification": "matched",
-        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
+        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+        "corpus_locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
       }
     ],
     "status": "partial",
@@ -628,13 +653,13 @@
         "date": "2000"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ZOR-018",
@@ -645,10 +670,11 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+        "locator": "2:42",
         "text": "the water of rivers and springs will diminish",
         "verification": "matched",
-        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
+        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+        "corpus_locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
       }
     ],
     "status": "trend",
@@ -667,13 +693,13 @@
         "date": "2024-02-04"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ZOR-019",
@@ -684,10 +710,11 @@
       {
         "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+        "locator": "2:30",
         "text": "great friends will become of different parties",
         "verification": "matched",
-        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
+        "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+        "corpus_locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
       }
     ],
     "status": "not_testable",
@@ -700,12 +727,12 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   }
 ]

@@ -8,18 +8,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/18/",
+        "locator": "12.2.18",
         "text": "Lord Kalki will appear in the home of the most eminent brāhmaṇa of Śambhala village, the great soul Viṣṇuyaśā.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/18/"
+        "url": "https://vedabase.io/en/library/sb/12/2/18/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/18/"
       },
       {
         "source_id": "web-hin",
         "work": "Kalki Purana",
-        "locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25",
+        "locator": "2.15",
         "text": "the twelfth day during the fortnight of the waxing moon",
         "verification": "matched",
-        "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25"
+        "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25",
+        "corpus_locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25"
       }
     ],
     "status": "not_testable",
@@ -32,13 +34,13 @@
         "date": "2025-08-05"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "HIN-002",
@@ -49,18 +51,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/1/",
+        "locator": "12.2.1",
         "text": "religion, truthfulness, cleanliness, tolerance, mercy, duration of life, physical strength and memory will all diminish day by day",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/1/"
+        "url": "https://vedabase.io/en/library/sb/12/2/1/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/1/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "locator": "4.24.16",
         "text": "Wealth and piety will decrease day by day",
         "verification": "matched",
-        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
+        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
       }
     ],
     "status": "not_testable",
@@ -73,13 +77,13 @@
         "date": "2023"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "HIN-003",
@@ -90,18 +94,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/1/3/25/",
+        "locator": "1.3.25",
         "text": "At this time almost all the rulers of the earth will have degenerated into plunderers.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/1/3/25/"
+        "url": "https://vedabase.io/en/library/sb/1/3/25/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/1/3/25/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "locator": "6.1.34",
         "text": "will plunder them like bandits",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
     "status": "partial",
@@ -114,13 +120,13 @@
         "date": "2014"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "HIN-004",
@@ -131,18 +137,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/19-20/",
+        "locator": "12.2.19-20 · “will mount His swift horse Devadatta and, sword in hand”",
         "text": "will mount His swift horse Devadatta and, sword in hand",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/19-20/"
+        "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/19-20/"
       },
       {
         "source_id": "web-hin",
         "work": "Kalki Purana",
         "locator": "3.28",
-        "text": "the horse given by Lord Śiva.",
-        "verification": "unmatched",
-        "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42"
+        "text": "riding on the back of the horse given by Lord Siva.",
+        "verification": "matched",
+        "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42",
+        "corpus_locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42"
       }
     ],
     "status": "after_other_signs",
@@ -155,13 +163,13 @@
         "date": "2020"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "HIN-005",
@@ -172,18 +180,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/23/",
+        "locator": "12.2.23",
         "text": "When the Supreme Lord has appeared on earth as Kalki, the maintainer of religion, Satya-yuga will begin",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/23/"
+        "url": "https://vedabase.io/en/library/sb/12/2/23/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/23/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "locator": "4.24.20",
         "text": "He will then reestablish righteousness upon earth",
         "verification": "matched",
-        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
+        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
       }
     ],
     "status": "after_other_signs",
@@ -196,13 +206,13 @@
         "date": "2011-01-27"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "HIN-006",
@@ -213,18 +223,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/12-16/",
+        "locator": "12.2.12-16 · “The path of the Vedas will be completely forgotten in human society”",
         "text": "The path of the Vedas will be completely forgotten in human society",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/12-16/"
+        "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/12-16/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "locator": "6.1.58",
         "text": "When Vedic recitation ceases",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
     "status": "partial",
@@ -237,13 +249,13 @@
         "date": "2006"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "HIN-007",
@@ -254,18 +266,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/9/",
+        "locator": "12.2.9",
         "text": "Harassed by famine and excessive taxes, people will resort to eating leaves, roots, flesh, wild honey, fruits, flowers and seeds.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/9/"
+        "url": "https://vedabase.io/en/library/sb/12/2/9/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/9/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "locator": "6.1.25",
         "text": "eating roots and leaves",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
     "status": "partial",
@@ -284,13 +298,13 @@
         "date": "1879-02-01"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "HIN-008",
@@ -301,18 +315,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/8/",
+        "locator": "12.2.8",
         "text": "the citizens will flee to the mountains and forests.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/8/"
+        "url": "https://vedabase.io/en/library/sb/12/2/8/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/8/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "locator": "4.24.19",
         "text": "seek refuge in hidden valleys in the mountains",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
     "status": "partial",
@@ -325,13 +341,13 @@
         "date": "1982"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "HIN-009",
@@ -342,18 +358,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/2/",
+        "locator": "12.2.2 · “wealth alone will be considered the sign of a man’s good birth”",
         "text": "wealth alone will be considered the sign of a man’s good birth",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/2/"
+        "url": "https://vedabase.io/en/library/sb/12/2/2/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/2/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "locator": "4.24.17 · “Riches alone will confer nobility.”",
         "text": "Riches alone will confer nobility.",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
     "status": "partial",
@@ -366,13 +384,13 @@
         "date": "2019-12-09"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "HIN-010",
@@ -383,18 +401,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/3/",
+        "locator": "12.2.3 · “success in business will depend on deceit.”",
         "text": "success in business will depend on deceit.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/3/"
+        "url": "https://vedabase.io/en/library/sb/12/2/3/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "locator": "4.24.17 · “Falsehood will be the basis of trade”",
         "text": "Falsehood will be the basis of trade",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
     "status": "partial",
@@ -407,13 +427,13 @@
         "date": "2011-04-05"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "HIN-011",
@@ -424,18 +444,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/3/",
+        "locator": "12.2.3 · “a man will be known as a brāhmaṇa just by his wearing a thread.”",
         "text": "a man will be known as a brāhmaṇa just by his wearing a thread.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/3/"
+        "url": "https://vedabase.io/en/library/sb/12/2/3/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "locator": "4.24.17 · “the Brahmanical thread will constitute a Brahman”",
         "text": "the Brahmanical thread will constitute a Brahman",
         "verification": "matched",
-        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
+        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
       }
     ],
     "status": "partial",
@@ -448,13 +470,13 @@
         "date": "1996"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "HIN-012",
@@ -465,18 +487,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/11/",
+        "locator": "12.2.11",
         "text": "The maximum duration of life for human beings in Kali-yuga will become fifty years.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/11/"
+        "url": "https://vedabase.io/en/library/sb/12/2/11/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/11/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "locator": "6.1.42",
         "text": "none will live past twenty.",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
     "status": "not_observed",
@@ -489,13 +513,13 @@
         "date": "2023"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "HIN-013",
@@ -506,18 +530,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/24/",
+        "locator": "12.2.24",
         "text": "all three enter simultaneously into the lunar mansion Puṣyā",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/24/"
+        "url": "https://vedabase.io/en/library/sb/12/2/24/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/24/"
       },
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "locator": "4.24.22",
         "text": "all gather in one mansion",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
     "status": "partial",
@@ -536,13 +562,13 @@
         "date": "1896"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "HIN-014",
@@ -553,18 +579,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/38/",
+        "locator": "12.2.38",
         "text": "will return to human society and reestablish the eternal religion of man",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/38/"
+        "url": "https://vedabase.io/en/library/sb/12/2/38/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/38/"
       },
       {
         "source_id": "web-hin",
         "work": "Kalki Purana",
         "locator": "3.44",
-        "text": "King Devāpi of the Candra dynasty and King Maru",
-        "verification": "unmatched",
-        "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=46"
+        "text": "King Devapi of the Candra dynasty and King Maru of the Surya dynasty",
+        "verification": "matched",
+        "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=46",
+        "corpus_locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=46"
       }
     ],
     "status": "after_other_signs",
@@ -577,13 +605,13 @@
         "date": "2008-08-19"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "HIN-015",
@@ -594,10 +622,11 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/5/",
+        "locator": "12.2.5",
         "text": "Marriage will be arranged simply by verbal agreement",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/5/"
+        "url": "https://vedabase.io/en/library/sb/12/2/5/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/5/"
       }
     ],
     "status": "documented",
@@ -616,13 +645,13 @@
         "date": "1469"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "HIN-016",
@@ -633,10 +662,11 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/2/",
+        "locator": "12.2.2 · “justice will be applied only on the basis of one’s power.”",
         "text": "justice will be applied only on the basis of one’s power.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/2/"
+        "url": "https://vedabase.io/en/library/sb/12/2/2/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/2/"
       }
     ],
     "status": "partial",
@@ -649,13 +679,13 @@
         "date": "2021"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "HIN-017",
@@ -666,18 +696,20 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/19-20/",
+        "locator": "12.2.19-20 · “He will kill by the millions those thieves who have dared dress as kings.”",
         "text": "He will kill by the millions those thieves who have dared dress as kings.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/19-20/"
+        "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/19-20/"
       },
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/21/",
+        "locator": "12.2.21",
         "text": "the breezes carrying the most sacred fragrance of the sandalwood paste",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/21/"
+        "url": "https://vedabase.io/en/library/sb/12/2/21/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/21/"
       }
     ],
     "status": "after_other_signs",
@@ -690,13 +722,13 @@
         "date": "2020"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "HIN-018",
@@ -707,10 +739,11 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/2/12-16/",
+        "locator": "12.2.12-16 · “the bodies of all creatures will be greatly reduced in size”",
         "text": "the bodies of all creatures will be greatly reduced in size",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/12-16/"
+        "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/12-16/"
       }
     ],
     "status": "partial",
@@ -723,13 +756,13 @@
         "date": "2023"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "HIN-019",
@@ -740,10 +773,11 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "https://vedabase.io/en/library/sb/12/3/42/",
+        "locator": "12.3.42",
         "text": "Men will no longer protect their elderly parents, their children or their respectable wives.",
         "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/3/42/"
+        "url": "https://vedabase.io/en/library/sb/12/3/42/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/3/42/"
       }
     ],
     "status": "partial",
@@ -756,13 +790,13 @@
         "date": "2022-11-09"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "HIN-020",
@@ -773,10 +807,11 @@
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "locator": "6.1.53",
         "text": "most milk will come from goats",
         "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
     "status": "not_observed",
@@ -789,12 +824,12 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   }
 ]
