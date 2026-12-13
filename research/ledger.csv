@@ -8,5 +8,5 @@ submitted_at,run,response_id,window,status,input_tokens,cached_tokens,output_tok
 2026-12-12T23:59:49.017Z,BUD-stage-full,resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff,soonest,completed,217037,4435,17297,28,2.6745,2026-12-13T00:07:18.480Z
 2026-12-12T23:59:50.035Z,ZOR-stage-full,resp_0071830af62fa25e006b1ddff64a3487d18030124cefda2d5b,soonest,failed,0,0,0,29,0.2900,2026-12-13T00:07:19.115Z
 2026-12-13T00:10:28.420Z,ISL-SHI-stage-full,resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3,soonest,in_progress,,,,,,
-2026-12-13T00:11:44.272Z,HIN-stage-full,resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc,soonest,in_progress,,,,,,
+2026-12-13T00:11:44.272Z,HIN-stage-full,resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc,soonest,completed,240584,4435,17816,29,2.8936,2026-12-13T00:20:34.142Z
 2026-12-13T00:13:00.548Z,ZOR-stage-full,resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f,soonest,completed,190018,4435,13937,24,2.2839,2026-12-13T00:19:29.426Z
