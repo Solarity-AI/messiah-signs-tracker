@@ -914,5 +914,293 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "BUD-025",
+    "tradition": "BUD",
+    "title": "Some of the Buddha’s attendants keep their vows after his nirvāṇa",
+    "summary": "In the Tibetan Kangyur account of Maitreya’s rebirth in the Heaven of Joy, the Buddha says that some of his own attendants will continue to cultivate merit after his nirvāṇa. Keeping vows and sweeping stūpas are among the practices he names.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy, Dharmachakra Translation Committee",
+        "locator": "Toh 199, §1.23",
+        "text": "some among my attendant retinue will diligently accumulate merit, maintain their vows, sweep stūpas",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Section 1.23 places these observances after the Thus-Gone One’s nirvāṇa and attributes them to some attendants rather than to society as a whole.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-026",
+    "tradition": "BUD",
+    "title": "A successor governs by his own ideas without first consulting the royal seer",
+    "summary": "In the Pāli Cakkavatti Sutta, a king does not ask the royal seer about the duties of a wheel-turning monarch. His advisers tell him that his subjects are less prosperous under his rule than under his predecessors. This political break precedes the episode about withholding aid from the poor.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:9.4",
+        "text": "But he didn’t go to the royal seer and ask about the noble duty of a wheel-turning monarch.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#9.4",
+        "corpus_locator": "dn26:9.4"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:9.8",
+        "text": "when governed according to your own ideas, the country’s people do not prosper like before, as they did when former kings proceeded in the noble duty of a wheel-turning monarch.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#9.8",
+        "corpus_locator": "dn26:9.8"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The advisers’ report of diminished prosperity follows the king’s failure to consult the royal seer in the sutta’s narrative.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-027",
+    "tradition": "BUD",
+    "title": "Desire and ill will become widespread",
+    "summary": "The Pāli Cakkavatti Sutta identifies widespread desire and ill will as a stage of moral decline. It distinguishes these dispositions from the sexual misconduct described earlier and associates them with a decline in both lifespan and beauty.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:17.10",
+        "text": "For the sentient beings among whom desire and ill will were widespread, their lifespan and beauty declined.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#17.10",
+        "corpus_locator": "dn26:17.10"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records widespread desire and ill will in the same population as the stated decline in both lifespan and beauty.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-028",
+    "tradition": "BUD",
+    "title": "Wrong view becomes widespread",
+    "summary": "The Pāli Cakkavatti Sutta singles out the spread of what it calls “wrong view,” rather than a particular act of misconduct. It says that lifespan and beauty decline among the beings concerned.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:17.13",
+        "text": "For the sentient beings among whom wrong view was widespread, their lifespan and beauty declined.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#17.13",
+        "corpus_locator": "dn26:17.13"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source documents the prevalence of wrong view in the sutta’s sense together with both stated changes.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-029",
+    "tradition": "BUD",
+    "title": "Light from Maitreya’s seated body reaches the Heaven of Joy",
+    "summary": "The Tibetan Kangyur sūtra predicts that Maitreya will return to his birthplace in Kapāli and sit in the lotus posture. It describes golden light and red rays reaching upward from his body, not a light accompanying his later descent to earth.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.20",
+        "text": "There he will sit in the lotus posture, as if he were resting in utter absorption. His body’s golden luster and the red rays of light it emits will be brighter than a hundred thousand suns, reaching up to the Heaven of Joy above.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence contains no independent record of the bodily radiance described at Kapāli.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-030",
+    "tradition": "BUD",
+    "title": "Maitreya dies and takes birth in the Heaven of Joy",
+    "summary": "In the Tibetan Kangyur sūtra, the Buddha tells Upāli that Maitreya, then present as a bodhisattva, will die and be reborn in Tuṣita. The twelve years are counted from the Buddha’s speech; the destination is heaven, not Maitreya’s later human birthplace.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.5",
+        "text": "Twelve years from now, he will pass away and undoubtedly take birth in the Heaven of Joy",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The prediction places Maitreya’s heavenly birth after his death in the human life described to Upāli.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-031",
+    "tradition": "BUD",
+    "title": "Light reveals Maitreya’s thirty-two major marks in jewel colors",
+    "summary": "In its account of Maitreya in Tuṣita, the Tibetan Kangyur sūtra says that white rays from between his eyebrows reveal his bodily marks. The minor marks appear within the major ones.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.22 · “The light will cause the thirty-two major marks to manifest in the colors of hundreds of jewels. Within each major mark will be the minor marks, which in turn will manifest in the colors of five billion jewels.”",
+        "text": "The light will cause the thirty-two major marks to manifest in the colors of hundreds of jewels. Within each major mark will be the minor marks, which in turn will manifest in the colors of five billion jewels.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The sūtra locates the manifestation on Maitreya’s body in a heavenly realm rather than at an independently observable human location.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-032",
+    "tradition": "BUD",
+    "title": "Maitreya establishes the gods of Tuṣita on a path from which they will not turn back",
+    "summary": "The Tibetan Kangyur sūtra describes the bodhisattva’s work during his heavenly life: day and night he establishes the gods in nonregression from awakening. The recipients are the gods in Tuṣita, not the assemblies that the future Buddha gathers on earth.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.22 · “he will continuously establish all gods in the Dharma wheel of the nonregressing level”",
+        "text": "he will continuously establish all gods in the Dharma wheel of the nonregressing level",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The predicted result is an irreversible spiritual attainment of heavenly beings, for which the passage gives no independent test.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-033",
+    "tradition": "BUD",
+    "title": "Practitioners behold a god and a lotus",
+    "summary": "For the period after the Buddha’s nirvāṇa, the Tibetan Kangyur sūtra prescribes contemplating and practicing the ten virtues for one to seven days, then dedicating the merit and aspiring to be in Maitreya’s presence. It names a vision of a god and a lotus as the result.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.29",
+        "text": "Those who carry out these contemplations will behold a god and a lotus.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The sūtra places the vision after the Buddha’s nirvāṇa and explicitly makes it follow the prescribed contemplations.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-034",
+    "tradition": "BUD",
+    "title": "Gods welcome practitioners on lotus seats in the Heaven of Joy",
+    "summary": "The Tibetan Kangyur sūtra promises practitioners rebirth where they can meet Maitreya before hearing him teach in Jambudvīpa. It describes their arrival: they sit on lotuses while gods play music, scatter flowers, and praise them.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.24",
+        "text": "they will sit cross-legged atop lotus flowers, as hundreds of thousands of gods play divine music, scatter mandārava and great mandārava flowers, and praise them",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.25",
+        "text": "they will undoubtedly be born in the Heaven of Joy and come face-to-face with the noble Maitreya",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The welcome is described as an experience after death in Tuṣita, not as a ceremony observable among the living.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

@@ -329,13 +329,13 @@
     "summary": "The Vendidad tells of a deadly winter and instructs Yima to build an enclosure for people and animals. It is the later Denkard that places the winters of Mahrkus in Ushedar's millennium and says that people and animals emerge to repopulate the world.",
     "quotes": [
       {
-        "source_id": "web-zor",
+        "source_id": "avesta-sbe04-vendidad-1895",
         "work": "Avesta, Vendidad",
         "locator": "2:22–25",
         "text": "the fierce, deadly frost",
         "verification": "matched",
         "url": "https://avesta.org/vendidad/vd2sbe.htm",
-        "corpus_locator": "https://avesta.org/vendidad/vd2sbe.htm"
+        "corpus_locator": "2:22–25"
       },
       {
         "source_id": "web-zor",

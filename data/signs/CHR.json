@@ -1361,5 +1361,478 @@
     },
     "category": "figure",
     "verification": "matched"
+  },
+  {
+    "id": "CHR-035",
+    "tradition": "CHR",
+    "title": "The first beast recovers from a deadly wound",
+    "summary": "Revelation describes the first beast’s wound as already healed when the second beast directs the earth’s inhabitants to worship it. The recovery is distinct from the demand for worship.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 13:12",
+        "text": "and causeth the earth and them which dwell therein to worship the first beast, whose deadly wound was healed.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 13:12"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not independently identify a historical counterpart to the first beast and document its recovery from the wound.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0fd46aa2d5c78858006b1df9bdf14087d1817ab2135ac349fb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-036",
+    "tradition": "CHR",
+    "title": "The Holy Ghost gives disciples words at their hearings",
+    "summary": "In Mark’s account, Jesus tells the disciples that when they are handed over, they need not rehearse their testimony: the Holy Ghost will speak through them. The promise concerns the source of their words, not the persecution itself.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:11",
+        "text": "But when they shall lead you, and deliver you up, take no thought beforehand what ye shall speak, neither do ye premeditate: but whatsoever shall be given you in that hour, that speak ye: for it is not ye that speak, but the Holy Ghost.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:11"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A record of a hearing could establish what a disciple said, but not whether the Holy Ghost supplied the words.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0fd46aa2d5c78858006b1df9bdf14087d1817ab2135ac349fb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-037",
+    "tradition": "CHR",
+    "title": "The disciples long to see a day of the Son of man",
+    "summary": "In Luke’s account, Jesus tells the disciples that a time will come when they will want to see one of the days of the Son of man but will not see it. He describes longing during the wait, rather than doubt about the promised coming.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Luke 17:22",
+        "text": "The days will come, when ye shall desire to see one of the days of the Son of man, and ye shall not see it.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Luke 17:22"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The saying describes the disciples’ inward desire without specifying an observable event that marks this period of waiting.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0fd46aa2d5c78858006b1df9bdf14087d1817ab2135ac349fb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-038",
+    "tradition": "CHR",
+    "title": "People do not anticipate the hour of the coming",
+    "summary": "Matthew’s Jesus compares the time before the coming of the Son of man to the lack of awareness before Noah’s flood. The point of comparison is what people fail to anticipate, not a prediction of another flood.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 24:39",
+        "text": "And knew not until the flood came, and took them all away; so shall also the coming of the Son of man be.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 24:39"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 24:44",
+        "text": "Therefore be ye also ready: for in such an hour as ye think not the Son of man cometh.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 24:44"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The comparison gives no independent measure by which to distinguish this lack of foreknowledge from ordinary uncertainty about the future.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0fd46aa2d5c78858006b1df9bdf14087d1817ab2135ac349fb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-039",
+    "tradition": "CHR",
+    "title": "People stream to the exalted mountain of the Lord’s house",
+    "summary": "Micah’s vision joins two features in one last-days scene: the mountain of the Lord’s house stands above the hills, and people stream to it. The verse calls this a feature of the last days without explicitly linking it to Christ’s return.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Micah 4:1",
+        "text": "But in the last days it shall come to pass, that the mountain of the house of the Lord shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Micah 4:1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document the mountain’s exaltation together with the movement of people to it described by Micah.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0fd46aa2d5c78858006b1df9bdf14087d1817ab2135ac349fb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-040",
+    "tradition": "CHR",
+    "title": "The other beasts outlive their rule",
+    "summary": "Daniel’s vision distinguishes the other beasts from the fourth beast: their dominion is taken away, but their lives continue for a limited time. The event is the separation of their loss of power from their end.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Daniel 7:12",
+        "text": "As concerning the rest of the beasts, they had their dominion taken away: yet their lives were prolonged for a season and time.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Daniel 7:12"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Daniel explicitly places the beasts’ continued life after the withdrawal of their dominion, without giving the interval a calendar date.",
+    "evidence": [
+      {
+        "claim": "Johnson reads Daniel 7’s four beasts as kingdoms and distinguishes the withdrawal of their power from the grant of authority to the human-like figure.",
+        "source": "Nathan C. Johnson, Critical Dictionary of Apocalyptic and Millenarian Movements",
+        "url": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
+        "date": "2021-12-08"
+      }
+    ],
+    "review": {
+      "research_run": "resp_0fd46aa2d5c78858006b1df9bdf14087d1817ab2135ac349fb",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-041",
+    "tradition": "CHR",
+    "title": "The powers of heaven are shaken before the Son of Man appears",
+    "summary": "Mark distinguishes the shaking of the heavenly powers from the falling of the stars. The next verse places the appearance of the Son of Man after this disturbance.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:25",
+        "text": "and the powers that are in heaven shall be shaken.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:25"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:26",
+        "text": "And then shall they see the Son of man coming in the clouds with great power and glory.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:26"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Mark specifies when the shaking occurs in the narrative but does not identify the powers or say what observation would establish that they had been shaken.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-042",
+    "tradition": "CHR",
+    "title": "The moon turns to blood before the day of the Lord",
+    "summary": "Joel describes the moon turning to blood, rather than simply ceasing to give light. Acts repeats Joel’s wording and likewise places the change before the day of the Lord.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Joel 2:31",
+        "text": "The sun shall be turned into darkness, and the moon into blood, before the great and the terrible day of the Lord come.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Joel 2:31"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Acts 2:20",
+        "text": "The sun shall be turned into darkness, and the moon into blood, before that great and notable day of the Lord come:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Acts 2:20"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence documents no lunar event matching this description and its timing; neither passage identifies the sign as an eclipse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-043",
+    "tradition": "CHR",
+    "title": "Four angels hold back the winds over land and sea",
+    "summary": "In Revelation, John sees four angels restraining the winds so that none blows on the land, the sea or any tree. This is a distinct scene between the sixth and seventh seals.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 7:1",
+        "text": "And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 7:1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "“After these things” places the restraint of the winds after the sixth-seal scene in John’s account.",
+    "evidence": [
+      {
+        "claim": "Martin places the four angels and four winds in the interval after the sixth seal and before the seventh; his discussion concerns the order of the visions, not a recorded weather event.",
+        "source": "Dale B. Martin, Open Yale Courses, Apocalyptic and Resistance",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23",
+        "date": "2009"
+      }
+    ],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-044",
+    "tradition": "CHR",
+    "title": "A third of the day and a third of the night lose their light",
+    "summary": "At the fourth angel’s sounding, Revelation describes a loss of light lasting a third of the day and likewise of the night. The stars are struck along with the sun and moon, not described as falling.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 8:12",
+        "text": "the third part of the sun was smitten, and the third part of the moon, and the third part of the stars; so as the third part of them was darkened, and the day shone not for a third part of it, and the night likewise.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 8:12"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Revelation assigns this measured interruption of light to the fourth sounding in the trumpet sequence.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-045",
+    "tradition": "CHR",
+    "title": "A woman clothed with the sun appears in heaven",
+    "summary": "Revelation calls the appearance a wonder in heaven: the sun clothes the woman, the moon is beneath her feet and twelve stars form her crown. These features describe one figure, not three astronomical events.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 12:1",
+        "text": "And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 12:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse describes a figure in John’s vision without identifying a constellation, date or sky position by which an astronomical match could be tested.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-046",
+    "tradition": "CHR",
+    "title": "Darkness fills the beast’s kingdom",
+    "summary": "In Revelation, the fifth angel pours a vial on the beast’s seat, and darkness fills its kingdom. The text identifies the affected realm without saying that the sun or moon has darkened.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 16:10",
+        "text": "And the fifth angel poured out his vial upon the seat of the beast; and his kingdom was full of darkness;",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 16:10"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The verse places the darkness at the fifth vial and describes it immediately after the angel pours the vial on the beast’s seat.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-047",
+    "tradition": "CHR",
+    "title": "The heavens pass away and the elements melt",
+    "summary": "Second Peter describes one event on the day of the Lord: the heavens pass away with a noise, the elements melt in the heat, and the earth and its works burn. The letter places this on the day itself, not as an advance warning.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "II Peter 3:10",
+        "text": "But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "II Peter 3:10"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent record documents the passing of the heavens together with the melting and burning described in this edition.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-048",
+    "tradition": "CHR",
+    "title": "Mountains, steep places and walls collapse",
+    "summary": "Ezekiel describes the collapse of landforms and walls at the Lord’s presence. The distinctive feature is the leveling of the landscape and every wall, not the occurrence of earthquakes in different places.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Ezekiel 38:20",
+        "text": "shall shake at my presence, and the mountains shall be thrown down, and the steep places shall fall, and every wall shall fall to the ground.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Ezekiel 38:20"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied earthquake records give magnitudes and locations but do not document the combined collapse of mountains, steep places and every wall described by Ezekiel.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-049",
+    "tradition": "CHR",
+    "title": "The wolf and lamb feed together on the holy mountain",
+    "summary": "Isaiah portrays peace among animals on the Lord’s holy mountain: the wolf feeds with the lamb, the lion eats straw, and harm ceases there. The passage describes a promised condition rather than a warning that precedes the Second Coming.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Isaiah 65:25",
+        "text": "The wolf and the lamb shall feed together, and the lion shall eat straw like the bullock: and dust shall be the serpent’s meat. They shall not hurt nor destroy in all my holy mountain, saith the Lord.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Isaiah 65:25"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records the described feeding behavior together with the absence of harm throughout the holy mountain.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-050",
+    "tradition": "CHR",
+    "title": "The city needs neither sun nor moon for light",
+    "summary": "In Revelation’s vision of the city, the glory of God illuminates it and the Lamb is its light. The claim concerns the city’s source of light, not the extinction of the sun or moon.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 21:23",
+        "text": "And the city had no need of the sun, neither of the moon, to shine in it: for the glory of God did lighten it, and the Lamb is the light thereof.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 21:23"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "An observation of light without sunshine or moonlight would not establish that its source was the glory of God and the Lamb as specified in the vision.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]

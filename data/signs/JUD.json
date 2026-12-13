@@ -924,5 +924,1364 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "JUD-024",
+    "tradition": "JUD",
+    "title": "Blood, fire, and pillars of smoke appear as wonders",
+    "summary": "Joel names blood, fire, and pillars of smoke together as wonders in heaven and on earth. These are distinct from the changes to the sun and moon in the next verse.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Joel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Joel 3:3",
+        "text": "And I will shew wonders in the heavens and in the earth, blood, and fire, and pillars of smoke.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1403.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1403.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document the three phenomena together as Joel describes them.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-025",
+    "tradition": "JUD",
+    "title": "The stars cease to shine",
+    "summary": "In Joel’s account of the approaching Day of the LORD, the stars lose their light. The clause concerns the stars themselves, not the color of the moon in JUD-017.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Joel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Joel 4:14",
+        "text": "For the day of the LORD is near in the valley of decision.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1404.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1404.htm"
+      },
+      {
+        "source_id": "web-jud",
+        "work": "Joel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Joel 4:15",
+        "text": "and the stars withdraw their shining.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1404.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1404.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied eclipse evidence concerns the moon’s appearance, not a loss of starlight in the scene Joel describes.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-026",
+    "tradition": "JUD",
+    "title": "Heaven and earth shake at a voice from Zion",
+    "summary": "Joel describes the LORD’s voice going out from Jerusalem and both heaven and earth shaking. The scope and the voice from Zion distinguish this from a local earthquake.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Joel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Joel 4:16",
+        "text": "And the LORD shall roar from Zion, and utter His voice from Jerusalem, and the heavens and the earth shall shake;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1404.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1404.htm"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Joel gives no observable criterion for identifying a shaking of the heavens at the divine voice, as distinct from ground motion.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-027",
+    "tradition": "JUD",
+    "title": "A fountain from the LORD’s house waters the valley of Shittim",
+    "summary": "Joel specifies the source of the fountain and the valley it irrigates. The sign is this watercourse, not the abundance of wine and milk described earlier in the verse.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Joel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Joel 4:18",
+        "text": "and a fountain shall come forth of the house of the LORD, and shall water the valley of Shittim.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1404.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1404.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source traces a fountain from the specified house to the valley of Shittim.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-028",
+    "tradition": "JUD",
+    "title": "A great shaking in Israel brings down mountains and walls",
+    "summary": "Ezekiel places the shaking on the day Gog comes against Israel. The collapse of terrain and walls is a physical event distinct from the army’s attack and defeat in JUD-010.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Ezekiel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Ezekiel 38:18",
+        "text": "when Gog shall come against the land of Israel",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1238.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1238.htm"
+      },
+      {
+        "source_id": "web-jud",
+        "work": "Ezekiel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Ezekiel 38:19",
+        "text": "Surely in that day there shall be a great shaking in the land of Israel;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1238.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1238.htm"
+      },
+      {
+        "source_id": "web-jud",
+        "work": "Ezekiel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Ezekiel 38:20",
+        "text": "and the mountains shall be thrown down, and the steep places shall fall, and every wall shall fall to the ground.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1238.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1238.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent record documents the collapse of mountains and every wall in Israel in conjunction with the specified invasion.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-029",
+    "tradition": "JUD",
+    "title": "Rain, hailstones, fire, and brimstone fall on Gog’s forces",
+    "summary": "Ezekiel describes a storm directed at Gog, his bands, and the peoples with him. The passage presents the downpour and its contents as one event.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Ezekiel, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Ezekiel 38:22",
+        "text": "and I will cause to rain upon him, and upon his bands, and upon the many peoples that are with him, an overflowing shower, and great hailstones, fire, and brimstone.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1238.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1238.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent account records all four elements falling on the forces identified in Ezekiel’s oracle.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-030",
+    "tradition": "JUD",
+    "title": "Light comes at evening on a day that is neither day nor night",
+    "summary": "Zechariah describes a single exceptional day belonging to the LORD. Its distinctive feature is light at evening despite the description of the day as neither day nor night.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Zechariah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Zechariah 14:7",
+        "text": "And there shall be one day which shall be known as the LORD'S, not day, and not night; but it shall come to pass, that at evening time there shall be light.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Evening light alone is observable, but the verse gives no criterion for identifying a day that is neither day nor night and is known as the LORD’s.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-031",
+    "tradition": "JUD",
+    "title": "Waters from Jerusalem flow toward two seas in summer and winter",
+    "summary": "Zechariah specifies a divided flow from Jerusalem: half toward the eastern sea and half toward the western sea, in both seasons. The two branches and their seasonal persistence distinguish this from Joel’s irrigation of one named valley.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Zechariah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Zechariah 14:8",
+        "text": "living waters shall go out from Jerusalem: half of them toward the eastern sea, and half of them toward the western sea; in summer and in winter shall it be.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied hydrological record documents water flowing from Jerusalem in the two stated halves toward the two seas in both seasons.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-032",
+    "tradition": "JUD",
+    "title": "The land from Geba to Rimmon becomes like the Arabah",
+    "summary": "Zechariah describes a change to the terrain between named places while Jerusalem is raised and remains inhabited in its place. This regional change is distinct from the splitting of the Mount of Olives.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Zechariah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Zechariah 14:10",
+        "text": "All the land shall be turned as the Arabah, from Geba to Rimmon south of Jerusalem; and she shall be lifted up, and inhabited in her place,",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied topographic evidence records the transformation across the named tract together with the raising of Jerusalem.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-033",
+    "tradition": "JUD",
+    "title": "The River divides into seven streams for a dry crossing",
+    "summary": "Isaiah describes the loss of the tongue of the Egyptian sea and the division of the River into seven streams that people can cross dry-shod. The sign is the transformation of the waterways, rather than the gathering of the dispersed in JUD-002.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Isaiah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Isaiah 11:15",
+        "text": "And the LORD will utterly destroy the tongue of the Egyptian sea; and with His scorching wind will He shake His hand over the River, and will smite it into seven streams, and cause men to march over dry-shod.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1011.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1011.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent record documents the loss of the specified sea inlet together with the sevenfold division and dry crossing of the River.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-034",
+    "tradition": "JUD",
+    "title": "The mountain of the LORD’s house is exalted above the hills",
+    "summary": "Isaiah and Micah use parallel language about the mountain in the end of days and describe peoples coming to it. Neither passage specifies a change in elevation; neither describes the construction of the Temple in JUD-003.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Isaiah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Isaiah 2:2",
+        "text": "in the end of days, that the mountain of the LORD'S house shall be established as the top of the mountains, and shall be exalted above the hills;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1002.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1002.htm"
+      },
+      {
+        "source_id": "web-jud",
+        "work": "Micah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+        "locator": "Micah 4:1",
+        "text": "But in the end of days it shall come to pass, that the mountain of the LORD'S house shall be established as the top of the mountains, and it shall be exalted above the hills;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1804.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1804.htm"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passages do not distinguish physical elevation from preeminence as the mountain to which peoples come.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-035",
+    "tradition": "JUD",
+    "title": "A great horn sounds for those lost in Assyria and dispersed in Egypt",
+    "summary": "Isaiah describes a horn blast before the people it names come to worship at Jerusalem. The signal, rather than the gathering itself, is the distinct event.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 27:13",
+        "text": "That a great horn shall be blown; And they shall come that were lost in the land of Assyria, And they that were dispersed in the land of Egypt;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.27.13",
+        "corpus_locator": "Isaiah 27:13"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document a horn blast linked to the return of the two groups Isaiah names.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-036",
+    "tradition": "JUD",
+    "title": "The nations seek the root of Jesse",
+    "summary": "Isaiah describes the root of Jesse as a standard to which peoples turn. The action here is the nations seeking this figure, not the restoration of Davidic rule.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 11:10",
+        "text": "That the root of Jesse, that standeth for an ensign of the peoples, Unto him shall the nations seek;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.11.10",
+        "corpus_locator": "Isaiah 11:10"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not identify an occasion on which nations sought the figure described as the root of Jesse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-037",
+    "tradition": "JUD",
+    "title": "The divine spirit is poured out even on servants and handmaids",
+    "summary": "Joel expressly includes male and female servants among the recipients of the divine spirit. The sign concerns who receives the spirit, rather than the celestial wonders elsewhere in Joel.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Joel 3:2",
+        "text": "And also upon the servants and upon the handmaids In those days will I pour out My spirit.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Joel.3.2",
+        "corpus_locator": "Joel 3:2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Joel names the recipients but gives no independent test in this verse for whether the divine spirit has been poured out on them.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-038",
+    "tradition": "JUD",
+    "title": "The Lord comes suddenly to the Temple after a messenger clears the way",
+    "summary": "Malachi places a messenger's preparation before the sudden arrival of the Lord whom the audience seeks. The verse does not name the preparatory messenger or describe the construction of the Temple.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Malachi 3:1",
+        "text": "Behold, I send My messenger, and he shall clear the way before Me; and the Lord, whom ye seek, will suddenly come to His temple,",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Malachi.3.1",
+        "corpus_locator": "Malachi 3:1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Malachi explicitly makes the clearing of the way preliminary to the sudden Temple visit.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-039",
+    "tradition": "JUD",
+    "title": "Seven shepherds and eight princes are raised against the Assyrian",
+    "summary": "Micah describes a response to an Assyrian incursion in terms of seven shepherds and eight princes. The verse gives the numbers but does not name the leaders.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Micah 5:4",
+        "text": "When the Assyrian shall come into our land, And when he shall tread in our palaces, Then shall we raise against him seven shepherds, And eight princes among men.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Micah.5.4",
+        "corpus_locator": "Micah 5:4"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Micah's “When” and “Then” place the raising of the leaders in response to the Assyrian's entry into the land and its palaces.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-040",
+    "tradition": "JUD",
+    "title": "A cry at the Fish Gate is heard with wailing and a crash",
+    "summary": "Zephaniah describes the day through sounds heard at three places: a cry at the Fish Gate, wailing from the second quarter and a crash from the hills.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zephaniah 1:10",
+        "text": "Hark! a cry from the fish gate, And a wailing from the second quarter, And a great crashing from the hills.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zephaniah.1.10",
+        "corpus_locator": "Zephaniah 1:10"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent account in the supplied material records the three sounds together at the places Zephaniah specifies.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-041",
+    "tradition": "JUD",
+    "title": "People hide in caves and holes in the earth",
+    "summary": "Isaiah depicts people taking shelter underground in terror when the LORD rises to shake the earth. The human flight to shelter is distinct from the shaking itself.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Isaiah (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Isaiah 2:19",
+        "text": "And men shall go into the caves of the rocks, and into the holes of the earth, from before the terror of the LORD, and from the glory of His majesty, when He ariseth to shake mightily the earth.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1002.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1002.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not record people taking refuge in caves and holes under the circumstances Isaiah describes.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-042",
+    "tradition": "JUD",
+    "title": "Silver and gold idols are cast away to moles and bats",
+    "summary": "Isaiah depicts a worshipper discarding the precious-metal images made for worship. The verse describes a physical act rather than a general change of belief.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 2:20",
+        "text": "In that day a man shall cast away His idols of silver, and his idols of gold, Which they made for themselves to worship, To the moles and to the bats;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.2.20",
+        "corpus_locator": "Isaiah 2:20"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied evidence documents the disposal of silver and gold cult images in the manner Isaiah specifies.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-043",
+    "tradition": "JUD",
+    "title": "The attackers' horses are blinded and their riders struck with madness",
+    "summary": "In Zechariah's account of the nations coming against Jerusalem, the LORD singles out the horses of the peoples and their riders. The text pairs the horses' bewilderment and blindness with the riders' madness.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 12:4",
+        "text": "In that day, saith the LORD, I will smite every horse with bewilderment, And his rider with madness; And I will open Mine eyes upon the house of Judah, And will smite every horse of the peoples with blindness.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.12.4",
+        "corpus_locator": "Zechariah 12:4"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document the paired afflictions of the horses and riders in the attack Zechariah describes.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-044",
+    "tradition": "JUD",
+    "title": "People flee to the mountain valley that reaches Azel",
+    "summary": "Zechariah describes people fleeing to the valley and identifies Azel as the valley's extent. It is the people's route of escape, not the splitting of the Mount of Olives, that this clause describes.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Zechariah (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Zechariah 14:5",
+        "text": "And ye shall flee to the valley of the mountains; for the valley of the mountains shall reach unto Azel;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied material does not independently record a flight to the valley described as reaching Azel.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-045",
+    "tradition": "JUD",
+    "title": "A tumult turns the attackers against one another",
+    "summary": "In Zechariah's Jerusalem oracle, the LORD causes a tumult in which each person lays hold of a neighbour and turns against him. The sign is the breakdown within the attacking force, not its defeat in general.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Zechariah (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Zechariah 14:13",
+        "text": "a great tumult from the LORD shall be among them; and they shall lay hold every one on the hand of his neighbour, and his hand shall rise up against the hand of his neighbour.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent account records this mutual attack among the forces in Zechariah's Jerusalem oracle.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-046",
+    "tradition": "JUD",
+    "title": "Passers-by mark bones for burial in the valley of Hamon-gog",
+    "summary": "Ezekiel describes the burial of Gog and his multitude in a named valley. A passer-by who finds a bone leaves a marker so that the buriers can bury it there.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Ezekiel 39:11",
+        "text": "and there shall they bury Gog and all his multitude; and they shall call it the valley of Hamon-gog.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Ezekiel.39.11",
+        "corpus_locator": "Ezekiel 39:11"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Ezekiel 39:15",
+        "text": "and any seeth a man’s bone, then shall he set up a sign by it, till the buriers have buried it in the valley of Hamon-gog.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Ezekiel.39.15",
+        "corpus_locator": "Ezekiel 39:15"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Ezekiel places the burial in the aftermath of Gog's fall and explicitly places the marking of a discovered bone before its burial.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-047",
+    "tradition": "JUD",
+    "title": "A fountain opens for purification and sprinkling",
+    "summary": "Zechariah names the house of David and Jerusalem's inhabitants as the beneficiaries of a fountain. Its stated purpose is ritual purification, not irrigation or the renewal of life along a river.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 13:1",
+        "text": "In that day there shall be a fountain opened To the house of David and to the inhabitants of Jerusalem, For purification and for sprinkling.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.13.1",
+        "corpus_locator": "Zechariah 13:1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document a fountain opened for both the recipients and the ritual purpose named in the verse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-048",
+    "tradition": "JUD",
+    "title": "The ark of the covenant is no longer mentioned, missed or remade",
+    "summary": "Jeremiah describes a time of increase in the land when people will neither speak of the ark nor feel its absence. The passage describes a change in the ark's place in communal life, not its discovery or destruction.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Jeremiah 3:16",
+        "text": "they shall say no more: The ark of the covenant of the LORD; neither shall it come to mind; neither shall they make mention of it; neither shall they miss it; neither shall it be made any more.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Jeremiah.3.16",
+        "corpus_locator": "Jeremiah 3:16"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The absence of a remade ark would not establish Jeremiah's further condition that it no longer comes to mind or is missed.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-049",
+    "tradition": "JUD",
+    "title": "Horse bells bear a holy inscription and ordinary pots serve for sacrifice",
+    "summary": "Zechariah depicts holiness extending to everyday objects: horse bells carry a dedication to the LORD, and those offering sacrifices may cook in the pots of Jerusalem and Judah.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 14:20",
+        "text": "In that day shall there be upon the bells of the horses: HOLY UNTO THE LORD;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.14.20",
+        "corpus_locator": "Zechariah 14:20"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 14:21 · “Yea, every pot in Jerusalem and in Judah shall be holy unto the LORD of hosts; and all they that sacrifice shall come and take of them, and seethe therein;”",
+        "text": "Yea, every pot in Jerusalem and in Judah shall be holy unto the LORD of hosts; and all they that sacrifice shall come and take of them, and seethe therein;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.14.21",
+        "corpus_locator": "Zechariah 14:21"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied material documents neither the specified dedication on horse bells nor the general availability of the region's pots for sacrificial cooking.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-050",
+    "tradition": "JUD",
+    "title": "Traders are no longer present in the LORD's house",
+    "summary": "In the JPS 1917 wording, Zechariah says that a “trafficker” will no longer be in the LORD's house. This clause concerns who is present at the sanctuary, not the status of the vessels used there.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 14:21 · “and in that day there shall be no more a trafficker in the house of the LORD of hosts.”",
+        "text": "and in that day there shall be no more a trafficker in the house of the LORD of hosts.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.14.21",
+        "corpus_locator": "Zechariah 14:21"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied material does not document an end to the presence of traders in a functioning sanctuary as described by this translation.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-051",
+    "tradition": "JUD",
+    "title": "The nations stream to the mountain of the LORD's house",
+    "summary": "Isaiah and Micah describe peoples moving toward the mountain in their end-of-days oracles. This is a movement of nations, distinct from the mountain's exaltation and from the return of Israel's dispersed population.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 2:2",
+        "text": "And all nations shall flow unto it.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.2.2",
+        "corpus_locator": "Isaiah 2:2"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Micah 4:1",
+        "text": "And peoples shall flow unto it.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Micah.4.1",
+        "corpus_locator": "Micah 4:1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document the movement of all nations to the mountain specified by Isaiah.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-052",
+    "tradition": "JUD",
+    "title": "All flesh comes to worship on successive new moons and Sabbaths",
+    "summary": "Isaiah describes worship recurring by both the lunar and the Sabbath calendar. Unlike Zechariah's Sukkot passage, this verse speaks of “all flesh,” not survivors of an attacking force.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 66:23",
+        "text": "from one new moon to another, and from one sabbath to another, shall all flesh come to worship before Me, Saith the LORD.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.66.23",
+        "corpus_locator": "Isaiah 66:23"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document universal participation in worship on both recurring occasions.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-053",
+    "tradition": "JUD",
+    "title": "A ruler for Israel comes from Beth-lehem Ephrathah",
+    "summary": "Micah addresses Beth-lehem Ephrathah as the place from which a ruler will come. The verse specifies an origin but does not describe a birth or name the ruler.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Micah 5:1",
+        "text": "But thou, Beth-lehem Ephrathah, Which art little to be among the thousands of Judah, Out of thee shall one come forth unto Me that is to be ruler in Israel;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Micah.5.1",
+        "corpus_locator": "Micah 5:1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not independently identify a ruler who came from Beth-lehem Ephrathah in the role Micah describes.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-054",
+    "tradition": "JUD",
+    "title": "Zion’s king arrives riding a donkey’s colt",
+    "summary": "Zechariah calls on Jerusalem to rejoice at the approach of its king. The sign is the manner of his arrival: although victorious, he comes lowly and mounted on a colt.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 9:9",
+        "text": "Rejoice greatly, O daughter of Zion, Shout, O daughter of Jerusalem; Behold, thy king cometh unto thee, He is triumphant, and victorious, Lowly, and riding upon an ass, Even upon a colt the foal of an ass.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.9.9",
+        "corpus_locator": "Zechariah 9:9"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent source supplied for this pass records the arrival of Jerusalem’s victorious king on the mount Zechariah specifies.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-055",
+    "tradition": "JUD",
+    "title": "The LORD’s spirit rests on the ruler in Isaiah’s vision",
+    "summary": "Isaiah describes a gift to the ruler himself: the LORD’s spirit rests on him as wisdom, understanding, counsel, might, knowledge and fear of the LORD.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 11:2",
+        "text": "And the spirit of the LORD shall rest upon him, The spirit of wisdom and understanding, The spirit of counsel and might, The spirit of knowledge and of the fear of the LORD.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.11.2",
+        "corpus_locator": "Isaiah 11:2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "An assessment of a ruler’s wisdom or counsel cannot independently establish that the LORD’s spirit rests on him.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-056",
+    "tradition": "JUD",
+    "title": "Israel and Judah cease to be two kingdoms",
+    "summary": "Ezekiel distinguishes return from political reunion: once back in the land, the people are to form one nation under one king and never divide into two kingdoms again.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Ezekiel (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Ezekiel 37:21",
+        "text": "and will gather them on every side, and bring them into their own land;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1237.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1237.htm"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Ezekiel 37:22",
+        "text": "and I will make them one nation in the land, upon the mountains of Israel, and one king shall be king to them all; and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Ezekiel.37.22",
+        "corpus_locator": "Ezekiel 37:22"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Ezekiel first describes bringing the people into their land (37:21) and then making them one nation there (37:22).",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-057",
+    "tradition": "JUD",
+    "title": "The LORD is king over all the earth",
+    "summary": "Zechariah assigns kingship over the whole earth to the LORD. The sovereign in this verse is God, not a human Davidic king.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 14:9",
+        "text": "And the LORD shall be King over all the earth; In that day shall the LORD be One, and His name one.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.14.9",
+        "corpus_locator": "Zechariah 14:9"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse describes divine sovereignty itself, which cannot be established by counting worshippers or surveying beliefs.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-058",
+    "tradition": "JUD",
+    "title": "The law goes out from Zion",
+    "summary": "In Micah’s account, the nations seek instruction, and Zion is its source. The law and the LORD’s word going out from Jerusalem are distinct from the nations’ journey to the mountain.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Micah 4:2",
+        "text": "And He will teach us of His ways, And we will walk in His paths’; For out of Zion shall go forth the law, And the word of the LORD from Jerusalem.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Micah.4.2",
+        "corpus_locator": "Micah 4:2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The spread of a teaching from Jerusalem could be traced, but that alone would not establish Micah’s description of the LORD teaching the nations.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-059",
+    "tradition": "JUD",
+    "title": "After ten kings arise, another puts down three",
+    "summary": "Daniel’s vision interprets the ten horns as kings arising from one kingdom. A different king follows them and overthrows three; the verse does not identify him as the Messiah.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Daniel 7:24",
+        "text": "And as for the ten horns, out of this kingdom shall ten kings arise; and another shall arise after them; and he shall be diverse from the former, and he shall put down three kings.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Daniel.7.24",
+        "corpus_locator": "Daniel 7:24"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Daniel explicitly places the rise of the king who puts down three after the rise of the ten.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-060",
+    "tradition": "JUD",
+    "title": "Books are opened in the heavenly court",
+    "summary": "Daniel describes the opening of books as the court sits in judgment. He does not state what is written in these books.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Daniel 7:10",
+        "text": "The judgment was set, And the books were opened.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Daniel.7.10",
+        "corpus_locator": "Daniel 7:10"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The opening of books takes place in the court of Daniel’s vision, not in a human court whose proceedings could be inspected.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-061",
+    "tradition": "JUD",
+    "title": "The people of the saints receive dominion over the kingdoms",
+    "summary": "Daniel describes a judgment in favor of the saints of the Most High and a transfer of dominion to their people. The recipient here is collective, and the grant extends beyond independence in one land.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Daniel 7:22",
+        "text": "until the Ancient of days came, and judgment was given for the saints of the Most High; and the time came, and the saints possessed the kingdom.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Daniel.7.22",
+        "corpus_locator": "Daniel 7:22"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Daniel 7:27",
+        "text": "And the kingdom and the dominion, and the greatness of the kingdoms under the whole heaven, shall be given to the people of the saints of the Most High; their kingdom is an everlasting kingdom, and all dominions shall serve and obey them.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Daniel.7.27",
+        "corpus_locator": "Daniel 7:27"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Daniel 7:22 places the saints’ possession of the kingdom after judgment is given in their favor.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-062",
+    "tradition": "JUD",
+    "title": "Michael stands up at a time of unprecedented trouble",
+    "summary": "Daniel names Michael as the prince who stands for Daniel’s people and places his action at a time of unequalled distress. The text calls Michael a prince, not the Messiah.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Daniel (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Daniel 12:1",
+        "text": "And at that time shall Michael stand up, the great prince who standeth for the children of thy people; and there shall be a time of trouble, such as never was since there was a nation even to that same time;",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt3412.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt3412.htm"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Even a historical record of severe distress would not independently establish Michael’s action on behalf of the people.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-063",
+    "tradition": "JUD",
+    "title": "The LORD punishes Leviathan and slays the sea dragon",
+    "summary": "Isaiah depicts the LORD taking up a sword against Leviathan and slaying the dragon in the sea. The verse names no earthly adversary as the serpent.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 27:1",
+        "text": "In that day the LORD with his sore and great and strong sword will punish leviathan the slant serpent, and leviathan the tortuous serpent; and He will slay the dragon that is in the sea.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.27.1",
+        "corpus_locator": "Isaiah 27:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Isaiah gives no independent criterion for identifying a historical event with the LORD’s combat against the sea dragon.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-064",
+    "tradition": "JUD",
+    "title": "Fire reaches Magog and the inhabitants of the isles",
+    "summary": "In Ezekiel’s oracle concerning Gog, the LORD announces fire on Magog and on people dwelling safely in the isles. The targets are distinct from Gog’s forces attacked on Israel’s mountains.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Ezekiel 39:6",
+        "text": "And I will send a fire on Magog, and on them that dwell safely in the isles;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Ezekiel.39.6",
+        "corpus_locator": "Ezekiel 39:6"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document fire affecting both specified targets in the setting of Ezekiel’s oracle.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-065",
+    "tradition": "JUD",
+    "title": "Birds and beasts are summoned to a feast on Israel’s mountains",
+    "summary": "In Ezekiel’s account of Gog’s defeat, the LORD tells the prophet to summon birds and field animals to eat flesh and drink blood. This summons is distinct from the later work of locating and burying bones.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Ezekiel (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Ezekiel 39:17",
+        "text": "Speak unto the birds of every sort, and to every beast of the field: Assemble yourselves, and come; gather yourselves on every side to My feast that I do prepare for you, even a great feast, upon the mountains of Israel, that ye may eat flesh and drink blood.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt1239.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt1239.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent account records the summons and gathering on Israel’s mountains in connection with Gog’s defeat.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-066",
+    "tradition": "JUD",
+    "title": "The prophets and the unclean spirit pass out of the land",
+    "summary": "Zechariah describes the removal of prophets and the unclean spirit. A related verse describes prophets ashamed of their visions who no longer use a hairy mantle to deceive.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 13:2",
+        "text": "And also I will cause the prophets And the unclean spirit to pass out of the land.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.13.2",
+        "corpus_locator": "Zechariah 13:2"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 13:4",
+        "text": "the prophets shall be brought to shame every one through his vision, when he prophesieth; neither shall they wear a hairy mantle to deceive;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.13.4",
+        "corpus_locator": "Zechariah 13:4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A change in prophetic dress or practice would not establish that the unclean spirit had passed out of the land.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-067",
+    "tradition": "JUD",
+    "title": "Families that do not go up to Jerusalem receive no rain",
+    "summary": "Zechariah describes a consequence for not joining the pilgrimage to worship the King: the families that stay away receive no rain. This is a condition on rainfall, not another account of pilgrims attending Sukkot.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Zechariah (Mechon-Mamre Hebrew–English Bible)",
+        "locator": "Zechariah 14:17",
+        "text": "And it shall be, that whoso of the families of the earth goeth not up unto Jerusalem to worship the King, the LORD of hosts, upon them there shall be no rain.",
+        "verification": "matched",
+        "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+        "corpus_locator": "https://mechon-mamre.org/p/pt/pt2314.htm"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence about festival attendance does not document the stipulated absence of rain among the families that did not go.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-068",
+    "tradition": "JUD",
+    "title": "Foreigners rebuild Zion’s walls",
+    "summary": "Isaiah pictures foreigners building the city’s walls and their kings serving the city. The structure in this passage is the city wall, not the Temple.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 60:10",
+        "text": "And aliens shall build up thy walls, And their kings shall minister unto thee;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.60.10",
+        "corpus_locator": "Isaiah 60:10"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent account documents both the rebuilding by foreigners and the service of their kings described in the verse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-069",
+    "tradition": "JUD",
+    "title": "Zion’s gates stay open day and night for the wealth of the nations",
+    "summary": "Isaiah describes a city whose gates never shut, allowing the nations’ wealth and their kings in procession to enter.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 60:11",
+        "text": "Thy gates also shall be open continually, Day and night, they shall not be shut; That men may bring unto thee the wealth of the nations, And their kings in procession.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.60.11",
+        "corpus_locator": "Isaiah 60:11"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not record continually open gates together with the entry of the nations’ wealth and their kings in procession.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-070",
+    "tradition": "JUD",
+    "title": "The sun of righteousness rises with healing",
+    "summary": "Malachi addresses those who fear the LORD’s name and describes their healing through the image of a rising sun with wings.",
+    "quotes": [
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Malachi 3:20",
+        "text": "But unto you that fear My name shall the sun of righteousness arise with healing in its wings;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Malachi.3.20",
+        "corpus_locator": "Malachi 3:20"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Malachi gives no astronomical or medical criterion for identifying the healing conveyed by this image.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

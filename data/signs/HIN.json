@@ -831,5 +831,687 @@
     },
     "category": "natural",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-021",
+    "tradition": "HIN",
+    "title": "Kṛṣṇa’s departure marks the first day of Kali",
+    "summary": "The Viṣṇu Purāṇa places the beginning of the Kali age on the day Kṛṣṇa leaves the earth, not on the day of Kalki’s appearance.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "4.24.32",
+        "text": "The day that Kṛṣṇa went to heaven was the very day that Kali started.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse makes a departure to heaven the marker of the age’s onset; a calendar date alone cannot test that identification.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-022",
+    "tradition": "HIN",
+    "title": "The Pāṇḍavas see omens and enthrone Parīkṣit",
+    "summary": "In the Viṣṇu Purāṇa’s account of the transition to Kali, the Pāṇḍavas witness adverse omens after Kṛṣṇa’s departure and install Parīkṣit as king.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "4.24.30",
+        "text": "Once Lord Kṛṣṇa had departed, the Pāṇḍavas witnessed evil omens and anointed Parīkṣit king.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text explicitly places the omens and Parīkṣit’s anointing after Kṛṣṇa’s departure.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-023",
+    "tradition": "HIN",
+    "title": "The Seven Sages pass beyond Pūrvāṣāḍhā as Kali’s influence increases",
+    "summary": "The Viṣṇu Purāṇa links the passage of the Seven Sages beyond the asterism Pūrvāṣāḍhā with an increase in Kali’s influence from Nanda onward. This is a marker within Kali, not the Sun–Moon–Jupiter conjunction marking its end.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "4.24.31",
+        "text": "When the Seven Sages pass beyond Pūrvāṣāḍhā, from Nanda onwards, the influence of Kali will increase.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage names a celestial marker and a ruler but gives no independent measure of the increase in Kali’s influence that it associates with them.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-024",
+    "tradition": "HIN",
+    "title": "Sumitra is the last king of Bṛhadbala’s branch of the Ikṣvāku line",
+    "summary": "In its account of Bṛhadbala’s descendants, the Viṣṇu Purāṇa names Sumitra as the king with whom this particular royal line ends during Kali.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "4.22.3",
+        "text": "This lineage of the Ikṣvākus will finish with Sumitra. With this king, it will come to an end in the age of Kali.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent genealogy in the supplied evidence identifies Sumitra as the last king of this branch.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-025",
+    "tradition": "HIN",
+    "title": "Students no longer live in their gurus’ homes",
+    "summary": "Parāśara’s description of Kali in the Viṣṇu Purāṇa singles out a change in where students live; it does not say in this clause that instruction itself ceases.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.11",
+        "text": "nor do students live in their gurus’ homes.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence on the transmission of Vedic chanting does not establish that students have ceased living with their gurus.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-026",
+    "tradition": "HIN",
+    "title": "Calling a text scripture suffices for its acceptance",
+    "summary": "The Viṣṇu Purāṇa describes a change in how scriptural authority is recognized: whatever is called scripture will be accepted as such.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.14",
+        "text": "Anything said to be a scripture will be thus regarded in the Kali age, brahmin;",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document a community accepting every claim to scriptural status on assertion alone.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-027",
+    "tradition": "HIN",
+    "title": "Hairstyle alone counts as beauty when garments lack ornaments",
+    "summary": "The Viṣṇu Purāṇa says that when garments lack gold, gems and other ornaments, women’s beauty will be attributed solely to the arrangement of their hair.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.17",
+        "text": "In the Kali age, when garments have no gold or gems, jewels or other ornaments, women’s only source of beauty will be coiffure.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied evidence records both the absence of garment ornaments and a corresponding standard that treats hairstyle as the sole source of beauty.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-028",
+    "tradition": "HIN",
+    "title": "Connections rather than birth confer noble rank",
+    "summary": "Parāśara describes a change in how people attain positions of nobility: personal connections replace descent as the basis of rank.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.19",
+        "text": "positions of nobility will derive from one’s connections, not one’s birth.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence about influence on judicial decisions does not document a change from descent to personal connections in the conferral of noble rank.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-029",
+    "tradition": "HIN",
+    "title": "The uninitiated receive instruction in the Vedas",
+    "summary": "The Viṣṇu Purāṇa includes teaching the uninitiated among the features of Kali. The sign concerns who receives instruction, rather than the disappearance of recitation.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.32",
+        "text": "Boys and the uninitiated will receive instruction in the Vedas,",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied account of children learning Vedic chanting does not identify pupils as uninitiated.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-030",
+    "tradition": "HIN",
+    "title": "Most clothing is made of flax",
+    "summary": "The Viṣṇu Purāṇa predicts a specific feature of everyday life in Kali: flax will be the material used for most clothes.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.52 · “Most clothes will be made of flax”",
+        "text": "Most clothes will be made of flax",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence contains no clothing inventory or production figures showing that most garments are made of flax.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-031",
+    "tradition": "HIN",
+    "title": "Most trees are śamīs",
+    "summary": "In a separate clause of its description of Kali, the Viṣṇu Purāṇa predicts that śamīs will account for most trees.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.52 · “most trees will be śamīs”",
+        "text": "most trees will be śamīs",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No tree census in the supplied evidence establishes the predominance described in the verse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-032",
+    "tradition": "HIN",
+    "title": "A day in Kali yields merit that takes ten years in Kṛta",
+    "summary": "The Viṣṇu Purāṇa attributes to Vyāsa a favorable distinction of Kali: the same religious merit takes progressively less time to earn across the four ages.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.2.15",
+        "text": "Merit that takes ten years to earn in the Kṛta age takes but a single year in the Tretā, a month in the Dvāpara and just a day in this age of Kali.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The time intervals are explicit, but the passage supplies no independently measurable unit of religious merit to compare across ages.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-033",
+    "tradition": "HIN",
+    "title": "Two stars in Maghā mark the start of Kali",
+    "summary": "The Viṣṇu Purāṇa identifies the position of two stars in Maghā during Parīkṣit’s time as a sign of Kali’s onset. This is distinct from the Seven Sages’ later passage beyond Pūrvāṣāḍhā.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "4.24.26",
+        "text": "At the time of Parīkṣit, these two stars were in Maghā, best of brahmins. That marked the start of the Kali age",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent evidence places the two stars in Maghā at an independently established time for Parīkṣit.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-034",
+    "tradition": "HIN",
+    "title": "A royal lineage ends with Kṣemaka",
+    "summary": "The Viṣṇu Purāṇa names Kṣemaka as the last king of a lineage it associates with the origins of both brahmins and kṣatriyas. This is not the Ikṣvāku branch that the text says ends with Sumitra.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "4.21.3",
+        "text": "The lineage, which was the origin of the brahmins and kṣatriyas, and was honoured by sagacious kings, will come to an end in the age of Kali with the king named Kṣemaka.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent genealogy supplied for this pass records Kṣemaka as the last king of this line.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-035",
+    "tradition": "HIN",
+    "title": "Śipraka overthrows Suśarman and takes the throne",
+    "summary": "In its account of royal succession, the Viṣṇu Purāṇa describes a change of dynasty: Suśarman’s own subordinate, Śipraka of the Andhra clan, deposes the Kaṇva ruler and succeeds him.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "4.24.11",
+        "text": "The Kaṇva Suśarman will be violently overthrown by his own minion, Śipraka of the Andhra clan, who will then rule the earth.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied independent sources do not establish Śipraka’s service to Suśarman, his overthrow of that ruler and his accession.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-036",
+    "tradition": "HIN",
+    "title": "Crops yield little grain and fruit lacks substance",
+    "summary": "The Viṣṇu Purāṇa describes two qualities of the harvest when Kali begins: grain is scant, and the fruit itself lacks substance. The sign concerns what the crops produce, not people’s resort to foraging.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.51",
+        "text": "the crops will yield but little grain and fruit will have no substance when the Kali age begins.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied famine evidence does not document both the grain yield and the stated condition of fruit at the onset described in the verse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-037",
+    "tradition": "HIN",
+    "title": "Childbearing occurs at specified childhood ages",
+    "summary": "The Viṣṇu Purāṇa gives ages for both parents: it describes girls bearing children at five to seven years old with boys aged eight to ten.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.41",
+        "text": "Girls will bear children at the age of five or six or seven with boys aged eight or nine or ten in the Kali age.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent birth record in the supplied material establishes the ages of both parents as specified.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-038",
+    "tradition": "HIN",
+    "title": "In-laws receive more honour than parents",
+    "summary": "The Viṣṇu Purāṇa describes a change in the precedence accorded to relatives. Its comparison concerns whom people honour, not whether elderly parents are left without care.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.54",
+        "text": "One’s in-laws will be honoured in preference to one’s parents in the age of Kali",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence on elder neglect does not compare the honour given to parents with that given to in-laws.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-039",
+    "tradition": "HIN",
+    "title": "Pride in a little wealth counts as riches",
+    "summary": "The Viṣṇu Purāṇa says that pride in even a small holding will count as riches. Its point here is what passes for being rich, rather than whether riches confer noble rank.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.16",
+        "text": "Pride in small amounts of wealth will count as riches in the age of Kali",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse gives no criterion for what amount is small or how to determine that pride itself counts as riches.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-040",
+    "tradition": "HIN",
+    "title": "Concerns narrow to household possessions and money goes to amusements",
+    "summary": "The Viṣṇu Purāṇa describes people as concerned only with their homes and possessions, and judges their spending on amusements to be wasteful.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.20",
+        "text": "One’s concerns will be limited to one’s home, one’s wealth and chattels, and money will be squandered on amusements in the age of Kali.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Spending records alone cannot establish that a person has no other concerns, and the verse gives no standard for when spending becomes squandering.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-041",
+    "tradition": "HIN",
+    "title": "Initiation counts only as atonement for a twice-born man",
+    "summary": "In the Viṣṇu Purāṇa’s account of Kali, a twice-born man may receive initiation in any spiritual tradition, but the text assigns that initiation only the value of atonement.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.13",
+        "text": "In the age of Kali, a twice-born man may be initiated into any spiritual tradition, but, irrespective of his choice, Maitreya, it will merely be atonement.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "An initiation can be witnessed, but its spiritual effect being limited to atonement is a theological judgment.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-042",
+    "tradition": "HIN",
+    "title": "Adoration of Keśava yields the rewards of earlier ages’ rites",
+    "summary": "The Viṣṇu Purāṇa’s Vaiṣṇava teaching identifies a practice specific to Kali: adoring Keśava can yield the rewards associated with meditation, sacrifice and worship in the three earlier ages. The comparison concerns which practice suffices, not how many days it takes to earn merit.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.2.17",
+        "text": "The rewards for meditating in the Kṛta, sacrificing in the Tretā and worshipping in the Dvāpara may all be won by merely adoring Keśava in the age of Kali.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The equivalence of spiritual rewards across the four ages has no independent measure in the passage.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-043",
+    "tradition": "HIN",
+    "title": "Calling Viṣṇu to mind ends the faults of Kali",
+    "summary": "The Viṣṇu Purāṇa attributes an immediate effect to remembering Viṣṇu: the faults of Kali that lead to suffering end at that moment. It does not say that the age itself ends.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.8.21",
+        "text": "The moment Viṣṇu is called to mind, the awful faults of the Kali age, which lead folk to infernal grief, are ended.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The ending of faults that lead to infernal grief is a spiritual effect for which the verse gives no observable test.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-044",
+    "tradition": "HIN",
+    "title": "Śinīka hears the Purāṇa at the end of Kali",
+    "summary": "The Viṣṇu Purāṇa places a future telling of the work at the end of Kali and names Śinīka as the recipient.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.8.50",
+        "text": "At the end of the Kali age, you’ll narrate it to Śinīka.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records a telling to Śinīka at the stated end of the age.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-045",
+    "tradition": "HIN",
+    "title": "Brahmā brings about the world’s dissolution in Kali",
+    "summary": "The Viṣṇu Purāṇa contrasts Brahmā’s creation of the world in Kṛta with his dissolution of it in Kali. The verse does not attribute dissolution to Kalki or say that it occurs at the end of every Kali age.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.7",
+        "text": "In the beginning, Brahmā creates the world in the Kṛta age, and he brings about its dissolution in the age of Kali.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The attribution of the world’s dissolution to Brahmā is a cosmological teaching rather than an independently testable cause.",
+    "evidence": [
+      {
+        "claim": "González-Reimann distinguishes the four-age cycle of dharma from the longer cycle of cosmic destruction; the two endings should not be identified solely because both descriptions mention Kali.",
+        "source": "Luis González-Reimann, “Cosmology,” Oxford Bibliographies in Hinduism",
+        "url": "https://academic.oup.com/reference/62357/reference-article-abstract/554510780",
+        "date": "2011-01-27"
+      }
+    ],
+    "review": {
+      "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]
