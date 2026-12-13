@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from research_sources import examined_excerpts, normalized, packet
+from research_sources import examined_excerpts, normalized, packet, page_passages
 
 
 class PacketCoverage(unittest.TestCase):
@@ -73,6 +73,37 @@ class PacketCoverage(unittest.TestCase):
             other = {**self.passage, "locator": "1:3", "excerpt": "Another artificial fixture."}
             rows.append((3, "second", other))
             self.assertEqual(packet("CHR", "schools", stage="more-schools-3")["passages"], [other])
+
+    def test_fill_respects_section_diversity_receipts_and_packet_limits(self):
+        (self.root / "data/signs").mkdir(parents=True)
+        (self.root / "data/traditions.yaml").write_text("traditions: [{code: CHR, sources: []}]", "utf-8")
+        published = {**self.passage, "locator": "1:4", "text": "Different clause.",
+                     "corpus_locator": self.passage["url"], "verification": "matched"}
+        (self.root / "data/signs/CHR.json").write_text(json.dumps([{"quotes": [], "evidence": [],
+            "related_signs": [{"quotes": [published]}]}]), "utf-8")
+        def item(locator, excerpt):
+            return {**self.passage, "locator": locator, "excerpt": excerpt, "corpus_locator": self.passage["url"]}
+        a, b, c, d = item("1:2", "First"), item("1:2", "Second"), item("1:3", "Third"), item("1:2", "Fourth")
+        candidates = [self.passage, a, b, item("1:4", "New text from published section"), item("1:2", "Second"),
+                      c, item("1:2", "x" * 3000), d]
+        rows = [(100 - i, str(i), entry) for i, entry in enumerate(candidates)]
+        with patch("research_sources.ROOT", self.root), patch("research_sources.candidates", return_value=rows), \
+                patch("research_sources.MAX_BYTES", 2400):
+            result = packet("CHR", "schools")
+            self.assertEqual(result["passages"], [a, c, b, d])
+            self.assertLessEqual(len(json.dumps(result, ensure_ascii=False).encode()), 2400)
+            with patch("research_sources.MAX_PASSAGES", 3):
+                self.assertEqual(packet("CHR", "schools")["passages"], [a, c, b])
+
+    def test_toh199_notes_do_not_become_numbered_primary_sections(self):
+        url = "https://84000.co/translation/toh199"
+        body = " ".join(f"1.{n}  Primary segment {n}." for n in range(1, 37))
+        text = body + " c.  Colophon c.1 Translator. 1.34  Later glossary."
+        rows = dict(page_passages(url, text))
+        self.assertEqual(rows["Toh 199 §1.34"], "Primary segment 34.")
+        self.assertEqual(rows["Toh 199 §1.36"], "Primary segment 36.")
+        self.assertEqual(len(rows), 36)
+        self.assertEqual(list(page_passages(url, body)), [])
 
 
 if __name__ == "__main__":
