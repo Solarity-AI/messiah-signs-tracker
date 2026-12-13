@@ -17,8 +17,9 @@ test('the verified opening ledger counts as $50 with exact settlement and reserv
   const withRuns = spent([...rows, {cost_usd: '0.125001'}, {reserve_usd: '5.00'}]);
   assert.equal(withRuns.committed, 55_125_001n);
   assert.equal(withRuns.open, 1);
-  assert.equal(withinCap(withRuns.committed, '44.874999'), true);
-  assert.equal(withinCap(withRuns.committed, '44.875000'), false);
+  assert.equal(withinCap(45_000_000n, '5.000000'), true);
+  assert.equal(withinCap(45_000_001n, '5.000000'), false);
+  assert.equal(withinCap(withRuns.committed, '0.000001'), false);
   assert.throws(() => spent(rows.slice(1)), /checkpoint mismatch/);
   assert.throws(() => spent([{...rows[0], cost_usd: '0.0001'}, ...rows.slice(1)]), /checkpoint mismatch/);
 });

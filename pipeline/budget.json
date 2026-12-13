@@ -1,6 +1,6 @@
 {
-  "note": "Owner decision 2026-12-12 21:43 sets a $100 project cap and counts $50 toward it at resumption. The opening ledger contains $37.539210 in recorded request costs. The difference is a budget hold with no tradition attribution. Each additional request counts at its reserved maximum until it settles.",
-  "capUsd": 100,
+  "note": "The current project cap is $50. Earlier research already exceeded it. Keep the original $50 opening balance, its $37.539210 in recorded charges and all subsequent ledger entries and reservations.",
+  "capUsd": 50,
   "openingBalance": {
     "usd": 50,
     "settledRows": 38,
