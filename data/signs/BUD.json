@@ -14,11 +14,11 @@
         "url": "https://suttacentral.net/dn26/en/sujato#25.1"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Buddhavaṃsa, Buddhapakiṇṇakakaṇḍa",
-        "locator": "Bv 28:19.2",
+        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json",
         "text": "metteyyo cāpi hessati;",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json"
       }
     ],
@@ -38,7 +38,7 @@
         "date": "2019-03-14"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -53,19 +53,19 @@
     "summary": "DN 26 describes successive generations living longer until human lifespans reach 80,000 years and girls are considered marriageable at 500. The Chinese Scripture on the Extinction of the Dharma gives 84,000 years for human life in Maitreya’s time.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by T. W. and C. A. F. Rhys Davids",
-        "locator": "DN 26:22.19–23.3",
+        "locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
         "text": "will come to live 80,000 years.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "T 396, vol. 12, 1119b08–09",
+        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
         "text": "The average lifespan will extend to 84,000 years.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       }
     ],
@@ -85,7 +85,7 @@
         "date": "2024"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -141,19 +141,19 @@
     "summary": "Before the recovery, DN 26 describes a generation whose lifespan is ten years and whose girls are considered marriageable at five. The Chinese Dīrgha Āgama also gives a ten-year lifespan, but gives the marriage age as five months.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by T. W. and C. A. F. Rhys Davids",
-        "locator": "DN 26:19.1–19.2",
+        "locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
         "text": "a life-span of ten years.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King",
-        "locator": "DĀ 6; T 1, vol. 1, 41a12",
+        "locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
         "text": "當至十歲，十歲時人，女生五月",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml"
       }
     ],
@@ -167,7 +167,7 @@
         "date": "2007"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -223,11 +223,11 @@
     "summary": "DN 26 says some people hide rather than kill. When the seven days end, the survivors greet one another, resolve not to take life, and have children who live twenty years rather than ten.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by T. W. and C. A. F. Rhys Davids",
-        "locator": "DN 26:21.5–21.18",
+        "locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
         "text": "Let us now abstain from taking life.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
@@ -249,7 +249,7 @@
         "date": "2024"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -303,11 +303,11 @@
     "summary": "The Heaven of Joy sūtra describes Maitreya’s rebirth in Tuṣita heaven. The Maitreyavyākaraṇa describes the other direction: he leaves Tuṣita, enters Brahmāvatī’s womb, and at birth takes seven steps with a lotus forming under each.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy, Dharmachakra Translation Committee",
-        "locator": "Toh 199, §1.21",
+        "locator": "https://84000.co/translation/toh199",
         "text": "Maitreya will then be miraculously reborn in the Heaven of Joy",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://84000.co/translation/toh199"
       },
       {
@@ -329,7 +329,7 @@
         "date": "2019"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -344,11 +344,11 @@
     "summary": "The Chinese sūtra on Maitreya’s buddhahood says that he leaves household life, sits beneath the dragon-flower tree and attains awakening that evening.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Buddha Pronounces the Sutra of Maitreya Bodhisattva’s Attainment of Buddhahood",
-        "locator": "T 456, vol. 14, 430b26–430c04",
+        "locator": "https://www.sutrasmantras.info/sutra11.html",
         "text": "under the bodhi tree of dragon flowers",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.sutrasmantras.info/sutra11.html"
       }
     ],
@@ -362,7 +362,7 @@
         "date": "2024-02-20"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -484,11 +484,11 @@
     "summary": "The Chinese extinction sūtra places Maitreya’s advent long after the loss of the earlier teaching, in a world at peace with favorable rain and flourishing crops. The Dīrgha Āgama likewise describes abundant, inexpensive grain.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "T 396, vol. 12, 1119b06–09",
+        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
         "text": "the planet will be entirely peaceful.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       },
       {
@@ -510,7 +510,7 @@
         "date": "2025-06-11"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -533,11 +533,11 @@
         "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King",
-        "locator": "DĀ 6; T 1, vol. 1, 41c23–25",
+        "locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
         "text": "人當有九種病，一者寒，二者熱",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml"
       }
     ],
@@ -551,7 +551,7 @@
         "date": "2025-12-19"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -566,11 +566,11 @@
     "summary": "In the Chinese sūtra on Maitreya’s buddhahood, Mahākāśyapa presents the earlier Buddha’s robe to Maitreya. He explains that Śākyamuni entrusted it to him for this purpose.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Buddha Pronounces the Sutra of Maitreya Bodhisattva’s Attainment of Buddhahood",
-        "locator": "T 456, vol. 14, 433b19–22",
+        "locator": "https://www.sutrasmantras.info/sutra11.html",
         "text": "the Dharma robe worn by Śākyamuni Buddha and offer it to Maitreya Buddha",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.sutrasmantras.info/sutra11.html"
       }
     ],
@@ -584,7 +584,7 @@
         "date": "2024-02-20"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -599,11 +599,11 @@
     "summary": "SN 16.13 compares the loss of the true teaching to the appearance of counterfeit gold. It describes the loss as gradual and attributes it to people within the community, not to a natural disaster; it does not name Maitreya.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Counterfeit of the True Teaching, translated by Bhikkhu Sujato",
-        "locator": "SN 16.13:1.8; see also 3.1–3.3",
+        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
         "text": "But when the counterfeit of the true teaching appears in the world then the true teaching disappears.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json"
       }
     ],
@@ -617,7 +617,7 @@
         "date": "1997"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -632,11 +632,11 @@
     "summary": "The Chinese extinction sūtra says that virtuous practitioners are driven out. Those who remain neglect the temples and monastic buildings, which become empty and fall into disrepair.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "T 396, vol. 12, 1119a04–07",
+        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
         "text": "vacant and overgrown with weeds.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       }
     ],
@@ -650,7 +650,7 @@
         "date": "2016"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -665,19 +665,19 @@
     "summary": "The Chinese extinction sūtra names the Śūraṅgama and Pratyutpanna Samādhi texts as the first to disappear, followed by the twelve divisions of scripture. It places Maitreya’s appearance after this loss, not at its outset.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Foshuo fa miejin jing (Scripture on the Extinction of the Dharma)",
-        "locator": "T 396, vol. 12, 1119b02–03",
+        "locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml",
         "text": "《首楞嚴經》、《般舟三昧》先化滅去",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "T 396, vol. 12, 1119b02–03",
+        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
         "text": "until they vanish completely",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       }
     ],
@@ -697,7 +697,7 @@
         "date": "2007"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -712,19 +712,19 @@
     "summary": "AN 7.66 describes additional suns appearing at long intervals: streams and then larger waters dry up, and with the seventh sun the earth and Mount Sineru burn. The discourse uses the sequence to teach impermanence and does not make it a sign of Maitreya.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Seven Suns, translated by Bhikkhu Sujato",
-        "locator": "AN 7.66:4.1–4.2",
+        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
         "text": "a second sun appears.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "The Seven Suns, translated by Bhikkhu Sujato",
-        "locator": "AN 7.66:9.1–9.2",
+        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
         "text": "this great earth and Sineru the king of mountains erupt in one burning mass of fire.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
       }
     ],
@@ -744,7 +744,7 @@
         "date": "2009"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,

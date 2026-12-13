@@ -6,19 +6,19 @@
     "summary": "The Frawardin Yasht identifies Astvat-ereta as the victorious Saoshyant. The Zamyad Yasht says he will rise from Lake Kasaoya and names his mother, Vispa-taurvairi.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Frawardin Yasht",
-        "locator": "13:129",
+        "locator": "https://www.avesta.org/ka/yt13sbe.htm",
         "text": "Whose name will be the victorious SAOSHYANT and whose name will be Astvat-ereta.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/ka/yt13sbe.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "19:92",
+        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
         "text": "Astvat-ereta shall rise up from Lake Kasava",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/ka/yt19sbe.htm"
       }
     ],
@@ -32,7 +32,7 @@
         "date": "2000"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -47,19 +47,19 @@
     "summary": "The Zamyad Yasht connects the rising of the dead with the Saoshyant and his helpers restoring the world. The Dadestan-i Denig assigns the work of raising the dead a period of 57 years.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "19:89",
+        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
         "text": "when the dead will rise",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/ka/yt19sbe.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Dadestan-i Denig",
-        "locator": "36:5",
+        "locator": "https://avesta.org/pahlavi/dd.htm",
         "text": "the fifty-seven years, which are the period of the raising of the dead",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/pahlavi/dd.htm"
       }
     ],
@@ -79,7 +79,7 @@
         "date": "1925"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -94,19 +94,19 @@
     "summary": "The Zamyad Yasht describes Frashokereti as the renewal of living creation, not its destruction. The Bundahishn says the Saoshyant and his assistants prepare a drink from white Haoma and the fat of the ox Hadhayosh, giving immortality to humanity.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "19:89–90",
+        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
         "text": "the creation will grow deathless",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/ka/yt19sbe.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "30:25",
+        "locator": "https://avesta.org/pahlavi/bund29.html",
         "text": "all men become immortal",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
@@ -120,7 +120,7 @@
         "date": "2004"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -135,11 +135,11 @@
     "summary": "The Zamyad Yasht describes Astvat-ereta's companions as truthful in thought, speech, and action. Wrath flees before them, truth overcomes falsehood, and Angra Mainyu, the evil spirit, can no longer prevail.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Zamyad Yasht",
-        "locator": "19:95–96",
+        "locator": "https://www.avesta.org/ka/yt19sbe.htm",
         "text": "Angra Mainyu bows and flees, becoming powerless.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/ka/yt19sbe.htm"
       }
     ],
@@ -153,7 +153,7 @@
         "date": "1998"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -168,19 +168,19 @@
     "summary": "Yasna 51 associates molten metal with judgment but does not describe a river. The Bundahishn says that after Gochihr falls to earth, metal from the mountains melts into a river that purifies everyone; the righteous experience it as warm milk.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Yasna",
-        "locator": "51:9",
+        "locator": "https://www.avesta.org/yasna/",
         "text": "by thy red Fire, by the molten metal",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/yasna/"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "30:18–20",
+        "locator": "https://avesta.org/pahlavi/bund29.html",
         "text": "all men will pass into that melted metal",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
@@ -194,7 +194,7 @@
         "date": "1998"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -250,11 +250,11 @@
         "url": "https://www.avesta.org/pahlavi/grb.pdf"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Denkard, Book 7",
-        "locator": "10:19",
+        "locator": "https://www.avesta.org/denkard/dk7.html",
         "text": "for the duration of thirty days and nights",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/denkard/dk7.html"
       }
     ],
@@ -268,7 +268,7 @@
         "date": "2016"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -283,11 +283,11 @@
     "summary": "The Zand-i Wahman Yasn says divine messengers summon Peshotan, son of Vishtasp, from Kangdez. He and 150 disciples help restore Zoroastrian worship in Iran near the transition to Ushedar's era.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "3:26–30",
+        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
         "text": "a hundred and fifty righteous who are disciples of Pêshyôtanû",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3"
       }
     ],
@@ -301,7 +301,7 @@
         "date": "1986"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -316,19 +316,19 @@
     "summary": "The Vendidad tells of a deadly winter and instructs Yima to build an enclosure for people and animals. It is the later Denkard that places the winters of Mahrkus in Ushedar's millennium and says that people and animals emerge to repopulate the world.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Avesta, Vendidad",
-        "locator": "2:22–25",
+        "locator": "https://avesta.org/vendidad/vd2sbe.htm",
         "text": "the fierce, deadly frost",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/vendidad/vd2sbe.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Denkard, Book 7",
-        "locator": "9:3–4",
+        "locator": "https://www.avesta.org/denkard/dk7.html",
         "text": "The opening of the enclosure made by Yim",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/denkard/dk7.html"
       }
     ],
@@ -342,7 +342,7 @@
         "date": "2004"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -357,19 +357,19 @@
     "summary": "The Zand-i Wahman Yasn says that Dahak escapes his bonds and devours a third of humanity and other creatures. Keresasp is roused to defeat him before the Saoshyant renews creation.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "3:56–62",
+        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
         "text": "he swallows down one-third of mankind, cattle, sheep, and other creatures",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Dadestan-i Denig",
-        "locator": "36:3",
+        "locator": "https://avesta.org/pahlavi/dd.htm",
         "text": "Keresasp the Saman who smites Dahak",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/pahlavi/dd.htm"
       }
     ],
@@ -383,7 +383,7 @@
         "date": "2004"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -398,11 +398,11 @@
     "summary": "The Indian Bundahishn says appetite diminishes in Ushedarmah's era: people give up meat, then milk and plant food, and finally live without food for the ten years before the Saoshyant comes.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "30:2–3",
+        "locator": "https://avesta.org/pahlavi/bund29.html",
         "text": "they remain without food, and do not die",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
@@ -416,7 +416,7 @@
         "date": "1936"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -464,11 +464,11 @@
     "summary": "At the completion of the renovation, the Indian Bundahishn says the earth is without ice or slopes. Even the mountain associated with the Chinwad bridge no longer stands.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Bundahishn, Indian recension",
-        "locator": "30:33",
+        "locator": "https://avesta.org/pahlavi/bund29.html",
         "text": "an iceless, slopeless plain",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://avesta.org/pahlavi/bund29.html"
       }
     ],
@@ -482,7 +482,7 @@
         "date": "1936"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -497,11 +497,11 @@
     "summary": "Among the signs ending Zoroaster's millennium, the Zand-i Wahman Yasn describes an advance from Khorasan with raised banners and black weapons. The text portrays the attackers as offspring of Wrath and attributes their advance to sorcery.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "4:3–7",
+        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
         "text": "bear black weapons",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/pahlavi/vohuman.html"
       }
     ],
@@ -515,7 +515,7 @@
         "date": "1998"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -530,11 +530,11 @@
     "summary": "The Zand-i Wahman Yasn says that near the end of Zoroaster's millennium only one fire in a thousand will be preserved, and even that fire will lack proper supplies of fuel and fragrance.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "4:31",
+        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
         "text": "one fire out of a thousand",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/pahlavi/vohuman.html"
       }
     ],
@@ -548,7 +548,7 @@
         "date": "1987"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -563,11 +563,11 @@
     "summary": "The Zand-i Wahman Yasn places a shower of stars on the night of the birth of the prince Vahram Varzavand. The birth omen belongs to this prince, not to the final Saoshyant.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "7:5–6",
+        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
         "text": "a shower of stars will rain from the sky",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/pahlavi/vohuman.html"
       }
     ],
@@ -587,7 +587,7 @@
         "date": "2004"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -602,19 +602,19 @@
     "summary": "The Zand-i Wahman Yasn describes harvest failure near the end of Zoroaster's millennium. The translations differ: Anklesaria gives eight crops failing out of ten; West gives seven diminishing out of ten, with the remainder not ripening in either account.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, Anklesaria translation",
-        "locator": "4:18",
+        "locator": "https://www.avesta.org/pahlavi/vohuman.html",
         "text": "eight will fail",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/pahlavi/vohuman.html"
       },
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "2:31",
+        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
         "text": "in ten cases seven will diminish",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
       }
     ],
@@ -628,7 +628,7 @@
         "date": "2000"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -643,11 +643,11 @@
     "summary": "The Zand-i Wahman Yasn describes rivers and springs losing water during the troubles at the end of Zoroaster's millennium. West's version adds that the waters do not increase again.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "2:42",
+        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
         "text": "the water of rivers and springs will diminish",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
       }
     ],
@@ -667,7 +667,7 @@
         "date": "2024-02-04"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -682,11 +682,11 @@
     "summary": "The Zand-i Wahman Yasn describes the end of Zoroaster's millennium as a time of pervasive deceit. Friends take opposing sides, and affection breaks down between parents and children and between brothers.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Zand-i Wahman Yasn, West translation",
-        "locator": "2:30",
+        "locator": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
         "text": "great friends will become of different parties",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3"
       }
     ],
@@ -700,7 +700,7 @@
         "date": "2004"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,

@@ -246,11 +246,11 @@
     "summary": "Matthew describes followers being handed over and killed because of their association with Jesus, and speaks of hatred from all nations. Mark also describes betrayal within families.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:9",
         "text": "and ye shall be hated of all nations for my name's sake.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-9/"
       },
       {
@@ -272,7 +272,7 @@
         "date": "2022"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -976,11 +976,11 @@
         "url": "https://www.kingjamesbibleonline.org/Revelation-11-3/"
       },
       {
-        "source_id": null,
+        "source_id": "web-chr",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 11:11",
+        "locator": "https://www.biblegateway.com/passage/?search=Revelation+11&version=KJV",
         "text": "And after three days and an half the spirit of life from God entered into them, and they stood upon their feet;",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Revelation+11&version=KJV"
       }
     ],
@@ -994,7 +994,7 @@
         "date": "2005"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,

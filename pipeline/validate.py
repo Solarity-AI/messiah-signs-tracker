@@ -24,8 +24,11 @@ _MARKS = re.compile("[֑-ׇؐ-ًؚ-ٰٟۖ-ۭـ]")
 _SPACE = re.compile(r"\s+")
 
 
+_TYPO = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-", "\u2014": "-", "\u00a0": " "})
+
+
 def normalize(text: str) -> str:
-    text = unicodedata.normalize("NFC", text)
+    text = unicodedata.normalize("NFC", text).translate(_TYPO)
     text = _MARKS.sub("", text)
     return _SPACE.sub(" ", text).strip()
 

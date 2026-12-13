@@ -88,8 +88,58 @@ def parse_sefaria_books(raw: dict) -> dict[str, list[str]]:
     return out
 
 
-PARSERS = {"quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json, "bible-scrollmapper": parse_bible_scrollmapper,
+def parse_web_snapshot(raw: dict) -> dict[str, list[str]]:
+    return {url: [text] for url, text in raw.items() if text and not text.lstrip().startswith("%PDF")}
+
+
+PARSERS = {"web-snapshot": parse_web_snapshot, "quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json, "bible-scrollmapper": parse_bible_scrollmapper,
            "bilara": parse_bilara, "sefaria-api": parse_sefaria_books}
+
+
+def _flatten(x) -> list[str]:
+    if isinstance(x, str):
+        return [x]
+    return [t for y in (x or []) for t in _flatten(y)]
+
+
+def _page_text(url: str) -> str:
+    """The visible text of 1 cited page; Sefaria pages come from its text API (they render in the browser)."""
+    from html import unescape
+    from urllib.parse import urlparse
+
+    u = urlparse(url)
+    if u.netloc.endswith("sefaria.org"):
+        ref = u.path.strip("/")
+        with urllib.request.urlopen(f"https://www.sefaria.org/api/v3/texts/{urllib.parse.quote(ref)}?version=english", timeout=40) as r:
+            versions = json.loads(r.read()).get("versions", [])
+        return " ".join(re.sub(r"<[^>]+>", " ", t) for v in versions for t in _flatten(v.get("text")))
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (research corpus snapshot)"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        page = r.read().decode("utf-8", "replace")
+    page = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", page)
+    return unescape(re.sub(r"<[^>]+>", " ", page))
+
+
+def download_web_snapshot(source: dict) -> bytes:
+    """A dated copy of every page cited by this tradition's research for texts with no pinned file."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    research = json.loads((ROOT / "research" / f"{source['path']}-stage-full.json").read_text(encoding="utf-8"))
+    pinned = {s["id"] for t in load_traditions() for s in t["sources"] if s["commit"] and s["format"] != "web-snapshot"}
+    urls = sorted({p["url"] for sg in research.get("signs", []) for p in sg.get("passages", [])
+                   if str(p.get("url", "")).startswith("http") and p.get("source_id") not in pinned})
+
+    def get(url: str) -> tuple[str, str]:
+        try:
+            return url, _page_text(url)
+        except Exception as exc:  # noqa: BLE001 - a dead page is reported, not fatal
+            print(f"{Y}⚠ {url}: {exc}{X}")
+            return url, ""
+
+    with ThreadPoolExecutor(8) as pool:
+        pages = dict(pool.map(get, urls))
+    print(f"   {sum(1 for t in pages.values() if t)} of {len(urls)} cited pages saved")
+    return json.dumps(pages, ensure_ascii=False, sort_keys=True).encode("utf-8")
 
 
 def download_sefaria(source: dict) -> bytes:
@@ -117,6 +167,8 @@ def fetch(source: dict, force: bool) -> bool:
     try:
         if source["format"] == "sefaria-api":
             body = download_sefaria(source)
+        elif source["format"] == "web-snapshot":
+            body = download_web_snapshot(source)
         else:
             with urllib.request.urlopen(url, timeout=120) as resp:
                 body = resp.read()

@@ -82,6 +82,7 @@
                 },
                 "format": {
                   "enum": [
+                    "web-snapshot",
                     "quran-tanzil",
                     "hadith-json",
                     "bible-scrollmapper",

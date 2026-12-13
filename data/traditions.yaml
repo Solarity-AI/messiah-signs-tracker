@@ -52,6 +52,13 @@ traditions:
         path: formats/json/KJV.json
         format: bible-scrollmapper
         license: Public domain (KJV)
+      - id: web-chr
+        work: "Cited source pages (other cited pages), dated copies"
+        repo: cited web pages
+        commit: snapshot-2026-12-12
+        path: CHR
+        format: web-snapshot
+        license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
 
   - code: JUD
     name: Judaism
@@ -66,21 +73,39 @@ traditions:
         version: "The Holy Scriptures: A New Translation (JPS 1917)"
         format: sefaria-api
         license: Public domain (JPS 1917, as marked by Sefaria)
-      - { id: talmud-mishneh-torah, work: "Talmud, Mishnah and Mishneh Torah (Sefaria)", repo: null, commit: null, path: null, format: pending, license: "Per text in Sefaria; owner decision 2026-12-12" }
+      - id: web-jud
+        work: "Cited source pages (Talmud, Mishnah, Mishneh Torah), dated copies"
+        repo: cited web pages
+        commit: snapshot-2026-12-12
+        path: JUD
+        format: web-snapshot
+        license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
 
   - code: ISL-SHI
     name: Shia Islam (Twelver)
     figure: The return of the Twelfth Imam (al-Mahdi)
     order: 4
     sources:
-      - { id: shia-hadith, work: Al-Kafi and Kitab al-Ghayba, repo: null, commit: null, path: null, format: pending, license: To be found in phase 5 }
+      - id: web-isl-shi
+        work: "Cited source pages (Al-Kafi, Kitab al-Ghayba and other Shia sources), dated copies"
+        repo: cited web pages
+        commit: snapshot-2026-12-12
+        path: ISL-SHI
+        format: web-snapshot
+        license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
 
   - code: HIN
     name: Hinduism
     figure: Kalki, the final avatar of Vishnu
     order: 5
     sources:
-      - { id: puranas, work: "Vishnu, Bhagavata and Kalki Puranas", repo: null, commit: null, path: null, format: pending, license: To be found in phase 5 }
+      - id: web-hin
+        work: "Cited source pages (Vishnu, Bhagavata and Kalki Puranas), dated copies"
+        repo: cited web pages
+        commit: snapshot-2026-12-12
+        path: HIN
+        format: web-snapshot
+        license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
 
   - code: BUD
     name: Buddhism
@@ -94,11 +119,23 @@ traditions:
         path: translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json
         format: bilara
         license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
-      - { id: other-buddhist, work: "Chinese Agamas and Sanskrit Maitreya texts", repo: null, commit: null, path: null, format: pending, license: To be found }
+      - id: web-bud
+        work: "Cited source pages (Chinese Agamas and Sanskrit Maitreya texts), dated copies"
+        repo: cited web pages
+        commit: snapshot-2026-12-12
+        path: BUD
+        format: web-snapshot
+        license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
 
   - code: ZOR
     name: Zoroastrianism
     figure: The Saoshyant and Frashokereti (the final renovation)
     order: 7
     sources:
-      - { id: avesta, work: "Avesta and Pahlavi texts (Bundahishn, Zand-i Wahman Yasn)", repo: null, commit: null, path: null, format: pending, license: To be found in phase 5 }
+      - id: web-zor
+        work: "Cited source pages (Avesta and Pahlavi texts), dated copies"
+        repo: cited web pages
+        commit: snapshot-2026-12-12
+        path: ZOR
+        format: web-snapshot
+        license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"

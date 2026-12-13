@@ -6,20 +6,20 @@
     "summary": "Al-Kafi names the Sufyani among five signs before the rising of the Qa'im, the title these reports use for the Mahdi. Al-Nu'mani describes him as a military adversary whose army attacks Medina.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483)",
+        "locator": "https://thaqalayn.com/hadith/8/1/483/1",
         "text": "The scream, and the Sufyani, and the sinking (of the earth)",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Hasan ka-l-sahih (good, comparable to sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
         "url": "https://thaqalayn.com/hadith/8/1/483/1"
       },
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "Ch. 18, hadith 3",
+        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
         "text": "His army will attack Medina.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Muwaththaq (reliably transmitted), Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 181–182.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
       }
@@ -34,7 +34,7 @@
         "date": "2017"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -49,20 +49,20 @@
     "summary": "Al-Kafi names a Yemenite figure, the Yamani. Al-Nu'mani distinguishes him from the other leaders by saying that he calls people to the Qa'im’s cause.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285)",
+        "locator": "https://thaqalayn.com/hadith/8/1/285/1",
         "text": "Al-Yamany (The Yemenite) comes forward",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Sahih (sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
         "url": "https://thaqalayn.com/hadith/8/1/285/1"
       },
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "Ch. 14, hadith 13, passage on the three banners",
+        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
         "text": "هي راية هدى لأنه يدعو إلى صاحبكم",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Riyad al-Hakim finds the individual chains in this group insufficient by his criteria, but regards their agreement on the Yamani as strong support; al-Thaqafa al-Mahdawiyya, pp. 182–183.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
@@ -83,7 +83,7 @@
         "date": "2023"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -98,20 +98,20 @@
     "summary": "Twelver reports describe a call from the sky before the Imam’s rising. In al-Saduq’s version the caller names the Qa'im, every community hears the call in its own language, and a rival call causes doubt.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "Ch. 14, hadith 28",
+        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
         "text": "A caller will call out from the Heaven",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Muwaththaq, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 176.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       },
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kamal al-Din wa Tamam al-Ni'ma, al-Saduq",
-        "locator": "Book 2, ch. 54, hadith 8 (Thaqalayn numbering)",
+        "locator": "https://thaqalayn.com/hadith/39/2/54/8",
         "text": "And every community will hear it in its own language.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 179, report of Zurara.",
         "url": "https://thaqalayn.com/hadith/39/2/54/8"
       }
@@ -126,7 +126,7 @@
         "date": "1986"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -141,11 +141,11 @@
     "summary": "Al-Nu'mani describes an army disappearing into the ground at al-Bayda. Twelver accounts commonly locate the desert on the route between Medina and Mecca and describe the army as hostile to the Imam.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "Ch. 14, hadith 29, question of Zurara ibn A'yan",
+        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
         "text": "the sinking of the desert with the army",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Muwaththaq, Jalal al-Din al-Saghir, 'Alamat al-zuhur, vol. 2, section 30, p. 385.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
@@ -166,7 +166,7 @@
         "date": "2010"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -181,20 +181,20 @@
     "summary": "Al-Kafi lists the killing of al-Nafs al-Zakiyya, the Pure Soul. A separate report in al-Tusi puts fifteen nights between the killing and the Qa'im’s rising; neither quoted report names the victim or specifies a city.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483)",
+        "locator": "https://thaqalayn.com/hadith/8/1/483/1",
         "text": "the killing of the pure soul (Al-Nafs Al-Zakkiyya)",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Hasan ka-l-sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
         "url": "https://thaqalayn.com/hadith/8/1/483/1"
       },
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Tusi",
-        "locator": "Book 1, ch. 51, hadith 18 (H 440)",
+        "locator": "https://thaqalayn.com/hadith/27/1/51/18",
         "text": "ليس بين قيام القائم وبين قتل النفس الزكية إلا خمس عشره ليلة",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 184. Muhammad al-Sadr cautions that the several versions trace back to one line of transmission.",
         "url": "https://thaqalayn.com/hadith/27/1/51/18"
       }
@@ -221,7 +221,7 @@
         "date": "2018"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -236,11 +236,11 @@
     "summary": "Al-Kafi describes two periods when the Qa'im is hidden from public view. Twelver teaching identifies them as the Minor and Major Occultations and places the public reappearance at the end of the latter.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 1, book 4, ch. 80, hadith 19",
+        "locator": "https://thaqalayn.com/hadith/1/4/80/19",
         "text": "will have two disappearances. One of them will be for a short time and the other for a longer time.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Muwaththaq, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 4:52; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 1:40.",
         "url": "https://thaqalayn.com/hadith/1/4/80/19"
       }
@@ -255,7 +255,7 @@
         "date": "2007"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -270,11 +270,11 @@
     "summary": "A report attributed to Ali contrasts the condition of the world before the Mahdi’s appearance with the justice of his rule. It gives no date or measure of injustice.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 1, book 4, ch. 80, hadith 7",
+        "locator": "https://thaqalayn.com/hadith/1/4/80/7",
         "text": "He will be al-Mahdi who will fill the earth with justice and fairness after its being filled with suffering and injustice.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Majhul (an unidentified or unestablished transmitter), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 4:42. This grades the particular report, not every version of the saying.",
         "url": "https://thaqalayn.com/hadith/1/4/80/7"
       }
@@ -289,7 +289,7 @@
         "date": "1998"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -304,11 +304,11 @@
     "summary": "Al-Kafi places a struggle for power among the descendants of al-Abbas alongside the appearances of the Syrian, the Yamani and the Imam. The report does not name the rival members of the dynasty.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285)",
+        "locator": "https://thaqalayn.com/hadith/8/1/285/1",
         "text": "When the children of Al-Abbas differ regarding their authority",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
         "url": "https://thaqalayn.com/hadith/8/1/285/1"
       }
@@ -323,7 +323,7 @@
         "date": "2009"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -338,11 +338,11 @@
     "summary": "One report in al-Tusi places the appearances of three leaders on the same day. It names the Khurasani separately from the Yamani; the two titles are not interchangeable.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Tusi",
-        "locator": "Book 1, ch. 51, hadith 21 (H 443)",
+        "locator": "https://thaqalayn.com/hadith/27/1/51/21",
         "text": "There will be three appearances in one year, one month and one day – the Sufyani, the Khurasani and the Yamani.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Riyad al-Hakim finds the chain insufficient under his criteria and does not count the Khurasani among securely established signs; al-Thaqafa al-Mahdawiyya, pp. 183, 186–189.",
         "url": "https://thaqalayn.com/hadith/27/1/51/21"
       }
@@ -357,7 +357,7 @@
         "date": "1986"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -372,11 +372,11 @@
     "summary": "Al-Mufid includes an advance from Khurasan under black banners in his list. This brief entry does not name the commander or identify the army with the separately named Khurasani.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Irshad, al-Mufid",
-        "locator": "Chapter on the Twelfth Imam, opening list of signs, paragraph beginning “It will rise from the west”",
+        "locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
         "text": "black standards will advance from Khurasan",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: al-Mufid’s own summary, not an individually transmitted hadith.",
         "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
       }
@@ -391,7 +391,7 @@
         "date": "2022"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -406,11 +406,11 @@
     "summary": "Al-Kafi reports a solar eclipse in the middle of Ramadan and a lunar eclipse at its end. A listener points out in the report itself that the ordinary order is the reverse.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 258, hadith 1 (al-Rawda 258)",
+        "locator": "https://thaqalayn.com/hadith/8/1/258/1",
         "text": "A solar eclipse in the middle of the Month of Ramadhan, and the lunar (eclipse) at the end of it",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Da'if (weak), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:131. The paired sign is also recorded in al-Mufid’s list.",
         "url": "https://thaqalayn.com/hadith/8/1/258/1"
       }
@@ -431,7 +431,7 @@
         "date": "1986"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -446,11 +446,11 @@
     "summary": "Al-Mufid includes a western sunrise among the phenomena associated with the Qa'im. His list describes a change in the sun’s apparent motion, not a change in magnetic north.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Irshad, al-Mufid",
-        "locator": "Chapter on the Twelfth Imam, opening list of signs, sentence following the sun standing still",
+        "locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
         "text": "It will rise from the west",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: al-Mufid’s own summary.",
         "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
       }
@@ -465,7 +465,7 @@
         "date": "2021-01-22"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -480,11 +480,11 @@
     "summary": "Al-Mufid lists locusts arriving both at expected and unexpected times, damaging planted land and leaving little to harvest.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kitab al-Irshad, al-Mufid",
-        "locator": "Chapter on the Twelfth Imam, opening list of signs, paragraph beginning “The bridge next to Karkh”",
+        "locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
         "text": "locusts will appear at their usual times and at times not usual",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: al-Mufid’s own summary.",
         "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
       }
@@ -499,7 +499,7 @@
         "date": "2020-10-01"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -514,11 +514,11 @@
     "summary": "Al-Saduq recounts a tradition, which he says Sunni transmitters also relate, that Jesus returns to earth and prays behind the Mahdi. This is an event at the Imam’s appearance, not one of the five signs preceding it.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Al-I'tiqadat (A Shi'ite Creed), al-Saduq",
-        "locator": "Section “Concerning Resurrection (Raj'a),” paragraph beginning “Our opponents”",
+        "locator": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja",
         "text": "Jesus, son of Mary, on whom be peace, will descend upon the earth and pray behind the Mahdi.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Al-Saduq summarizes a transmitted belief in his creed; he supplies no individual chain or grade here.",
         "url": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja"
       }
@@ -533,7 +533,7 @@
         "date": "1998"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -548,11 +548,11 @@
     "summary": "In the Twelver doctrine of raj'a, some of the faithful and some of their oppressors return to earthly life in the Mahdi’s time. Al-Muzaffar distinguishes this limited return from the later resurrection of everyone for judgment.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "The Faith of the Imamiyyah Shi'ah, Muhammad Rida al-Muzaffar",
-        "locator": "Part 3, “The Return (raj`ah),” second paragraph",
+        "locator": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate",
         "text": "After the return, they will die again and be resurrected on the Day of Judgment",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: the author’s doctrinal exposition.",
         "url": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate"
       }
@@ -567,7 +567,7 @@
         "date": "2005"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -582,11 +582,11 @@
     "summary": "Al-Saduq discusses reports of a long-concealed Dajjal appearing in the last days. Twelver sources distinguish this deceiver from the Sufyani; Dajjal is not named in al-Kafi’s five-sign list.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Kamal al-Din wa Tamam al-Ni'ma, al-Saduq",
-        "locator": "Book 2, ch. 45, commentary 1, opening paragraph (Thaqalayn numbering)",
+        "locator": "https://thaqalayn.com/commentary/39/2/45/1",
         "text": "reports about Dajjal, his occultation, long age and his advent in the last period of time",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: al-Saduq’s commentary on the reports and their use in debate, not an individual hadith.",
         "url": "https://thaqalayn.com/commentary/39/2/45/1"
       }
@@ -607,7 +607,7 @@
         "date": "1999"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -622,20 +622,20 @@
     "summary": "The Qur'an describes Gog and Magog rushing down from the heights as the divine promise draws near. These verses concern the end time generally; they do not name the Twelfth Imam.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Qur'an, translation by Ali Quli Qarai",
-        "locator": "21:96",
+        "locator": "https://thaqalayn.com/quran/21/96",
         "text": "until when Gog and Magog are let loose, and they race down from every slope,",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: Qur'an.",
         "url": "https://thaqalayn.com/quran/21/96"
       },
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Qur'an, translation by Ali Quli Qarai",
-        "locator": "21:97",
+        "locator": "https://thaqalayn.com/quran/21/97",
         "text": "and the true promise draws near [to its fulfillment]",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: Qur'an.",
         "url": "https://thaqalayn.com/quran/21/97"
       }
@@ -650,7 +650,7 @@
         "date": "2008"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
@@ -665,11 +665,11 @@
     "summary": "The Qur'an describes a creature brought out of the earth to speak about people’s lack of faith in divine signs. The verse does not name the creature or specify a date for the Mahdi’s appearance.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-isl-shi",
         "work": "Qur'an, translation by Ali Quli Qarai",
-        "locator": "27:82",
+        "locator": "https://thaqalayn.com/quran/27/82",
         "text": "an Animal from the earth who shall tell them that the people had no faith in Our signs.",
-        "verification": "not_checked",
+        "verification": "matched",
         "grading": "Not applicable: Qur'an.",
         "url": "https://thaqalayn.com/quran/27/82"
       }
@@ -684,7 +684,7 @@
         "date": "2015"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,

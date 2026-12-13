@@ -90,6 +90,17 @@ def main(code: str) -> int:
         if sign.get("category") in CATS:
             rec["category"] = sign["category"]
         records.append(rec)
+    # Owner-approved edits (data/overrides/<CODE>.json) survive every re-import.
+    ov_file = ROOT / "data" / "overrides" / f"{code}.json"
+    overrides = json.loads(ov_file.read_text(encoding="utf-8")) if ov_file.exists() else {}
+    for rec in records:
+        o = overrides.get(rec["id"], {})
+        if "status_reason" in o:
+            rec["status_reason"] = o["status_reason"]
+        for e in rec["evidence"]:
+            for host, claim in o.get("evidence_claims", {}).items():
+                if host in e["url"]:
+                    e["claim"] = claim
     out = ROOT / "data" / "signs" / f"{code}.json"
     out.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     flags = data.get("flags") or []

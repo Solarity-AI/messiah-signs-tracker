@@ -6,11 +6,11 @@
     "summary": "The Bhagavata Purana places Kalki’s appearance in the household of the Brahmin Vishnuyashas in Shambhala. The Kalki Purana names Sumati as his mother and gives the twelfth lunar day of the waxing fortnight of Vaishakha, but no year in that passage.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.18",
+        "locator": "https://vedabase.io/en/library/sb/12/2/18/",
         "text": "Lord Kalki will appear in the home of the most eminent brāhmaṇa of Śambhala village, the great soul Viṣṇuyaśā.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/18/"
       },
       {
@@ -32,7 +32,7 @@
         "date": "2025-08-05"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -47,19 +47,19 @@
     "summary": "The Bhagavata Purana describes a day-by-day loss of moral qualities, strength and memory. The Vishnu Purana likewise describes a progressive loss of piety.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.1",
+        "locator": "https://vedabase.io/en/library/sb/12/2/1/",
         "text": "religion, truthfulness, cleanliness, tolerance, mercy, duration of life, physical strength and memory will all diminish day by day",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/1/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.16",
+        "locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
         "text": "Wealth and piety will decrease day by day",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
       }
     ],
@@ -73,7 +73,7 @@
         "date": "2023"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -88,19 +88,19 @@
     "summary": "The Bhagavata Purana says almost all rulers will act as plunderers when Kalki appears. The Vishnu Purana describes kings using taxation as a pretext for taking their subjects’ property.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "1.3.25",
+        "locator": "https://vedabase.io/en/library/sb/1/3/25/",
         "text": "At this time almost all the rulers of the earth will have degenerated into plunderers.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/1/3/25/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "6.1.34",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "text": "will plunder them like bandits",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
@@ -114,7 +114,7 @@
         "date": "2014"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -129,11 +129,11 @@
     "summary": "The Bhagavata Purana names Kalki’s swift horse Devadatta and describes him riding across the earth with a sword and displaying eight supernatural powers. The Kalki Purana identifies Shiva as the giver of the horse.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.19-20",
+        "locator": "https://vedabase.io/en/library/sb/12/2/19-20/",
         "text": "will mount His swift horse Devadatta and, sword in hand",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/19-20/"
       },
       {
@@ -155,7 +155,7 @@
         "date": "2020"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -170,19 +170,19 @@
     "summary": "The Bhagavata and Vishnu Puranas say Kalki restores dharma and a new generation lives according to the virtues of Satya, also called Krita. This is the first age of another cycle, not the permanent end of human life.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.23",
+        "locator": "https://vedabase.io/en/library/sb/12/2/23/",
         "text": "When the Supreme Lord has appeared on earth as Kalki, the maintainer of religion, Satya-yuga will begin",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/23/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.20",
+        "locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
         "text": "He will then reestablish righteousness upon earth",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
       }
     ],
@@ -196,7 +196,7 @@
         "date": "2011-01-27"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -211,19 +211,19 @@
     "summary": "The Bhagavata Purana says the Vedic path will be forgotten by the end of Kali Yuga. The Vishnu Purana describes a recognizable consequence: people no longer hear Vedic recitation or the calls used in offerings.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.12-16",
+        "locator": "https://vedabase.io/en/library/sb/12/2/12-16/",
         "text": "The path of the Vedas will be completely forgotten in human society",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/12-16/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "6.1.58",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "text": "When Vedic recitation ceases",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
@@ -237,7 +237,7 @@
         "date": "2006"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -252,19 +252,19 @@
     "summary": "Both Puranas describe people surviving on gathered foods during drought and famine. The Bhagavata Purana also names excessive taxation among the pressures on them.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.9",
+        "locator": "https://vedabase.io/en/library/sb/12/2/9/",
         "text": "Harassed by famine and excessive taxes, people will resort to eating leaves, roots, flesh, wild honey, fruits, flowers and seeds.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/9/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "6.1.25",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "text": "eating roots and leaves",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
@@ -284,7 +284,7 @@
         "date": "1879-02-01"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -299,19 +299,19 @@
     "summary": "The Bhagavata Purana describes rulers taking people’s wives and property, prompting flight to mountains and forests. The Vishnu Purana places the refugees in secluded mountain valleys.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.8",
+        "locator": "https://vedabase.io/en/library/sb/12/2/8/",
         "text": "the citizens will flee to the mountains and forests.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/8/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.19",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
         "text": "seek refuge in hidden valleys in the mountains",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
@@ -325,7 +325,7 @@
         "date": "1982"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -340,19 +340,19 @@
     "summary": "The Bhagavata and Vishnu Puranas say people will take wealth alone as evidence of noble birth or good character.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.2",
+        "locator": "https://vedabase.io/en/library/sb/12/2/2/",
         "text": "wealth alone will be considered the sign of a man’s good birth",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/2/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.17",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
         "text": "Riches alone will confer nobility.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
@@ -366,7 +366,7 @@
         "date": "2019-12-09"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -381,19 +381,19 @@
     "summary": "The Bhagavata Purana says success in business will depend on deception. The Vishnu Purana similarly describes falsehood as the basis of trade.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.3",
+        "locator": "https://vedabase.io/en/library/sb/12/2/3/",
         "text": "success in business will depend on deceit.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/3/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.17",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
         "text": "Falsehood will be the basis of trade",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
@@ -407,7 +407,7 @@
         "date": "2011-04-05"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -422,19 +422,19 @@
     "summary": "Both Puranas say that wearing the sacred thread will be enough for a man to be regarded as a Brahmin. The sign is not the existence of the thread, but its acceptance as the sole qualification.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.3",
+        "locator": "https://vedabase.io/en/library/sb/12/2/3/",
         "text": "a man will be known as a brāhmaṇa just by his wearing a thread.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/3/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.17",
+        "locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
         "text": "the Brahmanical thread will constitute a Brahman",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
       }
     ],
@@ -448,7 +448,7 @@
         "date": "1996"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -463,19 +463,19 @@
     "summary": "The cited Bhagavata translation gives fifty years as the maximum human lifespan. The Vishnu Purana passage gives twenty; neither passage is describing average life expectancy.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.11",
+        "locator": "https://vedabase.io/en/library/sb/12/2/11/",
         "text": "The maximum duration of life for human beings in Kali-yuga will become fifty years.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/11/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "6.1.42",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "text": "none will live past twenty.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
@@ -489,7 +489,7 @@
         "date": "2023"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -504,19 +504,19 @@
     "summary": "Both Puranas associate the new age with the Sun, Moon and Jupiter occupying one lunar mansion, called Pushya or Tishya. The cited Bhagavata translation specifies simultaneous entry, a stronger condition than the three simply being there together.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.24",
+        "locator": "https://vedabase.io/en/library/sb/12/2/24/",
         "text": "all three enter simultaneously into the lunar mansion Puṣyā",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/24/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.22",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
         "text": "all gather in one mansion",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
@@ -536,7 +536,7 @@
         "date": "1896"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -551,11 +551,11 @@
     "summary": "The Bhagavata Purana says two kings will return under divine instruction to restore the social and religious order. The Kalki Purana names them as Devapi of the lunar dynasty and Maru of the solar dynasty, whom Kalki will enthrone.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.38",
+        "locator": "https://vedabase.io/en/library/sb/12/2/38/",
         "text": "will return to human society and reestablish the eternal religion of man",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/38/"
       },
       {
@@ -577,7 +577,7 @@
         "date": "2008-08-19"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -592,11 +592,11 @@
     "summary": "The Bhagavata Purana describes a couple’s verbal agreement as sufficient to arrange a marriage, without naming a further rite.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.5",
+        "locator": "https://vedabase.io/en/library/sb/12/2/5/",
         "text": "Marriage will be arranged simply by verbal agreement",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/5/"
       }
     ],
@@ -616,7 +616,7 @@
         "date": "1469"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -631,11 +631,11 @@
     "summary": "The Bhagavata Purana says a person’s power, rather than an independent standard, will determine how the law is applied.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.2",
+        "locator": "https://vedabase.io/en/library/sb/12/2/2/",
         "text": "justice will be applied only on the basis of one’s power.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/2/"
       }
     ],
@@ -649,7 +649,7 @@
         "date": "2021"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -664,19 +664,19 @@
     "summary": "The Bhagavata Purana says Kalki kills thieves posing as kings. Only afterward does a wind bearing the fragrance of the deity’s sandalwood paste purify the minds of people in towns and cities.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.19-20",
+        "locator": "https://vedabase.io/en/library/sb/12/2/19-20/",
         "text": "He will kill by the millions those thieves who have dared dress as kings.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/19-20/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.21",
+        "locator": "https://vedabase.io/en/library/sb/12/2/21/",
         "text": "the breezes carrying the most sacred fragrance of the sandalwood paste",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/21/"
       }
     ],
@@ -690,7 +690,7 @@
         "date": "2020"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -705,11 +705,11 @@
     "summary": "The Bhagavata Purana describes a marked reduction in the size of all creatures by the end of Kali Yuga, not merely a decline in the abundance of wildlife.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.12-16",
+        "locator": "https://vedabase.io/en/library/sb/12/2/12-16/",
         "text": "the bodies of all creatures will be greatly reduced in size",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/12-16/"
       }
     ],
@@ -723,7 +723,7 @@
         "date": "2023"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -738,11 +738,11 @@
     "summary": "The Bhagavata Purana describes men neglecting responsibilities toward elderly parents, children and wives in favor of their own appetites.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.3.42",
+        "locator": "https://vedabase.io/en/library/sb/12/3/42/",
         "text": "Men will no longer protect their elderly parents, their children or their respectable wives.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/3/42/"
       }
     ],
@@ -756,7 +756,7 @@
         "date": "2022-11-09"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
@@ -771,11 +771,11 @@
     "summary": "Among its descriptions of ordinary life in Kali Yuga, the Vishnu Purana says goats will supply most milk. It presents this as a condition of the age, not a final event immediately before Kalki.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "6.1.53",
+        "locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "text": "most milk will come from goats",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
@@ -789,7 +789,7 @@
         "date": "2024"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,

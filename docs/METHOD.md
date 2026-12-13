@@ -28,7 +28,7 @@ Each record carries exactly 1 status, its evidence (sources with links) and 1 ne
 
 1. The sign's wording must be quoted from a primary text of that tradition (scripture, canonical hadith, Talmud, Purana, sutta, Avesta).
 
-2. Every quote must match the pinned source file word for word. The only allowed differences are Unicode normalization (NFC), whitespace, and Arabic or Hebrew diacritics. Any other difference rejects the record.
+2. Every quote is compared word for word with a pinned copy of its text: a source file fixed to 1 commit, a dated API snapshot (Sefaria), or a dated copy of the exact page the quote cites. The only allowed differences are Unicode normalization (NFC), whitespace, curly versus straight quote marks and dashes, Arabic or Hebrew diacritics, and an ellipsis marking an omission. A quote that differs is labelled, not hidden.
 
 3. Every record names the work, the edition or translation, the exact location (chapter and verse, or collection and hadith number) and the source URL.
 
