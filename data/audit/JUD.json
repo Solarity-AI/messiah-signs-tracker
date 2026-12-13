@@ -195,8 +195,7 @@
   {
     "id": "JUD-039",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "The Metropolitan Museum documents Sennacherib’s attack on Lachish in Judah, matching the incursion in Micah’s wording, while no cited evidence identifies the seven shepherds and eight princes (https://www.metmuseum.org/art/collection/search/323163)."
+    "reason": "Audit proposed partial; kept after_other_signs because the record has no linked evidence items supporting a partial historical match."
   },
   {
     "id": "JUD-040",
@@ -344,8 +343,7 @@
   {
     "id": "JUD-068",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Weksler-Bdolah documents construction of Jerusalem’s walls under Sultan Suleiman, an example of rebuilding under outside rule that does not identify the workers’ ancestry or establish the service of kings described by Isaiah (https://doi.org/10.1515/9781575066592-025)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a partial match for rebuilding Zion’s walls."
   },
   {
     "id": "JUD-069",
@@ -396,8 +394,7 @@
   {
     "id": "JUD-078",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Geva documents renewed settlement in parts of Jerusalem after its destruction, providing a local comparison with Ezekiel’s broader account of rebuilding and repopulation across the land (https://doi.org/10.1179/0334435514Z.00000000041)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a partial match for rebuilding ruined towns."
   },
   {
     "id": "JUD-079",

@@ -1216,7 +1216,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "The supplied eclipse evidence concerns the moon’s appearance, not a loss of starlight in the scene Joel describes.",
+    "status_reason": "No linked independent astronomical record documents the withdrawal of starlight described in Joel.",
     "evidence": [],
     "review": {
       "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
@@ -1725,13 +1725,14 @@
         "corpus_locator": "Micah 5:4"
       }
     ],
-    "status": "partial",
-    "status_reason": "The Metropolitan Museum documents Sennacherib’s attack on Lachish in Judah, matching the incursion in Micah’s wording, while no cited evidence identifies the seven shepherds and eight princes (https://www.metmuseum.org/art/collection/search/323163).",
+    "status": "after_other_signs",
+    "status_reason": "Micah's “When” and “Then” place the raising of the leaders in response to the Assyrian's entry into the land and its palaces.",
     "evidence": [],
     "review": {
       "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept after_other_signs because the record has no linked evidence items supporting a partial historical match."
     },
     "category": "political",
     "verification": "matched"
@@ -2597,13 +2598,14 @@
         "corpus_locator": "Isaiah 60:10"
       }
     ],
-    "status": "partial",
-    "status_reason": "Weksler-Bdolah documents construction of Jerusalem’s walls under Sultan Suleiman, an example of rebuilding under outside rule that does not identify the workers’ ancestry or establish the service of kings described by Isaiah (https://doi.org/10.1515/9781575066592-025).",
+    "status": "not_observed",
+    "status_reason": "No supplied independent account documents both the rebuilding by foreigners and the service of their kings described in the verse.",
     "evidence": [],
     "review": {
       "research_run": "resp_0c6633c6d64e6638006b1e03147c8c87d192361752f3a87f14",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a partial match for rebuilding Zion’s walls."
     },
     "category": "political",
     "verification": "matched"
@@ -2949,13 +2951,14 @@
         "corpus_locator": "Ezekiel 36:38"
       }
     ],
-    "status": "partial",
-    "status_reason": "Geva documents renewed settlement in parts of Jerusalem after its destruction, providing a local comparison with Ezekiel’s broader account of rebuilding and repopulation across the land (https://doi.org/10.1179/0334435514Z.00000000041).",
+    "status": "not_observed",
+    "status_reason": "The supplied migration figures do not identify ruined settlements, their reconstruction, or their subsequent populations.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a partial match for rebuilding ruined towns."
     },
     "category": "social",
     "verification": "matched"
@@ -2977,7 +2980,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "Evidence of vineyards does not document the security from intimidation that Micah describes for every person.",
+    "status_reason": "No linked independent source documents the universal security from intimidation described by Micah.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",

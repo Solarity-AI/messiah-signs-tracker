@@ -122,8 +122,7 @@
   {
     "id": "HIN-025",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Larios reports Maharashtra Vedic schools where teachers live apart from their students as well as schools where they live together, documenting separate residence in some settings without establishing a general change over time (Embodying the Vedas, pp. 134–135, https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/36/2020715436/2020715436.pdf#page=150)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a partial match on students living apart from gurus."
   },
   {
     "id": "HIN-026",
@@ -174,20 +173,17 @@
   {
     "id": "HIN-035",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Inscriptions attest a ruler named Simuka or Chimuka, whom Andrew Ollett associates with the Purāṇa’s Śipraka, without documenting the overthrow of Suśarman (Language of the Snakes, appendix A, https://webfiles.ucpress.edu/oa/9780520968813_WEB.pdf#page=205)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match for Śipraka’s accession or overthrow of Suśarman."
   },
   {
     "id": "HIN-036",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Mishra and colleagues document crop failure in southern India in 1876, supporting the poor-harvest element without establishing the condition of fruit or the onset of Kali (https://doi.org/10.1029/2018GL081477)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting poor grain yields or substanceless fruit at Kali’s onset."
   },
   {
     "id": "HIN-037",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "The American Historical Association reports a historian’s account of a five-year-old giving birth in Peru in 1939, which supports the maternal-age element without establishing the age of the father (https://www.historians.org/perspectives-article/true-crime-meets-history-reflections-from-aha20-january-2021/)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting the verse’s claim about childbearing ages."
   },
   {
     "id": "HIN-038",
@@ -287,8 +283,7 @@
   {
     "id": "HIN-057",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Hausner describes itinerant sādhus receiving food for blessings or village rites, supporting the village food exchange without establishing that the recipients lived in forests (Wandering with Sadhus, pp. 35–36, https://iupress.org/9780253116857/wandering-with-sadhus/)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting forest ascetics taking villagers’ food."
   },
   {
     "id": "HIN-058",

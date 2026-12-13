@@ -19,5 +19,14 @@
         "locator": "verse 81"
       }
     }
+  },
+  "BUD-011": {
+    "status_reason": "DN 26 places this reversal in the unobserved ten-year era; the cited ethnographic survey measured moral norms across 60 societies, not the sutta’s ten courses of action."
+  },
+  "BUD-017": {
+    "status_reason": "Archaeology documents the sack and abandonment of Nālandā in the thirteenth century, not the Chinese sūtra’s account of monks it describes as corrupt expelling those it calls virtuous."
+  },
+  "BUD-040": {
+    "status_reason": "No linked independent source records the appearance of the heavenly wheel to a ruler as described in the discourse."
   }
 }

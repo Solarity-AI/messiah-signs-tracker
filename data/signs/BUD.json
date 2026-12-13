@@ -548,7 +548,7 @@
       }
     ],
     "status": "after_other_signs",
-    "status_reason": "The passage specifies the ten-year era and a complete reversal of values; examples of disrespect in an otherwise functioning moral community do not match it.",
+    "status_reason": "DN 26 places this reversal in the unobserved ten-year era; the cited ethnographic survey measured moral norms across 60 societies, not the sutta’s ten courses of action.",
     "evidence": [
       {
         "claim": "An analysis of ethnographic records from 60 societies found positive moral judgments about helping relatives and showing respect; it did not measure the ten Buddhist courses of action.",
@@ -819,7 +819,7 @@
       }
     ],
     "status": "partial",
-    "status_reason": "Archaeology documents abandonment and ruined monastic buildings at Nālandā, but not the text’s explanation that corrupt monks expelled virtuous practitioners and then neglected the buildings.",
+    "status_reason": "Archaeology documents the sack and abandonment of Nālandā in the thirteenth century, not the Chinese sūtra’s account of monks it describes as corrupt expelling those it calls virtuous.",
     "evidence": [
       {
         "claim": "UNESCO records the sack and abandonment of Nālandā in the thirteenth century and identifies the remains of eleven monasteries and fourteen temples.",
@@ -1637,7 +1637,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "No supplied independent source records the appearance of the heavenly wheel to a ruler; depictions of wheel-turning kings do not document that event.",
+    "status_reason": "No linked independent source records the appearance of the heavenly wheel to a ruler as described in the discourse.",
     "evidence": [],
     "review": {
       "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",

@@ -1627,7 +1627,7 @@
           }
         ],
         "status": "not_observed",
-        "status_reason": "The supplied historical material on Abbasid succession does not record a rider delivering this announcement to people at Arafat.",
+        "status_reason": "No linked independent source records a rider delivering this announcement to people at Arafat.",
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
@@ -1677,8 +1677,8 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
       }
     ],
-    "status": "partial",
-    "status_reason": "Jonas Borsch documents the earthquake at Antioch in the northern Levant in 526 and examines uncertainty about its mortality, while the evidence does not establish al-Nuʿmani’s full death toll and sequence (https://doi.org/10.1525/sla.2023.7.2.201).",
+    "status": "not_observed",
+    "status_reason": "No independent source supplied documents an earthquake in Sham with the stated death toll and the subsequent events specified in the report.",
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
@@ -1705,13 +1705,14 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
           }
         ],
-        "status": "partial",
-        "status_reason": "Jonas Borsch documents the earthquake at Antioch in the northern Levant in 526 and examines uncertainty about its mortality, while the evidence does not establish al-Nuʿmani’s full death toll and sequence (https://doi.org/10.1525/sla.2023.7.2.201).",
+        "status": "not_observed",
+        "status_reason": "No independent source supplied documents an earthquake in Sham with the stated death toll and the subsequent events specified in the report.",
         "evidence": [],
         "review": {
           "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
           "claude_audit": "2026-12-12",
-          "owner_signoff": null
+          "owner_signoff": null,
+          "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match for an earthquake in Sham."
         },
         "category": "natural",
         "verification": "matched"
@@ -1908,13 +1909,14 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "partial",
-    "status_reason": "Hugh Kennedy documents Qays participation in the battle of Marj Rahit in 684, while al-Nuʿmani’s report gives no opponent or site that would identify that battle with the one it describes (The Origins of the Qays-Yaman Dispute in Bilad al-Sham).",
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not identify a particular war of Qays as the one described in this report.",
     "evidence": [],
     "review": {
       "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match for a war of Qays."
     },
     "category": "political",
     "verification": "matched"
@@ -2209,8 +2211,8 @@
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
-    "status": "documented",
-    "status_reason": "Histories of the Third Fitna document the Umayyad succession struggle, weakening of the dynasty and Abbasid takeover in the order described in this clause (A Generational Explanation of the Third Fitna, in Between Rebels and Rulers in the Early Islamicate World, https://doi.org/10.3366/jj.17381659).",
+    "status": "partial",
+    "status_reason": "The supplied scholarship supports the Abbasids’ rise and subsequent rule, but does not independently trace the entire sequence beginning with internal Umayyad disagreement.",
     "evidence": [
       {
         "claim": "Jiwa traces the account of the Abbasid movement from the raising of its banners outside Merv to the capture of Kufa, distinguishing the campaign from its literary presentation.",
@@ -2276,8 +2278,8 @@
             "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
           }
         ],
-        "status": "documented",
-        "status_reason": "Histories of the Third Fitna document the Umayyad succession struggle, weakening of the dynasty and Abbasid takeover in the order described in this clause (A Generational Explanation of the Third Fitna, in Between Rebels and Rulers in the Early Islamicate World, https://doi.org/10.3366/jj.17381659).",
+        "status": "partial",
+        "status_reason": "The supplied scholarship supports the Abbasids’ rise and subsequent rule, but does not independently trace the entire sequence beginning with internal Umayyad disagreement.",
         "evidence": [
           {
             "claim": "Jiwa traces the account of the Abbasid movement from the raising of its banners outside Merv to the capture of Kufa, distinguishing the campaign from its literary presentation.",
@@ -2321,7 +2323,8 @@
         "review": {
           "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
           "claude_audit": "2026-12-12",
-          "owner_signoff": null
+          "owner_signoff": null,
+          "audit_note": "Audit proposed documented; kept partial because the record’s linked evidence documents Abbasid rule and campaigns rather than internal Umayyad disagreement."
         },
         "category": "political",
         "verification": "matched"

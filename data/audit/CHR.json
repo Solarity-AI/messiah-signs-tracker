@@ -142,14 +142,12 @@
   {
     "id": "CHR-029",
     "audit_date": "2026-12-12",
-    "new_status": "disputed",
-    "reason": "Matthew 17:10–13 reports the disciples’ identification of Elijah with John the Baptist, while Walter Kaiser’s study of Malachi surveys Christian interpreters who also expect a future forerunner (https://biblicalelearning.org/wp-content/uploads/2022/01/Kaiser-Elijah-Malachi-GTJ.pdf)."
+    "reason": "Audit proposed disputed; kept after_other_signs because the record has no linked evidence items documenting a scholarly disagreement."
   },
   {
     "id": "CHR-030",
     "audit_date": "2026-12-12",
-    "new_status": "disputed",
-    "reason": "An early Christian commentary identifies the fourth kingdom as Rome, while another reading identifies it as the Greek empire, a disagreement documented in Church History (https://doi.org/10.1017/S0009640721002158)."
+    "reason": "Audit proposed disputed; kept after_other_signs because the record has no linked evidence items documenting competing identifications of the fourth kingdom."
   },
   {
     "id": "CHR-031",

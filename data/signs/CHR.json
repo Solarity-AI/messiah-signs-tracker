@@ -1696,13 +1696,14 @@
         "corpus_locator": "Malachi 4:5"
       }
     ],
-    "status": "disputed",
-    "status_reason": "Matthew 17:10–13 reports the disciples’ identification of Elijah with John the Baptist, while Walter Kaiser’s study of Malachi surveys Christian interpreters who also expect a future forerunner (https://biblicalelearning.org/wp-content/uploads/2022/01/Kaiser-Elijah-Malachi-GTJ.pdf).",
+    "status": "after_other_signs",
+    "status_reason": "The word “before” fixes the order: Elijah is sent first, and the day of the Lord follows.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e43eb18d5f93409006b1df40e2b1087d19002741c70391e27",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed disputed; kept after_other_signs because the record has no linked evidence items documenting a scholarly disagreement."
     },
     "category": "figure",
     "verification": "matched"
@@ -1732,13 +1733,14 @@
         "corpus_locator": "Daniel 7:23"
       }
     ],
-    "status": "disputed",
-    "status_reason": "An early Christian commentary identifies the fourth kingdom as Rome, while another reading identifies it as the Greek empire, a disagreement documented in Church History (https://doi.org/10.1017/S0009640721002158).",
+    "status": "after_other_signs",
+    "status_reason": "Daniel assigns the earth-trampling kingdom fourth place in the series without naming a historical kingdom.",
     "evidence": [],
     "review": {
       "research_run": "resp_0e43eb18d5f93409006b1df40e2b1087d19002741c70391e27",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed disputed; kept after_other_signs because the record has no linked evidence items documenting competing identifications of the fourth kingdom."
     },
     "category": "political",
     "verification": "matched"
@@ -2425,7 +2427,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "The supplied independent sources do not document the end of warfare and the resulting safety described together in Hosea.",
+    "status_reason": "No linked independent source documents the end of warfare and the resulting safety described together in Hosea.",
     "evidence": [],
     "review": {
       "research_run": "resp_053e22c12eab9efb006b1e05d7e5c487d1acb694d81a7ad62a",

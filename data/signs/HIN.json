@@ -1452,13 +1452,14 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "partial",
-    "status_reason": "Larios reports Maharashtra Vedic schools where teachers live apart from their students as well as schools where they live together, documenting separate residence in some settings without establishing a general change over time (Embodying the Vedas, pp. 134–135, https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/36/2020715436/2020715436.pdf#page=150).",
+    "status": "not_observed",
+    "status_reason": "The supplied evidence on the transmission of Vedic chanting does not establish that students have ceased living with their gurus.",
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a partial match on students living apart from gurus."
     },
     "category": "social",
     "verification": "matched"
@@ -1536,7 +1537,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "The supplied evidence about influence on judicial decisions does not document a change from descent to personal connections in the conferral of noble rank.",
+    "status_reason": "No linked independent source documents personal connections replacing descent in the conferral of noble rank.",
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
@@ -1564,7 +1565,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "The supplied account of children learning Vedic chanting does not identify pupils as uninitiated.",
+    "status_reason": "No linked independent source documents the instruction of uninitiated pupils as described in the Viṣṇu Purāṇa.",
     "evidence": [],
     "review": {
       "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
@@ -1768,13 +1769,14 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
       }
     ],
-    "status": "partial",
-    "status_reason": "Inscriptions attest a ruler named Simuka or Chimuka, whom Andrew Ollett associates with the Purāṇa’s Śipraka, without documenting the overthrow of Suśarman (Language of the Snakes, appendix A, https://webfiles.ucpress.edu/oa/9780520968813_WEB.pdf#page=205).",
+    "status": "not_observed",
+    "status_reason": "The supplied independent sources do not establish Śipraka’s service to Suśarman, his overthrow of that ruler and his accession.",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match for Śipraka’s accession or overthrow of Suśarman."
     },
     "category": "political",
     "verification": "matched"
@@ -1795,13 +1797,14 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "partial",
-    "status_reason": "Mishra and colleagues document crop failure in southern India in 1876, supporting the poor-harvest element without establishing the condition of fruit or the onset of Kali (https://doi.org/10.1029/2018GL081477).",
+    "status": "not_observed",
+    "status_reason": "The supplied famine evidence does not document both the grain yield and the stated condition of fruit at the onset described in the verse.",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting poor grain yields or substanceless fruit at Kali’s onset."
     },
     "category": "natural",
     "verification": "matched"
@@ -1822,13 +1825,14 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "partial",
-    "status_reason": "The American Historical Association reports a historian’s account of a five-year-old giving birth in Peru in 1939, which supports the maternal-age element without establishing the age of the father (https://www.historians.org/perspectives-article/true-crime-meets-history-reflections-from-aha20-january-2021/).",
+    "status": "not_observed",
+    "status_reason": "No independent birth record in the supplied material establishes the ages of both parents as specified.",
     "evidence": [],
     "review": {
       "research_run": "resp_062cee6abdf528c0006b1dff6b7c4487d1bed922d30cf34131",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting the verse’s claim about childbearing ages."
     },
     "category": "social",
     "verification": "matched"
@@ -2405,7 +2409,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "The supplied historical sources do not trace a change in residents’ conduct to contact with the rulers described in the passage.",
+    "status_reason": "No linked independent source traces a change in residents’ conduct to contact with the rulers described in the passage.",
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
@@ -2497,8 +2501,8 @@
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
       }
     ],
-    "status": "partial",
-    "status_reason": "Hausner describes itinerant sādhus receiving food for blessings or village rites, supporting the village food exchange without establishing that the recipients lived in forests (Wandering with Sadhus, pp. 35–36, https://iupress.org/9780253116857/wandering-with-sadhus/).",
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records forest ascetics taking villagers’ food.",
     "evidence": [],
     "review": {
       "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
@@ -2524,13 +2528,14 @@
             "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
           }
         ],
-        "status": "partial",
-        "status_reason": "Hausner describes itinerant sādhus receiving food for blessings or village rites, supporting the village food exchange without establishing that the recipients lived in forests (Wandering with Sadhus, pp. 35–36, https://iupress.org/9780253116857/wandering-with-sadhus/).",
+        "status": "not_observed",
+        "status_reason": "No supplied independent source records forest ascetics taking villagers’ food.",
         "evidence": [],
         "review": {
           "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
           "claude_audit": "2026-12-12",
-          "owner_signoff": null
+          "owner_signoff": null,
+          "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting forest ascetics taking villagers’ food."
         },
         "category": "social",
         "verification": "matched"
