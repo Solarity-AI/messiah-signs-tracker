@@ -250,10 +250,11 @@ def parse_sacred_texts_sbe(raw: dict) -> dict[str, list[str]]:
         num = re.match(r"(?:(?:Fargard|Yasna|Yast)\s+)?([IVXLC]+)\b", _ascii(_sbe_text(m.group(3))))
         if section and num:
             pages.append((m.group(2), f"{section} {_roman(num.group(1))}"))
-    first = min((k for k in raw if re.fullmatch(r"sbe\d+\.htm", k)), default=None)
-    note = re.search(r"(?is)Scanned and proofed.*?all copies\.", _sbe_text(raw[first])) if first else None
-    if note:
-        out["notice"] = [note.group(0)]
+    note = next((m for name, page in raw.items() if re.fullmatch(r"sbe\d+00\.htm", name)
+                 if (m := re.search(r"(?is)Scanned and proofed.*?all copies\.", _sbe_text(page)))), None)
+    if not note:
+        raise ValueError("Sacred Texts title page is missing its attribution notice")
+    out["notice"] = [note.group(0)]
     for file, label in pages:
         if label in out or file not in raw:
             continue  # a chapter listed twice keeps its first page

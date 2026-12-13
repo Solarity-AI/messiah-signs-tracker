@@ -73,14 +73,6 @@ traditions:
         version: "The Holy Scriptures: A New Translation (JPS 1917)"
         format: sefaria-api
         license: Public domain (JPS 1917, as marked by Sefaria)
-      - id: talmud-bavli-davidson
-        work: "Babylonian Talmud (Berakhot, Sukkah, Sanhedrin), William Davidson Edition, via Sefaria"
-        repo: sefaria.org API
-        commit: snapshot-2026-12-12
-        path: "Berakhot,Sukkah,Sanhedrin"
-        version: "William Davidson Edition - English"
-        format: sefaria-talmud
-        license: "CC-BY-NC (William Davidson Edition, Koren Noe Talmud, as marked by Sefaria)"
       - id: mishnah-sotah-kulp
         work: "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria"
         repo: sefaria.org API
@@ -89,14 +81,6 @@ traditions:
         version: "Mishnah Yomit by Dr. Joshua Kulp"
         format: sefaria-api
         license: "CC-BY (as marked by Sefaria)"
-      - id: mishneh-torah-kings-touger
-        work: "Mishneh Torah, Kings and Wars, translated by Eliyahu Touger, via Sefaria"
-        repo: sefaria.org API
-        commit: snapshot-2026-12-12
-        path: "Mishneh Torah, Kings and Wars"
-        version: "Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007"
-        format: sefaria-api
-        license: "CC-BY-NC (as marked by Sefaria)"
       - id: mishneh-torah-kings-brauner
         work: "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria"
         repo: sefaria.org API
@@ -180,15 +164,6 @@ traditions:
         license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
       - { <<: *bilara, id: sn16-13-sujato, work: "The Counterfeit of the True Teaching (SN 16.13), translated by Bhikkhu Sujato", path: translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json }
       - { <<: *bilara, id: bv28-pli, work: "Buddhavamsa 28 (Pali, Mahasangiti edition)", path: root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json, license: "CC0 (SuttaCentral Mahasangiti Pali text)" }
-      - &cbeta
-        id: cbeta-t01n0001
-        work: "Dirgha Agama (T 1, Chinese), CBETA edition"
-        repo: cbeta-org/xml-p5
-        commit: 7a838f655fbcc8232caccf9c155857e658452779
-        path: T/T01/T01n0001.xml
-        format: cbeta-tei
-        license: "CBETA: 'Available for non-commercial use when distributed with this header intact.' The header is kept in the corpus file (entry teiHeader)"
-      - { <<: *cbeta, id: cbeta-t12n0396, work: "Foshuo fa miejin jing (T 396, Chinese), CBETA edition", path: T/T12/T12n0396.xml }
       - id: web-bud
         work: "Cited source pages (Chinese Agamas and Sanskrit Maitreya texts), dated copies"
         repo: cited web pages
@@ -202,17 +177,6 @@ traditions:
     figure: The Saoshyant and Frashokereti (the final renovation)
     order: 7
     sources:
-      # The Avesta's public-domain English translation, Sacred Books of the East (Oxford, Clarendon Press). Public domain:
-      # published before 1931 (US) and both translators died over 70 years ago (Darmesteter 1849-1894, Mills 1837-1918).
-      # sacred-texts asks that its files be used non-commercially with its notice intact; the notice is kept as entry "notice".
-      - &sbe
-        id: avesta-sbe04-vendidad
-        work: "Avesta: Vendidad, translated by James Darmesteter, Sacred Books of the East vol. 4 (1880, 1st edition)"
-        repo: archive.sacred-texts.com
-        commit: snapshot-2026-12-12
-        path: zor/sbe04
-        format: sacred-texts-sbe
-        license: "Public domain (1880; translator died 1894). sacred-texts.com transcription: non-commercial use with its notice intact"
       - id: avesta-sbe04-vendidad-1895
         work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, 1895), via Wikisource"
         repo: en.wikisource.org
@@ -220,16 +184,6 @@ traditions:
         path: "Sacred Books of the East/Volume 4/Fargard I@11272604,Sacred Books of the East/Volume 4/Fargard II@11371881,Sacred Books of the East/Volume 4/Fargard III@14726805"
         format: wikisource
         license: "Public domain (1895; translator died 1894). Wikisource text: CC BY-SA 4.0 for any added formatting"
-      - <<: *sbe
-        id: avesta-sbe23-yashts
-        work: "Avesta: Sirozahs, Yashts and Nyayis, translated by James Darmesteter, Sacred Books of the East vol. 23 (1883; sacred-texts dates it 1882)"
-        path: zor/sbe23
-        license: "Public domain (1883; translator died 1894). sacred-texts.com transcription: non-commercial use with its notice intact"
-      - <<: *sbe
-        id: avesta-sbe31-yasna
-        work: "Avesta: Yasna (with the Gathas), Visparad, Afrinagan and Gahs, translated by L. H. Mills, Sacred Books of the East vol. 31 (1887)"
-        path: zor/sbe31
-        license: "Public domain (1887; translator died 1918). sacred-texts.com transcription: non-commercial use with its notice intact"
       - id: web-zor
         work: "Cited source pages (Avesta and Pahlavi texts), dated copies"
         repo: cited web pages
