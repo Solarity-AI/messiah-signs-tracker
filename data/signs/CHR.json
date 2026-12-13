@@ -2520,5 +2520,239 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "CHR-057",
+    "tradition": "CHR",
+    "title": "The Son of man takes his seat after coming with the angels",
+    "summary": "In Matthew’s account, the Son of Man comes in glory with the angels and then takes his seat on the throne.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 25:31",
+        "text": "When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 25:31"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Matthew’s “when … then” wording places the taking of the throne after the arrival of the Son of man with the angels.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-058",
+    "tradition": "CHR",
+    "title": "The rest of the dead remain dead through the thousand years",
+    "summary": "Revelation distinguishes the first resurrection from the fate of the remaining dead, who do not live again during the thousand years.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 20:5",
+        "text": "But the rest of the dead lived not again until the thousand years were finished.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 20:5"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The word “until” explicitly places the completion of the thousand years before the remaining dead live again.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-059",
+    "tradition": "CHR",
+    "title": "People ask the mountains and rocks to hide them",
+    "summary": "In Revelation’s account of the opening of the sixth seal, people appeal to the mountains and rocks to hide them from the one on the throne and from the Lamb’s wrath.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 6:16",
+        "text": "And said to the mountains and rocks, Fall on us, and hide us from the face of him that sitteth on the throne, and from the wrath of the Lamb:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 6:16"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records people making this appeal for the reason Revelation gives.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-060",
+    "tradition": "CHR",
+    "title": "Gog’s fallen forces become food for birds and beasts",
+    "summary": "Ezekiel’s oracle says that Gog and his forces fall on the mountains of Israel and become food for birds and wild animals.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Ezekiel 39:1",
+        "text": "Therefore, thou son of man, prophesy against Gog, and say, Thus saith the Lord God; Behold, I am against thee, O Gog, the chief prince of Meshech and Tubal:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Ezekiel 39:1"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Ezekiel 39:4",
+        "text": "Thou shalt fall upon the mountains of Israel, thou, and all thy bands, and the people that is with thee: I will give thee unto the ravenous birds of every sort, and to the beasts of the field to be devoured.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Ezekiel 39:4"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source identifies Gog and his forces in an event on the mountains of Israel with the stated outcome.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-061",
+    "tradition": "CHR",
+    "title": "A plague also strikes the animals in the tents",
+    "summary": "In Zechariah’s account of the day of the Lord, a plague strikes the animals in the tents, including horses, mules, camels and donkeys.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Zechariah 14:1",
+        "text": "Behold, the day of the Lord cometh",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Zechariah 14:1"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Zechariah 14:15",
+        "text": "And so shall be the plague of the horse, of the mule, of the camel, and of the ass, and of all the beasts that shall be in these tents, as this plague.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Zechariah 14:15"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records the plague affecting the animals in the tents described by Zechariah.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-062",
+    "tradition": "CHR",
+    "title": "Those who worship the beast or receive its mark have no rest",
+    "summary": "Revelation describes the fate of those who worship the beast and its image or receive its mark. They have no rest, and the smoke of their torment rises forever.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 14:11",
+        "text": "And the smoke of their torment ascendeth up for ever and ever: and they have no rest day nor night, who worship the beast and his image, and whosoever receiveth the mark of his name.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 14:11"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A finite historical observation cannot establish the passage’s claim that the smoke rises “for ever and ever.”",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-063",
+    "tradition": "CHR",
+    "title": "John sees no separate temple in the New Jerusalem",
+    "summary": "In Revelation’s vision of the New Jerusalem, John sees no temple building. He identifies God and the Lamb as the city’s temple.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 21:22",
+        "text": "And I saw no temple therein: for the Lord God Almighty and the Lamb are the temple of it.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 21:22"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The absence of a building could be observed, but it would not establish the vision’s identification of God and the Lamb as the temple.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-064",
+    "tradition": "CHR",
+    "title": "The river of the water of life flows from the throne",
+    "summary": "In Revelation’s vision, John sees a clear river called the water of life flowing from the throne of God and the Lamb.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 22:1",
+        "text": "And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 22:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Water clarity is observable, but it cannot identify a river as the water of life proceeding from the divine throne.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_026823d1f87b6584006b1e1e24a27487d1ae3827f47252e5d0",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]

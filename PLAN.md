@@ -6,30 +6,30 @@
 Primary passages → dated or pinned texts → checked catalog → public tracker
 ```
 
-The site publishes 401 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
+The site publishes 426 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
-| Sunni Islam | 52 | 48 |
-| Christianity | 53 | 47 |
-| Judaism | 80 | 20 |
-| Shia Islam (Twelver) | 77 | 23 |
+| Sunni Islam | 54 | 46 |
+| Christianity | 61 | 39 |
+| Judaism | 89 | 11 |
+| Shia Islam (Twelver) | 82 | 18 |
 | Hinduism | 56 | 44 |
-| Buddhism | 51 | 49 |
+| Buddhism | 52 | 48 |
 | Zoroastrianism | 32 | 68 |
 
-The project ledger records $42.19. The owner counted $50 toward the $100 cap when research resumed. With $4.65 in subsequent charges, $54.65 counts toward the cap. The ledger includes 36 completed themed passes.
+The project ledger records $47.14. The owner counted $50 toward the $100 cap when research resumed. With $9.60 in subsequent charges, $59.60 counts toward the cap. The ledger includes 45 completed themed passes.
 
 | Tradition | Resumed research (USD) | All ledger entries (USD) |
 | --- | ---: | ---: |
-| Sunni Islam | 0.976554 | 6.667160 |
-| Christianity | 0.877488 | 5.009284 |
-| Judaism | 0.397824 | 5.406630 |
-| Shia Islam (Twelver) | 1.209814 | 11.336370 |
-| Hinduism | 0.409294 | 5.611412 |
-| Buddhism | 0.492928 | 4.799574 |
-| Zoroastrianism | 0.286544 | 3.359226 |
-| Total | 4.650446 | 42.189656 |
+| Sunni Islam | 1.944268 | 7.634874 |
+| Christianity | 1.470182 | 5.601978 |
+| Judaism | 1.699222 | 6.708028 |
+| Shia Islam (Twelver) | 2.277798 | 12.404354 |
+| Hinduism | 0.635258 | 5.837376 |
+| Buddhism | 0.845462 | 5.152108 |
+| Zoroastrianism | 0.727102 | 3.799784 |
+| Total | 9.599292 | 47.138502 |
 
 ## 2. Five-minute summary
 

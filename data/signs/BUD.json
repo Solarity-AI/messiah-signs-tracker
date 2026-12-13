@@ -2136,5 +2136,41 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "BUD-055",
+    "tradition": "BUD",
+    "title": "The Cakkavatti Sutta links the return of beauty to renewed ethical conduct",
+    "summary": "In the Theravāda Cakkavatti Sutta’s account of recovery after violence, the text says that later generations grow in beauty as well as lifespan after people take up conduct it describes as skillful.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:17.7",
+        "text": "For the sentient beings among whom these two things were widespread, their lifespan and beauty declined.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#17.7",
+        "corpus_locator": "dn26:17.7"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:22.18",
+        "text": "Because of undertaking this skillful thing, their lifespan and beauty will grow.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#22.18",
+        "corpus_locator": "dn26:22.18"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The recovery passage explicitly makes the growth in beauty a consequence of undertaking skillful conduct.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e9349525bc1ddbf006b1e1dd9808487d18ae3a93a20c71881",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
   }
 ]

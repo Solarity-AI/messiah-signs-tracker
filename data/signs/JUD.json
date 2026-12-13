@@ -3184,5 +3184,275 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "JUD-086",
+    "tradition": "JUD",
+    "title": "Both Sabbatical and Jubilee years are observed again",
+    "summary": "In his reading of the restoration promised in Deuteronomy 30:3, Maimonides includes renewed observance of both the Sabbatical and Jubilee years. He describes the observance of these laws, not merely the counting of the years.",
+    "quotes": [
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 11:1",
+        "text": "the Sabbatical and Jubilee years will be observed, as commanded in the Torah.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.1",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 11:1"
+      },
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 11:1",
+        "text": "And the Lord your G-d will turn your captivity and have compassion with you. He will return and gather you from all the peoples",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.1",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 11:1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document observance of both cycles under the restored monarchy described in this passage.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_02c06927cfb056e0006b1e1c627e9087d1a9a0f0ef79d6a7bd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-087",
+    "tradition": "JUD",
+    "title": "Maimonides reads Daniel’s stumbling as a failed messianic claim",
+    "summary": "In Kings and Wars, Maimonides applies Daniel 11:14 to Jesus the Nazarene. The verse speaks of people who try to establish the vision and stumble. Identifying that passage with Jesus is Maimonides’ interpretation.",
+    "quotes": [
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 11:6",
+        "text": "and also the children of the violent among your people will lift themselves up to establish the vision, but they shall stumble",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.6",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 11:6"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The phrases “establish the vision” and “they shall stumble” give no independent criterion for identifying a particular failed attempt as the one Daniel meant.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_02c06927cfb056e0006b1e1c627e9087d1a9a0f0ef79d6a7bd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-088",
+    "tradition": "JUD",
+    "title": "Maimonides describes discussion of Torah as preparation for shared worship",
+    "summary": "Maimonides interprets the spread of discussion about the Messiah and Torah commandments among distant peoples as preparation for the shared worship he associates with Zephaniah 3:9. He acknowledges disagreement about whether the commandments remain binding.",
+    "quotes": [
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 11:7",
+        "text": "pave the way for the King Messiah and prepare the entire world to worship G-d together",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.7",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 11:7"
+      },
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 11:7",
+        "text": "I will turn to the peoples a pure language, that they may all call upon the Name of the Lord, to serve Him with one consent",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.7",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 11:7"
+      },
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 11:8",
+        "text": "They discuss these matters and the Commandments of the Torah.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.8",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 11:8"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Historical evidence could document discussion of Torah, but it could not establish that the discussion serves the divine preparatory purpose Maimonides assigns to it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_02c06927cfb056e0006b1e1c627e9087d1a9a0f0ef79d6a7bd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-089",
+    "tradition": "JUD",
+    "title": "Maimonides expects readers to understand messianic parables",
+    "summary": "Writing about Isaiah’s animal imagery, Maimonides says that in the days of the messianic king everyone will understand the meaning of these parables.",
+    "quotes": [
+      {
+        "source_id": "mishneh-torah-kings-brauner",
+        "work": "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria",
+        "locator": "Mishneh Torah, Kings and Wars 12:1",
+        "text": "“and the lion will eat straw as does the ox” (Isaiah 11:7). And so similar matters written about the Messiah are parables. In the days of the King Messiah everyone will understand these parables and to what these matters were compared and to what was hinted.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.1",
+        "corpus_locator": "Mishneh Torah, Kings and Wars 12:1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no test for whether every person understands the intended meaning of each parable.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_02c06927cfb056e0006b1e1c627e9087d1a9a0f0ef79d6a7bd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-090",
+    "tradition": "JUD",
+    "title": "Elijah identifies the Messiah by the way he changes his bandages",
+    "summary": "In the Babylonian Talmud’s account, Rabbi Yehoshua ben Levi asks Elijah how to recognize the Messiah at the entrance to Rome. Elijah distinguishes him from the other sick people by how he changes his bandages: he finishes with each one before undoing the next, so that he can leave without delay.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Babylonian Talmud, Sanhedrin, William Davidson Edition - English",
+        "locator": "Sanhedrin 98a:16",
+        "text": "He sits among the poor who suffer from illnesses. And all of them untie  their bandages  and tie  them all  at once,  but the Messiah  unties one  bandage  and ties one  at a time.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The narrative gives Rabbi Yehoshua ben Levi a recognition sign, but the supplied evidence does not independently document the encounter or identification.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d903c1ea06b678f006b1e1e6fb1e887d1b29c7e3f10d4e0ae",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-091",
+    "tradition": "JUD",
+    "title": "The Messiah comes with the clouds of heaven if Israel merits redemption",
+    "summary": "In Sanhedrin, Rabbi Alexandri reconciles Daniel’s clouds and Zechariah’s donkey as alternative ways the Messiah might arrive. In his account, arrival with the clouds is conditional on Israel meriting redemption.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Babylonian Talmud, Sanhedrin, William Davidson Edition - English",
+        "locator": "Sanhedrin 98a:13",
+        "text": "If  the Jewish people  merit  redemption, the Messiah will come in a miraculous manner  with the clouds of heaven.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source documents the messianic arrival with the clouds described in this branch of Rabbi Alexandri’s reading.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d903c1ea06b678f006b1e1e6fb1e887d1b29c7e3f10d4e0ae",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-092",
+    "tradition": "JUD",
+    "title": "Prices become equal before the Messiah comes",
+    "summary": "In Sanhedrin, Shmuel says that the Messiah will not come until all prices are equal. The passage gives no particular market or period for comparing prices.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Babylonian Talmud, Sanhedrin, William Davidson Edition - English",
+        "locator": "Sanhedrin 98a:4",
+        "text": "until all the prices are equal.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document equality of all prices, and Shmuel’s statement does not specify which markets to compare.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d903c1ea06b678f006b1e1e6fb1e887d1b29c7e3f10d4e0ae",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-093",
+    "tradition": "JUD",
+    "title": "A generation’s wisdom and Torah study steadily diminish",
+    "summary": "Rabbi Yoḥanan tells those who see a generation’s wisdom and Torah study steadily diminishing to await the Messiah.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Babylonian Talmud, Sanhedrin, William Davidson Edition - English",
+        "locator": "Sanhedrin 98a:10",
+        "text": "If you saw a generation whose  wisdom and Torah study  is steadily diminishing, await  the coming of the Messiah",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Counts of people studying Torah would not by themselves test the accompanying decline in a generation’s wisdom, for which the saying gives no measure.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d903c1ea06b678f006b1e1e6fb1e887d1b29c7e3f10d4e0ae",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "JUD-094",
+    "tradition": "JUD",
+    "title": "The world is destroyed after the messianic period and God renews it",
+    "summary": "Sanhedrin recounts a scroll reported by Rav Ḥanan bar Taḥlifa. It places the world’s destruction after the messianic period and describes God renewing the world. Rav Aḥa gives another figure for the timing of renewal.",
+    "quotes": [
+      {
+        "source_id": "web-jud",
+        "work": "Babylonian Talmud, Sanhedrin, William Davidson Edition - English",
+        "locator": "Sanhedrin 97b:3",
+        "text": "the remaining  years of the  messianic period.  Then the world will be destroyed.  And the Holy One, Blessed be He, will renew His world only after  the passage of  seven thousand years.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Sanhedrin.97b",
+        "corpus_locator": "https://www.sefaria.org/Sanhedrin.97b"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The scroll’s word “Then” explicitly places the destruction after the remaining messianic years, with renewal following destruction.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d903c1ea06b678f006b1e1e6fb1e887d1b29c7e3f10d4e0ae",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]
