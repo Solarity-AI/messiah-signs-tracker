@@ -1,9 +1,9 @@
 {
   "checked_at": "2026-12-13T03:03:34Z",
-  "total": 450,
+  "total": 465,
   "counts": {
-    "ok": 397,
-    "redirected": 20,
+    "ok": 410,
+    "redirected": 22,
     "blocked": 33,
     "dead": 0
   },
@@ -922,7 +922,8 @@
         "ISL-SUN-063 quotes[0]",
         "ISL-SUN-065 quotes[0]",
         "ISL-SUN-066 quotes[0]",
-        "ISL-SUN-068 quotes[0]"
+        "ISL-SUN-068 quotes[0]",
+        "ISL-SUN-071 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1022,7 +1023,8 @@
         "passage"
       ],
       "used_by": [
-        "ISL-SUN-051 quotes[0]"
+        "ISL-SUN-051 quotes[0]",
+        "ISL-SUN-070 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1071,7 +1073,17 @@
         "CHR-053 quotes[0]",
         "CHR-054 quotes[0]",
         "CHR-055 quotes[0]",
-        "CHR-056 quotes[0]"
+        "CHR-056 quotes[0]",
+        "CHR-057 quotes[0]",
+        "CHR-058 quotes[0]",
+        "CHR-059 quotes[0]",
+        "CHR-060 quotes[0]",
+        "CHR-060 quotes[1]",
+        "CHR-061 quotes[0]",
+        "CHR-061 quotes[1]",
+        "CHR-062 quotes[0]",
+        "CHR-063 quotes[0]",
+        "CHR-064 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1822,6 +1834,30 @@
       ]
     },
     {
+      "url": "https://quran.com/2:143/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-071 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-baqarah/143/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/2/143/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/al-baqarah/143/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
       "url": "https://quran.com/43/61?translations=20",
       "kinds": [
         "passage"
@@ -1839,6 +1875,30 @@
           "to": "https://quran.com/az-zukhruf/61?translations=20"
         }
       ]
+    },
+    {
+      "url": "https://quran.com/4:159/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-070 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/an-nisa/159/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/4/159/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/an-nisa/159/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T04:34:47Z"
     },
     {
       "url": "https://quran.com/54/1?translations=20",
@@ -2562,6 +2622,19 @@
       "dead": false
     },
     {
+      "url": "https://suttacentral.net/dn26/en/sujato#17.7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-055 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
       "url": "https://suttacentral.net/dn26/en/sujato#18.11",
       "kinds": [
         "passage"
@@ -2610,6 +2683,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#22.18",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-055 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
     },
     {
       "url": "https://suttacentral.net/dn26/en/sujato#23.8",
@@ -2880,6 +2966,19 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/22/2/10/51",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-103 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/22/2/10/84",
       "kinds": [
         "passage"
@@ -2966,6 +3065,19 @@
       "class": "ok",
       "dead": false,
       "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/14/44",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-099 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/22/2/14/5",
@@ -3301,6 +3413,19 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/39/2/31/52",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-100 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
       "url": "https://thaqalayn.com/hadith/39/2/33/8",
       "kinds": [
         "passage"
@@ -3312,6 +3437,32 @@
       "class": "ok",
       "dead": false,
       "checked_at": "2026-12-13T04:21:21Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/51/32",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-101 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/51/33",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-101 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/39/2/54/22",
@@ -3349,6 +3500,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/8/1/15/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-102 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
     },
     {
       "url": "https://thaqalayn.com/hadith/8/1/254/1",
@@ -5794,6 +5958,73 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-086 quotes[0]",
+        "JUD-086 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.6",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-087 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-088 quotes[0]",
+        "JUD-088 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-088 quotes[2]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-089 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
       "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.3",
       "kinds": [
         "passage"
@@ -5835,7 +6066,8 @@
         "passage"
       ],
       "used_by": [
-        "JUD-009 quotes[1]"
+        "JUD-009 quotes[1]",
+        "JUD-094 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -5847,7 +6079,11 @@
         "passage"
       ],
       "used_by": [
-        "JUD-014 quotes[1]"
+        "JUD-014 quotes[1]",
+        "JUD-090 quotes[0]",
+        "JUD-091 quotes[0]",
+        "JUD-092 quotes[0]",
+        "JUD-093 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
