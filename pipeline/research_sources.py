@@ -18,6 +18,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 import yaml
+import sefaria_segments
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 280_000
@@ -139,6 +140,9 @@ def page_work_names(url, text):
     """Unambiguous work names for the explicitly parsed publisher pages (first is display name)."""
     parsed = urlsplit(url)
     host = parsed.hostname
+    if edition := sefaria_segments.edition(url, text):
+        tractate = edition["folio"].split()[0]
+        return (f"Babylonian Talmud, {tractate}, {edition['edition']}",)
     if host == "mechon-mamre.org":
         header = mechon_header(text)
         if header:
@@ -176,6 +180,9 @@ def page_passages(url, text):
     """Preserve a publisher's explicit segment/verse when its stored format exposes one."""
     parts = urlsplit(url)
     if "do not copy except for private study" in " ".join(text[:5500].lower().split()):
+        return
+    if edition := sefaria_segments.edition(url, text):
+        yield from sefaria_segments.sections(edition, text)
         return
     if parts.hostname == "mechon-mamre.org":
         header = mechon_header(text)
