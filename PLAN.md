@@ -6,7 +6,7 @@
 Primary passages → dated or pinned texts → checked catalog → public tracker
 ```
 
-The site publishes 366 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
+The site publishes 370 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
@@ -15,10 +15,21 @@ The site publishes 366 records across 7 traditions. 0 traditions currently reach
 | Judaism | 80 | 20 |
 | Shia Islam (Twelver) | 61 | 39 |
 | Hinduism | 53 | 47 |
-| Buddhism | 47 | 53 |
+| Buddhism | 51 | 49 |
 | Zoroastrianism | 27 | 73 |
 
-The paid research queue is closed for this cycle. The 27 completed themed passes and earlier research total $37.54 in the project ledger. The configured cap remains $50. The [budget checkpoint](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1#issuecomment-7664774643) gives the reservation that stopped the queue, the research counts and both estimates for the remaining work.
+The project ledger records $38.71. The owner counted $50 toward the $100 cap when research resumed. With $1.17 in subsequent charges, $51.17 counts toward the cap. The ledger includes 30 completed themed passes.
+
+| Tradition | Resumed research (USD) | All ledger entries (USD) |
+| --- | ---: | ---: |
+| Sunni Islam | 0.000000 | 5.690606 |
+| Christianity | 0.448274 | 4.580070 |
+| Judaism | 0.397824 | 5.406630 |
+| Shia Islam (Twelver) | 0.000000 | 10.126556 |
+| Hinduism | 0.000000 | 5.202118 |
+| Buddhism | 0.323424 | 4.630070 |
+| Zoroastrianism | 0.000000 | 3.072682 |
+| Total | 1.169522 | 38.708732 |
 
 ## 2. Five-minute summary
 

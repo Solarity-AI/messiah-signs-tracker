@@ -12,7 +12,7 @@ Compare the end-times signs described by 7 religious traditions. Each record ide
 
 ## Current catalog
 
-The live catalog contains **366 records**. Across their cited passages, 559 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
+The live catalog contains **370 records**. Across their cited passages, 565 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
@@ -21,10 +21,10 @@ The live catalog contains **366 records**. Across their cited passages, 559 quot
 | Judaism | 80 | 20 |
 | Shia Islam (Twelver) | 61 | 39 |
 | Hinduism | 53 | 47 |
-| Buddhism | 47 | 53 |
+| Buddhism | 51 | 49 |
 | Zoroastrianism | 27 | 73 |
 
-The project recorded $37.54 against its $50 OpenAI research cap. 366 of 366 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
+The project ledger records $38.71. The owner counted $50 toward the $100 cap when research resumed. With $1.17 in subsequent charges, $51.17 counts toward the cap. 366 of 370 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
 
 ## How the catalog is built
 
