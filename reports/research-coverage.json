@@ -1,0 +1,320 @@
+{
+  "measured_at": "2026-12-12T23:46:53-06:00",
+  "scope": "Registered editions available to the paid checkout. Unseen excerpts use the final printed-passage exclusion, edition boundaries and packet receipts validated against settled runs of the same theme. Next-packet counts run the paid packet builder locally without fetching secondary evidence or submitting. Counts concern the registered sources and search filters.",
+  "builder_sha256": "69777c3e24c39350267a49800f68335b5956a517109b8286eaa3f806fed22cab",
+  "traditions": {
+    "BUD": {
+      "code": "BUD",
+      "records": 53,
+      "reviewed_records": 53,
+      "catalogs_match": true,
+      "registered_pinned_editions": [
+        {
+          "source_id": "dn26-sujato",
+          "edition": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+          "revision": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf"
+        },
+        {
+          "source_id": "an7-66-sujato",
+          "edition": "The Seven Suns (AN 7.66), translated by Bhikkhu Sujato",
+          "revision": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf"
+        },
+        {
+          "source_id": "sn16-13-sujato",
+          "edition": "The Counterfeit of the True Teaching (SN 16.13), translated by Bhikkhu Sujato",
+          "revision": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf"
+        },
+        {
+          "source_id": "bv28-pli",
+          "edition": "Buddhavamsa 28 (Pali, Mahasangiti edition)",
+          "revision": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf"
+        },
+        {
+          "source_id": "web-bud",
+          "edition": "Cited source pages (Chinese Agamas and Sanskrit Maitreya texts), dated copies",
+          "revision": "snapshot-2026-12-12"
+        }
+      ],
+      "registered_source_count": 5,
+      "themes": {
+        "minor": {
+          "eligible": 35,
+          "examined_and_eligible": 35,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "an7-66-sujato",
+            "dn26-sujato",
+            "web-bud"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "major": {
+          "eligible": 63,
+          "examined_and_eligible": 63,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "an7-66-sujato",
+            "dn26-sujato",
+            "web-bud"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "cosmic": {
+          "eligible": 77,
+          "examined_and_eligible": 77,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "an7-66-sujato",
+            "dn26-sujato",
+            "web-bud"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "social": {
+          "eligible": 83,
+          "examined_and_eligible": 83,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "an7-66-sujato",
+            "dn26-sujato",
+            "web-bud"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "schools": {
+          "eligible": 54,
+          "examined_and_eligible": 54,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "an7-66-sujato",
+            "dn26-sujato",
+            "web-bud"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "commentary": {
+          "eligible": 36,
+          "examined_and_eligible": 36,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "an7-66-sujato",
+            "dn26-sujato",
+            "web-bud"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        }
+      },
+      "distinct_remaining_excerpts_across_themes": 0,
+      "remaining_source_ids": [],
+      "remaining_unique_source_count": 0
+    },
+    "HIN": {
+      "code": "HIN",
+      "records": 64,
+      "reviewed_records": 64,
+      "catalogs_match": true,
+      "registered_pinned_editions": [
+        {
+          "source_id": "vishnu-purana-wilson",
+          "edition": "Vishnu Purana, translated by H. H. Wilson (1840), book 4 chapter 24 and book 6 chapter 1, via Wisdomlib",
+          "revision": "snapshot-2026-12-12"
+        },
+        {
+          "source_id": "web-hin",
+          "edition": "Cited source pages (Vishnu, Bhagavata and Kalki Puranas), dated copies",
+          "revision": "snapshot-2026-12-12"
+        }
+      ],
+      "registered_source_count": 2,
+      "themes": {
+        "minor": {
+          "eligible": 55,
+          "examined_and_eligible": 55,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "web-hin"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "major": {
+          "eligible": 149,
+          "examined_and_eligible": 149,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "web-hin"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "cosmic": {
+          "eligible": 146,
+          "examined_and_eligible": 146,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "web-hin"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "social": {
+          "eligible": 171,
+          "examined_and_eligible": 171,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "web-hin"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "schools": {
+          "eligible": 66,
+          "examined_and_eligible": 66,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "web-hin"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "commentary": {
+          "eligible": 61,
+          "examined_and_eligible": 61,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "web-hin"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        }
+      },
+      "distinct_remaining_excerpts_across_themes": 0,
+      "remaining_source_ids": [],
+      "remaining_unique_source_count": 0
+    },
+    "ZOR": {
+      "code": "ZOR",
+      "records": 33,
+      "reviewed_records": 33,
+      "catalogs_match": true,
+      "registered_pinned_editions": [
+        {
+          "source_id": "bundahis-west-1880",
+          "edition": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+          "revision": "sha256-6b286603dc2c95dd4b53940d04adee91b8a85537f5484deb63b5fcf7135e4fff"
+        },
+        {
+          "source_id": "zamyad-yasht-darmesteter-1883",
+          "edition": "Zamyâd Yast (Yasht 19), James Darmesteter (1883), selected passages",
+          "revision": "sha256-1eeab73ceb52468930f2f24b2145e60645f6ce5ad017ad88ffe3de59a5e6df61"
+        },
+        {
+          "source_id": "avesta-sbe04-vendidad-1895",
+          "edition": "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, Clarendon Press 1895, per the Wikisource scan index), via Wikisource, dated copy",
+          "revision": "snapshot-2026-12-12"
+        },
+        {
+          "source_id": "web-zor",
+          "edition": "Cited source pages (Avesta and Pahlavi texts), dated copies",
+          "revision": "snapshot-2026-12-12"
+        }
+      ],
+      "registered_source_count": 4,
+      "themes": {
+        "minor": {
+          "eligible": 12,
+          "examined_and_eligible": 12,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "bundahis-west-1880",
+            "zamyad-yasht-darmesteter-1883"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "major": {
+          "eligible": 12,
+          "examined_and_eligible": 12,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "bundahis-west-1880",
+            "zamyad-yasht-darmesteter-1883"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "cosmic": {
+          "eligible": 12,
+          "examined_and_eligible": 12,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "bundahis-west-1880",
+            "zamyad-yasht-darmesteter-1883"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "social": {
+          "eligible": 12,
+          "examined_and_eligible": 12,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "bundahis-west-1880",
+            "zamyad-yasht-darmesteter-1883"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "schools": {
+          "eligible": 12,
+          "examined_and_eligible": 12,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "bundahis-west-1880",
+            "zamyad-yasht-darmesteter-1883"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        },
+        "commentary": {
+          "eligible": 12,
+          "examined_and_eligible": 12,
+          "remaining": 0,
+          "next_packet_count": 0,
+          "eligible_source_ids": [
+            "bundahis-west-1880",
+            "zamyad-yasht-darmesteter-1883"
+          ],
+          "remaining_unique_source_count": 0,
+          "remaining_source_ids": []
+        }
+      },
+      "distinct_remaining_excerpts_across_themes": 0,
+      "remaining_source_ids": [],
+      "remaining_unique_source_count": 0
+    }
+  }
+}

@@ -18,7 +18,7 @@ The site publishes 550 records across 7 traditions. 4 traditions currently reach
 | Buddhism | 53 | 47 |
 | Zoroastrianism | 33 | 67 |
 
-The project ledger records $69.28 in known charges. The $100 cap includes the owner’s $50 opening balance and $31.74 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $86.74. The ledger includes 88 completed themed passes.
+The project ledger records $70.94 in known charges. The $100 cap includes the owner’s $50 opening balance and $33.41 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $88.41. The ledger includes 102 completed themed passes.
 
 | Tradition | Known resumed charges (USD) | All known charges (USD) |
 | --- | ---: | ---: |
@@ -26,10 +26,10 @@ The project ledger records $69.28 in known charges. The $100 cap includes the ow
 | Christianity | 5.839740 | 9.971536 |
 | Judaism | 2.460266 | 7.469072 |
 | Shia Islam (Twelver) | 4.575496 | 14.702052 |
-| Hinduism | 3.182308 | 8.384426 |
-| Buddhism | 2.814508 | 7.121154 |
+| Hinduism | 3.600284 | 8.802402 |
+| Buddhism | 4.058598 | 8.365244 |
 | Zoroastrianism | 1.486438 | 4.559120 |
-| Total | 31.743335 | 69.282545 |
+| Total | 33.405401 | 70.944611 |
 
 | Tradition | Unpriced failed requests | Reservation held (USD) |
 | --- | ---: | ---: |
@@ -67,3 +67,5 @@ The [original approved plan](https://github.com/Solarity-AI/messiah-signs-tracke
 6. Run `python pipeline/validate.py --selftest --unique-locators`, `python -m unittest discover -s pipeline -p test_import_research.py` and `node --test pipeline/test_deep_research.mjs` for the corresponding data or pipeline changes. The [link checker](pipeline/check_links.py) records HTTP outcomes separately from passage verification.
 
 7. Build with `python site/build.py`. The Python builder writes static pages to `site/dist/`. GitHub-hosted checks validate pull requests, and GitHub Pages deploys changes to the data, site or assets on main. Compare the homepage's 7 counts to the catalog and check the sitemap, social preview and individual sign links after a release.
+
+Four traditions reached 100 records. For Buddhism, Hinduism and Zoroastrianism, all 6 research themes exhausted the eligible excerpts in the registered editions. The [source coverage report](reports/research-coverage.json) lists the editions and counts for each theme.

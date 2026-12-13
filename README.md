@@ -24,7 +24,7 @@ The live catalog contains **550 records**. Across their cited passages, 776 quot
 | Buddhism | 53 | 47 |
 | Zoroastrianism | 33 | 67 |
 
-The project ledger records $69.28 in known charges. The $100 cap includes the owner’s $50 opening balance and $31.74 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $86.74. 366 of 550 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
+The project ledger records $70.94 in known charges. The $100 cap includes the owner’s $50 opening balance and $33.41 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $88.41. 366 of 550 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
 
 ## How the catalog is built
 
