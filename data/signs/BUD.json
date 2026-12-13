@@ -2010,5 +2010,131 @@
         "verification": "matched"
       }
     ]
+  },
+  {
+    "id": "BUD-051",
+    "tradition": "BUD",
+    "title": "The Saṃyutta Nikāya links more training rules with fewer enlightened mendicants",
+    "summary": "In the Theravāda Saṃyutta Nikāya, the Buddha tells Kassapa that as beings decline and the true teaching disappears, training rules multiply and fewer mendicants attain enlightenment.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "Saddhammapatirūpakasutta, SN 16.13 (Bhikkhu Sujato)",
+        "locator": "sn16.13:1.6",
+        "text": "When sentient beings are in decline and the true teaching is disappearing there are more training rules and fewer enlightened mendicants.",
+        "verification": "matched",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Training rules can be counted, but the passage gives no independent criterion for counting enlightened mendicants across the same periods.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03a2b35245a951fb006b1e1994c2a087d1965bfa2fe6b6539a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-052",
+    "tradition": "BUD",
+    "title": "The Saṃyutta Nikāya links five kinds of irreverence to the decline of the teaching",
+    "summary": "In the Theravāda Saṃyutta Nikāya, the Buddha describes a cause of decline within the community. Monks, nuns and lay followers cease to revere the Teacher, the teaching, the Saṅgha, the training and meditative immersion.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "Saddhammapatirūpakasutta, SN 16.13 (Bhikkhu Sujato)",
+        "locator": "sn16.13:4.3",
+        "text": "It’s when the monks, nuns, laymen, and laywomen lack respect and reverence for the Teacher, the teaching, the Saṅgha, the training, and immersion.",
+        "verification": "matched",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "Saddhammapatirūpakasutta, SN 16.13 (Bhikkhu Sujato)",
+        "locator": "sn16.13:4.4",
+        "text": "These five detrimental things lead to the decline and disappearance of the true teaching.",
+        "verification": "matched",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The sutta gives no independent measure of reverence across the four groups by which to test its causal link to the loss of the true teaching.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03a2b35245a951fb006b1e1994c2a087d1965bfa2fe6b6539a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-053",
+    "tradition": "BUD",
+    "title": "The Dīgha Nikāya describes the spread of illicit desire, immoral greed and wrong teachings",
+    "summary": "In the Theravāda Dīgha Nikāya’s account of diminishing human lifespans, the text names illicit desire, immoral greed and wrong religious teachings as a set of conditions that become widespread.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:18.11",
+        "text": "illicit desire, immoral greed, and wrong religious teachings,",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#18.11",
+        "corpus_locator": "dn26:18.11"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:18.13",
+        "text": "For the sentient beings among whom these things were widespread, their lifespan and beauty declined.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#18.13",
+        "corpus_locator": "dn26:18.13"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage supplies neither an independent standard for judging teachings to be wrong nor a threshold for when the listed conditions count as widespread.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03a2b35245a951fb006b1e1994c2a087d1965bfa2fe6b6539a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-054",
+    "tradition": "BUD",
+    "title": "A Tibetan sūtra promises Maitreya’s blessing after rebirth in his presence",
+    "summary": "In the Sūtra on Maitreya’s Birth in the Heaven of Joy, the Buddha addresses listeners who have made aspirations. He tells them that after they create merit, maintain their discipline and take birth in Maitreya’s presence, the bodhisattva will bless them.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.31",
+        "text": "In the future, all of you will create merit, guard your discipline, and take birth in the presence of the bodhisattva Maitreya . The bodhisattva Maitreya will then bless all of you.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The word “then” places Maitreya’s blessing after the listeners take birth in his presence.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_03a2b35245a951fb006b1e1994c2a087d1965bfa2fe6b6539a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

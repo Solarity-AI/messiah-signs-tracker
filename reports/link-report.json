@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-13T03:03:34Z",
-  "total": 432,
+  "total": 434,
   "counts": {
-    "ok": 379,
+    "ok": 381,
     "redirected": 20,
     "blocked": 33,
     "dead": 0
@@ -43,7 +43,8 @@
         "BUD-048 quotes[1]",
         "BUD-049 quotes[0]",
         "BUD-049 quotes[1]",
-        "BUD-050 quotes[0]"
+        "BUD-050 quotes[0]",
+        "BUD-054 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1909,7 +1910,10 @@
         "passage"
       ],
       "used_by": [
-        "BUD-016 quotes[0]"
+        "BUD-016 quotes[0]",
+        "BUD-051 quotes[0]",
+        "BUD-052 quotes[0]",
+        "BUD-052 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -2538,6 +2542,32 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#18.11",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-053 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:15:29Z"
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#18.13",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-053 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T04:15:29Z"
     },
     {
       "url": "https://suttacentral.net/dn26/en/sujato#19.3",
