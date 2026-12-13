@@ -4707,5 +4707,254 @@
     },
     "category": "figure",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-112",
+    "tradition": "ISL-SUN",
+    "title": "Ibn Kathir reads a Quranic warning about every town before the resurrection",
+    "summary": "Quran 17:58 presents destruction or severe punishment as alternatives for each town before the resurrection. Ibn Kathir interprets the warning as applying to the inhabitants.",
+    "quotes": [
+      {
+        "source_id": "quran-en-saheeh",
+        "work": "Quran (English, Saheeh International, via QuranEnc)",
+        "locator": "17:58",
+        "text": "And there is no city but that We will destroy it[755] before the Day of Resurrection or punish it with a severe punishment.",
+        "verification": "matched",
+        "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "17:58"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No evidence supplied documents either outcome for every city; the destruction of an individual settlement would not establish the universal claim.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir distinguishes the destruction of a town’s people from the alternative of severe punishment for their deeds.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 17:58",
+        "url": "https://quran.com/17:58/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/17:58/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0ec1a4e0d0e274d8006b1e2a993c1887d183c9ecd6b9f6dcc8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-113",
+    "tradition": "ISL-SUN",
+    "title": "People are gathered barefoot, naked and uncircumcised",
+    "summary": "Al-Bukhari transmits a saying from Ibn Abbas that describes how people will be assembled at the resurrection and quotes Quran 21:104 about repeating the first creation.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "6287",
+        "text": "You will be gathered, barefooted, naked, and \nuncircumcised (as Allah says): 'As We began the first creation, We shall repeat it..' (21.104)",
+        "verification": "matched",
+        "grading": "Sahih according to al-Bukhari.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "6287"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report describes the bodily condition of those gathered at the Resurrection, not a condition that can be checked in a historical population.",
+    "evidence": [
+      {
+        "claim": "In explaining the promise to repeat creation, Ibn Kathir cites the report from Ibn ʿAbbas describing how people will be gathered.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 21:104",
+        "url": "https://quran.com/21:104/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/21:104/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0ec1a4e0d0e274d8006b1e2a993c1887d183c9ecd6b9f6dcc8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-114",
+    "tradition": "ISL-SUN",
+    "title": "Believers seek someone to intercede for relief at the gathering",
+    "summary": "Al-Bukhari describes the assembled believers seeking someone to plead for relief. Muslim transmits a saying identifying Muhammad as the first person whose intercession is accepted. Ibn Kathir relates these accounts to the praised station of Quran 17:79.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "7230",
+        "text": "The believers will be assembled on the Day of Resurrection and they will say, \n'Let us look for someone to intercede for us with our Lord so that He may relieve us from this place of \nours.'",
+        "verification": "matched",
+        "grading": "Sahih according to al-Bukhari.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "7230"
+      },
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "5789",
+        "text": "I will be the first intercessor and the first whose intercession will be accepted (by Allah).",
+        "verification": "matched",
+        "grading": "Sahih according to Muslim ibn al-Hajjaj.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "5789"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Al-Bukhari places the request for intercession after the believers have been assembled.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir explains the praised station through the account of people seeking intercession on the Day of Resurrection and Muhammad undertaking it.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 17:79",
+        "url": "https://quran.com/17:79/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/17:79/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0ec1a4e0d0e274d8006b1e2a993c1887d183c9ecd6b9f6dcc8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-115",
+    "tradition": "ISL-SUN",
+    "title": "Those who deny the signs and the meeting with their Lord are assigned no weight",
+    "summary": "Quran 18:105 describes the deeds of people who deny God’s signs and the meeting with him as carrying no weight. Ibn Kathir illustrates the distinction between physical size and standing at judgment with a comparison to a gnat’s wing.",
+    "quotes": [
+      {
+        "source_id": "quran-en-saheeh",
+        "work": "Quran (English, Saheeh International, via QuranEnc)",
+        "locator": "18:105",
+        "text": "Those are the ones who disbelieve in the verses of their Lord and in [their] meeting Him, so their deeds have become worthless; and We will not assign to them on the Day of Resurrection any weight [i.e., importance].",
+        "verification": "matched",
+        "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "18:105"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The weight in question is standing before Allah at the Resurrection, not a person’s measurable weight during life.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir cites Abu Hurayra’s report about the large man when explaining the verse’s statement that no weight will be assigned.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 18:105",
+        "url": "https://quran.com/18:105/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/18:105/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0ec1a4e0d0e274d8006b1e2a993c1887d183c9ecd6b9f6dcc8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-116",
+    "tradition": "ISL-SUN",
+    "title": "At the Resurrection, an oath that only an hour has passed is corrected",
+    "summary": "Quran 30:55–56 describes those it calls criminals swearing that they remained only an hour. Those given knowledge and faith answer them. Ibn Kathir reads the oath as a mistaken account of time spent in the world, not as a prediction that time itself will pass faster.",
+    "quotes": [
+      {
+        "source_id": "quran-en-saheeh",
+        "work": "Quran (English, Saheeh International, via QuranEnc)",
+        "locator": "30:55",
+        "text": "And the Day the Hour appears the criminals will swear they had remained but an hour. Thus they were deluded.",
+        "verification": "matched",
+        "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "30:55"
+      },
+      {
+        "source_id": "quran-en-saheeh",
+        "work": "Quran (English, Saheeh International, via QuranEnc)",
+        "locator": "30:56",
+        "text": "You remained the extent of Allāh's decree until the Day of Resurrection, and this is the Day of Resurrection, but you did not used to know.",
+        "verification": "matched",
+        "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "30:56"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The claim concerns an exchange at the Resurrection rather than an elapsed interval that a historical clock or calendar could verify.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir reads the one-hour claim and the answer from those given knowledge as opposing accounts of how long the speakers remained before resurrection.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 30:55–56",
+        "url": "https://quran.com/30:55/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/30:55/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0ec1a4e0d0e274d8006b1e2a993c1887d183c9ecd6b9f6dcc8",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-117",
+    "tradition": "ISL-SUN",
+    "title": "Sahih Muslim describes Muhammad’s community as the first to be judged",
+    "summary": "In a report about Friday prayer, Sahih Muslim quotes Muhammad describing his community as the last in this world and the first to receive judgment at the resurrection.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "1874",
+        "text": "We are the last of (the Ummahs) among the people in this world and the first among the created to be judged on the Day of Resurrection.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "1874"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The stated order is the order of divine judgment, for which the passage gives no independently observable historical test.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0be711dfa845a56b006b1e2b7b86c887d191537c6a66d3be5e",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

@@ -6,11 +6,11 @@
 Primary passages → dated or pinned texts → checked catalog → public tracker
 ```
 
-The site publishes 544 records across 7 traditions. 3 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
+The site publishes 550 records across 7 traditions. 4 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
-| Sunni Islam | 94 | 6 |
+| Sunni Islam | 100 | 0 |
 | Christianity | 100 | 0 |
 | Judaism | 100 | 0 |
 | Shia Islam (Twelver) | 100 | 0 |
@@ -18,18 +18,18 @@ The site publishes 544 records across 7 traditions. 3 traditions currently reach
 | Buddhism | 53 | 47 |
 | Zoroastrianism | 33 | 67 |
 
-The project ledger records $65.35 in known charges. The $100 cap includes the owner’s $50 opening balance and $27.81 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $82.81. The ledger includes 79 completed themed passes.
+The project ledger records $69.28 in known charges. The $100 cap includes the owner’s $50 opening balance and $31.74 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $86.74. The ledger includes 88 completed themed passes.
 
 | Tradition | Known resumed charges (USD) | All known charges (USD) |
 | --- | ---: | ---: |
-| Sunni Islam | 8.681127 | 14.371733 |
-| Christianity | 5.258266 | 9.390062 |
+| Sunni Islam | 11.384579 | 17.075185 |
+| Christianity | 5.839740 | 9.971536 |
 | Judaism | 2.460266 | 7.469072 |
 | Shia Islam (Twelver) | 4.575496 | 14.702052 |
-| Hinduism | 2.788046 | 7.990164 |
-| Buddhism | 2.561510 | 6.868156 |
+| Hinduism | 3.182308 | 8.384426 |
+| Buddhism | 2.814508 | 7.121154 |
 | Zoroastrianism | 1.486438 | 4.559120 |
-| Total | 27.811149 | 65.350359 |
+| Total | 31.743335 | 69.282545 |
 
 | Tradition | Unpriced failed requests | Reservation held (USD) |
 | --- | ---: | ---: |
