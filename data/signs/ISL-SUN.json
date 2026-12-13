@@ -11,16 +11,18 @@
         "locator": "43:61",
         "text": "he [i.e., Jesus] will be [a sign for] knowledge of the Hour",
         "verification": "matched",
-        "url": "https://quran.com/43/61?translations=20"
+        "url": "https://quran.com/43/61?translations=20",
+        "corpus_locator": "43:61"
       },
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "3305",
+        "locator": "Book 60, Hadith 118",
         "text": "the son of Mary will soon descend amongst you and will judge mankind justly",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:3448"
+        "url": "https://sunnah.com/bukhari:3448",
+        "corpus_locator": "3305"
       }
     ],
     "status": "not_testable",
@@ -33,13 +35,13 @@
         "date": "2020"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-002",
@@ -53,16 +55,18 @@
         "locator": "21:96",
         "text": "Until when [the dam of] Gog and Magog has been opened and they, from every elevation, descend",
         "verification": "matched",
-        "url": "https://quran.com/21/96?translations=20"
+        "url": "https://quran.com/21/96?translations=20",
+        "corpus_locator": "21:96"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7189",
+        "locator": "Book 54, Hadith 134 · “they would swarm down from every slope.”",
         "text": "they would swarm down from every slope.",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2937a"
+        "url": "https://sunnah.com/muslim:2937a",
+        "corpus_locator": "7189"
       }
     ],
     "status": "after_other_signs",
@@ -75,13 +79,13 @@
         "date": "2009"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-003",
@@ -95,16 +99,18 @@
         "locator": "27:82",
         "text": "a creature from the earth speaking to them",
         "verification": "matched",
-        "url": "https://quran.com/27/82?translations=20"
+        "url": "https://quran.com/27/82?translations=20",
+        "corpus_locator": "27:82"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "303",
+        "locator": "Book 54, Hadith 52 · “the beast of the earth”",
         "text": "the beast of the earth",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2901b"
+        "url": "https://sunnah.com/muslim:2901b",
+        "corpus_locator": "303"
       }
     ],
     "status": "not_testable",
@@ -117,13 +123,13 @@
         "date": "2020"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-004",
@@ -137,16 +143,18 @@
         "locator": "44:10",
         "text": "Then watch for the Day when the sky will bring a visible smoke",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/risan/quran-json/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json"
+        "url": "https://raw.githubusercontent.com/risan/quran-json/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "44:10"
       },
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "4615",
+        "locator": "Book 65, Hadith 343",
         "text": "imagine seeing something like smoke between him and the sky because of extreme fatigue.",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih; interpretation attributed to Ibn Masud",
-        "url": "https://sunnah.com/bukhari:4821"
+        "url": "https://sunnah.com/bukhari:4821",
+        "corpus_locator": "4615"
       }
     ],
     "status": "disputed",
@@ -159,13 +167,13 @@
         "date": "2006"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-005",
@@ -179,16 +187,18 @@
         "locator": "54:1",
         "text": "The Hour has come near, and the moon has split [in two].",
         "verification": "matched",
-        "url": "https://quran.com/54/1?translations=20"
+        "url": "https://quran.com/54/1?translations=20",
+        "corpus_locator": "54:1"
       },
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "3481",
+        "locator": "Book 65, Hadith 385",
         "text": "the moon was split into two parts",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:4864"
+        "url": "https://sunnah.com/bukhari:4864",
+        "corpus_locator": "3481"
       }
     ],
     "status": "not_observed",
@@ -207,13 +217,13 @@
         "date": "2022"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-006",
@@ -224,20 +234,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "6862",
+        "locator": "Book 92, Hadith 78",
         "text": "the one-eyed liar (Ad-Dajjal)",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:7131"
+        "url": "https://sunnah.com/bukhari:7131",
+        "corpus_locator": "6862"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7106",
+        "locator": "Book 54, Hadith 51 · “the smoke, Dajjal, the beast”",
         "text": "the smoke, Dajjal, the beast",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2901a"
+        "url": "https://sunnah.com/muslim:2901a",
+        "corpus_locator": "7106"
       }
     ],
     "status": "disputed",
@@ -256,13 +268,13 @@
         "date": "2026"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-007",
@@ -273,20 +285,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "6852",
+        "locator": "Book 92, Hadith 68 · “till the sun rises from the West.”",
         "text": "till the sun rises from the West.",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:7121"
+        "url": "https://sunnah.com/bukhari:7121",
+        "corpus_locator": "6852"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7199",
+        "locator": "Book 54, Hadith 144",
         "text": "the appearance of the sun from the west",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2941a"
+        "url": "https://sunnah.com/muslim:2941a",
+        "corpus_locator": "7199"
       }
     ],
     "status": "not_observed",
@@ -299,13 +313,13 @@
         "date": "2024-04-01"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-008",
@@ -316,20 +330,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "3306",
+        "locator": "Book 60, Hadith 119",
         "text": "your imam is among you.",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:3449"
+        "url": "https://sunnah.com/bukhari:3449",
+        "corpus_locator": "3306"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "300",
+        "locator": "Book 1, Hadith 300",
         "text": "their (Muslims') commander would invite him to come and lead them in prayer, but he would say: No",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:156"
+        "url": "https://sunnah.com/muslim:156",
+        "corpus_locator": "300"
       }
     ],
     "status": "after_other_signs",
@@ -342,13 +358,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-009",
@@ -359,20 +375,22 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7189",
+        "locator": "Book 54, Hadith 134 · “at the white minaret in the eastern side of Damascus”",
         "text": "at the white minaret in the eastern side of Damascus",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2937a"
+        "url": "https://sunnah.com/muslim:2937a",
+        "corpus_locator": "7189"
       },
       {
         "source_id": "hadith-tirmidhi",
         "work": "Jami at-Tirmidhi",
-        "locator": "2312",
+        "locator": "Book 33, Hadith 87",
         "text": "Eisa bin Maryam will kill the Dajjal at the gate of Ludd.",
         "verification": "matched",
         "grading": "Hasan sahih (al-Tirmidhi); Hasan (Darussalam)",
-        "url": "https://sunnah.com/tirmidhi:2244"
+        "url": "https://sunnah.com/tirmidhi:2244",
+        "corpus_locator": "2312"
       }
     ],
     "status": "after_other_signs",
@@ -385,13 +403,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-010",
@@ -402,20 +420,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "50",
+        "locator": "Book 2, Hadith 43 · “competing with others in the construction of higher buildings.”",
         "text": "competing with others in the construction of higher buildings.",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:50"
+        "url": "https://sunnah.com/bukhari:50",
+        "corpus_locator": "50"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "1",
+        "locator": "Book 1, Hadith 1 · “barefooted, destitute goat-herds vying with one another in the construction of magnificent buildings.”",
         "text": "barefooted, destitute goat-herds vying with one another in the construction of magnificent buildings.",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:8a"
+        "url": "https://sunnah.com/muslim:8a",
+        "corpus_locator": "1"
       }
     ],
     "status": "partial",
@@ -428,13 +448,13 @@
         "date": "2024-10-25"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-011",
@@ -445,20 +465,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "50",
+        "locator": "Book 2, Hadith 43 · “When a slave (lady) gives birth to her master.”",
         "text": "When a slave (lady) gives birth to her master.",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:50"
+        "url": "https://sunnah.com/bukhari:50",
+        "corpus_locator": "50"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "1",
+        "locator": "Book 1, Hadith 1 · “the slave-girl will give birth to her mistress and master”",
         "text": "the slave-girl will give birth to her mistress and master",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:8a"
+        "url": "https://sunnah.com/muslim:8a",
+        "corpus_locator": "1"
       }
     ],
     "status": "partial",
@@ -471,13 +493,13 @@
         "date": "2020"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-012",
@@ -488,20 +510,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "6849",
+        "locator": "Book 92, Hadith 65",
         "text": "it will throw light on the necks of the camels at Busra.",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:7118"
+        "url": "https://sunnah.com/bukhari:7118",
+        "corpus_locator": "6849"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7110",
+        "locator": "Book 54, Hadith 55",
         "text": "fire emits from the earth of Hijaz",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2902"
+        "url": "https://sunnah.com/muslim:2902",
+        "corpus_locator": "7110"
       }
     ],
     "status": "partial",
@@ -514,13 +538,13 @@
         "date": "2023"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-013",
@@ -531,20 +555,22 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "6850",
+        "locator": "Book 92, Hadith 66",
         "text": "It (Euphrates) will uncover a mountain of gold",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:7119"
+        "url": "https://sunnah.com/bukhari:7119",
+        "corpus_locator": "6850"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7093",
+        "locator": "Book 54, Hadith 38",
         "text": "the Euphrates uncovers a mountain of gold, for which people would fight.",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2894a"
+        "url": "https://sunnah.com/muslim:2894a",
+        "corpus_locator": "7093"
       }
     ],
     "status": "partial",
@@ -557,13 +583,13 @@
         "date": "2021"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-014",
@@ -574,20 +600,22 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7107",
+        "locator": "Book 54, Hadith 52 · “land-sliding in the east, and land-sliding in the west, and land-sliding in the peninsula of Arabia”",
         "text": "land-sliding in the east, and land-sliding in the west, and land-sliding in the peninsula of Arabia",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2901b"
+        "url": "https://sunnah.com/muslim:2901b",
+        "corpus_locator": "7107"
       },
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "4313",
+        "locator": "Book 39, Hadith 21 · “three collapses of the earth”",
         "text": "three collapses of the earth",
         "verification": "matched",
         "grading": "Sahih (al-Albani)",
-        "url": "https://sunnah.com/abudawud:4311"
+        "url": "https://sunnah.com/abudawud:4311",
+        "corpus_locator": "4313"
       }
     ],
     "status": "not_testable",
@@ -600,13 +628,13 @@
         "date": "2019"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-015",
@@ -617,20 +645,22 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "7106",
+        "locator": "Book 54, Hadith 51 · “fire would burn forth from the Yemen, and would drive people to the place of their assembly.”",
         "text": "fire would burn forth from the Yemen, and would drive people to the place of their assembly.",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:2901a"
+        "url": "https://sunnah.com/muslim:2901a",
+        "corpus_locator": "7106"
       },
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "4313",
+        "locator": "Book 39, Hadith 21 · “a fire from Yemen, from the lowest part of Aden”",
         "text": "a fire from Yemen, from the lowest part of Aden",
         "verification": "matched",
         "grading": "Sahih (al-Albani)",
-        "url": "https://sunnah.com/abudawud:4311"
+        "url": "https://sunnah.com/abudawud:4311",
+        "corpus_locator": "4313"
       }
     ],
     "status": "after_other_signs",
@@ -643,13 +673,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-016",
@@ -660,20 +690,22 @@
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "4285",
+        "locator": "Book 38, Hadith 6",
         "text": "The Mahdi will be of my family, of the descendants of Fatimah.",
         "verification": "matched",
         "grading": "Sahih (al-Albani)",
-        "url": "https://sunnah.com/abudawud:4284"
+        "url": "https://sunnah.com/abudawud:4284",
+        "corpus_locator": "4285"
       },
       {
         "source_id": "hadith-tirmidhi",
         "work": "Jami at-Tirmidhi",
-        "locator": "2298",
+        "locator": "Book 33, Hadith 73",
         "text": "a man from the people of my family rules the Arabs whose name agrees with my name.",
         "verification": "matched",
         "grading": "Hasan (Darussalam)",
-        "url": "https://sunnah.com/tirmidhi:2230"
+        "url": "https://sunnah.com/tirmidhi:2230",
+        "corpus_locator": "2298"
       }
     ],
     "status": "disputed",
@@ -686,13 +718,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-017",
@@ -703,20 +735,22 @@
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "4284",
+        "locator": "Book 38, Hadith 5",
         "text": "fill this earth with justice as it has been filled with oppression.",
         "verification": "matched",
         "grading": "Sahih (al-Albani)",
-        "url": "https://sunnah.com/abudawud:4283"
+        "url": "https://sunnah.com/abudawud:4283",
+        "corpus_locator": "4284"
       },
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "4286",
+        "locator": "Book 38, Hadith 7",
         "text": "he will rule for seven years.",
         "verification": "matched",
         "grading": "Hasan (al-Albani)",
-        "url": "https://sunnah.com/abudawud:4285"
+        "url": "https://sunnah.com/abudawud:4285",
+        "corpus_locator": "4286"
       }
     ],
     "status": "not_testable",
@@ -729,13 +763,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-018",
@@ -746,11 +780,12 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "3044",
+        "locator": "Book 58, Hadith 18 · “Count six signs that indicate the approach of the Hour: my death”",
         "text": "Count six signs that indicate the approach of the Hour: my death",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:3176"
+        "url": "https://sunnah.com/bukhari:3176",
+        "corpus_locator": "3044"
       }
     ],
     "status": "documented",
@@ -763,13 +798,13 @@
         "date": "2001"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-019",
@@ -780,11 +815,12 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "3044",
+        "locator": "Book 58, Hadith 18 · “the conquest of Jerusalem”",
         "text": "the conquest of Jerusalem",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:3176"
+        "url": "https://sunnah.com/bukhari:3176",
+        "corpus_locator": "3044"
       }
     ],
     "status": "documented",
@@ -797,13 +833,13 @@
         "date": "2021"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-020",
@@ -814,11 +850,12 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "3044",
+        "locator": "Book 58, Hadith 18 · “as the plague that afflicts sheep”",
         "text": "as the plague that afflicts sheep",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:3176"
+        "url": "https://sunnah.com/bukhari:3176",
+        "corpus_locator": "3044"
       }
     ],
     "status": "partial",
@@ -831,13 +868,13 @@
         "date": "1977"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-021",
@@ -848,11 +885,12 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "80",
+        "locator": "Book 3, Hadith 22 · “Religious knowledge will be taken away (by the death of Religious learned men).”",
         "text": "Religious knowledge will be taken away (by the death of Religious learned men).",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:80"
+        "url": "https://sunnah.com/bukhari:80",
+        "corpus_locator": "80"
       }
     ],
     "status": "not_testable",
@@ -865,13 +903,13 @@
         "date": "2004"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-022",
@@ -882,11 +920,12 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "80",
+        "locator": "Book 3, Hadith 22 · “Drinking of Alcoholic drinks (will be very common).”",
         "text": "Drinking of Alcoholic drinks (will be very common).",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:80"
+        "url": "https://sunnah.com/bukhari:80",
+        "corpus_locator": "80"
       }
     ],
     "status": "partial",
@@ -899,13 +938,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-023",
@@ -916,11 +955,12 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "6852",
+        "locator": "Book 92, Hadith 68 · “earthquakes will increase in number”",
         "text": "earthquakes will increase in number",
         "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
-        "url": "https://sunnah.com/bukhari:7121"
+        "url": "https://sunnah.com/bukhari:7121",
+        "corpus_locator": "6852"
       }
     ],
     "status": "not_testable",
@@ -933,13 +973,13 @@
         "date": "2002-03-14"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-024",
@@ -950,11 +990,12 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "2223",
+        "locator": "Book 12, Hadith 76",
         "text": "the land of Arabia reverts to meadows and rivers.",
         "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
-        "url": "https://sunnah.com/muslim:157c"
+        "url": "https://sunnah.com/muslim:157c",
+        "corpus_locator": "2223"
       }
     ],
     "status": "partial",
@@ -973,13 +1014,13 @@
         "date": "2025"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SUN-025",
@@ -990,11 +1031,12 @@
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "4287",
+        "locator": "Book 38, Hadith 8",
         "text": "swear allegiance to him between the Corner and the Maqam.",
         "verification": "matched",
         "grading": "Da'if (al-Albani)",
-        "url": "https://sunnah.com/abudawud:4286"
+        "url": "https://sunnah.com/abudawud:4286",
+        "corpus_locator": "4287"
       }
     ],
     "status": "partial",
@@ -1007,12 +1049,383 @@
         "date": "2007"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-026",
+    "tradition": "ISL-SUN",
+    "title": "Wealth becomes so abundant that zakat finds no recipient",
+    "summary": "In al-Bukhari's report, a person tries to give zakat, but the intended recipient says he has no need of it. The sign concerns the difficulty of giving alms, not the discovery of gold in the Euphrates.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari, English translation, pinned hadith-json edition",
+        "locator": "1364",
+        "text": "your wealth increases so much so that one will be worried, for no one will accept his Zakat and the person to whom he will give it will reply, 'I am not in need of it.'",
+        "verification": "matched",
+        "grading": "Sahih (al-Bukhari).",
+        "url": "https://sunnah.com/bukhari:1412",
+        "corpus_locator": "1364"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document a setting in which general abundance left a zakat payer unable to find anyone in need of the payment.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-027",
+    "tradition": "ISL-SUN",
+    "title": "A tribulation reaches every Muslim household",
+    "summary": "In Ibn Majah's account of the conversation with ‘Awf ibn Malik, Muhammad describes a tribulation by its reach: no Muslim household escapes it. The account lists it separately from the earlier disease.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah, English translation, pinned hadith-json edition",
+        "locator": "3779 · “there will be tribulation among you that will not leave any Muslim house untouched”",
+        "text": "there will be tribulation among you that will not leave any Muslim house untouched",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://sunnah.com/ibnmajah:4042",
+        "corpus_locator": "3779"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied historical source identifies a single tribulation and documents its reach to every Muslim household.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-028",
+    "tradition": "ISL-SUN",
+    "title": "The Romans break a treaty and march under eighty banners",
+    "summary": "Ibn Majah's report places a treaty with the Romans after the household tribulation. It describes the Romans breaking that treaty and marching with twelve thousand troops under each of eighty banners.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah, English translation, pinned hadith-json edition",
+        "locator": "3779 · “then there will be a treaty between you and the Romans, then they will betray you and march against you with eighty banners, under each of which will be twelve thousand (troops).”",
+        "text": "then there will be a treaty between you and the Romans, then they will betray you and march against you with eighty banners, under each of which will be twelve thousand (troops).",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://sunnah.com/ibnmajah:4042",
+        "corpus_locator": "3779"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report places the treaty after the household tribulation and the march after the betrayal of the treaty.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-029",
+    "tradition": "ISL-SUN",
+    "title": "Time passes quickly",
+    "summary": "Al-Bukhari's report lists the rapid passage of time alongside, but separately from, the loss of knowledge and frequent earthquakes.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari, English translation, pinned hadith-json edition",
+        "locator": "1008 · “time will pass quickly”",
+        "text": "time will pass quickly",
+        "verification": "matched",
+        "grading": "Sahih (al-Bukhari).",
+        "url": "https://sunnah.com/bukhari:1036",
+        "corpus_locator": "1008"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The clause gives no measure of elapsed time and does not distinguish a physical change from the experience of time passing quickly.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-030",
+    "tradition": "ISL-SUN",
+    "title": "Murders increase",
+    "summary": "Al-Bukhari's report describes a rise in murders before the Hour. It does not restrict the killings to a particular war or community.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari, English translation, pinned hadith-json edition",
+        "locator": "1008 · “murders will increase”",
+        "text": "murders will increase",
+        "verification": "matched",
+        "grading": "Sahih (al-Bukhari).",
+        "url": "https://sunnah.com/bukhari:1036",
+        "corpus_locator": "1008"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied material contains no comparable homicide figures for a defined population and period from which to establish an increase.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-031",
+    "tradition": "ISL-SUN",
+    "title": "Zina becomes widespread",
+    "summary": "In al-Tirmidhi's report from Anas ibn Malik, zina, meaning sexual intercourse outside lawful marriage, is named as a sign distinct from drinking alcohol.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi, English translation, pinned hadith-json edition",
+        "locator": "2273 · “Zina shall abound”",
+        "text": "Zina shall abound",
+        "verification": "matched",
+        "grading": "Sahih (Darussalam).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "2273"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The wording gives no threshold, population or comparison period for deciding what prevalence would count as abounding.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-032",
+    "tradition": "ISL-SUN",
+    "title": "One man supports fifty women",
+    "summary": "Al-Tirmidhi's report links an increase in women and a decrease in men to a specific support relationship. It does not say that the man marries fifty women.",
+    "quotes": [
+      {
+        "source_id": "hadith-tirmidhi",
+        "work": "Jami at-Tirmidhi, English translation, pinned hadith-json edition",
+        "locator": "2273 · “women shall increase and men shall decrease such that fifty women will be supported by one man.”",
+        "text": "women shall increase and men shall decrease such that fifty women will be supported by one man.",
+        "verification": "matched",
+        "grading": "Sahih (Darussalam).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+        "corpus_locator": "2273"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document both the demographic change and the resulting support of fifty women by one man.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-033",
+    "tradition": "ISL-SUN",
+    "title": "Thirty people in the community claim prophethood",
+    "summary": "Abu Dawud transmits a report describing thirty people who each claim to be a prophet. The event is a series of claims, not the appearance of the single one-eyed Dajjal.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud, English translation, pinned hadith-json edition",
+        "locator": "4253 · “There will be among my people thirty great liars each of them asserting that he is (Allah's) prophet”",
+        "text": "There will be among my people thirty great liars each of them asserting that he is (Allah's) prophet",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://sunnah.com/abudawud:4252",
+        "corpus_locator": "4253"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source documents thirty distinct individuals in the community and a claim to prophethood by each.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-034",
+    "tradition": "ISL-SUN",
+    "title": "Tribes affiliate with polytheists and tribes worship idols",
+    "summary": "Abu Dawud's report describes both affiliation with polytheists and the worship of idols by tribes from Muhammad's community. It does not specify that the same tribes do both.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud, English translation, pinned hadith-json edition",
+        "locator": "4253 · “the Last Hour will not come before the tribes of my people attach themselves to the polytheists and tribes of my people worship idols.”",
+        "text": "the Last Hour will not come before the tribes of my people attach themselves to the polytheists and tribes of my people worship idols.",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://sunnah.com/abudawud:4252",
+        "corpus_locator": "4253"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied historical evidence identifies neither tribes from the community entering the described affiliation nor tribes taking up idol worship.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-035",
+    "tradition": "ISL-SUN",
+    "title": "Once begun, fighting within the community persists",
+    "summary": "Abu Dawud's report uses the image of a sword that is not withdrawn to describe the persistence of internal fighting. Unlike the sign about increasing murders, this clause concerns duration rather than frequency.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud, English translation, pinned hadith-json edition",
+        "locator": "4253 · “When the sword is used among my people, it will not be withdrawn from them till the Day of Resurrection”",
+        "text": "When the sword is used among my people, it will not be withdrawn from them till the Day of Resurrection",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://sunnah.com/abudawud:4252",
+        "corpus_locator": "4253"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A historical record of internal conflicts cannot establish their persistence all the way to the endpoint named in the report.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-036",
+    "tradition": "ISL-SUN",
+    "title": "The Hajj to the Kaaba is abandoned",
+    "summary": "Al-Bukhari preserves wording attributed to Shu‘ba that makes abandonment of the Hajj a preliminary to the Hour. The main wording in the same entry instead describes pilgrimage continuing after the appearance of Gog and Magog.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari, English translation, pinned hadith-json edition",
+        "locator": "1539",
+        "text": "The Hour (Day of Judgment) will not be established till the Hajj (to the Ka`ba) is abandoned.",
+        "verification": "matched",
+        "grading": "Al-Bukhari includes the main report in his Sahih; he attributes this wording to Shu‘ba, and the excerpt gives it no separate grade.",
+        "url": "https://sunnah.com/bukhari:1593",
+        "corpus_locator": "1539"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied evidence documents abandonment of the pilgrimage itself, as distinct from an interruption affecting particular pilgrims.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-037",
+    "tradition": "ISL-SUN",
+    "title": "Three years of severe famine precede the Dajjal",
+    "summary": "In a weak report transmitted by Ibn Majah, a famine lasts three years before the Dajjal appears. The report describes worsening losses of rain and produce, not merely a famine of unspecified duration.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah, English translation, pinned hadith-json edition",
+        "locator": "3814",
+        "text": "Before Dajjal appears there will be three difficult years in which the people will suffer severe famine.",
+        "verification": "matched",
+        "grading": "Da'if (Darussalam).",
+        "url": "https://sunnah.com/ibnmajah:4077",
+        "corpus_locator": "3814"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "Algar records the three-year famine as a tradition, not as a historically identified famine followed by the Dajjal's appearance.",
+    "evidence": [
+      {
+        "claim": "Algar describes a tradition of three years of worsening drought and crop loss before the Dajjal; his comparative account attests the circulation of the motif, not its occurrence or the soundness of Ibn Majah's transmission.",
+        "source": "Hamid Algar, “Dajjāl,” Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/",
+        "date": "1993"
+      }
+    ],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-038",
+    "tradition": "ISL-SUN",
+    "title": "A coastal city opens without armed combat",
+    "summary": "Muslim's report describes seventy thousand people from Bani Ishaq entering a city identified parenthetically as Constantinople in the English edition. Its sides fall and its gates open at their declarations of faith; afterward, news that the Dajjal has come interrupts the division of spoils.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim, English translation, pinned hadith-json edition",
+        "locator": "7152",
+        "text": "When they would land there, they will neither fight with weapons nor would shower arrows but would only say: \"There is no god but Allah and Allah is the Greatest,\" and one side of it would fall.",
+        "verification": "matched",
+        "grading": "Sahih (Muslim ibn al-Hajjaj).",
+        "url": "https://sunnah.com/muslim:2920",
+        "corpus_locator": "7152"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records the specified participants, the opening without armed combat and the subsequent announcement about the Dajjal.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
   }
 ]

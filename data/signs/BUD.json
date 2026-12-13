@@ -8,18 +8,20 @@
       {
         "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "dn26:25.1",
+        "locator": "DN 26:25.1–25.6",
         "text": "Metteyya will arise in the world",
         "verification": "matched",
-        "url": "https://suttacentral.net/dn26/en/sujato#25.1"
+        "url": "https://suttacentral.net/dn26/en/sujato#25.1",
+        "corpus_locator": "dn26:25.1"
       },
       {
         "source_id": "web-bud",
         "work": "Buddhavaṃsa, Buddhapakiṇṇakakaṇḍa",
-        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json",
+        "locator": "Bv 28:19.2",
         "text": "metteyyo cāpi hessati;",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json"
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json"
       }
     ],
     "status": "after_other_signs",
@@ -38,13 +40,13 @@
         "date": "2019-03-14"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "BUD-002",
@@ -55,18 +57,20 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by T. W. and C. A. F. Rhys Davids",
-        "locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+        "locator": "DN 26:22.19–23.3",
         "text": "will come to live 80,000 years.",
         "verification": "matched",
-        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+        "corpus_locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
         "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "locator": "T 396, vol. 12, 1119b08–09",
         "text": "The average lifespan will extend to 84,000 years.",
         "verification": "matched",
-        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
+        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "corpus_locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       }
     ],
     "status": "not_observed",
@@ -85,13 +89,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "BUD-003",
@@ -102,15 +106,16 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Anālayo",
-        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103",
+        "locator": "DN 26:24.1–24.5; The Genesis of the Bodhisattva Ideal, p. 101",
         "text": "a King by the name of Saṅkha will arise in the royal capital of Ketumatī.",
         "verification": "matched",
-        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103"
+        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103",
+        "corpus_locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103"
       },
       {
         "source_id": null,
         "work": "Maitreyavyākaraṇa (The Prophecy of Maitreya), translated by Than Grove",
-        "locator": "verses 61–62",
+        "locator": "verse 61",
         "text": "innumerable donations and desire renunciation.",
         "verification": "not_checked",
         "url": "https://texts.mandala.library.virginia.edu/sites/mandala-texts.lib.virginia.edu/files/Maitreya-Vyakaranam-translation-grove.pdf"
@@ -126,13 +131,13 @@
         "date": "2026-03-10"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "partly_matched"
   },
   {
     "id": "BUD-004",
@@ -143,18 +148,20 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by T. W. and C. A. F. Rhys Davids",
-        "locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+        "locator": "DN 26:19.1–19.2",
         "text": "a life-span of ten years.",
         "verification": "matched",
-        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+        "corpus_locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
         "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King",
-        "locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
+        "locator": "DĀ 6; T 1, vol. 1, 41a12",
         "text": "當至十歲，十歲時人，女生五月",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml"
+        "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
+        "corpus_locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml"
       }
     ],
     "status": "not_observed",
@@ -167,13 +174,13 @@
         "date": "2007"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "BUD-005",
@@ -184,18 +191,20 @@
       {
         "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "dn26:21.1",
+        "locator": "DN 26:21.1–21.4",
         "text": "an interregnum of swords lasting seven days.",
         "verification": "matched",
-        "url": "https://suttacentral.net/dn26/en/sujato#21.1"
+        "url": "https://suttacentral.net/dn26/en/sujato#21.1",
+        "corpus_locator": "dn26:21.1"
       },
       {
         "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King, translated by Bhikkhu Anālayo",
-        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+        "locator": "DĀ 6; T 1, vol. 1, 41a27–29; translation p. 11",
         "text": "For seven days they will turn to mutual harming.",
         "verification": "matched",
-        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
+        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+        "corpus_locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
       }
     ],
     "status": "after_other_signs",
@@ -208,13 +217,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "BUD-006",
@@ -225,18 +234,20 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by T. W. and C. A. F. Rhys Davids",
-        "locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+        "locator": "DN 26:21.5–21.18",
         "text": "Let us now abstain from taking life.",
         "verification": "matched",
-        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+        "corpus_locator": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
         "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King, translated by Bhikkhu Anālayo",
-        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+        "locator": "DĀ 6; T 1, vol. 1, 41b09–12; translation p. 12",
         "text": "We will not kill living beings.",
         "verification": "matched",
-        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
+        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+        "corpus_locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
       }
     ],
     "status": "after_other_signs",
@@ -249,13 +260,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "BUD-007",
@@ -266,10 +277,11 @@
       {
         "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "dn26:23.8",
+        "locator": "DN 26:23.6–23.9",
         "text": "Varanasi, renamed Ketumatī.",
         "verification": "matched",
-        "url": "https://suttacentral.net/dn26/en/sujato#23.8"
+        "url": "https://suttacentral.net/dn26/en/sujato#23.8",
+        "corpus_locator": "dn26:23.8"
       }
     ],
     "status": "after_other_signs",
@@ -288,13 +300,13 @@
         "date": "2026-03-10"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "BUD-008",
@@ -305,15 +317,16 @@
       {
         "source_id": "web-bud",
         "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy, Dharmachakra Translation Committee",
-        "locator": "https://84000.co/translation/toh199",
+        "locator": "Toh 199, §1.21",
         "text": "Maitreya will then be miraculously reborn in the Heaven of Joy",
         "verification": "matched",
-        "url": "https://84000.co/translation/toh199"
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
       },
       {
         "source_id": null,
         "work": "Maitreyavyākaraṇa (The Prophecy of Maitreya), translated by Than Grove",
-        "locator": "verses 29–35, especially 30 and 35",
+        "locator": "verse 35",
         "text": "will take seven steps and under each step a lotus will form.",
         "verification": "not_checked",
         "url": "https://texts.mandala.library.virginia.edu/sites/mandala-texts.lib.virginia.edu/files/Maitreya-Vyakaranam-translation-grove.pdf"
@@ -329,13 +342,13 @@
         "date": "2019"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "partly_matched"
   },
   {
     "id": "BUD-009",
@@ -346,10 +359,11 @@
       {
         "source_id": "web-bud",
         "work": "Buddha Pronounces the Sutra of Maitreya Bodhisattva’s Attainment of Buddhahood",
-        "locator": "https://www.sutrasmantras.info/sutra11.html",
+        "locator": "T 456, vol. 14, 430b26–430c04",
         "text": "under the bodhi tree of dragon flowers",
         "verification": "matched",
-        "url": "https://www.sutrasmantras.info/sutra11.html"
+        "url": "https://www.sutrasmantras.info/sutra11.html",
+        "corpus_locator": "https://www.sutrasmantras.info/sutra11.html"
       }
     ],
     "status": "not_testable",
@@ -362,13 +376,13 @@
         "date": "2024-02-20"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "BUD-010",
@@ -379,15 +393,16 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Anālayo",
-        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103",
+        "locator": "DN 26:25.6; The Genesis of the Bodhisattva Ideal, p. 102",
         "text": "a community of several thousands of monks",
         "verification": "matched",
-        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=104"
+        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=104",
+        "corpus_locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=104"
       },
       {
         "source_id": null,
         "work": "Maitreyavyākaraṇa (The Prophecy of Maitreya), translated by Than Grove",
-        "locator": "verses 79–81, especially 81",
+        "locator": "verse 81",
         "text": "a full 220 million Hearers.",
         "verification": "not_checked",
         "url": "https://texts.mandala.library.virginia.edu/sites/mandala-texts.lib.virginia.edu/files/Maitreya-Vyakaranam-translation-grove.pdf"
@@ -403,13 +418,13 @@
         "date": "2019"
       }
     ],
-    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "partly_matched"
   },
   {
     "id": "BUD-011",
@@ -420,10 +435,11 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by Piya Tan",
-        "locator": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
+        "locator": "DN 26:19.8–19.11; Tan §§19.1–19.2",
         "text": "there will be no word for ‘good’",
         "verification": "matched",
-        "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf#page=41"
+        "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf#page=41",
+        "corpus_locator": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf#page=41"
       }
     ],
     "status": "after_other_signs",
@@ -436,13 +452,13 @@
         "date": "2019"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "BUD-012",
@@ -453,10 +469,11 @@
       {
         "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "dn26:19.4",
+        "locator": "DN 26:19.3–19.6",
         "text": "ghee, butter, oil, honey, molasses, and salt.",
         "verification": "matched",
-        "url": "https://suttacentral.net/dn26/en/sujato#19.3"
+        "url": "https://suttacentral.net/dn26/en/sujato#19.3",
+        "corpus_locator": "dn26:19.4"
       }
     ],
     "status": "after_other_signs",
@@ -469,13 +486,13 @@
         "date": "2024"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "BUD-013",
@@ -486,18 +503,20 @@
       {
         "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "locator": "T 396, vol. 12, 1119b06–09",
         "text": "the planet will be entirely peaceful.",
         "verification": "matched",
-        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
+        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "corpus_locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       },
       {
         "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King, translated by Bhikkhu Anālayo",
-        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+        "locator": "DĀ 6; T 1, vol. 1, 41c27–28; translation p. 14",
         "text": "the five grains will be common and cheap",
         "verification": "matched",
-        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
+        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+        "corpus_locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
       }
     ],
     "status": "after_other_signs",
@@ -510,13 +529,13 @@
         "date": "2025-06-11"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "social"
+    "category": "social",
+    "verification": "matched"
   },
   {
     "id": "BUD-014",
@@ -527,18 +546,20 @@
       {
         "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by Piya Tan",
-        "locator": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
+        "locator": "DN 26:23.5; Tan §23.2",
         "text": "desire, lack of appetite, and ageing [decay].",
         "verification": "matched",
-        "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf"
+        "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
+        "corpus_locator": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf"
       },
       {
         "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King",
-        "locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
+        "locator": "DĀ 6; T 1, vol. 1, 41c23–25",
         "text": "人當有九種病，一者寒，二者熱",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml"
+        "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
+        "corpus_locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml"
       }
     ],
     "status": "after_other_signs",
@@ -551,13 +572,13 @@
         "date": "2025-12-19"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "BUD-015",
@@ -568,10 +589,11 @@
       {
         "source_id": "web-bud",
         "work": "Buddha Pronounces the Sutra of Maitreya Bodhisattva’s Attainment of Buddhahood",
-        "locator": "https://www.sutrasmantras.info/sutra11.html",
+        "locator": "T 456, vol. 14, 433b19–22",
         "text": "the Dharma robe worn by Śākyamuni Buddha and offer it to Maitreya Buddha",
         "verification": "matched",
-        "url": "https://www.sutrasmantras.info/sutra11.html"
+        "url": "https://www.sutrasmantras.info/sutra11.html",
+        "corpus_locator": "https://www.sutrasmantras.info/sutra11.html"
       }
     ],
     "status": "after_other_signs",
@@ -584,13 +606,13 @@
         "date": "2024-02-20"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "BUD-016",
@@ -601,10 +623,11 @@
       {
         "source_id": "web-bud",
         "work": "The Counterfeit of the True Teaching, translated by Bhikkhu Sujato",
-        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
+        "locator": "SN 16.13:1.8; see also 3.1–3.3",
         "text": "But when the counterfeit of the true teaching appears in the world then the true teaching disappears.",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json"
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json"
       }
     ],
     "status": "not_testable",
@@ -617,13 +640,13 @@
         "date": "1997"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "BUD-017",
@@ -634,10 +657,11 @@
       {
         "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "locator": "T 396, vol. 12, 1119a04–07",
         "text": "vacant and overgrown with weeds.",
         "verification": "matched",
-        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
+        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "corpus_locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       }
     ],
     "status": "partial",
@@ -650,13 +674,13 @@
         "date": "2016"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "BUD-018",
@@ -667,18 +691,20 @@
       {
         "source_id": "web-bud",
         "work": "Foshuo fa miejin jing (Scripture on the Extinction of the Dharma)",
-        "locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml",
+        "locator": "T 396, vol. 12, 1119b02–03",
         "text": "《首楞嚴經》、《般舟三昧》先化滅去",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml"
+        "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml",
+        "corpus_locator": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml"
       },
       {
         "source_id": "web-bud",
         "work": "The Buddha Speaks the Ultimate Extinction of the Dharma Sutra, translated by Heng Sure",
-        "locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "locator": "T 396, vol. 12, 1119b02–03",
         "text": "until they vanish completely",
         "verification": "matched",
-        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
+        "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+        "corpus_locator": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       }
     ],
     "status": "not_observed",
@@ -697,13 +723,13 @@
         "date": "2007"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "BUD-019",
@@ -714,18 +740,20 @@
       {
         "source_id": "web-bud",
         "work": "The Seven Suns, translated by Bhikkhu Sujato",
-        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "locator": "AN 7.66:4.1–4.2",
         "text": "a second sun appears.",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
       },
       {
         "source_id": "web-bud",
         "work": "The Seven Suns, translated by Bhikkhu Sujato",
-        "locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "locator": "AN 7.66:9.1–9.2",
         "text": "this great earth and Sineru the king of mountains erupt in one burning mass of fire.",
         "verification": "matched",
-        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
       }
     ],
     "status": "not_observed",
@@ -744,12 +772,147 @@
         "date": "2009"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-020",
+    "tradition": "BUD",
+    "title": "Poverty and theft spread when the king fails to aid the poor",
+    "summary": "In the Theravāda Pāli account, the king fails to give money to people who have none. The discourse describes poverty spreading first and theft becoming common in turn.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:14.1 · “from not providing money to the penniless, poverty became widespread. When poverty was widespread, theft became widespread.”",
+        "text": "from not providing money to the penniless, poverty became widespread. When poverty was widespread, theft became widespread.",
+        "verification": "matched",
+        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+        "corpus_locator": "dn26:14.1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The discourse places widespread theft after the poverty it attributes to the failure to provide aid.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-021",
+    "tradition": "BUD",
+    "title": "Swords spread after theft, and killing becomes common",
+    "summary": "DN 26 describes a stage of decline in which swords become common among people already experiencing widespread theft. The text distinguishes the spread of swords from the killing of living creatures that follows.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:14.1 · “When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread.”",
+        "text": "When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread.",
+        "verification": "matched",
+        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+        "corpus_locator": "dn26:14.1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places the spread of swords and killing after widespread theft, before the separate seven-day episode recorded in BUD-005.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-022",
+    "tradition": "BUD",
+    "title": "Lying becomes common after killing has spread",
+    "summary": "DN 26 identifies lying as the next change in conduct among people for whom killing has already become common.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:15.1",
+        "text": "When killing was widespread, lying became widespread.",
+        "verification": "matched",
+        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+        "corpus_locator": "dn26:15.1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage explicitly places widespread killing before widespread lying.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-023",
+    "tradition": "BUD",
+    "title": "Backbiting spreads after lying has become common",
+    "summary": "DN 26 distinguishes speaking against others from telling falsehoods: it describes backbiting as a later development, not as another name for lying.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:16.1",
+        "text": "When lying was widespread, backbiting became widespread.",
+        "verification": "matched",
+        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+        "corpus_locator": "dn26:16.1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage identifies widespread lying as the condition already present when backbiting spreads.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-024",
+    "tradition": "BUD",
+    "title": "Sexual misconduct spreads after backbiting",
+    "summary": "DN 26 says that conduct it characterizes as sexual misconduct becomes common at the stage following widespread backbiting. The quoted clause does not specify particular acts.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:17.3",
+        "text": "When backbiting was widespread, sexual misconduct became widespread.",
+        "verification": "matched",
+        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+        "corpus_locator": "dn26:17.3"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The order comes from the passage itself, which places widespread backbiting first.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
   }
 ]

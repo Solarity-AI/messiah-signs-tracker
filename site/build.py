@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import shutil
 import unicodedata
 from pathlib import Path
@@ -29,6 +30,8 @@ STATUSES = [
     ("not_testable", "Not testable", "∞", "Symbolic, supernatural or undated wording that evidence cannot settle"),
 ]
 STATUS = {s[0]: s for s in STATUSES}
+# Strongest evidence first, as in docs/METHOD.md section 2; unknown codes go last.
+STATUS_RANK = {s[0]: i for i, s in enumerate(STATUSES)}
 
 # 1 color world per tradition: [deep, mid, accent]. No pink or magenta (Solarity rule).
 WORLDS = {
@@ -50,6 +53,10 @@ def load() -> tuple[list[dict], dict[str, list[dict]]]:
     for f in sorted((ROOT / "data" / "signs").glob("*.json")):
         for rec in json.loads(f.read_text(encoding="utf-8")):
             signs.setdefault(rec["tradition"], []).append(rec)
+    # Each tradition lists its signs by status, strongest evidence first; a stable sort keeps the file order inside 1 status.
+    # Every per-tradition list (tradition cards, All signs default order, compare columns, previous/next links) uses this order.
+    for lst in signs.values():
+        lst.sort(key=lambda r: STATUS_RANK.get(r["status"], len(STATUSES)))
     return sorted(trads, key=lambda t: t["order"]), signs
 
 
@@ -86,7 +93,7 @@ CATEGORIES = [
 CATEGORY = dict(CATEGORIES)
 
 SORTS = [
-    ("", "Tradition order"),
+    ("", "Tradition, strongest status first"),
     ("title", "Title A to Z"),
     ("status", "Status, as in the method"),
     ("quotes", "Most quotes first"),
@@ -166,7 +173,7 @@ def page(title: str, main: str, desc: str, root: str = "", script: str = "") -> 
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}style.css"><link rel="icon" href="{root}logo.png"></head>
 <body><header class="top"><a class="brand" href="{root or './'}"><span class="mark" aria-hidden="true">✦</span> Messiah Signs Tracker</a>
-<nav><a href="{root or './'}">Traditions</a><a href="{root}signs.html">All signs</a><a href="{root}method.html">Method</a><a href="https://github.com/Solarity-AI/messiah-signs-tracker">Data</a></nav></header>
+<nav><a href="{root or './'}">Traditions</a><a href="{root}signs.html">All signs</a><a href="{root}compare.html">Compare</a><a href="{root}method.html">Method</a><a href="https://github.com/Solarity-AI/messiah-signs-tracker">Data</a></nav></header>
 <main>{main}</main>
 <footer><p>A neutral evidence audit. It reports what each tradition's texts say and what the historical record shows; it never says whether any religion is true.</p>
 <p>Made by <a href="https://solarityai.com">Solarity AI</a> · Always Better. © 2026 Solarity AI LLC. Free to use under the <a href="https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/LICENSE">Solarity AI Use License</a>.</p></footer>
@@ -294,6 +301,128 @@ def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
                 (s.get("summary") or s["status_reason"])[:300], root="../")
 
 
+# Shared themes for the comparison page. A sign joins a theme when its category is listed or its title (or, for
+# the words marked "title or summary", its summary) contains one of the words: plain rules shown on the page, no hand-picked IDs.
+THEMES = [
+    {
+        "id": "moral-decline", "name": "Moral decline", "icon": "⚖",
+        "intro": "Texts describe injustice, deceit, disrespect or other wrongdoing spreading among people.",
+        "categories": [],
+        "title": ["injustice", "unjust", "deceit", "wrongdoing", "wickedness", "lawlessness", "disrespect",
+                  "corruption", "greed", "plunder", "alcohol"],
+        "summary": [],
+    },
+    {
+        "id": "wars", "name": "Wars and armies", "icon": "⚔",
+        "intro": "Texts describe wars, battles, armies on the move or the end of war.",
+        "categories": [],
+        "title": ["war", "wars", "battle", "army", "armies", "armed", "attack", "attacking", "sword"],
+        "summary": ["war", "wars", "warfare", "battle", "battles", "army", "armies", "armed", "swords", "weapons"],
+    },
+    {
+        "id": "false-messiahs", "name": "False messiahs and deceivers", "icon": "⚠",
+        "intro": "Texts warn of false messiahs, false prophets, antichrists or a great deceiver.",
+        "categories": [],
+        "title": ["false messiah", "false messiahs", "false prophet", "false prophets", "false christs", "rival messiahs",
+                  "antichrist", "antichrists", "dajjal", "deceiver"],
+        "summary": [],
+    },
+    {
+        "id": "cosmic", "name": "Cosmic signs", "icon": "✦",
+        "intro": "Texts describe signs in the sky or a change to the order of the world itself.",
+        "categories": ["cosmic"],
+        "title": ["sun", "suns", "moon", "star", "stars", "eclipse", "eclipses", "sky"],
+        "summary": [],
+    },
+    {
+        "id": "famine-plague-earthquakes", "name": "Famine, plague and earthquakes", "icon": "↯",
+        "intro": "Texts mention famine, disease, failing crops or earthquakes, some of them to say these end.",
+        "categories": [],
+        "title": ["famine", "famines", "drought", "plague", "epidemic", "earthquake", "earthquakes", "locusts", "crops"],
+        "summary": [],
+    },
+    {
+        "id": "dead-rise", "name": "The dead rise", "icon": "☀",
+        "intro": "Texts describe the dead returning to life before or at the end.",
+        "categories": [],
+        "title": ["dead", "risen", "resurrection"],
+        "summary": [],
+    },
+]
+
+
+def _words_rx(words: list[str]) -> re.Pattern | None:
+    return re.compile(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b", re.I) if words else None
+
+
+for _t in THEMES:
+    _t["title_rx"], _t["summary_rx"] = _words_rx(_t["title"]), _words_rx(_t["summary"])
+
+
+def themes_of(s: dict) -> list[str]:
+    out = []
+    for t in THEMES:
+        if (s.get("category") in t["categories"]
+                or (t["title_rx"] and t["title_rx"].search(s["title"]))
+                or (t["summary_rx"] and t["summary_rx"].search(s.get("summary", "")))):
+            out.append(t["id"])
+    return out
+
+
+def theme_card(th: dict, trads: list[dict], signs: dict[str, list[dict]]) -> str:
+    hits = {t["code"]: [s for s in signs.get(t["code"], []) if th["id"] in themes_of(s)] for t in trads}
+    total = sum(len(v) for v in hits.values())
+    present = sum(1 for v in hits.values() if v)
+    tiles, cols = [], []
+    for t in trads:
+        deep, mid, accent = WORLDS[t["code"]]
+        lst = hits[t["code"]]
+        style = f"--deep:{deep};--mid:{mid};--accent:{accent}"
+        tiles.append(f'<span class="ttile{" zero" if not lst else ""}" style="{style}"><b>{len(lst)}</b><small>{e(t["name"])}</small></span>')
+        items = "".join(f'<li><a href="{sign_href(s)}">{e(s["title"])}</a> {chip(s["status"])}</li>' for s in lst)
+        cols.append(
+            f'<div class="tcol" style="{style}"><h4><span class="dot" aria-hidden="true"></span>{e(t["name"])} <small>{len(lst)}</small></h4>'
+            + (f"<ul>{items}</ul>" if lst else '<p class="hint">No sign in the current data matches this theme\'s rule.</p>')
+            + "</div>"
+        )
+    rule = []
+    if th["categories"]:
+        rule.append("its category is " + ", ".join(f"<b>{e(CATEGORY[c])}</b>" for c in th["categories"]))
+    rule.append("its title contains " + ", ".join(f"<q>{e(w)}</q>" for w in th["title"]))
+    if th["summary"]:
+        rule.append("its summary contains " + ", ".join(f"<q>{e(w)}</q>" for w in th["summary"]))
+    return f"""
+<details class="theme" id="{th['id']}">
+  <summary>
+    <span class="theme-head"><span class="theme-icon" aria-hidden="true">{th['icon']}</span><span><span class="theme-name">{e(th['name'])}</span>
+    <span class="theme-sub"><b>{total}</b> signs · in <b>{present}</b> of {len(trads)} traditions</span></span></span>
+    <span class="ttiles">{"".join(tiles)}</span>
+  </summary>
+  <div class="theme-body">
+    <p class="theme-intro">{e(th['intro'])}</p>
+    <div class="tcols">{"".join(cols)}</div>
+    <p class="rule"><b>How signs join this theme:</b> a sign is listed when {" or ".join(rule)} (whole words, any case).</p>
+  </div>
+</details>"""
+
+
+def compare(trads: list[dict], signs: dict[str, list[dict]]) -> str:
+    cards = "".join(theme_card(th, trads, signs) for th in THEMES)
+    total = sum(len(v) for v in signs.values())
+    themed = sum(1 for v in signs.values() for s in v if themes_of(s))
+    main = f"""
+<section class="hero compact hero-split"><div><p class="eyebrow">Compare</p><h1>Shared themes across the 7 traditions</h1>
+<p class="lede">Several traditions describe similar signs: moral decline, wars, false messiahs, signs in the sky. Each theme shows all 7 traditions, how many of their signs fit it, and links to each sign.</p>
+<p class="note">A shared theme is a likeness in wording only; it does not mean the traditions agree or that any sign has come true.</p></div>
+<div class="stats"><div><b>{len(THEMES)}</b><small>shared themes</small></div><div><b>{themed}</b><small>of {total} signs fit 1 or more</small></div></div></section>
+<section class="compare">
+<div class="themes">{cards}</div>
+<p class="hint">Themes are matched by fixed word rules, shown under each theme, so some signs that fit a theme in meaning may not be listed. Open a theme to see its signs.</p>
+</section>"""
+    return page("Compare shared themes · Messiah Signs Tracker", main,
+                "Shared end-times themes across 7 religious traditions: moral decline, wars, false messiahs and cosmic signs, with counts and links.")
+
+
 def method() -> str:
     rows = "".join(f"<tr><td>{chip(c)}</td><td>{e(d)}</td></tr>" for c, _, _, d in STATUSES)
     main = f"""
@@ -323,6 +452,7 @@ def main() -> None:
     (DIST / "index.html").write_text(index(trads, signs), encoding="utf-8")
     (DIST / "method.html").write_text(method(), encoding="utf-8")
     (DIST / "signs.html").write_text(explorer(trads, signs), encoding="utf-8")
+    (DIST / "compare.html").write_text(compare(trads, signs), encoding="utf-8")
     (DIST / "sign").mkdir()
     by_code = {t["code"]: t for t in trads}
     for code, recs in signs.items():
