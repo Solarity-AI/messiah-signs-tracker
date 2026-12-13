@@ -231,14 +231,17 @@ def apply_audits(code, records):
         reason = row.get("new_status_reason") or row.get("status_reason") or row.get("reason")
         if status and status not in STATUSES:
             raise ValueError(f"{rid}: unknown audit status {status}")
-        if status and status != rec["status"] and not reason:
-            raise ValueError(f"{rid}: a changed status needs an audit reason")
-        if reason and not 10 <= len(reason) <= 400:
-            raise ValueError(f"{rid}: invalid audit reason length")
-        if status:
+        if reason is not None:
+            if not isinstance(reason, str) or not 10 <= len(reason.strip()) <= 400:
+                raise ValueError(f"{rid}: an audit reason must contain 10 to 400 characters")
+            reason = reason.strip()
+        if status and status != rec["status"]:
+            if not reason:
+                raise ValueError(f"{rid}: a changed status needs an audit reason")
             rec["status"] = status
-        if reason:
             rec["status_reason"] = reason
+        elif reason:
+            rec["review"]["audit_note"] = reason
         rec["review"]["claude_audit"] = stamp
 
 

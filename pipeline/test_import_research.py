@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import import_research as importer
-from validate import check_unique_locators
+from validate import check_unique_locators, load_schema
 
 
 class RepeatedPassTest(unittest.TestCase):
@@ -83,6 +83,39 @@ class RepeatedPassTest(unittest.TestCase):
         records, flags = importer.build("CHR")
         self.assertEqual(len(records), 2)
         self.assertTrue(any("Wrong verse" in note for note in flags))
+
+    def test_audit_finding_preserves_published_reason_and_owner_approval(self):
+        baseline, _ = importer.build("CHR")
+        baseline[0]["review"]["owner_signoff"] = "2026-12-11"
+        self.write("data/signs/CHR.json", baseline)
+        schema = load_schema("sign.schema.json")
+        note = "The account attributes the belief to its source."
+        for fields in ({"reason": note}, {"new_status": "not_testable", "reason": note},
+                       {"new_status": "not_testable"}):
+            with self.subTest(fields=fields):
+                self.write("data/audit/CHR.json", [{"id": "CHR-001", "audit_date": "2026-12-12", **fields}])
+                record = importer.build("CHR")[0][0]
+                self.assertEqual(record["status_reason"], baseline[0]["status_reason"])
+                self.assertEqual(record["status"], baseline[0]["status"])
+                self.assertEqual(record["review"]["claude_audit"], "2026-12-12")
+                self.assertEqual(record["review"]["owner_signoff"], "2026-12-11")
+                self.assertEqual(record["review"].get("audit_note"), fields.get("reason"))
+                schema.validate(record)
+
+    def test_changed_status_requires_and_applies_its_rationale(self):
+        audit = {"id": "CHR-001", "audit_date": "2026-12-12", "new_status": "not_observed"}
+        for fields in ({}, {"reason": "   "}, {"reason": "Short"}):
+            with self.subTest(fields=fields):
+                self.write("data/audit/CHR.json", [{**audit, **fields}])
+                with self.assertRaisesRegex(ValueError, "audit reason"):
+                    importer.build("CHR")
+        rationale = "No dated record independently documents this event."
+        self.write("data/audit/CHR.json", [{**audit, "reason": rationale}])
+        record = importer.build("CHR")[0][0]
+        self.assertEqual(record["status"], "not_observed")
+        self.assertEqual(record["status_reason"], rationale)
+        self.assertNotIn("audit_note", record["review"])
+        load_schema("sign.schema.json").validate(record)
 
 
 if __name__ == "__main__":
