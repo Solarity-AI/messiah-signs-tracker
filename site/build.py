@@ -12,6 +12,7 @@ import json
 import re
 import shutil
 import unicodedata
+from collections import Counter
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -257,8 +258,13 @@ def page(title: str, main: str, desc: str, path: str, root: str = "", script: st
 
 
 def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
-    total = sum(len(v) for v in signs.values())
-    pinned = sum(1 for t in trads for s in t["sources"] if s["commit"])
+    counts = Counter(sign["status"] for records in signs.values() for sign in records)
+    total = counts.total()
+    match_cards = "".join(
+        f'<a href="signs.html?status={status}"><b>{counts[status]}</b>'
+        f'<span class="stat-arrow" aria-hidden="true">→</span>{chip(status)}</a>'
+        for status in ("documented", "partial")
+    )
     legend = "".join(f'<li>{chip(c)}<span>{e(d)}</span></li>' for c, _, _, d in STATUSES)
     worlds = "".join(tradition_card(t, signs.get(t["code"], [])) for t in trads)
     main = f"""
@@ -267,7 +273,11 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
   <h1>What do the world's religions say comes before the end?</h1>
   <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes every sign word for word from its source, and rates each one against the historical record.</p>
   <p class="cta"><a class="button" href="signs.html">Search all {total} signs →</a></p>
-  <div class="stats"><div><b>7</b><small>traditions</small></div><div><b>{total}</b><small>signs listed</small></div><div><b>{pinned}</b><small>source texts pinned</small></div><div><b>7</b><small>evidence statuses</small></div></div>
+  <div class="stats home-stats">
+    <div><b>{len(trads)}</b><small>traditions</small></div>
+    <div><b>{total}</b><small>signs listed</small></div>
+    {match_cards}
+  </div>
 </section>
 <section><h2>The 7 traditions</h2><p class="hint">Open a tradition to see its signs and source texts.</p><div class="worlds">{worlds}</div></section>
 <section><h2>How each sign is rated</h2><ul class="legend">{legend}</ul>
@@ -276,9 +286,10 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
                 "Explore primary texts, source quotations and historical evidence behind end-times signs across 7 religious traditions.", "")
 
 
-def option_list(pairs, counts: dict[str, int], all_label: str) -> str:
+def option_list(pairs, counts: dict[str, int], all_label: str, *, include_empty: bool = False) -> str:
     opts = [f'<option value="">{e(all_label)}</option>']
-    opts += [f'<option value="{e(v)}">{e(label)} ({counts.get(v, 0)})</option>' for v, label in pairs if counts.get(v)]
+    opts += [f'<option value="{e(v)}">{e(label)} ({counts.get(v, 0)})</option>'
+             for v, label in pairs if include_empty or counts.get(v)]
     return "".join(opts)
 
 
@@ -318,7 +329,7 @@ def explorer(trads: list[dict], signs: dict[str, list[dict]]) -> str:
   <label class="f-q"><span>Search</span><input type="search" name="q" placeholder="A word, a name or a verse, e.g. Dajjal or 24:7" autocomplete="off"></label>
   <details class="more" open><summary>Filters and sorting <span data-active></span></summary><div class="more-grid">
   <label><span>Tradition</span><select name="tradition">{option_list([(t["code"], t["name"]) for t in trads], count("tradition"), "All 7 traditions")}</select></label>
-  <label><span>Status</span><select name="status">{option_list([(c, l) for c, l, _, _ in STATUSES], count("status"), "All statuses")}</select></label>
+  <label><span>Status</span><select name="status">{option_list([(c, l) for c, l, _, _ in STATUSES], count("status"), "All statuses", include_empty=True)}</select></label>
   <label><span>Category</span><select name="category">{option_list(CATEGORIES, count("category"), "All categories")}</select></label>
   <label><span>Quote check</span><select name="check">{option_list(CHECKS, count("verification", "not_checked"), "All checks")}</select></label>
   <label><span>Sort by</span><select name="sort">{"".join(f'<option value="{v}">{e(l)}</option>' for v, l in SORTS)}</select></label>
