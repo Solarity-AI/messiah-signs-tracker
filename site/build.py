@@ -193,6 +193,16 @@ def sign_card(s: dict) -> str:
     )
 
 
+def main_sign_preview(sign: dict) -> str:
+    # A grouped record pools evidence, but its title and status describe only the primary event.
+    primary = next((event for event in sign.get("related_signs", []) if event["id"] == sign["id"]), sign)
+    date = next((item["event_date"] for item in primary["evidence"]
+                 if item.get("event_date") and not item["event_date"].get("not_stated")), None)
+    return (f'<div class="main-sign"><div class="main-sign-heading"><span>Main sign</span>'
+            f'<a href="{sign_href(sign)}">{e(sign["title"])}</a></div>'
+            f'<div class="main-sign-chips">{chip(sign["status"])}{dchip(date) if date else ""}</div></div>')
+
+
 def tradition_card(t: dict, signs: list[dict]) -> str:
     deep, mid, accent = WORLDS[t["code"]]
     pinned = sum(1 for s in t["sources"] if s["commit"])
@@ -211,7 +221,8 @@ def tradition_card(t: dict, signs: list[dict]) -> str:
         '<p class="empty">The research run for this tradition is in progress. Its signs appear here the moment it finishes.</p>'
     )
     return f"""
-<details class="world" style="--deep:{deep};--mid:{mid};--accent:{accent}" id="{t['code'].lower()}">
+<article class="world" style="--deep:{deep};--mid:{mid};--accent:{accent}" id="{t['code'].lower()}">
+  <details>
   <summary>
     <span class="emblem" aria-hidden="true">{t['order']}</span>
     <span class="world-head"><span class="world-name">{e(t['name'])}</span><span class="world-figure">{e(t['figure'])}</span></span>
@@ -223,7 +234,9 @@ def tradition_card(t: dict, signs: list[dict]) -> str:
     <h4>Source texts</h4>
     <table><thead><tr><th>Text</th><th>State</th></tr></thead><tbody>{sources}</tbody></table>
   </div>
-</details>"""
+  </details>
+  {main_sign_preview(signs[0]) if signs else ""}
+</article>"""
 
 
 def page(title: str, main: str, desc: str, path: str, root: str = "", script: str = "",
@@ -279,7 +292,7 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
     {match_cards}
   </div>
 </section>
-<section><h2>The 7 traditions</h2><p class="hint">Open a tradition to see its signs and source texts.</p><div class="worlds">{worlds}</div></section>
+<section><h2>The 7 traditions</h2><p class="hint">Each card shows the first sign in evidence order. Open a tradition for all its signs and source texts.</p><div class="worlds">{worlds}</div></section>
 <section><h2>How each sign is rated</h2><ul class="legend">{legend}</ul>
 <p class="hint">"Matches the wording" means an event fits the words of the text, nothing more. <a href="method.html">Read the full method →</a></p></section>"""
     return page("Messiah Signs Tracker · End-times signs across 7 traditions", main,
