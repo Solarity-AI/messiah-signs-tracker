@@ -405,10 +405,11 @@ def compare(trads: list[dict], signs: dict[str, list[dict]]) -> str:
     total = sum(len(v) for v in signs.values())
     themed = sum(1 for v in signs.values() for s in v if themes_of(s))
     main = f"""
-<section class="hero compact"><p class="eyebrow">Compare</p><h1>Shared themes across the 7 traditions</h1>
-<p class="lede">Several traditions describe similar signs: moral decline, wars, false messiahs, signs in the sky. Each theme shows all 7 traditions, how many of their signs fit it, and links to each sign. A shared theme is a likeness in wording only; it does not mean the traditions agree or that any sign has come true.</p></section>
+<section class="hero compact hero-split"><div><p class="eyebrow">Compare</p><h1>Shared themes across the 7 traditions</h1>
+<p class="lede">Several traditions describe similar signs: moral decline, wars, false messiahs, signs in the sky. Each theme shows all 7 traditions, how many of their signs fit it, and links to each sign.</p>
+<p class="note">A shared theme is a likeness in wording only; it does not mean the traditions agree or that any sign has come true.</p></div>
+<div class="stats"><div><b>{len(THEMES)}</b><small>shared themes</small></div><div><b>{themed}</b><small>of {total} signs fit 1 or more</small></div></div></section>
 <section class="compare">
-<p class="count"><span><b>{themed}</b> of {total} signs fit at least 1 of {len(THEMES)} themes</span></p>
 <div class="themes">{cards}</div>
 <p class="hint">Themes are matched by fixed word rules, shown under each theme, so some signs that fit a theme in meaning may not be listed. Open a theme to see its signs.</p>
 </section>"""

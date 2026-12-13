@@ -218,3 +218,10 @@ cite { color: #c9d0f0; font-size: 15px; }
   .ttile b { font-size: 24px; }
 }
 @media (max-width: 420px) { nav { gap: 6px 16px; font-size: 15px; } }
+.hero-split { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center; }
+.hero-split .stats { margin: 0; grid-template-columns: 1fr; min-width: 240px; }
+.note { margin: 16px 0 0; color: var(--muted); font-size: 15px; max-width: 62ch; }
+@media (min-width: 1900px) { .rule, .tcol .hint { font-size: 17px; } .tcol .chip { font-size: 14px; } .tcol li a { font-size: 19px; } }
+@media (max-width: 900px) { .hero-split { grid-template-columns: 1fr; } .hero-split .stats { grid-template-columns: 1fr 1fr; min-width: 0; } }
+@media (max-width: 760px) { .ttile:last-child { grid-column: 1 / -1; } .hero-split .stats b { font-size: 30px; } }
+@media (max-width: 420px) { nav { gap: 6px 12px; font-size: 14px; } }
