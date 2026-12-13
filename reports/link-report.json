@@ -1,0 +1,4285 @@
+{
+  "checked_at": "2026-12-13T02:09:53Z",
+  "total": 319,
+  "counts": {
+    "ok": 264,
+    "redirected": 20,
+    "blocked": 34,
+    "dead": 1
+  },
+  "suspect": 0,
+  "classes": {
+    "ok": "2xx at the URL itself",
+    "redirected": "2xx after redirects; final_url shows where; suspect when it lands on the home page",
+    "dead": "404 or 410, or the host is gone or refuses connections, on 2 tries",
+    "blocked": "401, 403, 429, 5xx, timeout or TLS error: the site did not serve the page to a script; check by hand"
+  },
+  "urls": [
+    {
+      "url": "https://84000.co/translation/toh199",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://academic.oup.com/book/36132/chapter/313701957",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-014 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://academic.oup.com/reference/62357/reference-article-abstract/554510780",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-005 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-001 evidence[1]",
+        "JUD-016 evidence[0]",
+        "JUD-019 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018GL081477",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-007 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://al-islam.org/ar/al-imam-al-mahdi-just-leader-humanity-ibrahim-amini/chapter-10-residence-twelfth-imam",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-016 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-010 quotes[0]",
+        "ISL-SHI-012 quotes[0]",
+        "ISL-SHI-013 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-002 quotes[1]",
+        "ISL-SHI-003 quotes[0]",
+        "ISL-SHI-004 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-001 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-014 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://almuslih.org/wp-content/uploads/2014/12/McAuliffe-J-Encyclopaedia-5.pdf#page=69",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-004 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://almuslih.org/wp-content/uploads/2024/11/Donner-F-Muhammad-and-the-Believers-min.pdf#page=202",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-004 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://almuslih.org/wp-content/uploads/2024/11/Van-Donzel-E-and-Schmidt-A-%E2%80%93-Gog-and-Magog-.pdf#page=97",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-002 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://api.pageplace.de/preview/DT0400.9783110247718_A15626471/preview-9783110247718_A15626471.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-021 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://apnews.com/article/israel-hamas-war-ceasefire-evangelical-christians-00fff736eb6fdb37b23d1c327f12a81e",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-018 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://apnews.com/article/israel-passover-prayer-jerusalem-blessing-b1f34bcf1c7f7e3be336c2200ba1011d",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-003 evidence[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://assets.cambridge.org/97805218/77282/excerpt/9780521877282_excerpt.htm",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-015 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://avesta.org/pahlavi/bund29.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-003 quotes[1]",
+        "ZOR-005 quotes[1]",
+        "ZOR-011 quotes[0]",
+        "ZOR-013 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://avesta.org/pahlavi/dd.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-002 quotes[1]",
+        "ZOR-010 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://avesta.org/vendidad/vd2sbe.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-009 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://bam.sites.uiowa.edu/faq/who-was-final-king-of-judah",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-001 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://brill.com/view/journals/vc/76/2/article-p202_4.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-007 evidence[0]"
+      ],
+      "status": 202,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://brill.com/downloadpdf/journals/vc/76/2/article-p202_4.pdf",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://brill.com/downloadpdf/journals/vc/76/2/article-p202_4.pdf"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/9783959940931.005",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-019 evidence[0]"
+      ],
+      "status": 404,
+      "class": "dead",
+      "dead": true
+    },
+    {
+      "url": "https://doi.org/10.1017/CHOL9780521772488.042",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-005 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/messianism-and-apocalypticism-in-rabbinic-texts/BC069B19D11B78D64455766D1781F2CA",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/product/identifier/CBO9781139055130A044/type/book_part"
+        },
+        {
+          "status": 301,
+          "to": "https://www.cambridge.org/core/books/cambridge-history-of-judaism/messianism-and-apocalypticism-in-rabbinic-texts/BC069B19D11B78D64455766D1781F2CA"
+        },
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/messianism-and-apocalypticism-in-rabbinic-texts/BC069B19D11B78D64455766D1781F2CA"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S0017816024000099",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-003 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/representation-of-the-inauguration-ceremony-of-the-restored-temple-a-tentative-reinterpretation-of-the-bar-kokhba-tetradrachm/4AC8095FEC7129F5C14815DBB785BFAD",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/product/identifier/S0017816024000099/type/journal_article"
+        },
+        {
+          "status": 301,
+          "to": "https://www.cambridge.org/core/journals/harvard-theological-review/article/representation-of-the-inauguration-ceremony-of-the-restored-temple-a-tentative-reinterpretation-of-the-bar-kokhba-tetradrachm/4AC8095FEC7129F5C14815DBB785BFAD"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S0020743807002553",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-025 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/rejectionist-islamism-in-saudi-arabia-the-story-of-juhayman-alutaybi-revisited/294D1F95102BA3A5029F308523EB6074",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/product/identifier/S0020743807002553/type/journal_article"
+        },
+        {
+          "status": 301,
+          "to": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/rejectionist-islamism-in-saudi-arabia-the-story-of-juhayman-alutaybi-revisited/294D1F95102BA3A5029F308523EB6074"
+        },
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/rejectionist-islamism-in-saudi-arabia-the-story-of-juhayman-alutaybi-revisited/294D1F95102BA3A5029F308523EB6074"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S0028688524000213",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-005 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.cambridge.org/core/journals/new-testament-studies/article/pre70-ce-dating-of-the-gospel-of-john-there-is-in-jerusalem-a-pool-which-has-five-porticoes-52/6EB521B72901E535E1BB31A1A1473C94",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/product/identifier/S0028688524000213/type/journal_article"
+        },
+        {
+          "status": 301,
+          "to": "https://www.cambridge.org/core/journals/new-testament-studies/article/pre70-ce-dating-of-the-gospel-of-john-there-is-in-jerusalem-a-pool-which-has-five-porticoes-52/6EB521B72901E535E1BB31A1A1473C94"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S0080440124000136",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-009 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/yangzhou-1342-caterina-vilionis-passport-to-the-afterlife/B582E07142C45798F3F827025346DE7D",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/product/identifier/S0080440124000136/type/journal_article"
+        },
+        {
+          "status": 301,
+          "to": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/yangzhou-1342-caterina-vilionis-passport-to-the-afterlife/B582E07142C45798F3F827025346DE7D"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S1356186317000141",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-001 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/sufyani-in-early-islamic-kerygma-an-enquiry-into-his-origins-and-early-development/0DA84D022C71433B2B27C8D912DA2544",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/product/identifier/S1356186317000141/type/journal_article"
+        },
+        {
+          "status": 301,
+          "to": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/sufyani-in-early-islamic-kerygma-an-enquiry-into-his-origins-and-early-development/0DA84D022C71433B2B27C8D912DA2544"
+        },
+        {
+          "status": 302,
+          "to": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/sufyani-in-early-islamic-kerygma-an-enquiry-into-his-origins-and-early-development/0DA84D022C71433B2B27C8D912DA2544"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/mj/6.2.197",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-013 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false,
+      "final_url": "https://academic.oup.com/mj/article-lookup/doi/10.1093/mj/6.2.197",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://academic.oup.com/mj/article-lookup/doi/10.1093/mj/6.2.197"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/oxfordhb/9780195170498.003.9",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-019 evidence[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false,
+      "final_url": "https://academic.oup.com/edited-volume/34387/chapter/291605028",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://academic.oup.com/edited-volume/34387/chapter/291605028"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/oxfordhb/9780199698646.013.11",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-001 evidence[0]",
+        "ISL-SUN-003 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false,
+      "final_url": "https://academic.oup.com/edited-volume/34388/chapter/291614203",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://academic.oup.com/edited-volume/34388/chapter/291614203"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/ref:odnb/59564",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-016 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false,
+      "final_url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581325211",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581325211"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1126/science.adg6006",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-018 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false,
+      "final_url": "https://www.science.org/doi/10.1126/science.adg6006",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.science.org/doi/10.1126/science.adg6006"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1163/157006798X00115",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-014 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://brill.com/abstract/journals/me/4/3/article-p188_3.xml",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://brill.com/view/journals/me/4/3/article-p188_3.xml"
+        },
+        {
+          "status": 301,
+          "to": "https://brill.com/abstract/journals/me/4/3/article-p188_3.xml"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1177/003463730910600109",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-027 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false,
+      "final_url": "https://journals.sagepub.com/doi/10.1177/003463730910600109",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://journals.sagepub.com/doi/10.1177/003463730910600109"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1515/9781474423229-008",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-011 evidence[0]"
+      ],
+      "status": 202,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474423229-008/html",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.degruyterbrill.com/document/doi/10.1515/9781474423229-008/html"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1515/9783110209709.293",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-017 evidence[0]"
+      ],
+      "status": 202,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110209709.293/html",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.degruyterbrill.com/document/doi/10.1515/9783110209709.293/html"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.3133/pp1862R",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-012 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://pubs.usgs.gov/publication/pp1862R",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://pubs.usgs.gov/publication/pp1862R"
+        }
+      ]
+    },
+    {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/73308/1/Unit-9.pdf#page=8",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-008 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got TLS error ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:997))"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-001 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.328Y6DA",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-005 evidence[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://factcheck.afp.com/nasa-refutes-it-confirmed-possibility-sun-rising-west",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-012 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/GurvenKaplan2007pdr.pdf#page=29",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-004 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://hadashot.iaa.org.il/report_detail_eng.aspx?id=1738",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-006 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://hansard.parliament.uk/Commons/1939-08-24/debates/50fe91c4-54cd-441c-9573-6dea0f05e385/InternationalSituation",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-001 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://herzl.haifa.ac.il/images/Item_31267259_20191022091116.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-019 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "url": "https://hts.org.za/index.php/hts/article/view/4541/9541",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-010 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://iasj.rdd.edu.iq/journals/uploads/2025/02/01/54ace04bf7f89b93d3845b066028d725.pdf#page=2",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-002 evidence[1]"
+      ],
+      "status": null,
+      "class": "blocked",
+      "dead": false,
+      "note": "timed out"
+    },
+    {
+      "url": "https://ich.unesco.org/doc/src/00010-EN.pdf#page=24",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-006 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://ignca.gov.in/Asi_data/34958.pdf#page=39",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-013 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf#page=20",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-012 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://iris.who.int/bitstream/handle/10665/377960/9789240096745-eng.pdf#page=54",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-022 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://journalofhadith.usim.edu.my/index.php/johs/article/view/446",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-006 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212345",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-001 evidence[1]",
+        "BUD-002 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://katalog.isam.org.tr/veriler/maddebasligi/maddebasligi/1F/DKM040003.pdf#page=2",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-018 evidence[0]"
+      ],
+      "status": null,
+      "class": "blocked",
+      "dead": false,
+      "note": "timed out"
+    },
+    {
+      "url": "https://library.biblicalarchaeology.org/article/searching-for-roman-jerusalem/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-005 evidence[1]",
+        "CHR-006 evidence[0]",
+        "CHR-011 evidence[0]",
+        "CHR-020 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-005 evidence[2]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt0530.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-009 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1002.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-004 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1011.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-005 quotes[0]",
+        "JUD-013 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1123.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-001 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1236.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-014 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1237.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-003 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1238.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-010 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1239.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-010 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1403.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-017 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1404.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-012 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt1804.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-004 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt2314.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-018 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt3411.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-020 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://mechon-mamre.org/p/pt/pt3412.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-011 quotes[0]",
+        "JUD-020 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://najafdesertlibrary.com/book/تاريخ-الغيبة-الصغرى/v/2/p/510",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-005 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=18",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-010 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=7",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-001 evidence[0]",
+        "BUD-008 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A57efe3b3-7c61-412f-9001-5269860a896d",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-025 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://oulurepo.oulu.fi/handle/10024/45367",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-018 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-23",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-024 evidence[0]",
+        "CHR-026 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Prologue%2A.html",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-002 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-011 evidence[0]",
+        "ZOR-013 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://perma.cc/PK8G-THFP",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-005 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5146412/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-007 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-007 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf#page=2",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-002 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf#page=24",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-006 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-008 quotes[1]",
+        "HIN-009 quotes[1]",
+        "HIN-010 quotes[1]",
+        "HIN-013 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-003 quotes[1]",
+        "HIN-006 quotes[1]",
+        "HIN-007 quotes[1]",
+        "HIN-012 quotes[1]",
+        "HIN-020 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3627929.html",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-007 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/hellenistic-history-and-culture.html",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-020 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-011 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31819209/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-009 evidence[0]"
+      ],
+      "status": 203,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024.pdf#page=154",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-012 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://quran.com/21/96?translations=20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-002 quotes[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-anbiya/96?translations=20",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/al-anbiya/96?translations=20"
+        }
+      ]
+    },
+    {
+      "url": "https://quran.com/27/82?translations=20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-003 quotes[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/an-naml/82?translations=20",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/an-naml/82?translations=20"
+        }
+      ]
+    },
+    {
+      "url": "https://quran.com/43/61?translations=20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-001 quotes[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/az-zukhruf/61?translations=20",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/az-zukhruf/61?translations=20"
+        }
+      ]
+    },
+    {
+      "url": "https://quran.com/54/1?translations=20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-005 quotes[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-qamar/1?translations=20",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/al-qamar/1?translations=20"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T01/T01n0001.xml",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-004 quotes[1]",
+        "BUD-014 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T12/T12n0396.xml",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-018 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/risan/quran-json/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-004 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-001 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-019 quotes[0]",
+        "BUD-019 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-016 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://religiousstudies.stanford.edu/publications/pratyutpanna-samadhi-sutra-surangama-samadhi-sutra",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-018 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-ii-3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-017 quotes[1]",
+        "ZOR-018 quotes[0]",
+        "ZOR-019 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sacred-texts.com/book/pahlavi-texts-part-i/chapter-iii-3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-008 quotes[0]",
+        "ZOR-010 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://science.nasa.gov/eclipses/faq/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-007 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-012 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/leonids/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-016 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-019 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://sourcebooks.fordham.edu/source/dols-plagueofamwas.asp",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-020 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://sunnah.com/abudawud:4283",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-017 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:4284",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-016 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:4285",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-017 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:4286",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-025 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:4311",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-014 quotes[1]",
+        "ISL-SUN-015 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:3176",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-018 quotes[0]",
+        "ISL-SUN-019 quotes[0]",
+        "ISL-SUN-020 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:3448",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-001 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:3449",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:4821",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-004 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:4864",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-005 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:50",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-010 quotes[0]",
+        "ISL-SUN-011 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:7118",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-012 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:7119",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-013 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:7121",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-007 quotes[0]",
+        "ISL-SUN-023 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:7131",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-006 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:80",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-021 quotes[0]",
+        "ISL-SUN-022 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:156",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-008 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:157c",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-024 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2894a",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-013 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2901a",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-006 quotes[1]",
+        "ISL-SUN-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2901b",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-003 quotes[1]",
+        "ISL-SUN-014 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2902",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-012 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2937a",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-002 quotes[1]",
+        "ISL-SUN-009 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2941a",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-007 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:8a",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-010 quotes[1]",
+        "ISL-SUN-011 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:2230",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-016 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:2244",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-009 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#19.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-012 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#21.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-005 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#23.8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-007 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#25.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-001 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://svs.gsfc.nasa.gov/4710/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-014 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://syria.un.org/en/137869-essential-services-syria-joint-statement",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-013 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://talmud-english.com/bavli/sanhedrin/97a",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-016 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://texts.mandala.library.virginia.edu/sites/mandala-texts.lib.virginia.edu/files/Maitreya-Vyakaranam-translation-grove.pdf",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-003 quotes[1]",
+        "BUD-008 quotes[1]",
+        "BUD-010 quotes[1]"
+      ],
+      "status": 202,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/commentary/39/2/45/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-016 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/1/4/80/19",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-006 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/1/4/80/7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-007 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/18",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-005 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/21",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-009 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/54/8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-003 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/8/1/258/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-011 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/8/1/285/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-002 quotes[0]",
+        "ISL-SHI-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/8/1/483/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-001 quotes[0]",
+        "ISL-SHI-005 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/quran/21/96",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-017 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/quran/21/97",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-017 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/quran/27/82",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-018 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://tricycle.org/magazine/death-dharma-prophecy/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-016 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://ucdp.uu.se/downloads/ged/ged241.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-005 evidence[0]"
+      ],
+      "status": null,
+      "class": "blocked",
+      "dead": false,
+      "note": "timed out"
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/1/3/25/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-003 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/1/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-002 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/11/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-012 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-006 quotes[0]",
+        "HIN-018 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/18/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-001 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-004 quotes[0]",
+        "HIN-017 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/2/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-009 quotes[0]",
+        "HIN-016 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/21/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-017 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/23/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-005 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/24/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-013 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/3/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-010 quotes[0]",
+        "HIN-011 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/38/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-014 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/5/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/8/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/2/9/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-007 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://vedabase.io/en/library/sb/12/3/42/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-019 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/1502/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-017 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.abc.net.au/religion/meet-shia-islams-latest-claimant-of-messiah/10959614",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-002 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/press-release-announcing-us-recognition-of-israel",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-007 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.archives.nyc/blog/2024/10/25/race-to-the-top",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-010 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.astro.com/swisseph/slae/2000/slae_2014d.pdf?nho2=41#page=8",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-013 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.astro.com/cgi/prep.cgi/swisseph/slae/2000/slae_2014d.pdf?nho2=41",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://www.astro.com/cgi/prep.cgi/swisseph/slae/2000/slae_2014d.pdf?nho2=41"
+        }
+      ]
+    },
+    {
+      "url": "https://www.avesta.org/denkard/dk7.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-007 quotes[1]",
+        "ZOR-009 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.avesta.org/ka/yt13sbe.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-001 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.avesta.org/ka/yt19sbe.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-001 quotes[1]",
+        "ZOR-002 quotes[0]",
+        "ZOR-003 quotes[0]",
+        "ZOR-004 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.avesta.org/mp/grb.pdf",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-012 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.avesta.org/pahlavi/grb.pdf",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-006 quotes[0]",
+        "ZOR-007 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.avesta.org/pahlavi/vohuman.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-014 quotes[0]",
+        "ZOR-015 quotes[0]",
+        "ZOR-016 quotes[0]",
+        "ZOR-017 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.avesta.org/yasna/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-005 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=2+Thessalonians+2&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-016 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-001 quotes[1]",
+        "CHR-002 quotes[1]",
+        "CHR-003 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+24&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-006 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+11&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-025 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-026 quotes[1]",
+        "CHR-027 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+16&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-028 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Revelation+6&version=KJV",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-024 quotes[0]",
+        "CHR-024 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.brandeis.edu/jewish-experience/holidays-religious-traditions/2022/march/elijah-passover-matt.html",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-006 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-003 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=104",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-010 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-005 quotes[1]",
+        "BUD-006 quotes[1]",
+        "BUD-013 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.cdamm.org/articles/1-thessalonians",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-014 evidence[0]",
+        "CHR-015 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.cdamm.org/articles/2-thessalonians",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-016 evidence[1]",
+        "CHR-017 evidence[0]",
+        "CHR-018 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.cdamm.org/articles/armageddon",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-028 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.cdamm.org/articles/early-jewish-sign-prophets",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-008 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.cdamm.org/articles/hinduism",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-001 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.cdamm.org/articles/little-apocalypse",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-012 evidence[0]",
+        "CHR-013 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-003 quotes[1]",
+        "JUD-006 quotes[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.chabad.org/library/article_cdo/aid/1188356/jewish/Melachim-uMilchamot-Chapter-11.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-001 quotes[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-013 quotes[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-002 quotes[0]",
+        "BUD-004 quotes[0]",
+        "BUD-006 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-002 quotes[1]",
+        "BUD-013 quotes[0]",
+        "BUD-017 quotes[0]",
+        "BUD-018 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-001 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-004 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=46",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-014 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.fao.org/4/x7009e/pays/ira0004e.htm",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-017 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-008 evidence[0]",
+        "ISL-SUN-009 evidence[0]",
+        "ISL-SUN-015 evidence[0]",
+        "ISL-SUN-017 evidence[0]",
+        "ISL-SUN-021 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.galaxie.com/article/bbr21-4-02",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-010 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42239/42239-h/42239-h.htm",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-015 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.iipsindia.ac.in/sites/default/files/63_UnderstandingElderAbuseinIndia.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-019 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-010 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-008 evidence[0]",
+        "JUD-016 evidence[1]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-i-in-zoroastrianism/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-008 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-003 evidence[0]",
+        "ISL-SHI-009 evidence[0]",
+        "ISL-SHI-011 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/atas-fire/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-015 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-016 evidence[0]",
+        "ISL-SUN-006 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/eschatology-i/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-002 evidence[0]",
+        "ZOR-004 evidence[0]",
+        "ZOR-005 evidence[0]",
+        "ZOR-012 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/eschatology-iii/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-007 evidence[0]",
+        "ISL-SHI-014 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-003 evidence[0]",
+        "ZOR-009 evidence[0]",
+        "ZOR-010 evidence[0]",
+        "ZOR-016 evidence[1]",
+        "ZOR-019 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-004 evidence[0]",
+        "ISL-SHI-005 evidence[0]",
+        "ISL-SHI-006 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-008 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/raja/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-015 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/saosyant/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-001 evidence[0]",
+        "ZOR-006 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/701478",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-011 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-016 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.justice.gov/archives/opa/pr/us-forfeits-over-480-million-stolen-former-nigerian-dictator-largest-forfeiture-ever-obtained",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-003 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/1-Corinthians-15-52/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-014 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/1-John-2-18/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-021 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/1-John-2-22/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-021 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/1-Thessalonians-4-16/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-014 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/1-Thessalonians-4-17/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-015 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/1-Timothy-4-1/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-016 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/2-Peter-3-4/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-023 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/2-Thessalonians-2-4/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-017 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/2-Thessalonians-2-7/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-017 quotes[1]",
+        "CHR-018 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/2-Timothy-3-2/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-019 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Acts-2-17/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-022 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Daniel-11-31/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-010 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Daniel-12-1/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-011 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Joel-2-28/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-022 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Luke-21-11/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-002 quotes[0]",
+        "CHR-004 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Luke-21-20/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-005 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Luke-21-24/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-020 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Luke-21-25/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-012 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Mark-13-12/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-007 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-12/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-019 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-14/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-009 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-15/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-010 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-21/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-011 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-24/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-29/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-012 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-30/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-013 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-31/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-6/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-001 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-7/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-003 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Matthew-24-9/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-007 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Revelation-1-7/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-013 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Revelation-11-3/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-025 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Revelation-13-17/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-027 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Revelation-13-7/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-026 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.kingjamesbibleonline.org/Revelation-16-14/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-028 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://www.mdpi.com/2071-1050/16/3/1326",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ZOR-018 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.mdpi.com/2072-4292/10/10/1615",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-014 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.mdpi.com/2077-1444/10/4/233",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-011 evidence[0]",
+        "JUD-020 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.mdpi.com/2077-1444/15/3/254",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-009 evidence[0]",
+        "BUD-015 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.mdpi.com/2077-1444/17/3/345",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-003 evidence[0]",
+        "BUD-007 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-018 evidence[0]"
+      ],
+      "status": 429,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-002 evidence[0]"
+      ],
+      "status": 429,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.nasa.gov/image-article/blood-moon-lunar-eclipse/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-017 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.nasa.gov/science-research/heliophysics/nasa-satellites-ready-when-stars-and-planets-align/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-011 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-021-03863-y",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-024 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=f4990efa-e0e4-4cb1-aff9-65d8779884a0",
+      "redirects": [
+        {
+          "status": 303,
+          "to": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y"
+        },
+        {
+          "status": 302,
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=f4990efa-e0e4-4cb1-aff9-65d8779884a0"
+        },
+        {
+          "status": 302,
+          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=f4990efa-e0e4-4cb1-aff9-65d8779884a0"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-023-06137-x",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-019 evidence[0]",
+        "HIN-002 evidence[0]",
+        "JUD-015 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=43a138f0-d366-4a35-a5b1-9e16cceeb974",
+      "redirects": [
+        {
+          "status": 303,
+          "to": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x"
+        },
+        {
+          "status": 302,
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=43a138f0-d366-4a35-a5b1-9e16cceeb974"
+        },
+        {
+          "status": 302,
+          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=43a138f0-d366-4a35-a5b1-9e16cceeb974"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s43247-025-02224-1",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-024 evidence[1]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0aa55e12-d102-4b65-8714-c4700d40a2e4",
+      "redirects": [
+        {
+          "status": 303,
+          "to": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1"
+        },
+        {
+          "status": 302,
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=0aa55e12-d102-4b65-8714-c4700d40a2e4"
+        },
+        {
+          "status": 302,
+          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0aa55e12-d102-4b65-8714-c4700d40a2e4"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/01046a.htm",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-010 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/2024/07/oecd-fao-agricultural-outlook-2024-2033_e173f332/full-report/component-11.html",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-020 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.openu.ac.il/personal_sites/download/ora-limor/Bartal_Vorholt.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-012 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2024/08/19/jewish-migrants-around-the-world/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-002 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-christianity/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-016 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-005 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.pewresearch.org/religious-landscape-study/2011/12/19/global-christianity-exec/",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-009 evidence[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/7/2006/10/pentecostals-topline-06.pdf",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-022 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.saet.ac.uk/Judaism/Teshuva",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-009 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-010 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Berakhot.34b?lang2=en",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-007 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-002 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.11.12",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-002 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.23-24?with=Abarbanel",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-006 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.5?lang=en&lang2=en&ven=english%7CLaws_of_Kings_and_Wars._trans._Reuven_Brauner%2C_2012&with=Sheets",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Sanhedrin.97a.2-3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-016 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Sanhedrin.97b",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-009 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Sanhedrin.98a/?lang2=en&ven=english%7CWilliam_Davidson_Edition_-_English&vhe=hebrew%7CWikisource_Talmud_Bavli&vside=William_Davidson_Edition_-_English&with=Translations",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-014 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Sukkah.52a.2/?lang=bi&ven=english%7CWilliam_Davidson_Edition_-_English&with=Notes",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-019 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.14.16?lang2=en&with=all",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-018 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zephaniah.3.9?lang2=en&no_applink=1&with=all",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-005 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.simonandschuster.biz/books/Why-I-Am-Not-a-Christian/Bertrand-Russell/9780671203238",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-023 evidence[0]"
+      ],
+      "status": 403,
+      "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://www.sutrasmantras.info/sutra11.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-009 quotes[0]",
+        "BUD-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-014 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf#page=41",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-011 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.unesco.org/en/articles/47-cities-join-unesco-creative-cities-network",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-007 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.unesco.org/en/memory-world/printing-woodblocks-tripitaka-koreana-and-miscellaneous-buddhist-scriptures",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-018 evidence[1]"
+      ],
+      "status": null,
+      "class": "blocked",
+      "dead": false,
+      "note": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "url": "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-023 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-002 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.uu.se/en/press/press-releases/2025/2025-06-11-ucdp-sharp-increase-in-conflicts-and-wars",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-013 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "JUD-004 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "HIN-004 evidence[0]",
+        "HIN-017 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-003 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/stroke",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "BUD-014 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-002 quotes[1]",
+        "HIN-005 quotes[1]",
+        "HIN-011 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.worldbank.org/en/brief/2020/10/01/faqs-kenya-locust-response-project",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SHI-013 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "CHR-004 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://wwwnc.cdc.gov/eid/404.html?aspxerrorpath=/eid/article/12/1/05-1254_article",
+      "redirects": [
+        {
+          "status": 302,
+          "to": "https://wwwnc.cdc.gov/eid/404.html?aspxerrorpath=/eid/article/12/1/05-1254_article"
+        }
+      ]
+    }
+  ]
+}
