@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-13T02:09:53Z",
-  "total": 319,
+  "checked_at": "2026-12-13T02:28:09Z",
+  "total": 329,
   "counts": {
-    "ok": 264,
+    "ok": 275,
     "redirected": 20,
-    "blocked": 34,
+    "blocked": 33,
     "dead": 1
   },
   "suspect": 0,
@@ -718,6 +718,69 @@
       ],
       "status": 403,
       "class": "blocked",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-031 quotes[0]",
+        "ISL-SUN-032 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/corpus/tanakh-jps1917.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-021 quotes[0]",
+        "JUD-022 quotes[0]",
+        "JUD-023 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "CHR-029 quotes[0]",
+        "CHR-030 quotes[0]",
+        "CHR-030 quotes[1]",
+        "CHR-031 quotes[0]",
+        "CHR-032 quotes[0]",
+        "CHR-033 quotes[0]",
+        "CHR-033 quotes[1]",
+        "CHR-034 quotes[0]",
+        "CHR-034 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-020 quotes[0]",
+        "BUD-021 quotes[0]",
+        "BUD-022 quotes[0]",
+        "BUD-023 quotes[0]",
+        "BUD-024 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
       "dead": false
     },
     {
@@ -1579,6 +1642,21 @@
       "dead": false
     },
     {
+      "url": "https://sunnah.com/abudawud:4252",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-033 quotes[0]",
+        "ISL-SUN-034 quotes[0]",
+        "ISL-SUN-035 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
       "url": "https://sunnah.com/abudawud:4283",
       "kinds": [
         "passage"
@@ -1638,6 +1716,46 @@
       "used_by": [
         "ISL-SUN-014 quotes[1]",
         "ISL-SUN-015 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1036",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-029 quotes[0]",
+        "ISL-SUN-030 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1412",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-026 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1593",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-036 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1793,6 +1911,33 @@
       "note": "checked with curl; Python's client got HTTP 403"
     },
     {
+      "url": "https://sunnah.com/ibnmajah:4042",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-027 quotes[0]",
+        "ISL-SUN-028 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/ibnmajah:4077",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-037 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
       "url": "https://sunnah.com/muslim:156",
       "kinds": [
         "passage"
@@ -1866,6 +2011,19 @@
       ],
       "used_by": [
         "ISL-SUN-012 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://sunnah.com/muslim:2920",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-038 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -2809,6 +2967,7 @@
         "passage"
       ],
       "used_by": [
+        "JUD-008 quotes[0]",
         "JUD-013 quotes[1]"
       ],
       "status": 403,
@@ -3017,7 +3176,8 @@
       ],
       "used_by": [
         "ISL-SHI-016 evidence[0]",
-        "ISL-SUN-006 evidence[0]"
+        "ISL-SUN-006 evidence[0]",
+        "ISL-SUN-037 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3741,7 +3901,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=f4990efa-e0e4-4cb1-aff9-65d8779884a0",
+      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=a8e86065-b0bd-4da2-afa2-1470165eb1ea",
       "redirects": [
         {
           "status": 303,
@@ -3749,11 +3909,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=f4990efa-e0e4-4cb1-aff9-65d8779884a0"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=a8e86065-b0bd-4da2-afa2-1470165eb1ea"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=f4990efa-e0e4-4cb1-aff9-65d8779884a0"
+          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=a8e86065-b0bd-4da2-afa2-1470165eb1ea"
         }
       ]
     },
@@ -3770,7 +3930,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=43a138f0-d366-4a35-a5b1-9e16cceeb974",
+      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=e96948db-32d6-4daa-a476-5eef3d2899a7",
       "redirects": [
         {
           "status": 303,
@@ -3778,11 +3938,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=43a138f0-d366-4a35-a5b1-9e16cceeb974"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=e96948db-32d6-4daa-a476-5eef3d2899a7"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=43a138f0-d366-4a35-a5b1-9e16cceeb974"
+          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=e96948db-32d6-4daa-a476-5eef3d2899a7"
         }
       ]
     },
@@ -3797,7 +3957,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0aa55e12-d102-4b65-8714-c4700d40a2e4",
+      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=7a3bace8-b83f-4615-82eb-589718e09aa1",
       "redirects": [
         {
           "status": 303,
@@ -3805,11 +3965,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=0aa55e12-d102-4b65-8714-c4700d40a2e4"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=7a3bace8-b83f-4615-82eb-589718e09aa1"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0aa55e12-d102-4b65-8714-c4700d40a2e4"
+          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=7a3bace8-b83f-4615-82eb-589718e09aa1"
         }
       ]
     },
@@ -3994,18 +4154,6 @@
       "dead": false
     },
     {
-      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.5?lang=en&lang2=en&ven=english%7CLaws_of_Kings_and_Wars._trans._Reuven_Brauner%2C_2012&with=Sheets",
-      "kinds": [
-        "passage"
-      ],
-      "used_by": [
-        "JUD-008 quotes[0]"
-      ],
-      "status": 200,
-      "class": "ok",
-      "dead": false
-    },
-    {
       "url": "https://www.sefaria.org/Sanhedrin.97a.2-3",
       "kinds": [
         "passage"
@@ -4146,10 +4294,9 @@
       "used_by": [
         "BUD-018 evidence[1]"
       ],
-      "status": null,
-      "class": "blocked",
-      "dead": false,
-      "note": "RemoteDisconnected: Remote end closed connection without response"
+      "status": 200,
+      "class": "ok",
+      "dead": false
     },
     {
       "url": "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise",
