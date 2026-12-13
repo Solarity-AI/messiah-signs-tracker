@@ -36,3 +36,5 @@ Each tradition is its own color world: a gradient panel, a round emblem, big num
 - Each row: a left bar in its tradition's accent, the title, then status and quote-check chips and 2 numbers (quotes, sources).
 
 - Search ignores case and accents ("sankha" finds "Saṅkha").
+
+- Long source names and links wrap inside their card; only the top menu keeps its links on 1 line.

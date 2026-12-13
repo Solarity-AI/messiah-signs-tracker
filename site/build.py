@@ -75,7 +75,7 @@ CHECKS = [
 ]
 
 CATEGORIES = [
-    ("figure", "Awaited figure"),
+    ("figure", "Figures"),
     ("religious", "Religious life"),
     ("moral", "Morals"),
     ("social", "Society"),
