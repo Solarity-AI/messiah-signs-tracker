@@ -14,9 +14,11 @@
 
 6. Historical evidence must come from sources independent of the claim (encyclopedias, peer-reviewed work, official statistics, reputable news archives), each with a URL.
 
-7. Output: 1 JSON object in 1 fenced ```json block, valid JSON, nothing after it. Before the block, at most 5 lines on what you could not find.
+7. Event dates: for every evidence item, give "event_date": when the event it documents happened, exactly as that source page states it, with "from" set to that page's URL and "stated_as" the exact words that state the date (they must contain every CE year you give). Keep the precision the source gives (day, month, year, decade, century or a named era), set "circa" when it says about or c., and add another calendar (AH, AM, Saka…) only when the page gives it; never convert calendars or estimate. When the source states no date, give {"not_stated": true, "checked": ["<url>"]}. "date" stays the source's publication date.
 
-8. Today is {{TODAY}}.
+8. Output: 1 JSON object in 1 fenced ```json block, valid JSON, nothing after it. Before the block, at most 5 lines on what you could not find.
+
+9. Today is {{TODAY}}.
 
 ## Pinned source files for {{TRADITION_NAME}} ({{TRADITION_CODE}})
 

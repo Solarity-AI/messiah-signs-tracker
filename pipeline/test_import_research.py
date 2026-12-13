@@ -55,7 +55,8 @@ class RepeatedPassTest(unittest.TestCase):
         self.assertEqual([(r["id"], r["title"]) for r in records[:2]],
                          [(r["id"], r["title"]) for r in baseline])
         self.assertEqual([r["id"] for r in records], ["CHR-001", "CHR-002", "CHR-003"])
-        self.assertEqual(records[0]["evidence"], repeated["evidence"])
+        self.assertEqual(records[0]["evidence"], [{**repeated["evidence"][0],
+                                                   "event_date": {"not_stated": True, "checked": []}}])
         self.assertEqual(len(records[0]["quotes"]), 2)
         self.assertEqual(records[0]["quotes"][0]["corpus_locator"], "1:3")
         self.assertIn("The sun rises.", records[0]["quotes"][0]["locator"])
@@ -76,6 +77,26 @@ class RepeatedPassTest(unittest.TestCase):
             "passages": {"0": {"url": "https://example.org/other", "quote": "A different passage.", "locator": "2:1"}}}})
         records, _ = importer.build("CHR")
         self.assertEqual(records[0]["quotes"][0]["verification"], "matched")
+
+    def test_event_dates_survive_reimport_and_reject_guesses(self):
+        url = "https://example.org/history"
+        signs = [self.sign("Sunrise", "The sun rises."), self.sign("Moonset", "The moon sets.")]
+        signs[0]["evidence"] = [{"source": "Archive", "url": url, "claim": "The archive records a sunrise in 1910."}]
+        signs[1]["evidence"] = [{"source": "Archive", "url": url, "claim": "The archive records a moonset.",
+                                 "event_date": {"start": "1911", "precision": "year", "circa": False, "from": url,
+                                                "stated_as": "a moonset recorded in 1910"}}]
+        self.write("research/CHR-stage-full.json", {"signs": signs})
+        self.write("data/event-dates/CHR.json", {"CHR-001": {url: {
+            "start": "1910", "precision": "year", "circa": True, "from": "note",
+            "stated_as": "a sunrise in 1910"}}, "CHR-009": {url: {"not_stated": True, "checked": ["note"]}}})
+        records, flags = importer.build("CHR")
+        self.assertEqual(records[0]["evidence"][0]["event_date"]["start"], "1910")
+        # A research date whose year is not in its quoted words is dropped, never published.
+        self.assertEqual(records[1]["evidence"][0]["event_date"], {"not_stated": True, "checked": []})
+        self.assertTrue(any("dropped" in f for f in flags))
+        self.assertTrue(any("CHR-009" in f for f in flags))
+        self.write("data/signs/CHR.json", records)
+        self.assertEqual(importer.build("CHR")[0], records)
 
     def test_new_quote_somewhere_else_in_the_book_is_held(self):
         item = self.sign("Wrong verse", "The moon sets.", "1:4")

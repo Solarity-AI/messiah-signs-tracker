@@ -137,7 +137,11 @@
             "format": "uri"
           },
           "date": {
-            "type": "string"
+            "type": "string",
+            "description": "When the source was published, YYYY or YYYY-MM-DD. Not the event date."
+          },
+          "event_date": {
+            "$ref": "#/$defs/event_date"
           }
         }
       }
@@ -193,6 +197,155 @@
       "items": {
         "type": "string"
       }
+    }
+  },
+  "$defs": {
+    "event_date": {
+      "description": "When the event this evidence item documents happened, only as its note or its cited page states it (docs/METHOD.md 3.6). Either a stated date or an explicit not_stated.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "precision",
+            "circa",
+            "from",
+            "stated_as"
+          ],
+          "properties": {
+            "start": {
+              "type": "string",
+              "pattern": "^-?[0-9]{1,4}(-[0-9]{2}(-[0-9]{2})?)?$",
+              "description": "CE date as YYYY, YYYY-MM or YYYY-MM-DD; BCE as a negative year, e.g. -586"
+            },
+            "end": {
+              "type": "string",
+              "pattern": "^-?[0-9]{1,4}(-[0-9]{2}(-[0-9]{2})?)?$",
+              "description": "CE date as YYYY, YYYY-MM or YYYY-MM-DD; BCE as a negative year, e.g. -586"
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "string",
+                "pattern": "^-?[0-9]{1,4}(-[0-9]{2}(-[0-9]{2})?)?$",
+                "description": "CE date as YYYY, YYYY-MM or YYYY-MM-DD; BCE as a negative year, e.g. -586"
+              },
+              "description": "Separate events the item documents (e.g. 3 pandemics), instead of start and end; never a continuous span"
+            },
+            "precision": {
+              "enum": [
+                "day",
+                "month",
+                "year",
+                "decade",
+                "century",
+                "era"
+              ],
+              "description": "Precision of start (and of end unless end_precision is given)"
+            },
+            "end_precision": {
+              "enum": [
+                "day",
+                "month",
+                "year",
+                "decade",
+                "century",
+                "era"
+              ]
+            },
+            "circa": {
+              "type": "boolean",
+              "description": "true when the source says c., about, around or gives alternatives"
+            },
+            "label": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 80,
+              "description": "The source's name for the period; required for precision era"
+            },
+            "other_calendars": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "calendar",
+                  "text"
+                ],
+                "properties": {
+                  "calendar": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 12,
+                    "description": "e.g. AH, AM, YZ, Saka"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60,
+                    "description": "The date as the source writes it, without the calendar name"
+                  }
+                }
+              }
+            },
+            "time": {
+              "type": "string",
+              "maxLength": 60,
+              "description": "Time of day, only when the source gives it"
+            },
+            "from": {
+              "type": "string",
+              "description": "\"note\" (the sign's status reason or the item's claim) or this item's own URL"
+            },
+            "stated_as": {
+              "description": "The exact words that state the date (1 quote, or up to 3 from the same source when start and end are stated apart); together they hold every CE year written in start, end and points",
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 4,
+                  "maxLength": 400
+                },
+                {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "string",
+                    "minLength": 4,
+                    "maxLength": 400
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "not_stated",
+            "checked"
+          ],
+          "properties": {
+            "not_stated": {
+              "const": true
+            },
+            "checked": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "What was checked: \"note\", the URL, \"research\"; empty means not checked yet"
+            },
+            "unreadable": {
+              "type": "string",
+              "maxLength": 200,
+              "description": "Why the cited page could not be read"
+            }
+          }
+        }
+      ]
     }
   }
 }

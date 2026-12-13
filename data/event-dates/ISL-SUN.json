@@ -1,0 +1,291 @@
+{
+  "ISL-SUN-001": {
+    "https://doi.org/10.1093/oxfordhb/9780199698646.013.11": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://doi.org/10.1093/oxfordhb/9780199698646.013.11"
+      ],
+      "unreadable": "page is a bot-verification wall (264 chars)"
+    }
+  },
+  "ISL-SUN-002": {
+    "https://almuslih.org/wp-content/uploads/2024/11/Van-Donzel-E-and-Schmidt-A-%E2%80%93-Gog-and-Magog-.pdf#page=97": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://almuslih.org/wp-content/uploads/2024/11/Van-Donzel-E-and-Schmidt-A-%E2%80%93-Gog-and-Magog-.pdf#page=97"
+      ]
+    }
+  },
+  "ISL-SUN-003": {
+    "https://doi.org/10.1093/oxfordhb/9780199698646.013.11": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://doi.org/10.1093/oxfordhb/9780199698646.013.11"
+      ],
+      "unreadable": "page is a bot-verification wall (264 chars)"
+    }
+  },
+  "ISL-SUN-004": {
+    "https://almuslih.org/wp-content/uploads/2014/12/McAuliffe-J-Encyclopaedia-5.pdf#page=69": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://almuslih.org/wp-content/uploads/2014/12/McAuliffe-J-Encyclopaedia-5.pdf#page=69"
+      ]
+    }
+  },
+  "ISL-SUN-005": {
+    "https://perma.cc/PK8G-THFP": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://perma.cc/PK8G-THFP"
+      ],
+      "unreadable": "page file is a corrupted compressed download and the raw HTML is a Cloudflare 'Just a moment' bot wall"
+    },
+    "https://factcheck.afp.com/doc.afp.com.328Y6DA": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://factcheck.afp.com/doc.afp.com.328Y6DA"
+      ]
+    }
+  },
+  "ISL-SUN-006": {
+    "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+      ]
+    },
+    "https://journalofhadith.usim.edu.my/index.php/johs/article/view/446": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://journalofhadith.usim.edu.my/index.php/johs/article/view/446"
+      ]
+    }
+  },
+  "ISL-SUN-007": {
+    "https://science.nasa.gov/eclipses/faq/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://science.nasa.gov/eclipses/faq/"
+      ]
+    }
+  },
+  "ISL-SUN-008": {
+    "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+      ]
+    }
+  },
+  "ISL-SUN-009": {
+    "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+      ]
+    }
+  },
+  "ISL-SUN-010": {
+    "https://www.archives.nyc/blog/2024/10/25/race-to-the-top": {
+      "start": "1929",
+      "end": "1931",
+      "precision": "year",
+      "from": "note",
+      "stated_as": "rival developers altering skyscraper designs to surpass one another in height in 1929–1931",
+      "circa": false
+    }
+  },
+  "ISL-SUN-011": {
+    "https://doi.org/10.1515/9781474423229-008": {
+      "start": "750",
+      "precision": "century",
+      "circa": false,
+      "label": "mid-second/eighth century",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "mid-second century"
+        }
+      ],
+      "from": "https://doi.org/10.1515/9781474423229-008",
+      "stated_as": "the rise of  the concubine-born caliph in the mid-second/eighth century"
+    }
+  },
+  "ISL-SUN-012": {
+    "https://doi.org/10.3133/pp1862R": {
+      "start": "1256",
+      "precision": "year",
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "654"
+        }
+      ],
+      "from": "https://doi.org/10.3133/pp1862R",
+      "stated_as": "the only confirmed historically documented eruption, which occurred in 1256 C.E. (654 A.H.)",
+      "circa": false
+    }
+  },
+  "ISL-SUN-013": {
+    "https://syria.un.org/en/137869-essential-services-syria-joint-statement": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://syria.un.org/en/137869-essential-services-syria-joint-statement"
+      ]
+    }
+  },
+  "ISL-SUN-014": {
+    "https://svs.gsfc.nasa.gov/4710/": {
+      "start": "2007",
+      "end": "2019",
+      "precision": "year",
+      "from": "https://svs.gsfc.nasa.gov/4710/",
+      "stated_as": "11,033 reported landslides triggered by rainfall for the period 2007-2019",
+      "circa": false
+    }
+  },
+  "ISL-SUN-015": {
+    "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+      ]
+    }
+  },
+  "ISL-SUN-016": {
+    "https://doi.org/10.1093/ref:odnb/59564": {
+      "start": "1881",
+      "precision": "year",
+      "from": "note",
+      "stated_as": "Followers accepted Muhammad Ahmad's 1881 Mahdi claim in Sudan",
+      "circa": false
+    }
+  },
+  "ISL-SUN-017": {
+    "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+      ]
+    }
+  },
+  "ISL-SUN-018": {
+    "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750": {
+      "start": "632",
+      "precision": "year",
+      "from": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
+      "stated_as": "After the death of Muhammad in 632, a series of four caliphs",
+      "circa": false
+    }
+  },
+  "ISL-SUN-019": {
+    "https://doi.org/10.1017/9783959940931.005": {
+      "start": "638",
+      "precision": "year",
+      "circa": true,
+      "from": "note",
+      "stated_as": "negotiated surrender during the Muslim conquest of Byzantine Palestine, probably in 638 CE"
+    }
+  },
+  "ISL-SUN-020": {
+    "https://sourcebooks.fordham.edu/source/dols-plagueofamwas.asp": {
+      "start": "638",
+      "end": "639",
+      "precision": "year",
+      "circa": true,
+      "other_calendars": [
+        {
+          "calendar": "AH",
+          "text": "17 or 18"
+        }
+      ],
+      "from": "https://sourcebooks.fordham.edu/source/dols-plagueofamwas.asp",
+      "stated_as": "it struck severely the Arab army at `Amwas, ancient Emmaus, in 17/638 or 18/639"
+    }
+  },
+  "ISL-SUN-021": {
+    "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.files.ethz.ch/isn/46623/MESV6-3.pdf"
+      ]
+    }
+  },
+  "ISL-SUN-022": {
+    "https://iris.who.int/bitstream/handle/10665/377960/9789240096745-eng.pdf#page=54": {
+      "start": "2019",
+      "precision": "year",
+      "from": "note",
+      "stated_as": "had consumed alcohol in the preceding year in 2019",
+      "circa": false
+    }
+  },
+  "ISL-SUN-023": {
+    "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise"
+      ]
+    }
+  },
+  "ISL-SUN-024": {
+    "https://www.nature.com/articles/s41586-021-03863-y": {
+      "precision": "era",
+      "circa": true,
+      "label": "approximately 400, 300, 200, 130–75 and 55 thousand years ago",
+      "from": "https://www.nature.com/articles/s41586-021-03863-y",
+      "stated_as": "coinciding with brief ‘green’ windows of reduced aridity approximately 400, 300, 200, 130–75 and 55 thousand years ago"
+    },
+    "https://www.nature.com/articles/s43247-025-02224-1": {
+      "precision": "era",
+      "circa": true,
+      "label": "Holocene Humid Period",
+      "from": "https://www.nature.com/articles/s43247-025-02224-1",
+      "stated_as": "During the peak of the Holocene Humid Period or before, intense rainfall reactivated alluvial floodplains"
+    }
+  },
+  "ISL-SUN-025": {
+    "https://doi.org/10.1017/S0020743807002553": {
+      "start": "1979-11",
+      "precision": "month",
+      "from": "https://doi.org/10.1017/S0020743807002553",
+      "stated_as": "The storming of the Mecca mosque by Juhayman al-ʿUtaybi and his fellow rebels in November 1979",
+      "circa": false
+    }
+  },
+  "ISL-SUN-037": {
+    "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+      ]
+    }
+  },
+  "ISL-SUN-044": {
+    "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.iranicaonline.org/articles/dajjal-the-great-deceiver-in-islamic-tradition-the-maleficent-figure-gifted-with-supernatural-powers-whose-advent-and-bri/"
+      ]
+    }
+  }
+}

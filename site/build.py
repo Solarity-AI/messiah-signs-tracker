@@ -14,9 +14,13 @@ import shutil
 import unicodedata
 from pathlib import Path
 
+import sys
+
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "pipeline"))
+from event_dates import NOT_STATED, format_event_date, quotes_of  # noqa: E402
 DIST = ROOT / "site" / "dist"
 DOMAIN = "messiah-signs.solarityai.com"
 
@@ -105,6 +109,44 @@ def vchip(v: str) -> str:
     return f'<span class="vchip {cls}">{e(label)}</span>'
 
 
+def dchip(ed: dict | None) -> str:
+    """When the evidence item's event happened, as its note or source states it."""
+    text = format_event_date(ed)
+    stated = bool(ed) and not ed.get("not_stated")
+    title = (f'As stated in the {"note" if ed["from"] == "note" else "source"}: “{" … ".join(quotes_of(ed))}”' if stated
+             else "Neither the note nor the cited source states when this happened")
+    return (f'<span class="dchip{"" if stated else " dchip-none"}" title="{e(title)}">'
+            f'<span aria-hidden="true">📅</span> {"<span class=sep> · </span>".join(f"<span>{e(t)}</span>" for t in text.split(" · "))}</span>')
+
+
+def when_line(s: dict) -> str:
+    """The sign's dated events, each once, in order; never merged into 1 range across different events."""
+    dates = [x.get("event_date") for x in s["evidence"]]
+    stated = sorted({format_event_date(d): d for d in dates if d and not d.get("not_stated")}.items(),
+                    key=lambda kv: (int(kv[1]["start"].lstrip("-").split("-")[0]) * (-1 if kv[1]["start"].startswith("-") else 1)
+                                    if kv[1].get("start") else 99999))
+    if stated:
+        body = '<span class="sep"> · </span>'.join(
+            f'<span class="wd">{"<span class=sep> · </span>".join(f"<span>{e(p)}</span>" for p in t.split(" · "))}</span>'
+            for t, _ in stated)
+    elif any(d and d.get("checked") for d in dates):
+        body = f'<span class="none">{NOT_STATED} in the sources</span>'
+    elif s["evidence"]:
+        body = '<span class="none">date not checked yet</span>'
+    else:
+        body = '<span class="none">no evidence listed yet</span>'
+    # Only a matched event answers "when"; for other statuses the dates belong to the evidence, not to the sign.
+    label = "When" if s["status"] in ("documented", "partial", "trend", "disputed") else "Evidence dated"
+    return f'<p class="when"><b><span aria-hidden="true">📅</span> {label}</b> {body}</p>'
+
+
+def stated_as(ed: dict | None) -> str:
+    if not ed or ed.get("not_stated"):
+        return ""
+    where = "the note" if ed["from"] == "note" else "the source"
+    return f'<small class="asstated">“{e(" … ".join(quotes_of(ed)))}” ({where})</small>'
+
+
 def sign_href(s: dict, root: str = "") -> str:
     return f'{root}sign/{s["id"]}.html'
 
@@ -123,11 +165,12 @@ def sign_card(s: dict) -> str:
         f'{vchip(q.get("verification", "not_checked"))}</blockquote>'
         for q in s["quotes"]
     )
-    ev = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>: {e(x["claim"])}</li>' for x in s["evidence"])
+    ev = "".join(f'<li>{dchip(x.get("event_date"))}<span><a href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>: '
+                 f'{e(x["claim"])}</span></li>' for x in s["evidence"])
     return (
         f'<details class="sign"><summary><span class="sign-title">{e(s["title"])}</span>{chip(s["status"])}</summary>'
         f'<div class="sign-body"><p class="sum">{e(s.get("summary", ""))}</p>{quotes}<p class="reason">{e(s["status_reason"])}</p>'
-        f'{"<h4>Evidence</h4><ul>" + ev + "</ul>" if ev else ""}'
+        f'{"<h4>Evidence</h4><ul class=" + chr(34) + "evlist" + chr(34) + ">" + ev + "</ul>" if ev else ""}'
         f'<p class="open-page"><a href="{sign_href(s)}">Open the page for this sign →</a></p></div></details>'
     )
 
@@ -268,7 +311,8 @@ def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
         for q in s["quotes"]
     )
     ev = "".join(
-        f'<tr><td><a href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>{"<small>" + e(x["date"]) + "</small>" if x.get("date") else ""}</td>'
+        f'<tr><td>{dchip(x.get("event_date"))}{stated_as(x.get("event_date"))}</td>'
+        f'<td><a href="{e(x["url"])}" rel="noopener">{e(x["source"])}</a>{"<small>published " + e(x["date"]) + "</small>" if x.get("date") else ""}</td>'
         f'<td>{e(x["claim"])}</td></tr>'
         for x in s["evidence"]
     )
@@ -288,12 +332,13 @@ def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
   <p class="eyebrow">{e(t['name'])}{" · " + e(CATEGORY[cat]) if cat in CATEGORY else ""} · {e(s['id'])}</p>
   <h1>{e(s['title'])}</h1>
   <p class="chips">{chip(code)}{vchip(check)}</p>
+  {when_line(s)}
   {f'<p class="lede">{e(s["summary"])}</p>' if s.get("summary") else ""}
 </section>
 <section class="prose">
 <div class="card"><h2>Status: {e(label)}</h2><p class="hint">{e(desc)}.</p><p class="reason">{e(s['status_reason'])}</p></div>
 <div class="card" style="--accent:{accent}"><h2>What the texts say</h2>{quotes}</div>
-<div class="card"><h2>Evidence</h2>{f'<table><thead><tr><th>Source</th><th>What it records</th></tr></thead><tbody>{ev}</tbody></table>' if ev else '<p class="hint">No evidence source is listed for this sign yet.</p>'}</div>
+<div class="card"><h2>Evidence</h2>{f'<table class="evtable"><thead><tr><th>When it happened</th><th>Source</th><th>What it records</th></tr></thead><tbody>{ev}</tbody></table>' if ev else '<p class="hint">No evidence source is listed for this sign yet.</p>'}</div>
 <div class="card"><h2>Review</h2><table><tbody>{review}</tbody></table></div>
 </section>
 <nav class="pager" aria-label="Other signs of {e(t['name'])}">{trail}</nav>"""

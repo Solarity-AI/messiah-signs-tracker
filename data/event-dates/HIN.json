@@ -1,0 +1,226 @@
+{
+  "HIN-001": {
+    "https://www.cdamm.org/articles/hinduism": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.cdamm.org/articles/hinduism"
+      ]
+    }
+  },
+  "HIN-002": {
+    "https://www.nature.com/articles/s41586-023-06137-x": {
+      "start": "1949",
+      "end": "2019",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.nature.com/articles/s41586-023-06137-x",
+      "stated_as": "These items were administered over a 70-year span from 1949 to 2019."
+    }
+  },
+  "HIN-003": {
+    "https://www.justice.gov/archives/opa/pr/us-forfeits-over-480-million-stolen-former-nigerian-dictator-largest-forfeiture-ever-obtained": {
+      "start": "2014-08-06",
+      "precision": "day",
+      "circa": false,
+      "from": "https://www.justice.gov/archives/opa/pr/us-forfeits-over-480-million-stolen-former-nigerian-dictator-largest-forfeiture-ever-obtained",
+      "stated_as": "after a judgment was entered on Aug. 6, 2014, by U.S. District Judge John D. Bates"
+    }
+  },
+  "HIN-004": {
+    "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48": {
+      "start": "1880",
+      "end": "1890",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+      "stated_as": "Kalki the Tenth and Last Incarnation of Vishnu 1880-1890, Kolkata, India."
+    }
+  },
+  "HIN-005": {
+    "https://academic.oup.com/reference/62357/reference-article-abstract/554510780": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://academic.oup.com/reference/62357/reference-article-abstract/554510780"
+      ],
+      "unreadable": "403 bot wall, 264 chars"
+    }
+  },
+  "HIN-006": {
+    "https://ich.unesco.org/doc/src/00010-EN.pdf#page=24": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://ich.unesco.org/doc/src/00010-EN.pdf#page=24"
+      ]
+    }
+  },
+  "HIN-007": {
+    "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018GL081477": {
+      "start": "1876",
+      "end": "1877",
+      "precision": "year",
+      "circa": false,
+      "from": "note",
+      "stated_as": "links the Indian famines of 1876 and 1877 to drought"
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5146412/": {
+      "start": "1877",
+      "precision": "year",
+      "circa": false,
+      "from": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5146412/",
+      "stated_as": "Fifteenth Annual Report of the Sanitary Commissioner for Madras, for 1877"
+    }
+  },
+  "HIN-008": {
+    "https://egyankosh.ac.in/bitstream/123456789/73308/1/Unit-9.pdf#page=8": {
+      "start": "1332",
+      "end": "1334",
+      "precision": "year",
+      "circa": true,
+      "from": "note",
+      "stated_as": "during Muhammad Tughlaq’s revenue campaigns in northern India around 1332–1334"
+    }
+  },
+  "HIN-009": {
+    "https://pubmed.ncbi.nlm.nih.gov/31819209/": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://pubmed.ncbi.nlm.nih.gov/31819209/"
+      ]
+    }
+  },
+  "HIN-010": {
+    "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud": {
+      "start": "2009-01",
+      "precision": "month",
+      "label": "the fraud came to light",
+      "stated_as": "shortly after the fraud came to light in January 2009",
+      "circa": false,
+      "from": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud"
+    }
+  },
+  "HIN-011": {
+    "https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html": {
+      "start": "1910",
+      "precision": "century",
+      "circa": false,
+      "from": "note",
+      "stated_as": "Records from early twentieth-century Bihar describe Yadavs adopting the sacred thread"
+    }
+  },
+  "HIN-012": {
+    "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf#page=20": {
+      "start": "2022-07-01",
+      "precision": "day",
+      "circa": false,
+      "from": "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf#page=20",
+      "stated_as": "There are 149 million persons aged 60 years and above in 2022 (as on 1 July)"
+    }
+  },
+  "HIN-013": {
+    "https://www.astro.com/swisseph/slae/2000/slae_2014d.pdf?nho2=41#page=8": {
+      "start": "2014-07-27",
+      "precision": "day",
+      "circa": false,
+      "time": "00:00 UT",
+      "from": "note",
+      "stated_as": "At 00:00 UT on July 27, 2014, the Lahiri sidereal table puts the Sun at 9°51′"
+    },
+    "https://ignca.gov.in/Asi_data/34958.pdf#page=39": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://ignca.gov.in/Asi_data/34958.pdf#page=39"
+      ],
+      "unreadable": "PDF text layer empty: only page markers, no text"
+    }
+  },
+  "HIN-014": {
+    "https://academic.oup.com/book/36132/chapter/313701957": {
+      "start": "750",
+      "precision": "century",
+      "circa": false,
+      "from": "note",
+      "stated_as": "Hudson identifies panels at eighth-century Kanchipuram as depicting Kalki"
+    }
+  },
+  "HIN-015": {
+    "https://assets.cambridge.org/97805218/77282/excerpt/9780521877282_excerpt.htm": {
+      "start": "1190",
+      "end": "1550",
+      "precision": "century",
+      "circa": false,
+      "from": "https://assets.cambridge.org/97805218/77282/excerpt/9780521877282_excerpt.htm",
+      "stated_as": "The basic principles, however, of that law from the late twelfth century into the sixteenth were deceptively simple: (1) Present consent freely exchanged between a man and a woman capable of marriage makes a marriage"
+    },
+    "https://www.gutenberg.org/files/42239/42239-h/42239-h.htm": {
+      "start": "1469",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.gutenberg.org/files/42239/42239-h/42239-h.htm",
+      "stated_as": "This letter has reference to the contract of marriage between Richard Calle and Margery Paston in 1469."
+    }
+  },
+  "HIN-016": {
+    "https://www.journals.uchicago.edu/doi/abs/10.1086/713728": {
+      "start": "1999",
+      "end": "2014",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
+      "stated_as": "We construct a data set of Supreme Court of India cases involving the government for 1999–2014."
+    }
+  },
+  "HIN-017": {
+    "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48": {
+      "start": "1880",
+      "end": "1890",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+      "stated_as": "Kalki the Tenth and Last Incarnation of Vishnu 1880-1890, Kolkata, India."
+    }
+  },
+  "HIN-018": {
+    "https://doi.org/10.1126/science.adg6006": {
+      "start": "1960",
+      "end": "2020",
+      "precision": "year",
+      "circa": false,
+      "from": "https://doi.org/10.1126/science.adg6006",
+      "stated_as": "across 5025 assemblage time series spanning 1960 to 2020"
+    }
+  },
+  "HIN-019": {
+    "https://www.iipsindia.ac.in/sites/default/files/63_UnderstandingElderAbuseinIndia.pdf": {
+      "start": "2017",
+      "end": "2018",
+      "precision": "year",
+      "circa": false,
+      "from": "https://www.iipsindia.ac.in/sites/default/files/63_UnderstandingElderAbuseinIndia.pdf",
+      "stated_as": "the first wave of the LASI, conducted in 2017–2018"
+    }
+  },
+  "HIN-020": {
+    "https://www.oecd.org/en/publications/2024/07/oecd-fao-agricultural-outlook-2024-2033_e173f332/full-report/component-11.html": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://www.oecd.org/en/publications/2024/07/oecd-fao-agricultural-outlook-2024-2033_e173f332/full-report/component-11.html"
+      ]
+    }
+  },
+  "HIN-045": {
+    "https://academic.oup.com/reference/62357/reference-article-abstract/554510780": {
+      "not_stated": true,
+      "checked": [
+        "note",
+        "https://academic.oup.com/reference/62357/reference-article-abstract/554510780"
+      ],
+      "unreadable": "publisher abstract page behind a bot wall"
+    }
+  }
+}

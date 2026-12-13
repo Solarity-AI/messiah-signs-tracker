@@ -31,13 +31,28 @@
         "claim": "Zedekiah’s reign ended in 586 BCE; Babylonian tablets attest to the exiled royal family, not to its return to power.",
         "source": "University of Iowa, Bible & Archaeology",
         "url": "https://bam.sites.uiowa.edu/faq/who-was-final-king-of-judah",
-        "date": "2022-02-15"
+        "date": "2022-02-15",
+        "event_date": {
+          "start": "-586",
+          "precision": "year",
+          "circa": false,
+          "from": "https://bam.sites.uiowa.edu/faq/who-was-final-king-of-judah",
+          "stated_as": "Nebuchadnezzar II destroyed Jerusalem and Solomon’s Temple in 586 BCE"
+        }
       },
       {
         "claim": "Voss distinguishes the ancient anointed kings from the later Jewish expectation of a future Davidic ruler.",
         "source": "Rebekka Voss, Oxford Bibliographies in Jewish Studies",
         "url": "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false",
-        "date": "2013"
+        "date": "2013",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false"
+          ],
+          "unreadable": "403 login/bot wall, 264 chars"
+        }
       }
     ],
     "review": {
@@ -80,13 +95,29 @@
         "claim": "Spar distinguishes accounts of return from Babylonian archival evidence that Judean communities continued living there under Persian rule.",
         "source": "Ira Spar, Metropolitan Museum of Art",
         "url": "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora",
-        "date": "2013-07-19"
+        "date": "2013-07-19",
+        "event_date": {
+          "start": "-454",
+          "end": "-403",
+          "precision": "year",
+          "circa": true,
+          "from": "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora",
+          "stated_as": "Dating between about 454 and 403 b.c. (approximately 150 years after the beginning of the exile), the documents describe the business activities of the well-to-do Murashu family"
+        }
       },
       {
         "claim": "Pew estimates that Israel’s foreign-born Jewish population grew from 1.3 million in 1990 to 1.5 million in 2020; it also documents migration to other countries and out of Israel.",
         "source": "Pew Research Center",
         "url": "https://www.pewresearch.org/religion/2024/08/19/jewish-migrants-around-the-world/",
-        "date": "2024-08-19"
+        "date": "2024-08-19",
+        "event_date": {
+          "start": "1990",
+          "end": "2020",
+          "precision": "year",
+          "circa": false,
+          "from": "note",
+          "stated_as": "Israel’s foreign-born Jewish population grew from 1.3 million in 1990 to 1.5 million in 2020"
+        }
       }
     ],
     "review": {
@@ -129,13 +160,28 @@
         "claim": "Bourgel distinguishes the destruction of the Second Temple from later hopes for its restoration and examines how those hopes may appear on revolt-era coins.",
         "source": "Jonathan Bourgel, Harvard Theological Review",
         "url": "https://doi.org/10.1017/S0017816024000099",
-        "date": "2024"
+        "date": "2024",
+        "event_date": {
+          "start": "132",
+          "end": "135",
+          "precision": "year",
+          "circa": true,
+          "from": "https://doi.org/10.1017/S0017816024000099",
+          "stated_as": "The Second Jewish Revolt against Rome (132–135/6 CE) led to the emergence of a short-lived independent Jewish state"
+        }
       },
       {
         "claim": "Reporting from Jerusalem identifies the Western Wall prayer site as a surviving part of the former Temple complex, not a rebuilt sanctuary.",
         "source": "Associated Press",
         "url": "https://apnews.com/article/israel-passover-prayer-jerusalem-blessing-b1f34bcf1c7f7e3be336c2200ba1011d",
-        "date": "2025-04-16"
+        "date": "2025-04-16",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://apnews.com/article/israel-passover-prayer-jerusalem-blessing-b1f34bcf1c7f7e3be336c2200ba1011d"
+          ]
+        }
       }
     ],
     "review": {
@@ -178,7 +224,14 @@
         "claim": "UCDP counted eight interstate armed conflicts in 2025 and distinguishes that figure from its broader count of 65 conflicts involving a state on at least one side.",
         "source": "Uppsala Conflict Data Program, Uppsala University",
         "url": "https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states",
-        "date": "2026-06-09"
+        "date": "2026-06-09",
+        "event_date": {
+          "start": "2025",
+          "precision": "year",
+          "circa": false,
+          "from": "note",
+          "stated_as": "UCDP counted eight interstate armed conflicts in 2025"
+        }
       }
     ],
     "review": {
@@ -221,13 +274,28 @@
         "claim": "Schiffman identifies humanity’s recognition of Israel’s God as a messianic expectation in rabbinic Judaism.",
         "source": "Lawrence Schiffman, The Cambridge History of Judaism",
         "url": "https://doi.org/10.1017/CHOL9780521772488.042",
-        "date": "2006"
+        "date": "2006",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://doi.org/10.1017/CHOL9780521772488.042"
+          ],
+          "unreadable": "Cambridge chapter landing page, first paragraph only"
+        }
       },
       {
         "claim": "Pew explains that its global religious population estimates principally measure affiliation, which does not necessarily correspond to belief or practice.",
         "source": "Pew Research Center",
         "url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/",
-        "date": "2025-06-09"
+        "date": "2025-06-09",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/"
+          ]
+        }
       }
     ],
     "review": {
@@ -270,7 +338,15 @@
         "claim": "Daniel Matt traces rabbinic accounts of encounters with Elijah and a medieval Passover custom of opening the door in anticipation of his arrival.",
         "source": "Brandeis University, interview with Daniel C. Matt",
         "url": "https://www.brandeis.edu/jewish-experience/holidays-religious-traditions/2022/march/elijah-passover-matt.html",
-        "date": "2022-03-30"
+        "date": "2022-03-30",
+        "event_date": {
+          "start": "1050",
+          "precision": "century",
+          "circa": false,
+          "label": "11th century",
+          "from": "https://www.brandeis.edu/jewish-experience/holidays-religious-traditions/2022/march/elijah-passover-matt.html",
+          "stated_as": "It wasn't even until the 11th century that the Passover tradition of welcoming Elijah appears in the historical record."
+        }
       }
     ],
     "review": {
@@ -304,13 +380,29 @@
         "claim": "The U.S. recognition statement records the proclamation of the new state and recognition of its provisional government on May 14, 1948.",
         "source": "U.S. National Archives",
         "url": "https://www.archives.gov/milestone-documents/press-release-announcing-us-recognition-of-israel",
-        "date": "1948-05-14"
+        "date": "1948-05-14",
+        "event_date": {
+          "start": "1948-05-14",
+          "precision": "day",
+          "circa": false,
+          "time": "midnight",
+          "from": "https://www.archives.gov/milestone-documents/press-release-announcing-us-recognition-of-israel",
+          "stated_as": "At midnight on May 14, 1948, the Provisional Government of Israel proclaimed a new State of Israel. On that same date, the United States recognized"
+        }
       },
       {
         "claim": "Ravitzky documents Orthodox positions ranging from an understanding of the state as an agent of redemption to rejection of that interpretation.",
         "source": "Aviezer Ravitzky, University of Chicago Press",
         "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3627929.html",
-        "date": "1996"
+        "date": "1996",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3627929.html"
+          ],
+          "unreadable": "publisher book description only (4982 chars)"
+        }
       }
     ],
     "review": {
@@ -344,7 +436,15 @@
         "claim": "The Famine Review Committee classified famine in Zamzam, Abu Shouk and Al Salam camps and in the Western Nuba Mountains during October–November 2024.",
         "source": "Integrated Food Security Phase Classification, Famine Review Committee",
         "url": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/",
-        "date": "2024"
+        "date": "2024",
+        "event_date": {
+          "start": "2024-10",
+          "end": "2024-11",
+          "precision": "month",
+          "circa": false,
+          "from": "note",
+          "stated_as": "classified famine in Zamzam, Abu Shouk and Al Salam camps and in the Western Nuba Mountains during October–November 2024"
+        }
       }
     ],
     "review": {
@@ -387,7 +487,14 @@
         "claim": "Amati and Freud-Kandel trace the connection between repentance and redemption and distinguish the competing rabbinic accounts of that connection.",
         "source": "Ghila Amati and Miri Freud-Kandel, St Andrews Encyclopaedia of Theology",
         "url": "https://www.saet.ac.uk/Judaism/Teshuva",
-        "date": "2024-07-04"
+        "date": "2024-07-04",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.saet.ac.uk/Judaism/Teshuva"
+          ]
+        }
       }
     ],
     "review": {
@@ -430,7 +537,14 @@
         "claim": "Lee compares proposed identifications of Gog and argues that the figure combines literary features of several ancient powers rather than identifying one contemporary enemy.",
         "source": "Lydia Lee, HTS Theological Studies",
         "url": "https://hts.org.za/index.php/hts/article/view/4541/9541",
-        "date": "2017-06-08"
+        "date": "2017-06-08",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://hts.org.za/index.php/hts/article/view/4541/9541"
+          ]
+        }
       }
     ],
     "review": {
@@ -464,7 +578,15 @@
         "claim": "Collins identifies Daniel 12 as an explicit Jewish text about individual resurrection and situates the vision in the persecution associated with the Maccabean revolt.",
         "source": "John Collins, Religions",
         "url": "https://www.mdpi.com/2077-1444/10/4/233",
-        "date": "2019-03-28"
+        "date": "2019-03-28",
+        "event_date": {
+          "start": "-168",
+          "end": "-164",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.mdpi.com/2077-1444/10/4/233",
+          "stated_as": "the persecution of the people of Judea by the Syrian king Antiochus Epiphanes in the years 168–164 BCE, which gave rise to the Maccabean revolt"
+        }
       }
     ],
     "review": {
@@ -498,7 +620,14 @@
         "claim": "Limor traces how interpreters and pilgrims associated an actual Jerusalem valley with Joel’s vision, while distinguishing that tradition from certainty about Joel’s intended location.",
         "source": "Ora Limor, Between Jerusalem and Europe, Brill",
         "url": "https://www.openu.ac.il/personal_sites/download/ora-limor/Bartal_Vorholt.pdf",
-        "date": "2015"
+        "date": "2015",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.openu.ac.il/personal_sites/download/ora-limor/Bartal_Vorholt.pdf"
+          ]
+        }
       }
     ],
     "review": {
@@ -541,7 +670,15 @@
         "claim": "Kellner analyzes Maimonides’ figurative reading of Isaiah 11:6 as security among nations rather than a zoological prediction.",
         "source": "Menachem Kellner, Modern Judaism",
         "url": "https://doi.org/10.1093/mj/6.2.197",
-        "date": "1986"
+        "date": "1986",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://doi.org/10.1093/mj/6.2.197"
+          ],
+          "unreadable": "journal abstract page only (4646 chars)"
+        }
       }
     ],
     "review": {
@@ -584,7 +721,14 @@
         "claim": "A 2017 field study included commercial vineyards in the Upper Galilee at elevations of 710–830 metres.",
         "source": "David Helman and colleagues, Remote Sensing",
         "url": "https://www.mdpi.com/2072-4292/10/10/1615",
-        "date": "2018-10-11"
+        "date": "2018-10-11",
+        "event_date": {
+          "start": "2017",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.mdpi.com/2072-4292/10/10/1615",
+          "stated_as": "one experimental vineyard in Israel during the 2017 growing season"
+        }
       }
     ],
     "review": {
@@ -618,7 +762,15 @@
         "claim": "Researchers found recurring perceptions of moral decline across at least 60 nations, while respondents’ assessments of their contemporaries did not show a corresponding decline over time.",
         "source": "Adam Mastroianni and Daniel Gilbert, Nature",
         "url": "https://www.nature.com/articles/s41586-023-06137-x",
-        "date": "2023"
+        "date": "2023",
+        "event_date": {
+          "start": "1949",
+          "end": "2019",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.nature.com/articles/s41586-023-06137-x",
+          "stated_as": "These items were administered over a 70-year span from 1949 to 2019."
+        }
       }
     ],
     "review": {
@@ -661,13 +813,29 @@
         "claim": "Voss situates calamities preceding redemption within the Jewish tradition of messianic birth pangs and distinguishes that expectation from attempts to date redemption.",
         "source": "Rebekka Voss, Oxford Bibliographies in Jewish Studies",
         "url": "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false",
-        "date": "2013"
+        "date": "2013",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false"
+          ],
+          "unreadable": "403 login/bot wall, 264 chars"
+        }
       },
       {
         "claim": "The famine review documents both severe hunger and armed conflict in Sudan, not the seven-year sequence in Sanhedrin.",
         "source": "Integrated Food Security Phase Classification, Famine Review Committee",
         "url": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/",
-        "date": "2024"
+        "date": "2024",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-117/en/"
+          ],
+          "unreadable": "403 bot wall, 263 chars"
+        }
       }
     ],
     "review": {
@@ -701,7 +869,14 @@
         "claim": "NASA photographed the red lunar eclipse of March 14, 2025, and explains the color as sunlight filtered through Earth’s atmosphere.",
         "source": "NASA",
         "url": "https://www.nasa.gov/image-article/blood-moon-lunar-eclipse/",
-        "date": "2025-03-14"
+        "date": "2025-03-14",
+        "event_date": {
+          "start": "2025-03-14",
+          "precision": "day",
+          "circa": false,
+          "from": "https://www.nasa.gov/image-article/blood-moon-lunar-eclipse/",
+          "stated_as": "Sandusky, OH on March 14, 2025"
+        }
       }
     ],
     "review": {
@@ -744,7 +919,14 @@
         "claim": "AP reported that more than 1,400 evangelical Christians gathered in Jerusalem for Sukkot in October 2025 as participants in an organized festival, not as survivors of the battle described by Zechariah.",
         "source": "Associated Press",
         "url": "https://apnews.com/article/israel-hamas-war-ceasefire-evangelical-christians-00fff736eb6fdb37b23d1c327f12a81e",
-        "date": "2025"
+        "date": "2025",
+        "event_date": {
+          "start": "2025-10",
+          "precision": "month",
+          "circa": false,
+          "from": "note",
+          "stated_as": "gathered in Jerusalem for Sukkot in October 2025"
+        }
       }
     ],
     "review": {
@@ -778,13 +960,34 @@
         "claim": "Voss identifies Messiah son of Joseph as a forerunner in some Jewish traditions, rather than another name for the Davidic Messiah.",
         "source": "Rebekka Voss, Oxford Bibliographies in Jewish Studies",
         "url": "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false",
-        "date": "2013"
+        "date": "2013",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://academic.oup.com/reference/62376/reference-article-abstract/554965770?login=false"
+          ],
+          "unreadable": "403 login/bot wall, 264 chars"
+        }
       },
       {
         "claim": "Lau traces how Rabbi Abraham Isaac Kook used this mourning tradition in a eulogy after Theodor Herzl’s death in 1904, documenting a later use of the text.",
         "source": "Benny Lau, The Jerusalem Post; archived by the University of Haifa",
         "url": "https://herzl.haifa.ac.il/images/Item_31267259_20191022091116.pdf",
-        "date": "2019-09-20"
+        "date": "2019-09-20",
+        "event_date": {
+          "start": "1904-07-03",
+          "precision": "day",
+          "other_calendars": [
+            {
+              "calendar": "AM",
+              "text": "20 Tamuz 5664"
+            }
+          ],
+          "stated_as": "20 Tamuz 5664 (July 3, 1904), Theodor Herzl died suddenly",
+          "circa": false,
+          "from": "https://herzl.haifa.ac.il/images/Item_31267259_20191022091116.pdf"
+        }
       }
     ],
     "review": {
@@ -827,13 +1030,27 @@
         "claim": "Drawing on Maccabean accounts, Gruen describes the prohibition of Temple offerings and introduction of pagan worship at the Jerusalem sanctuary in 167 BCE.",
         "source": "Erich S. Gruen, Hellenistic History and Culture, University of California Press",
         "url": "https://publishing.cdlib.org/ucpressebooks/public/book/hellenistic-history-and-culture.html",
-        "date": "1993"
+        "date": "1993",
+        "event_date": {
+          "precision": "era",
+          "circa": false,
+          "from": "https://publishing.cdlib.org/ucpressebooks/public/book/hellenistic-history-and-culture.html",
+          "stated_as": "The fateful day of the “abomination of desolation,” probably the introduction of a pagan altar into the Temple at Jerusalem, was the fifteenth day of Kislev, December of 167.",
+          "label": "the fifteenth day of Kislev, December of 167"
+        }
       },
       {
         "claim": "Collins distinguishes Daniel 11’s retelling of Hellenistic history in prophetic form from what its author expected to happen next.",
         "source": "John Collins, Religions",
         "url": "https://www.mdpi.com/2077-1444/10/4/233",
-        "date": "2019-03-28"
+        "date": "2019-03-28",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.mdpi.com/2077-1444/10/4/233"
+          ]
+        }
       }
     ],
     "review": {

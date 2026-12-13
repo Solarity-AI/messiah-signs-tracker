@@ -36,6 +36,8 @@ Each record carries exactly 1 status, its evidence (sources with links) and 1 ne
 
 5. Hadith grading follows the grading given in the source collection or a named scholar; the record names it. A weak (da'if) or fabricated (mawdu') hadith is listed only with its grading shown.
 
+6. Every evidence item shows when its event happened, only as its own note or its cited page states it. The record keeps the exact words that state the date and where they come from ("note" or the page's URL), and every year it shows must appear in those words (BCE only when they say BC or BCE). The precision stays as stated (day, month, year, decade, century or a named era), "c." marks an approximate date, and another calendar (AH, AM…) appears only when the source gives it; no date is converted or estimated. When neither states a date, the item says "date not stated". Checked dates live in `data/event-dates/<CODE>.json`, keyed by sign id and evidence URL, so they survive re-imports.
+
 ## 4. Wording rules
 
 - Present tense, third person, no adjectives that judge ("clearly", "miraculously", "sadly").

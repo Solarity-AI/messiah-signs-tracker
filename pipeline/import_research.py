@@ -15,9 +15,11 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 import yaml
+from jsonschema import Draft202012Validator
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import normalize, quote_matches  # noqa: E402
+from event_dates import check_event_date  # noqa: E402
+from validate import load_schema, normalize, quote_matches  # noqa: E402
 from research_sources import page_passages, page_work_names  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -177,7 +179,7 @@ def verification(quotes):
 
 
 def make_record(code, rid, sign, quotes, run, edits):
-    evidence = [{k: e[k] for k in ("claim", "source", "url", "date") if e.get(k)}
+    evidence = [{k: e[k] for k in ("claim", "source", "url", "date", "event_date") if e.get(k)}
                 for e in sign.get("evidence", []) if e.get("claim") and e.get("source")
                 and str(e.get("url", "")).startswith(("https://", "http://"))]
     for e in evidence:
@@ -259,6 +261,37 @@ def apply_audits(code, records):
         rec["review"]["claude_audit"] = stamp
 
 
+def apply_event_dates(code, records, flags):
+    """Give every evidence item an event_date: data/event-dates/<CODE>.json first (kept across re-imports,
+    keyed by sign id, then evidence URL), else the research run's own, else an explicit "not checked yet"."""
+    path = ROOT / "data" / "event-dates" / f"{code}.json"
+    saved = read(path) if path.exists() else {}
+    full = load_schema("sign.schema.json").schema
+    schema = Draft202012Validator({**full["properties"]["evidence"]["items"], "$defs": full["$defs"]})
+    by_id = {r["id"]: r for r in records}
+    for rid, dates in saved.items():
+        urls = {e["url"] for e in by_id.get(rid, {}).get("evidence", [])}
+        for url in set(dates) - urls:
+            flags.append(f"event-dates/{code}.json: {rid} {url} matches no evidence item; kept, not shown")
+    for rec in records:
+        for ev in rec["evidence"]:
+            for origin, value in (("event-dates", saved.get(rec["id"], {}).get(ev["url"])), ("research", ev.get("event_date"))):
+                if not value:
+                    continue
+                if origin == "research" and value.get("not_stated"):
+                    value = {"not_stated": True, "checked": ["research"]}
+                candidate = {**ev, "event_date": value}
+                problems = [x.message for x in schema.iter_errors(candidate)]
+                problems += check_event_date(value, (rec["status_reason"], ev["claim"]), ev["url"])
+                if problems:
+                    flags.append(f"{rec['id']}: event date from {origin} for {ev['url']} dropped: {problems[0]}")
+                    continue
+                ev["event_date"] = value
+                break
+            else:
+                ev["event_date"] = {"not_stated": True, "checked": []}
+
+
 def build(code):
     catalog = ROOT / "data" / "signs" / f"{code}.json"
     existing = read(catalog) if catalog.exists() else []
@@ -335,6 +368,7 @@ def build(code):
         rec["verification"] = verification(rec["quotes"])
     qualify_locators(result)
     apply_audits(code, result)
+    apply_event_dates(code, result, flags)
     return result, flags
 
 

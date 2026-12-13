@@ -31,7 +31,14 @@
         "claim": "Malandra traces both names and the lake tradition to the Younger Avesta; he identifies them as attributes of the expected savior, not of a historically identified person.",
         "source": "William W. Malandra, Encyclopaedia Iranica, “Saošyant”",
         "url": "https://www.iranicaonline.org/articles/saosyant/",
-        "date": "2000"
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/saosyant/"
+          ]
+        }
       }
     ],
     "review": {
@@ -74,13 +81,27 @@
         "claim": "Shaked distinguishes the resurrection led by the Saoshyant from the judgment that an individual soul undergoes after death.",
         "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
         "url": "https://www.iranicaonline.org/articles/eschatology-i/",
-        "date": "1998"
+        "date": "1998",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/eschatology-i/"
+          ]
+        }
       },
       {
         "claim": "Diogenes Laertius, reporting Theopompus in his prologue, §9, attributes belief in future immortal life to the Magi.",
         "source": "Diogenes Laertius, Lives of the Eminent Philosophers, Loeb edition",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Prologue%2A.html",
-        "date": "1925"
+        "date": "1925",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Prologue%2A.html"
+          ]
+        }
       }
     ],
     "review": {
@@ -123,7 +144,14 @@
         "claim": "Hinnells distinguishes the Avestan promise of renewal from the later account of the final sacrifice and drink.",
         "source": "John R. Hinnells, Encyclopaedia Iranica, “Iran iv. Myths and Legends”",
         "url": "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+          ]
+        }
       }
     ],
     "review": {
@@ -157,7 +185,14 @@
         "claim": "Shaked notes that accounts differ over whether Ahriman ceases to exist, while agreeing that he loses the power to cause harm.",
         "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
         "url": "https://www.iranicaonline.org/articles/eschatology-i/",
-        "date": "1998"
+        "date": "1998",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/eschatology-i/"
+          ]
+        }
       }
     ],
     "review": {
@@ -200,7 +235,14 @@
         "claim": "Shaked distinguishes the Gathic reference to metal from the Pahlavi account of a river crossed by humanity after judgment.",
         "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
         "url": "https://www.iranicaonline.org/articles/eschatology-i/",
-        "date": "1998"
+        "date": "1998",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/eschatology-i/"
+          ]
+        }
       }
     ],
     "review": {
@@ -234,7 +276,14 @@
         "claim": "Malandra distinguishes the two precursor figures from the last son, who bears the name Soshyant in this Pahlavi account.",
         "source": "William W. Malandra, Encyclopaedia Iranica, “Saošyant”",
         "url": "https://www.iranicaonline.org/articles/saosyant/",
-        "date": "2000"
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/saosyant/"
+          ]
+        }
       }
     ],
     "review": {
@@ -277,7 +326,15 @@
         "claim": "Eclipse and stellar-occultation observations spanning 720 BCE to 2015 CE give an average change in day length of about 1.8 milliseconds per century.",
         "source": "F. R. Stephenson, L. V. Morrison and C. Y. Hohenkerk, Proceedings of the Royal Society A",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/",
-        "date": "2016"
+        "date": "2016",
+        "event_date": {
+          "start": "-720",
+          "end": "2015",
+          "precision": "year",
+          "circa": false,
+          "from": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/",
+          "stated_as": "Measurement of the Earth's rotation: 720 BC to AD 2015"
+        }
       }
     ],
     "review": {
@@ -311,7 +368,14 @@
         "claim": "Boyce places Peshotan's expected intervention alongside Ushedar's, distinguishing it from the final Saoshyant's renovation.",
         "source": "Mary Boyce, Encyclopaedia Iranica, “Apocalyptic i”",
         "url": "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-i-in-zoroastrianism/",
-        "date": "1986"
+        "date": "1986",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-i-in-zoroastrianism/"
+          ]
+        }
       }
     ],
     "review": {
@@ -354,7 +418,14 @@
         "claim": "Hinnells identifies the winter and repopulation from Yima's enclosure as an episode in the savior chronology, while noting that accounts of this period differ.",
         "source": "John R. Hinnells, Encyclopaedia Iranica, “Iran iv. Myths and Legends”",
         "url": "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+          ]
+        }
       }
     ],
     "review": {
@@ -397,7 +468,14 @@
         "claim": "Hinnells locates the dragon's escape and Keresasp's return in the interval before the third savior.",
         "source": "John R. Hinnells, Encyclopaedia Iranica, “Iran iv. Myths and Legends”",
         "url": "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+          ]
+        }
       }
     ],
     "review": {
@@ -431,7 +509,14 @@
         "claim": "Plutarch, citing Theopompus in Isis and Osiris §47, records a Magian expectation that humanity would no longer need food; he does not report people living through such a period.",
         "source": "Plutarch, Moralia, Loeb edition",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47",
-        "date": "1936"
+        "date": "1936",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47"
+          ]
+        }
       }
     ],
     "review": {
@@ -465,7 +550,14 @@
         "claim": "Shaked places family recognition and the temporary separation of the righteous and wicked between resurrection and the ordeal of metal.",
         "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
         "url": "https://www.iranicaonline.org/articles/eschatology-i/",
-        "date": "1998"
+        "date": "1998",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/eschatology-i/"
+          ]
+        }
       }
     ],
     "review": {
@@ -499,7 +591,14 @@
         "claim": "Plutarch's Isis and Osiris §47 independently records the expectation of a level earth after the defeat of the evil power, rather than an observed change in terrain.",
         "source": "Plutarch, Moralia, Loeb edition",
         "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47",
-        "date": "1936"
+        "date": "1936",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html#47"
+          ]
+        }
       }
     ],
     "review": {
@@ -533,7 +632,14 @@
         "claim": "Daryaee compares the passage with accounts of the Abbasid revolt and reads it as a possible reflection of events known to the writers, while allowing other historical associations.",
         "source": "Touraj Daryaee, “Apocalypse Now: Zoroastrian Reflections on the Early Islamic Centuries,” Medieval Encounters",
         "url": "https://doi.org/10.1163/157006798X00115",
-        "date": "1998"
+        "date": "1998",
+        "event_date": {
+          "start": "747",
+          "precision": "year",
+          "circa": false,
+          "from": "note",
+          "stated_as": "The Abbasid movement arose in Khorasan in 747 CE"
+        }
       }
     ],
     "review": {
@@ -567,7 +673,14 @@
         "claim": "Boyce reports that most Iranian sacred fires went out in the six centuries after the Arab conquest and describes priests' efforts to preserve surviving fires.",
         "source": "Mary Boyce, Encyclopaedia Iranica, “Ātaš”",
         "url": "https://www.iranicaonline.org/articles/atas-fire/",
-        "date": "1987"
+        "date": "1987",
+        "event_date": {
+          "precision": "era",
+          "label": "after the Arab conquest",
+          "stated_as": "In Iran the spread of Islam after the Arab conquest led to the extinction of most sacred fires during the next 600 years",
+          "circa": false,
+          "from": "https://www.iranicaonline.org/articles/atas-fire/"
+        }
       }
     ],
     "review": {
@@ -601,13 +714,27 @@
         "claim": "NASA records a 1966 Leonid storm in which observers saw thousands of meteors per minute over a 15-minute interval.",
         "source": "NASA Science, “Leonids”",
         "url": "https://science.nasa.gov/solar-system/meteors-meteorites/leonids/",
-        "date": "2026-12-09"
+        "date": "2026-12-09",
+        "event_date": {
+          "start": "1966",
+          "precision": "year",
+          "circa": false,
+          "from": "https://science.nasa.gov/solar-system/meteors-meteorites/leonids/",
+          "stated_as": "Viewers in 1966 experienced a spectacular Leonid storm"
+        }
       },
       {
         "claim": "Hinnells distinguishes Vahram Varzavand and Peshotan from the savior Ushedar in this part of the narrative.",
         "source": "John R. Hinnells, Encyclopaedia Iranica, “Iran iv. Myths and Legends”",
         "url": "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+          ]
+        }
       }
     ],
     "review": {
@@ -650,7 +777,14 @@
         "claim": "FAO reported that Iran's 1999 wheat and barley production fell by 27% and 42%, respectively, compared with 1998.",
         "source": "Food and Agriculture Organization of the United Nations, Global Information and Early Warning System",
         "url": "https://www.fao.org/4/x7009e/pays/ira0004e.htm",
-        "date": "2000"
+        "date": "2000",
+        "event_date": {
+          "start": "1999",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.fao.org/4/x7009e/pays/ira0004e.htm",
+          "stated_as": "Below-normal rainfall follows a devastating drought in 1999 which seriously reduced domestic production of the main staples wheat and barley"
+        }
       }
     ],
     "review": {
@@ -684,13 +818,28 @@
         "claim": "Using 139 gauging stations with more than 30 years of records, Maghrebi and colleagues found declining mean annual flow in over 56% of the studied rivers at their stated significance threshold of p < 0.1.",
         "source": "Maghrebi et al., Elementa: Science of the Anthropocene",
         "url": "https://oulurepo.oulu.fi/handle/10024/45367",
-        "date": "2023"
+        "date": "2023",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://oulurepo.oulu.fi/handle/10024/45367"
+          ],
+          "unreadable": "repository abstract only, cut off; record years not in it"
+        }
       },
       {
         "claim": "The authors' analysis of measured discharge found declining flow in ten selected Zagros karst springs; these observations are distinct from the paper's future projections.",
         "source": "Ahmad Behrouj Peely et al., Sustainability",
         "url": "https://www.mdpi.com/2071-1050/16/3/1326",
-        "date": "2024-02-04"
+        "date": "2024-02-04",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.mdpi.com/2071-1050/16/3/1326"
+          ]
+        }
       }
     ],
     "review": {
@@ -724,7 +873,14 @@
         "claim": "Hinnells identifies family estrangement and loss of respect for truth as features of the text's picture of social disorder before the first savior.",
         "source": "John R. Hinnells, Encyclopaedia Iranica, “Iran iv. Myths and Legends”",
         "url": "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/",
-        "date": "2004"
+        "date": "2004",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/iran-iv-myths-and-legends/"
+          ]
+        }
       }
     ],
     "review": {
