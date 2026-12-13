@@ -53,11 +53,11 @@
     "summary": "Deuteronomy describes God gathering a scattered people after their return to God. Isaiah names both Israel and Judah and gives the gathering a worldwide scope.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Deuteronomy",
         "locator": "30:3",
         "text": "You will be brought together again from all the peoples where the ETERNAL your God has scattered you.",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en"
       },
       {
@@ -108,11 +108,11 @@
         "url": "https://mechon-mamre.org/p/pt/pt1237.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
         "locator": "11:4",
         "text": "built the Sanctuary on its site",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm"
       }
     ],
@@ -196,11 +196,11 @@
         "url": "https://mechon-mamre.org/p/pt/pt1011.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Zephaniah",
         "locator": "3:9",
         "text": "So that they all invoke GOD by name\nAnd render service with one accord.",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.sefaria.org/Zephaniah.3.9?lang2=en&no_applink=1&with=all"
       }
     ],
@@ -235,19 +235,19 @@
     "summary": "Malachi says Elijah will come before God’s day and reconcile parents and children. Maimonides reports that some sages place Elijah before the Messiah specifically, without making that sequence binding.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Malachi",
         "locator": "3:23-24",
         "text": "Lo, I will send the prophet Elijah to you before the coming of the awesome, fearful day of GOD.",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.sefaria.org/Malachi.3.23-24?with=Abarbanel"
       },
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
         "locator": "12:2",
         "text": "Some sages say that Elijah will come before the coming of Mashiach.",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm"
       }
     ],
@@ -261,7 +261,7 @@
         "date": "2022-03-30"
       }
     ],
-    "verification": "not_checked",
+    "verification": "unmatched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,

@@ -137,11 +137,11 @@
         "url": "https://vedabase.io/en/library/sb/12/2/19-20/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Kalki Purana",
         "locator": "3.28",
         "text": "the horse given by Lord Śiva.",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42"
       }
     ],
@@ -559,11 +559,11 @@
         "url": "https://vedabase.io/en/library/sb/12/2/38/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Kalki Purana",
         "locator": "3.44",
         "text": "King Devāpi of the Candra dynasty and King Maru",
-        "verification": "not_checked",
+        "verification": "unmatched",
         "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=46"
       }
     ],

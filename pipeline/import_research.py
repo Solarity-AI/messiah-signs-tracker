@@ -60,6 +60,11 @@ def main(code: str) -> int:
                     break
             if verification != "matched" and given:
                 verification, sid = "unmatched", given
+            elif verification != "matched":
+                # The cited page was saved but the quote is not on it word for word: say it differs, not "not checked".
+                web = next((c for c in sorted(pinned) if c.startswith("web-") and corpus[c]["entries"].get(p.get("url", ""))), None)
+                if web:
+                    verification, sid = "unmatched", web
             counts[verification] += 1
             q = {"source_id": sid, "work": p.get("work") or sid or "", "locator": locator or "?", "text": text, "verification": verification}
             if p.get("grading"):
