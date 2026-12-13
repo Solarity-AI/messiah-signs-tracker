@@ -8,20 +8,22 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/8/1/483/1",
+        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483) · “The scream, and the Sufyani, and the sinking (of the earth)”",
         "text": "The scream, and the Sufyani, and the sinking (of the earth)",
         "verification": "matched",
         "grading": "Hasan ka-l-sahih (good, comparable to sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
-        "url": "https://thaqalayn.com/hadith/8/1/483/1"
+        "url": "https://thaqalayn.com/hadith/8/1/483/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/483/1"
       },
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+        "locator": "Ch. 18, hadith 3",
         "text": "His army will attack Medina.",
         "verification": "matched",
         "grading": "Muwaththaq (reliably transmitted), Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 181–182.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
       }
     ],
     "status": "partial",
@@ -34,13 +36,13 @@
         "date": "2017"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-002",
@@ -51,20 +53,22 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/8/1/285/1",
+        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285) · “Al-Yamany (The Yemenite) comes forward”",
         "text": "Al-Yamany (The Yemenite) comes forward",
         "verification": "matched",
         "grading": "Sahih (sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
-        "url": "https://thaqalayn.com/hadith/8/1/285/1"
+        "url": "https://thaqalayn.com/hadith/8/1/285/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/285/1"
       },
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "locator": "Ch. 14, hadith 13, passage on the three banners",
         "text": "هي راية هدى لأنه يدعو إلى صاحبكم",
         "verification": "matched",
         "grading": "Riyad al-Hakim finds the individual chains in this group insufficient by his criteria, but regards their agreement on the Yamani as strong support; al-Thaqafa al-Mahdawiyya, pp. 182–183.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
     "status": "disputed",
@@ -83,13 +87,13 @@
         "date": "2023"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-003",
@@ -100,20 +104,22 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "locator": "Ch. 14, hadith 28",
         "text": "A caller will call out from the Heaven",
         "verification": "matched",
         "grading": "Muwaththaq, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 176.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       },
       {
         "source_id": "web-isl-shi",
         "work": "Kamal al-Din wa Tamam al-Ni'ma, al-Saduq",
-        "locator": "https://thaqalayn.com/hadith/39/2/54/8",
+        "locator": "Book 2, ch. 54, hadith 8 (Thaqalayn numbering)",
         "text": "And every community will hear it in its own language.",
         "verification": "matched",
         "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 179, report of Zurara.",
-        "url": "https://thaqalayn.com/hadith/39/2/54/8"
+        "url": "https://thaqalayn.com/hadith/39/2/54/8",
+        "corpus_locator": "https://thaqalayn.com/hadith/39/2/54/8"
       }
     ],
     "status": "not_testable",
@@ -126,13 +132,13 @@
         "date": "1986"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-004",
@@ -143,11 +149,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Nu'mani",
-        "locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "locator": "Ch. 14, hadith 29, question of Zurara ibn A'yan",
         "text": "the sinking of the desert with the army",
         "verification": "matched",
         "grading": "Muwaththaq, Jalal al-Din al-Saghir, 'Alamat al-zuhur, vol. 2, section 30, p. 385.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
     ],
     "status": "not_observed",
@@ -166,13 +173,13 @@
         "date": "2010"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-005",
@@ -183,20 +190,22 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/8/1/483/1",
+        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483) · “the killing of the pure soul (Al-Nafs Al-Zakkiyya)”",
         "text": "the killing of the pure soul (Al-Nafs Al-Zakkiyya)",
         "verification": "matched",
         "grading": "Hasan ka-l-sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
-        "url": "https://thaqalayn.com/hadith/8/1/483/1"
+        "url": "https://thaqalayn.com/hadith/8/1/483/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/483/1"
       },
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Tusi",
-        "locator": "https://thaqalayn.com/hadith/27/1/51/18",
+        "locator": "Book 1, ch. 51, hadith 18 (H 440)",
         "text": "ليس بين قيام القائم وبين قتل النفس الزكية إلا خمس عشره ليلة",
         "verification": "matched",
         "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 184. Muhammad al-Sadr cautions that the several versions trace back to one line of transmission.",
-        "url": "https://thaqalayn.com/hadith/27/1/51/18"
+        "url": "https://thaqalayn.com/hadith/27/1/51/18",
+        "corpus_locator": "https://thaqalayn.com/hadith/27/1/51/18"
       }
     ],
     "status": "disputed",
@@ -221,13 +230,13 @@
         "date": "2018"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-006",
@@ -238,11 +247,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/1/4/80/19",
+        "locator": "Vol. 1, book 4, ch. 80, hadith 19",
         "text": "will have two disappearances. One of them will be for a short time and the other for a longer time.",
         "verification": "matched",
         "grading": "Muwaththaq, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 4:52; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 1:40.",
-        "url": "https://thaqalayn.com/hadith/1/4/80/19"
+        "url": "https://thaqalayn.com/hadith/1/4/80/19",
+        "corpus_locator": "https://thaqalayn.com/hadith/1/4/80/19"
       }
     ],
     "status": "not_testable",
@@ -255,13 +265,13 @@
         "date": "2007"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-007",
@@ -272,11 +282,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/1/4/80/7",
+        "locator": "Vol. 1, book 4, ch. 80, hadith 7",
         "text": "He will be al-Mahdi who will fill the earth with justice and fairness after its being filled with suffering and injustice.",
         "verification": "matched",
         "grading": "Majhul (an unidentified or unestablished transmitter), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 4:42. This grades the particular report, not every version of the saying.",
-        "url": "https://thaqalayn.com/hadith/1/4/80/7"
+        "url": "https://thaqalayn.com/hadith/1/4/80/7",
+        "corpus_locator": "https://thaqalayn.com/hadith/1/4/80/7"
       }
     ],
     "status": "not_testable",
@@ -289,13 +300,13 @@
         "date": "1998"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "moral"
+    "category": "moral",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-008",
@@ -306,11 +317,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/8/1/285/1",
+        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285) · “When the children of Al-Abbas differ regarding their authority”",
         "text": "When the children of Al-Abbas differ regarding their authority",
         "verification": "matched",
         "grading": "Sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
-        "url": "https://thaqalayn.com/hadith/8/1/285/1"
+        "url": "https://thaqalayn.com/hadith/8/1/285/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/285/1"
       }
     ],
     "status": "partial",
@@ -323,13 +335,13 @@
         "date": "2009"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-009",
@@ -340,11 +352,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba, al-Tusi",
-        "locator": "https://thaqalayn.com/hadith/27/1/51/21",
+        "locator": "Book 1, ch. 51, hadith 21 (H 443)",
         "text": "There will be three appearances in one year, one month and one day – the Sufyani, the Khurasani and the Yamani.",
         "verification": "matched",
         "grading": "Riyad al-Hakim finds the chain insufficient under his criteria and does not count the Khurasani among securely established signs; al-Thaqafa al-Mahdawiyya, pp. 183, 186–189.",
-        "url": "https://thaqalayn.com/hadith/27/1/51/21"
+        "url": "https://thaqalayn.com/hadith/27/1/51/21",
+        "corpus_locator": "https://thaqalayn.com/hadith/27/1/51/21"
       }
     ],
     "status": "not_observed",
@@ -357,13 +370,13 @@
         "date": "1986"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-010",
@@ -374,11 +387,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Irshad, al-Mufid",
-        "locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+        "locator": "Chapter on the Twelfth Imam, opening list of signs, paragraph beginning “It will rise from the west”",
         "text": "black standards will advance from Khurasan",
         "verification": "matched",
         "grading": "Not applicable: al-Mufid’s own summary, not an individually transmitted hadith.",
-        "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
+        "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+        "corpus_locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
       }
     ],
     "status": "documented",
@@ -391,13 +405,13 @@
         "date": "2022"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "political"
+    "category": "political",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-011",
@@ -408,11 +422,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "https://thaqalayn.com/hadith/8/1/258/1",
+        "locator": "Vol. 8, book 1, ch. 258, hadith 1 (al-Rawda 258)",
         "text": "A solar eclipse in the middle of the Month of Ramadhan, and the lunar (eclipse) at the end of it",
         "verification": "matched",
         "grading": "Da'if (weak), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:131. The paired sign is also recorded in al-Mufid’s list.",
-        "url": "https://thaqalayn.com/hadith/8/1/258/1"
+        "url": "https://thaqalayn.com/hadith/8/1/258/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/258/1"
       }
     ],
     "status": "not_observed",
@@ -431,13 +446,13 @@
         "date": "1986"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-012",
@@ -448,11 +463,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Irshad, al-Mufid",
-        "locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+        "locator": "Chapter on the Twelfth Imam, opening list of signs, sentence following the sun standing still",
         "text": "It will rise from the west",
         "verification": "matched",
         "grading": "Not applicable: al-Mufid’s own summary.",
-        "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
+        "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+        "corpus_locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
       }
     ],
     "status": "not_observed",
@@ -465,13 +481,13 @@
         "date": "2021-01-22"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "cosmic"
+    "category": "cosmic",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-013",
@@ -482,11 +498,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Irshad, al-Mufid",
-        "locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+        "locator": "Chapter on the Twelfth Imam, opening list of signs, paragraph beginning “The bridge next to Karkh”",
         "text": "locusts will appear at their usual times and at times not usual",
         "verification": "matched",
         "grading": "Not applicable: al-Mufid’s own summary.",
-        "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
+        "url": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf",
+        "corpus_locator": "https://al-islam.org/articles/signs-reappearance-twelfth-imam-ajtf"
       }
     ],
     "status": "partial",
@@ -499,13 +516,13 @@
         "date": "2020-10-01"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "natural"
+    "category": "natural",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-014",
@@ -516,11 +533,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-I'tiqadat (A Shi'ite Creed), al-Saduq",
-        "locator": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja",
+        "locator": "Section “Concerning Resurrection (Raj'a),” paragraph beginning “Our opponents”",
         "text": "Jesus, son of Mary, on whom be peace, will descend upon the earth and pray behind the Mahdi.",
         "verification": "matched",
         "grading": "Al-Saduq summarizes a transmitted belief in his creed; he supplies no individual chain or grade here.",
-        "url": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja"
+        "url": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja",
+        "corpus_locator": "https://al-islam.org/shiite-creed-shaykh-saduq/concerning-resurrection-raja"
       }
     ],
     "status": "after_other_signs",
@@ -533,13 +551,13 @@
         "date": "1998"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-015",
@@ -550,11 +568,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "The Faith of the Imamiyyah Shi'ah, Muhammad Rida al-Muzaffar",
-        "locator": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate",
+        "locator": "Part 3, “The Return (raj`ah),” second paragraph",
         "text": "After the return, they will die again and be resurrected on the Day of Judgment",
         "verification": "matched",
         "grading": "Not applicable: the author’s doctrinal exposition.",
-        "url": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate"
+        "url": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate",
+        "corpus_locator": "https://al-islam.org/faith-imamiyyah-shiah-muhammad-ridha-al-muzaffar/part-3-imamate"
       }
     ],
     "status": "after_other_signs",
@@ -567,13 +586,13 @@
         "date": "2005"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious"
+    "category": "religious",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-016",
@@ -584,11 +603,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kamal al-Din wa Tamam al-Ni'ma, al-Saduq",
-        "locator": "https://thaqalayn.com/commentary/39/2/45/1",
+        "locator": "Book 2, ch. 45, commentary 1, opening paragraph (Thaqalayn numbering)",
         "text": "reports about Dajjal, his occultation, long age and his advent in the last period of time",
         "verification": "matched",
         "grading": "Not applicable: al-Saduq’s commentary on the reports and their use in debate, not an individual hadith.",
-        "url": "https://thaqalayn.com/commentary/39/2/45/1"
+        "url": "https://thaqalayn.com/commentary/39/2/45/1",
+        "corpus_locator": "https://thaqalayn.com/commentary/39/2/45/1"
       }
     ],
     "status": "disputed",
@@ -607,13 +627,13 @@
         "date": "1999"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-017",
@@ -624,20 +644,22 @@
       {
         "source_id": "web-isl-shi",
         "work": "Qur'an, translation by Ali Quli Qarai",
-        "locator": "https://thaqalayn.com/quran/21/96",
+        "locator": "21:96",
         "text": "until when Gog and Magog are let loose, and they race down from every slope,",
         "verification": "matched",
         "grading": "Not applicable: Qur'an.",
-        "url": "https://thaqalayn.com/quran/21/96"
+        "url": "https://thaqalayn.com/quran/21/96",
+        "corpus_locator": "https://thaqalayn.com/quran/21/96"
       },
       {
         "source_id": "web-isl-shi",
         "work": "Qur'an, translation by Ali Quli Qarai",
-        "locator": "https://thaqalayn.com/quran/21/97",
+        "locator": "21:97",
         "text": "and the true promise draws near [to its fulfillment]",
         "verification": "matched",
         "grading": "Not applicable: Qur'an.",
-        "url": "https://thaqalayn.com/quran/21/97"
+        "url": "https://thaqalayn.com/quran/21/97",
+        "corpus_locator": "https://thaqalayn.com/quran/21/97"
       }
     ],
     "status": "not_testable",
@@ -650,13 +672,13 @@
         "date": "2008"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   },
   {
     "id": "ISL-SHI-018",
@@ -667,11 +689,12 @@
       {
         "source_id": "web-isl-shi",
         "work": "Qur'an, translation by Ali Quli Qarai",
-        "locator": "https://thaqalayn.com/quran/27/82",
+        "locator": "27:82",
         "text": "an Animal from the earth who shall tell them that the people had no faith in Our signs.",
         "verification": "matched",
         "grading": "Not applicable: Qur'an.",
-        "url": "https://thaqalayn.com/quran/27/82"
+        "url": "https://thaqalayn.com/quran/27/82",
+        "corpus_locator": "https://thaqalayn.com/quran/27/82"
       }
     ],
     "status": "not_testable",
@@ -684,12 +707,12 @@
         "date": "2015"
       }
     ],
-    "verification": "matched",
     "review": {
       "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure"
+    "category": "figure",
+    "verification": "matched"
   }
 ]
