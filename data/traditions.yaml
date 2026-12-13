@@ -178,7 +178,7 @@ traditions:
     order: 7
     sources:
       - id: avesta-sbe04-vendidad-1895
-        work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, 1895), via Wikisource"
+        work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, Clarendon Press 1895, per the Wikisource scan index), via Wikisource, dated copy"
         repo: en.wikisource.org
         commit: snapshot-2026-12-12
         path: "Sacred Books of the East/Volume 4/Fargard I@11272604,Sacred Books of the East/Volume 4/Fargard II@11371881,Sacred Books of the East/Volume 4/Fargard III@14726805"

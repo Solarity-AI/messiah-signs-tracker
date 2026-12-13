@@ -212,6 +212,11 @@ def _add_chapter(out: dict[str, list[str]], label: str, body: str) -> None:
         v = re.match(r"(\d+)(?:\s*\(\d+[a-z]?\))?\.\s*(.*)", t)
         if v:
             cur = int(v.group(1))
+            if cur == 1 and verses and max(verses) > 1:  # a verse 0 (the opening formula) stays
+                # A page that opens with the end of the previous chapter ("YASNA XLIX, 12-L.") restarts at 1:
+                # its earlier verses belong to that chapter, not this one.
+                print(f"{Y}⚠ {label}: verses {min(verses)}-{max(verses)} before verse 1 dropped{X}")
+                verses.clear()
             verses.setdefault(cur, []).append(v.group(2))
         elif cur is not None:
             verses[cur].append(t)
@@ -221,12 +226,14 @@ def _add_chapter(out: dict[str, list[str]], label: str, body: str) -> None:
     if book in _SBE_BARE:
         for n, texts in verses.items():
             out.setdefault(f"{chap}:{n}", [" ".join(texts)])
+    if not verses:
+        return  # a page with only a cross-reference ("See Y. XLVI, 3")
     out[label] = [" ".join(" ".join(t) for t in verses.values())]
     if book in _SBE_BARE:
         # Research cites short spans ("19:89–90"). A formula repeated in several verses (Yasht 19:12 and 19:90)
-        # would otherwise land on its first copy, so spans of 2-3 verses get their own entries, listed last.
+        # would otherwise land on its first copy, so spans of 2-4 verses get their own entries, listed last.
         for n in sorted(verses):
-            for m in (n + 1, n + 2):
+            for m in (n + 1, n + 2, n + 3):
                 if all(k in verses for k in range(n, m + 1)):
                     out.setdefault(f"{chap}:{n}–{m}", [" ".join(" ".join(verses[k]) for k in range(n, m + 1))])
 
@@ -247,7 +254,7 @@ def parse_sacred_texts_sbe(raw: dict) -> dict[str, list[str]]:
         if m.group(1) is not None:
             section = _SBE_BOOKS.get(_ascii(unescape(_sbe_text(m.group(1)))).lower().strip(), "")
             continue
-        num = re.match(r"(?:(?:Fargard|Yasna|Yast)\s+)?([IVXLC]+)\b", _ascii(_sbe_text(m.group(3))))
+        num = re.match(r"(?:(?:Fargard|Yasna|Yast|Visparad)\s+)?([IVXLC]+)\b", _ascii(_sbe_text(m.group(3))))
         if section and num:
             pages.append((m.group(2), f"{section} {_roman(num.group(1))}"))
     note = next((m for name, page in raw.items() if re.fullmatch(r"sbe\d+00\.htm", name)
@@ -256,9 +263,18 @@ def parse_sacred_texts_sbe(raw: dict) -> dict[str, list[str]]:
         raise ValueError("Sacred Texts title page is missing its attribution notice")
     out["notice"] = [note.group(0)]
     for file, label in pages:
-        if label in out or file not in raw:
-            continue  # a chapter listed twice keeps its first page
+        if file not in raw:
+            continue
+        # The page's own heading wins over the index ("YASNA LXIV (SP. LXIII)." is listed as "Yasna LXIX").
+        head = re.search(r"(?i)<h3[^>]*>\s*(?:Yasna|Visparad|Fargard)\s+([IVXLC]+)\b(?!,)", raw[file])
+        if head:
+            label = f"{label.rsplit(' ', 1)[0]} {_roman(head.group(1).upper())}"
+        if label in out:
+            print(f"{Y}⚠ {file}: chapter {label} is listed twice; the first page is kept{X}")
+            continue
         body = re.split(r'(?i)<a\s+name="fn_|<h3[^>]*>\s*footnotes', raw[file])[0]
+        # Mills prefaces each Gatha with a numbered summary; the translation starts at its "Translation." line.
+        body = re.split(r'(?i)<p[^>]*>\s*(?:<font[^>]*>)?\s*Translation\.\s*(?:</font>)?\s*</p>', body, maxsplit=1)[-1]
         body = re.sub(r'(?is)(?:&nbsp;|\s)*(?:<a\s+name="fr_[^"]*">\s*</a>\s*)?<a\s+href="#fn_[^"]*">.*?</a>', "", body)
         body = re.sub(r'(?is)<a\s+name="page_[^"]*">.*?</a>|\[paragraph continues\]\s*', "", body)
         _add_chapter(out, label, body)
@@ -389,7 +405,11 @@ def download_sacred_texts(source: dict) -> bytes:
 
 
 def download_wikisource(source: dict) -> bytes:
-    """Wikisource pages pinned to revisions (`path`: "<title>@<revision id>", comma separated), as rendered HTML."""
+    """A dated copy of Wikisource pages as rendered HTML (`path`: "<title>@<revision id>", comma separated).
+
+    The revision id fixes the page itself, but its text is transcluded from the scan's Page: pages, which can
+    change; raw_sha256 is what proves the copy.
+    """
     pages = {}
     for item in [p.strip() for p in source["path"].split(",") if p.strip()]:
         revid = item.rsplit("@", 1)[1]
