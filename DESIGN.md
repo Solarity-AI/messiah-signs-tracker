@@ -38,6 +38,8 @@ Each tradition is its own color world: a gradient panel, a round emblem, big num
 
 - Search ignores case and accents ("sankha" finds "Saṅkha").
 
+- Long source names and links wrap inside their card; only the top menu keeps its links on 1 line.
+
 ## Compare page
 
 - 1 collapsible card per theme. Closed, it shows the theme, its sign count, "in N of 7 traditions" and 7 tiles, 1 per tradition in its color world; a 0 tile is dashed, never hidden.

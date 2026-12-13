@@ -92,7 +92,8 @@ footer { max-width: 1240px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 72px)
 .hero.compact { padding: clamp(24px, 3.5vw, 48px); margin-top: 24px; }
 .hero.compact h1 { font-size: clamp(30px, 3.6vw, 48px); margin: 10px 0 14px; }
 nav { flex-wrap: wrap; row-gap: 8px; }
-nav a { white-space: nowrap; }
+.top nav a { white-space: nowrap; }
+.pager a { white-space: normal; }
 .filters { display: grid; gap: 20px; padding: 28px; border-radius: var(--r); background: rgba(255, 255, 255, .06); border: 1px solid var(--line); }
 .filters[hidden] { display: none; }
 .filters label { display: grid; gap: 8px; }
@@ -225,3 +226,6 @@ cite { color: #c9d0f0; font-size: 15px; }
 @media (max-width: 900px) { .hero-split { grid-template-columns: 1fr; } .hero-split .stats { grid-template-columns: 1fr 1fr; min-width: 0; } }
 @media (max-width: 760px) { .ttile:last-child { grid-column: 1 / -1; } .hero-split .stats b { font-size: 30px; } }
 @media (max-width: 420px) { nav { gap: 6px 12px; font-size: 14px; } }
+/* Long source names and links wrap instead of widening a card past the screen. */
+.prose > *, .worlds > *, .results > * { min-width: 0; }
+td, cite, blockquote p, .sign-body li { overflow-wrap: anywhere; }
