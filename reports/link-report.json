@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T02:28:09Z",
+  "checked_at": "2026-12-13T02:36:51Z",
   "total": 329,
   "counts": {
     "ok": 275,
@@ -3901,7 +3901,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=a8e86065-b0bd-4da2-afa2-1470165eb1ea",
+      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=87480baf-e39c-432a-a1a5-c54d5a93fabb",
       "redirects": [
         {
           "status": 303,
@@ -3909,11 +3909,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=a8e86065-b0bd-4da2-afa2-1470165eb1ea"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=87480baf-e39c-432a-a1a5-c54d5a93fabb"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=a8e86065-b0bd-4da2-afa2-1470165eb1ea"
+          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=87480baf-e39c-432a-a1a5-c54d5a93fabb"
         }
       ]
     },
@@ -3930,7 +3930,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=e96948db-32d6-4daa-a476-5eef3d2899a7",
+      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=27feda75-e3ea-4706-8537-716a279a5078",
       "redirects": [
         {
           "status": 303,
@@ -3938,11 +3938,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=e96948db-32d6-4daa-a476-5eef3d2899a7"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=27feda75-e3ea-4706-8537-716a279a5078"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=e96948db-32d6-4daa-a476-5eef3d2899a7"
+          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=27feda75-e3ea-4706-8537-716a279a5078"
         }
       ]
     },
@@ -3957,7 +3957,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=7a3bace8-b83f-4615-82eb-589718e09aa1",
+      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0ad90d58-996c-43d3-ad76-176ae06c5dc6",
       "redirects": [
         {
           "status": 303,
@@ -3965,11 +3965,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=7a3bace8-b83f-4615-82eb-589718e09aa1"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=0ad90d58-996c-43d3-ad76-176ae06c5dc6"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=7a3bace8-b83f-4615-82eb-589718e09aa1"
+          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0ad90d58-996c-43d3-ad76-176ae06c5dc6"
         }
       ]
     },
