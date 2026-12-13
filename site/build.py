@@ -30,6 +30,8 @@ STATUSES = [
     ("not_testable", "Not testable", "∞", "Symbolic, supernatural or undated wording that evidence cannot settle"),
 ]
 STATUS = {s[0]: s for s in STATUSES}
+# Strongest evidence first, as in docs/METHOD.md section 2; unknown codes go last.
+STATUS_RANK = {s[0]: i for i, s in enumerate(STATUSES)}
 
 # 1 color world per tradition: [deep, mid, accent]. No pink or magenta (Solarity rule).
 WORLDS = {
@@ -51,6 +53,10 @@ def load() -> tuple[list[dict], dict[str, list[dict]]]:
     for f in sorted((ROOT / "data" / "signs").glob("*.json")):
         for rec in json.loads(f.read_text(encoding="utf-8")):
             signs.setdefault(rec["tradition"], []).append(rec)
+    # Each tradition lists its signs by status, strongest evidence first; a stable sort keeps the file order inside 1 status.
+    # Every per-tradition list (tradition cards, All signs default order, compare columns, previous/next links) uses this order.
+    for lst in signs.values():
+        lst.sort(key=lambda r: STATUS_RANK.get(r["status"], len(STATUSES)))
     return sorted(trads, key=lambda t: t["order"]), signs
 
 
@@ -87,7 +93,7 @@ CATEGORIES = [
 CATEGORY = dict(CATEGORIES)
 
 SORTS = [
-    ("", "Tradition order"),
+    ("", "Tradition, strongest status first"),
     ("title", "Title A to Z"),
     ("status", "Status, as in the method"),
     ("quotes", "Most quotes first"),
