@@ -1,117 +1,339 @@
 # SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
 # SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
-"""Turn research/<CODE>-stage-full.json into data/signs/<CODE>.json, checking every quote against corpus/.
-
-Usage: python pipeline/import_research.py <CODE>
-Each quote gets a verification label (matched, unmatched, not_checked); the site shows that label.
-"""
+"""Import all collected research passes, verify primary quotations and apply returned reviews."""
 from __future__ import annotations
 
+import csv
 import json
+import re
 import sys
+import unicodedata
+from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import quote_matches  # noqa: E402
+from validate import normalize, quote_matches  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STATUSES = {"documented", "partial", "trend", "disputed", "not_observed", "after_other_signs", "not_testable"}
 CATS = {"natural", "social", "moral", "political", "religious", "cosmic", "figure"}
+PASSAGE_FIELDS = {"quote", "work", "url", "source_id", "grading", "locator"}
 
 
-def locators(loc: str) -> list[str]:
-    loc = str(loc).strip()
-    out = [loc]
-    if ":" in loc and not loc.split(":")[0].isdigit():  # "bukhari:7121" style
-        out.append(loc.split(":")[-1])
-    return out
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def words(text):
+    return " ".join(re.findall(r"\w+", unicodedata.normalize("NFKC", text).casefold()))
+
+
+def research_passes(code):
+    base = ROOT / "research"
+    ledger_file = base / "ledger.csv"
+    with ledger_file.open(encoding="utf-8-sig", newline="") as stream:
+        ledger = {r["run"]: r for r in csv.DictReader(stream) if r["status"] == "completed"}
+    paths = sorted(base.glob(f"{code}-stage-*.json"), key=lambda p: (
+        p.stem != f"{code}-stage-full", ledger.get(p.stem, {}).get("submitted_at", "~"), p.name))
+    if not paths:
+        raise ValueError(f"No collected research for {code}")
+    for path in paths:
+        data = read(path)
+        if data.get("tradition", code) != code:
+            raise ValueError(f"{path.name}: wrong tradition")
+        yield path, data, ledger.get(path.stem, {}).get("response_id")
+
+
+def passage_page(url, locator):
+    """Recognize snapshots that identify one verse (or verse range) or one numbered hadith."""
+    address = urlsplit(url)
+    host = (address.hostname or "").removeprefix("www.")
+    if host == "sefaria.org":
+        # The snapshot downloader requests this precise Sefaria reference from its text API.
+        reference = unquote(address.path).strip("/").replace("_", " ")
+        levels = re.search(r"\.(\d+[ab]?)\.(\d+)$", reference)
+        if levels:
+            return bool(re.search(rf"(?<!\w){levels[1]}\s*[:.]\s*{levels[2]}(?!\w)", locator))
+    patterns = {
+        "vedabase.io": r"/[^/]+/library/sb/(\d+)/(\d+)/(\d+(?:-\d+)?)/?",
+        "thaqalayn.net": r"/hadith/(\d+)/(\d+)/(\d+)/(\d+)/?",
+        "thaqalayn.com": r"/hadith/(\d+)/(\d+)/(\d+)/(\d+)/?",
+    }
+    if host not in patterns:
+        return False
+    found = re.fullmatch(patterns[host], address.path)
+    if not found:
+        return False
+    numbers = re.findall(r"\d+", locator)
+    expected = re.findall(r"\d+", " ".join(found.groups()))
+    return numbers[:len(expected)] == expected
+
+
+def bible_range(work, locator, text, entries):
+    """Verify within the cited verse range even when the corpus stores individual verses and full chapters."""
+    for citation in (locator, f"{work} {locator}"):
+        span = re.fullmatch(r"(.+ \d+):(\d+)\s*[-–—]\s*(\d+)", citation)
+        if not span:
+            continue
+        chapter, first, last = span[1], int(span[2]), int(span[3])
+        if not 0 < first < last <= first + 200:
+            continue
+        keys = [f"{chapter}:{n}" for n in range(first, last + 1)]
+        if not all(k in entries for k in keys):
+            continue
+        for key in keys:
+            if quote_matches(text, entries[key]):
+                return key
+        passage = " ".join(entries[k][0] for k in keys)
+        if chapter in entries and quote_matches(text, [passage]) and quote_matches(text, entries[chapter]):
+            return chapter
+    return None
+
+
+def verify(p, pinned, corpus, strict=False, previous_quotes=()):
+    text = str(p.get("quote") or "").strip()
+    loc = str(p.get("locator") or "").strip()
+    work = str(p.get("work") or "")
+    url = str(p.get("url") or "")
+    given = p.get("source_id") if p.get("source_id") in pinned else None
+    if not loc or not text:
+        raise ValueError(f"Missing quotation or passage locator for {work!r}")
+    result = {"source_id": None, "work": work or given or "", "locator": loc, "text": text, "verification": "not_checked"}
+    if p.get("grading"):
+        result["grading"] = p["grading"]
+    if url.startswith(("https://", "http://")):
+        result["url"] = url
+    for sid in ([given] if given else sorted(pinned)):
+        if sid not in corpus:
+            corpus[sid] = read(ROOT / "corpus" / f"{sid}.json")["entries"]
+        entries = corpus[sid]
+        if sid.startswith("web-"):
+            # A page snapshot may contain an entire book. Never verify against another URL.
+            candidates = [url] if not strict or passage_page(url, loc) else []
+        else:
+            candidates = [loc, f"{work} {loc}", f"{work.split(',')[0]} {loc}"]
+            if sid == "dn26-sujato":
+                candidates.append(re.sub(r"^DN\s*26", "dn26", loc, flags=re.IGNORECASE))
+            if re.fullmatch(r"[a-z-]+:\d+", loc, re.IGNORECASE):
+                candidates.append(loc.rsplit(":", 1)[-1])
+        # The research numbering and a pinned hadith edition's numbering can differ.
+        # DN 26 has a single-work segmented edition, also cited by chapter ranges.
+        edition_lookup = not strict and (sid.startswith("hadith-") and sid == given or
+                                         sid == "dn26-sujato" and "sujato" in work.casefold())
+        if edition_lookup:
+            candidates.extend(q.get("corpus_locator", q["locator"]) for q in previous_quotes
+                              if q["text"] == text and q["source_id"] == sid)
+        hit = next((k for k in candidates if k in entries and quote_matches(text, entries[k])), None)
+        if not hit and sid in {"bible-kjv", "tanakh-jps1917"}:
+            hit = bible_range(work, loc, text, entries)
+        if not hit and edition_lookup:
+            hit = next((k for k, lines in entries.items() if quote_matches(text, lines)), None)
+        if hit:
+            result.update(source_id=sid, corpus_locator=hit, verification="matched")
+            break
+        if given or (sid.startswith("web-") and url in entries) or any(k in entries for k in candidates):
+            result.update(source_id=sid, verification="unmatched")
+    return result
+
+
+def source_passages(sign, edits):
+    patches = edits.get("passages", {})
+    passages = sign.get("passages", [])
+    unknown = set(patches) - {str(i) for i in range(len(passages))}
+    if unknown:
+        raise ValueError(f"Passage override refers to absent indices: {sorted(unknown)}")
+    for i, original in enumerate(passages):
+        patch = patches.get(str(i), {})
+        if set(patch) - PASSAGE_FIELDS:
+            raise ValueError(f"Unsupported passage override: {set(patch) - PASSAGE_FIELDS}")
+        passage = {**original, **patch}
+        if passage.get("quote"):
+            yield passage
+
+
+def verification(quotes):
+    labels = {q["verification"] for q in quotes}
+    if len(labels) == 1:
+        return next(iter(labels))
+    return "partly_matched" if "matched" in labels else "unmatched"
+
+
+def make_record(code, rid, sign, quotes, run, edits):
+    evidence = [{k: e[k] for k in ("claim", "source", "url", "date") if e.get(k)}
+                for e in sign.get("evidence", []) if e.get("claim") and e.get("source")
+                and str(e.get("url", "")).startswith(("https://", "http://"))]
+    for e in evidence:
+        for host, claim in edits.get("evidence_claims", {}).items():
+            if host in e["url"]:
+                e["claim"] = claim
+    record = {
+        "id": rid, "tradition": code, "title": (sign.get("title") or sign.get("key") or "Untitled")[:120],
+        "summary": (sign.get("summary") or "")[:600], "quotes": quotes,
+        "status": sign.get("status") if sign.get("status") in STATUSES else "not_testable",
+        "status_reason": edits.get("status_reason") or (sign.get("status_reason") or "No reason given by the research run.")[:400],
+        "evidence": evidence, "review": {"research_run": run, "claude_audit": None, "owner_signoff": None},
+    }
+    if sign.get("category") in CATS:
+        record["category"] = sign["category"]
+    return record
+
+
+def passage_keys(q):
+    # A URL can contain many chapters. Pair it with the research citation for web snapshots.
+    loc = words(q["locator"])
+    yield (words(q["work"]), loc)
+    sid = q["source_id"]
+    if sid and q.get("corpus_locator"):
+        if sid.startswith("web-"):
+            yield (q["corpus_locator"].split("#", 1)[0], loc)
+        else:
+            yield (sid, words(q["corpus_locator"]))
+
+
+def qualify_locators(records):
+    # Verbatim text selectors distinguish distinct clauses actually stated at the same verse/hadith.
+    groups = defaultdict(set)
+    for rec in records:
+        for q in rec["quotes"]:
+            for key in passage_keys(q):
+                groups[key].add(rec["id"])
+    for rec in records:
+        for q in rec["quotes"]:
+            if any(len(groups[k]) > 1 for k in passage_keys(q)):
+                q["locator"] += f' · “{q["text"]}”'
+
+
+def apply_audits(code, records):
+    path = ROOT / "data" / "audit" / f"{code}.json"
+    if not path.exists():
+        return
+    data = read(path)
+    if isinstance(data, dict) and "records" in data:
+        data = data["records"]
+    if isinstance(data, dict):
+        data = [{"id": rid, **audit} for rid, audit in data.items()]
+    by_id = {r["id"]: r for r in records}
+    seen = set()
+    for row in data:
+        rid = row["id"]
+        if rid in seen or rid not in by_id:
+            raise ValueError(f"{path.name}: duplicate or unknown audit id {rid}")
+        seen.add(rid)
+        rec = by_id[rid]
+        stamp = row.get("audit_date") or row.get("claude_audit") or row.get("date")
+        if date.fromisoformat(stamp).isoformat() != stamp:
+            raise ValueError(f"{rid}: invalid audit date {stamp}")
+        status = row.get("new_status") or row.get("status")
+        reason = row.get("new_status_reason") or row.get("status_reason") or row.get("reason")
+        if status and status not in STATUSES:
+            raise ValueError(f"{rid}: unknown audit status {status}")
+        if status and status != rec["status"] and not reason:
+            raise ValueError(f"{rid}: a changed status needs an audit reason")
+        if reason and not 10 <= len(reason) <= 400:
+            raise ValueError(f"{rid}: invalid audit reason length")
+        if status:
+            rec["status"] = status
+        if reason:
+            rec["status_reason"] = reason
+        rec["review"]["claude_audit"] = stamp
+
+
+def build(code):
+    catalog = ROOT / "data" / "signs" / f"{code}.json"
+    existing = read(catalog) if catalog.exists() else []
+    old_by_title = {words(r["title"]): r for r in existing}
+    next_number = max((int(r["id"].rsplit("-", 1)[1]) for r in existing), default=0)
+    ov_file = ROOT / "data" / "overrides" / f"{code}.json"
+    overrides = read(ov_file) if ov_file.exists() else {}
+    trads = yaml.safe_load((ROOT / "data" / "traditions.yaml").read_text(encoding="utf-8"))["traditions"]
+    tradition = next(t for t in trads if t["code"] == code)
+    pinned = {s["id"] for s in tradition["sources"] if s["commit"]}
+    corpus, titles, excerpts, event_keys = {}, {}, {}, {}
+    records, flags = {}, []
+    for path, data, run in research_passes(code):
+        flags.extend(data.get("flags") or [])
+        is_full = path.stem == f"{code}-stage-full"
+        for index, sign in enumerate(data.get("signs", []), 1):
+            title = words((sign.get("title") or sign.get("key") or "Untitled")[:120])
+            event_key = words(sign.get("key") or "")
+            old = old_by_title.get(title)
+            rid = old["id"] if old else f"{code}-{index:03d}" if is_full else None
+            edits = overrides.get(rid, {}) if rid and rid not in records else {}
+            quotes = [verify(p, pinned, corpus, strict=not is_full, previous_quotes=old["quotes"] if old else ())
+                      for p in source_passages(sign, edits)]
+            if not is_full:
+                for q in quotes:
+                    if q["verification"] != "matched":
+                        flags.append(f"{path.stem}: held {sign.get('title')!r}, {q['work']} {q['locator']}: "
+                                     "no matching quotation at a verified passage locator")
+                quotes = [q for q in quotes if q["verification"] == "matched"]
+            if not quotes:  # Stage 1 inventories contain no quoted text.
+                continue
+            selected = {(k, normalize(q["text"])) for q in quotes for k in passage_keys(q)}
+            matches = {excerpts[k] for k in selected if k in excerpts}
+            if title in titles:
+                matches.add(titles[title])
+            if event_key in event_keys:
+                matches.add(event_keys[event_key])
+            if edits.get("merge_into"):
+                matches.add(edits["merge_into"])
+            if len(matches) > 1:
+                raise ValueError(f"{path.name}: ambiguous overlap for {sign.get('title')!r}: {sorted(matches)}")
+            is_duplicate = bool(matches)
+            if matches:
+                rid = matches.pop()
+                if rid not in records:
+                    raise ValueError(f"{path.name}: missing merge target {rid}")
+            elif not rid:
+                next_number += 1
+                rid = f"{code}-{next_number:03d}"
+            next_number = max(next_number, int(rid.rsplit("-", 1)[1]))
+            added = make_record(code, rid, sign, quotes, run, edits)
+            if rid in records:
+                if not is_duplicate:
+                    raise ValueError(f"{path.name}: duplicate record ID {rid}")
+                for name in ("quotes", "evidence"):
+                    for item in added[name]:
+                        if item not in records[rid][name]:
+                            records[rid][name].append(item)
+            else:
+                records[rid] = added
+                if old:
+                    added["review"]["owner_signoff"] = old["review"].get("owner_signoff")
+            titles[title] = rid
+            if event_key:
+                event_keys[event_key] = rid
+            for alias in overrides.get(rid, {}).get("event_keys", []):
+                key = words(alias)
+                if key in event_keys and event_keys[key] != rid:
+                    raise ValueError(f"Two records claim the same event key {alias!r}")
+                event_keys[key] = rid
+            excerpts.update(dict.fromkeys(selected, rid))
+    result = sorted(records.values(), key=lambda r: r["id"])
+    for rec in result:
+        rec["verification"] = verification(rec["quotes"])
+    qualify_locators(result)
+    apply_audits(code, result)
+    return result, flags
 
 
 def main(code: str) -> int:
-    src = ROOT / "research" / f"{code}-stage-full.json"
-    data = json.loads(src.read_text(encoding="utf-8"))
-    ledger = (ROOT / "research" / "ledger.csv").read_text(encoding="utf-8").splitlines()
-    run_id = next((l.split(",")[2] for l in reversed(ledger) if f",{code}-stage-full," in l), None)
-    trads = yaml.safe_load((ROOT / "data" / "traditions.yaml").read_text(encoding="utf-8"))["traditions"]
-    pinned = {s["id"] for t in trads if t["code"] == code for s in t["sources"] if s["commit"]}
-    corpus: dict[str, dict] = {}
-    records, counts = [], {"matched": 0, "unmatched": 0, "not_checked": 0}
-    for i, sign in enumerate(data.get("signs", []), 1):
-        quotes = []
-        for p in sign.get("passages", []):
-            text = (p.get("quote") or "").strip()
-            if not text:
-                continue
-            verification, locator, sid = "not_checked", str(p.get("locator") or ""), None
-            given = p.get("source_id") if p.get("source_id") in pinned else None
-            work = str(p.get("work") or "")
-            for cand in ([given] if given else sorted(pinned)):
-                if cand not in corpus:
-                    corpus[cand] = json.loads((ROOT / "corpus" / f"{cand}.json").read_text(encoding="utf-8"))
-                entries = corpus[cand]["entries"]
-                tries = locators(locator) + [f"{work} {locator}", f"{work.split(',')[0]} {locator}"]
-                hit = next((loc for loc in tries if entries.get(loc) and quote_matches(text, entries[loc])), None)
-                # Numbering differs between editions: find the quote anywhere in the same pinned work and use that locator.
-                hit = hit or next((loc for loc, texts in entries.items() if quote_matches(text, texts)), None)
-                if hit:
-                    verification, locator, sid = "matched", hit, cand
-                    break
-            if verification != "matched" and given:
-                verification, sid = "unmatched", given
-            elif verification != "matched":
-                # The cited page was saved but the quote is not on it word for word: say it differs, not "not checked".
-                web = next((c for c in sorted(pinned) if c.startswith("web-") and corpus[c]["entries"].get(p.get("url", ""))), None)
-                if web:
-                    verification, sid = "unmatched", web
-            counts[verification] += 1
-            q = {"source_id": sid, "work": p.get("work") or sid or "", "locator": locator or "?", "text": text, "verification": verification}
-            if p.get("grading"):
-                q["grading"] = p["grading"]
-            if str(p.get("url", "")).startswith("http"):
-                q["url"] = p["url"]
-            quotes.append(q)
-        if not quotes:
-            continue
-        v = {q["verification"] for q in quotes}
-        rec_v = "matched" if v == {"matched"} else "partly_matched" if "matched" in v else "unmatched" if "unmatched" in v else "not_checked"
-        rec = {
-            "id": f"{code}-{i:03d}",
-            "tradition": code,
-            "title": sign.get("title", sign.get("key", "Untitled"))[:120],
-            "summary": (sign.get("summary") or "")[:600],
-            "quotes": quotes,
-            "status": sign.get("status") if sign.get("status") in STATUSES else "not_testable",
-            "status_reason": (sign.get("status_reason") or "No reason given by the research run.")[:400],
-            "evidence": [
-                {k: e[k] for k in ("claim", "source", "url", "date") if e.get(k)}
-                for e in sign.get("evidence", [])
-                if str(e.get("url", "")).startswith("http") and e.get("claim") and e.get("source")
-            ],
-            "verification": rec_v,
-            "review": {"research_run": run_id, "claude_audit": None, "owner_signoff": None},
-        }
-        if sign.get("category") in CATS:
-            rec["category"] = sign["category"]
-        records.append(rec)
-    # Owner-approved edits (data/overrides/<CODE>.json) survive every re-import.
-    ov_file = ROOT / "data" / "overrides" / f"{code}.json"
-    overrides = json.loads(ov_file.read_text(encoding="utf-8")) if ov_file.exists() else {}
-    for rec in records:
-        o = overrides.get(rec["id"], {})
-        if "status_reason" in o:
-            rec["status_reason"] = o["status_reason"]
-        for e in rec["evidence"]:
-            for host, claim in o.get("evidence_claims", {}).items():
-                if host in e["url"]:
-                    e["claim"] = claim
+    records, flags = build(code)
     out = ROOT / "data" / "signs" / f"{code}.json"
-    out.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    flags = data.get("flags") or []
-    print(f"✅ {code}: {len(records)} signs · quotes matched {counts['matched']}, unmatched {counts['unmatched']}, not checked {counts['not_checked']} · {len(flags)} flags")
-    for f in flags:
-        print(f"⚠ flag: {f}")
+    serialized = json.dumps(records, ensure_ascii=False, indent=2) + "\n"
+    if not out.exists() or out.read_text(encoding="utf-8") != serialized:
+        temp = out.with_suffix(".json.tmp")
+        temp.write_text(serialized, encoding="utf-8")
+        temp.replace(out)
+    counts = Counter(q["verification"] for r in records for q in r["quotes"])
+    print(f"{code}: {len(records)} signs, {counts['matched']} quotes matched, {counts['unmatched']} unmatched, "
+          f"{counts['not_checked']} not checked, {len(flags)} flags")
+    for flag in flags:
+        print(f"flag: {flag}")
     return 0
 
 
