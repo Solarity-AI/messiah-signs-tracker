@@ -92,8 +92,84 @@ def parse_web_snapshot(raw: dict) -> dict[str, list[str]]:
     return {url: [text] for url, text in raw.items() if text and not text.lstrip().startswith("%PDF")}
 
 
+def parse_thaqalayn(raw: list) -> dict[str, list[str]]:
+    """Thaqalayn hadith keyed by their thaqalayn.net path ("27/1/51/18" = book/volume/chapter/hadith)."""
+    out: dict[str, list[str]] = {}
+    for h in raw:
+        key = re.sub(r"^.*?/hadith/", "", h.get("URL") or "").strip("/") or str(h["id"])
+        texts = [h.get(k) for k in ("englishText", "arabicText", "thaqalaynMatn") if h.get(k)]
+        out.setdefault(key, []).extend(texts)  # a few hadith share 1 address; keep every text
+    return out
+
+
+def _daf(i: int) -> str:
+    """Sefaria lists a tractate's sides from 1a: index 0 is 1a, 1 is 1b, 193 is 97b."""
+    return f"{i // 2 + 1}{'ab'[i % 2]}"
+
+
+def parse_sefaria_talmud(raw: dict) -> dict[str, list[str]]:
+    """Talmud tractates: segment entries ("Sanhedrin 97b:14") and whole-side entries ("Sanhedrin 97b")."""
+    out: dict[str, list[str]] = {}
+    for book, sides in raw.items():
+        for i, segs in enumerate(sides):
+            clean = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip() for s in _flatten(segs)]
+            if not any(clean):
+                continue
+            for si, s in enumerate(clean, 1):
+                out[f"{book} {_daf(i)}:{si}"] = [s]
+            out[f"{book} {_daf(i)}"] = [" ".join(clean)]
+    return out
+
+
+def parse_cbeta_tei(raw: str) -> dict[str, list[str]]:
+    """CBETA TEI P5: 1 entry per printed line ("0041a12"), per register ("0041a") and the whole text ("T01n0001").
+
+    The edition's main reading is kept: notes and variant readings (<rdg>) are dropped. Lines join with no space,
+    as Chinese has none. The TEI header is kept as entry "teiHeader", as CBETA's terms ask.
+    """
+    from html import unescape
+
+    header = re.search(r"(?s)<teiHeader.*?</teiHeader>", raw)
+    body = (raw[header.end():] if header else raw).split("<back>")[0]
+    body = re.sub(r"<(note|rdg|cb:mulu)\b[^>]*/>", "", body)
+    for tag in ("note", "rdg", "cb:mulu"):
+        body = re.sub(rf"(?s)<{tag}\b[^>]*>.*?</{tag}>", "", body)
+    out: dict[str, list[str]] = {}
+    lines: list[tuple[str, str]] = []
+    for m in re.finditer(r'(?s)<lb\b[^>]*\bn="([0-9a-z]+)"[^>]*/>(.*?)(?=<lb\b|\Z)', body):
+        text = unescape(re.sub(r"<[^>]+>", "", m.group(2)))
+        text = re.sub(r"\s+", "", text)
+        lines.append((m.group(1), text))
+    regs: dict[str, list[str]] = {}
+    for n, text in lines:
+        out[n] = [text]
+        regs.setdefault(n[:5], []).append(text)
+    for reg, texts in regs.items():
+        out[reg] = ["".join(texts)]
+    work = re.search(r'<TEI[^>]*xml:id="([^"]+)"', raw)
+    out[work.group(1) if work else "all"] = ["".join(t for _, t in lines)]
+    if header:
+        out["teiHeader"] = [re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", header.group(0)))).strip()]
+    return out
+
+
+def parse_web_pages(raw: dict) -> dict[str, list[str]]:
+    """Dated copies of whole canonical pages: the page text, plus 1 entry per numbered paragraph ("<url>#24")."""
+    out: dict[str, list[str]] = {}
+    for url, text in raw.items():
+        if not text:
+            continue
+        flat = re.sub(r"\s+", " ", text).strip()
+        out[url] = [flat]
+        for m in re.finditer(r"(?:^|\s)(\d{1,3})\.\s+(.+?)(?=\s\d{1,3}\.\s|\Z)", flat):
+            out.setdefault(f"{url}#{m.group(1)}", [m.group(2)])
+    return out
+
+
 PARSERS = {"web-snapshot": parse_web_snapshot, "quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json, "bible-scrollmapper": parse_bible_scrollmapper,
-           "bilara": parse_bilara, "sefaria-api": parse_sefaria_books}
+           "bilara": parse_bilara, "sefaria-api": parse_sefaria_books, "thaqalayn-json": parse_thaqalayn,
+           "sefaria-talmud": parse_sefaria_talmud, "cbeta-tei": parse_cbeta_tei, "web-pages": parse_web_pages}
+TEXT_FORMATS = {"cbeta-tei"}  # raw files that are not JSON
 
 
 def _flatten(x) -> list[str]:
@@ -159,12 +235,18 @@ def download_web_snapshot(source: dict) -> bytes:
 def download_sefaria(source: dict) -> bytes:
     """Sefaria has no pinned git export, so this takes a dated snapshot of whole books through its public API."""
     books = {}
-    for book in source["path"].split(","):
+    for book in re.split(r",(?! )", source["path"]):  # "Mishneh Torah, Kings and Wars" keeps its comma
         ref = urllib.parse.quote(book.strip())
         ver = urllib.parse.quote(f"english|{source['version']}")
         with urllib.request.urlopen(f"https://www.sefaria.org/api/v3/texts/{ref}?version={ver}", timeout=120) as resp:
             books[book.strip()] = json.loads(resp.read())["versions"][0]["text"]
     return json.dumps(books, ensure_ascii=False, sort_keys=True).encode("utf-8")
+
+
+def download_web_pages(source: dict) -> bytes:
+    """A dated copy of whole canonical pages (`path`: their URLs, comma separated); a failed page stops the fetch."""
+    urls = [u.strip() for u in source["path"].split(",") if u.strip()]
+    return json.dumps({u: _page_text(u) for u in urls}, ensure_ascii=False, sort_keys=True).encode("utf-8")
 
 
 def fetch(source: dict, force: bool) -> bool:
@@ -179,8 +261,10 @@ def fetch(source: dict, force: bool) -> bool:
             return True
     url = f"https://raw.githubusercontent.com/{source['repo']}/{source['commit']}/{source['path']}"
     try:
-        if source["format"] == "sefaria-api":
+        if source["format"] in ("sefaria-api", "sefaria-talmud"):
             body = download_sefaria(source)
+        elif source["format"] == "web-pages":
+            body = download_web_pages(source)
         elif source["format"] == "web-snapshot":
             body = download_web_snapshot(source)
         else:
@@ -189,7 +273,8 @@ def fetch(source: dict, force: bool) -> bool:
     except Exception as exc:  # noqa: BLE001 - report every network failure the same way
         print(f"{R}❌ {source['id']}: download failed: {exc}{X}")
         return False
-    entries = PARSERS[source["format"]](json.loads(body.decode("utf-8-sig")))
+    text = body.decode("utf-8-sig")
+    entries = PARSERS[source["format"]](text if source["format"] in TEXT_FORMATS else json.loads(text))
     CORPUS.mkdir(exist_ok=True)
     target.write_text(
         json.dumps(

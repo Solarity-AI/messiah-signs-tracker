@@ -73,6 +73,38 @@ traditions:
         version: "The Holy Scriptures: A New Translation (JPS 1917)"
         format: sefaria-api
         license: Public domain (JPS 1917, as marked by Sefaria)
+      - id: talmud-bavli-davidson
+        work: "Babylonian Talmud (Berakhot, Sukkah, Sanhedrin), William Davidson Edition, via Sefaria"
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Berakhot,Sukkah,Sanhedrin"
+        version: "William Davidson Edition - English"
+        format: sefaria-talmud
+        license: "CC-BY-NC (William Davidson Edition, Koren Noe Talmud, as marked by Sefaria)"
+      - id: mishnah-sotah-kulp
+        work: "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria"
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Mishnah Sotah"
+        version: "Mishnah Yomit by Dr. Joshua Kulp"
+        format: sefaria-api
+        license: "CC-BY (as marked by Sefaria)"
+      - id: mishneh-torah-kings-touger
+        work: "Mishneh Torah, Kings and Wars, translated by Eliyahu Touger, via Sefaria"
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Mishneh Torah, Kings and Wars"
+        version: "Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007"
+        format: sefaria-api
+        license: "CC-BY-NC (as marked by Sefaria)"
+      - id: mishneh-torah-kings-brauner
+        work: "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria"
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Mishneh Torah, Kings and Wars"
+        version: "Laws of Kings and Wars. trans. Reuven Brauner, 2012"
+        format: sefaria-api
+        license: "CC-BY (as marked by Sefaria)"
       - id: web-jud
         work: "Cited source pages (Talmud, Mishnah, Mishneh Torah), dated copies"
         repo: cited web pages
@@ -86,6 +118,18 @@ traditions:
     figure: The return of the Twelfth Imam (al-Mahdi)
     order: 4
     sources:
+      - &thaqalayn
+        id: thaqalayn-kafi-1
+        work: "Al-Kafi, volume 1 (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn"
+        repo: MohammedArab1/ThaqalaynAPI
+        commit: 6d50a8635cbbde6ae197be42df0feb1259ff3d33
+        path: V2/ThaqalaynData/1.json
+        format: thaqalayn-json
+        license: "Thaqalayn texts as exported by ThaqalaynAPI (repository GPL-3.0); translations keep their own terms; owner decision 2026-12-12 (legal advice received)"
+      - { <<: *thaqalayn, id: thaqalayn-kafi-8, work: "Al-Kafi, volume 8, al-Rawda (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn", path: V2/ThaqalaynData/8.json }
+      - { <<: *thaqalayn, id: thaqalayn-ghayba-numani, work: "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn", path: V2/ThaqalaynData/22.json }
+      - { <<: *thaqalayn, id: thaqalayn-ghayba-tusi, work: "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn", path: V2/ThaqalaynData/27.json }
+      - { <<: *thaqalayn, id: thaqalayn-kamal-al-din, work: "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn", path: V2/ThaqalaynData/39.json }
       - id: web-isl-shi
         work: "Cited source pages (Al-Kafi, Kitab al-Ghayba and other Shia sources), dated copies"
         repo: cited web pages
@@ -99,6 +143,13 @@ traditions:
     figure: Kalki, the final avatar of Vishnu
     order: 5
     sources:
+      - id: vishnu-purana-wilson
+        work: "Vishnu Purana, translated by H. H. Wilson (1840), book 4 chapter 24 and book 6 chapter 1, via Wisdomlib"
+        repo: wisdomlib.org pages
+        commit: snapshot-2026-12-12
+        path: "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html,https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116062.html"
+        format: web-pages
+        license: "Wilson's 1840 translation is public domain; page layout by wisdomlib.org; owner decision 2026-12-12 (legal advice received)"
       - id: web-hin
         work: "Cited source pages (Vishnu, Bhagavata and Kalki Puranas), dated copies"
         repo: cited web pages
@@ -119,6 +170,25 @@ traditions:
         path: translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json
         format: bilara
         license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
+      - &bilara
+        id: an7-66-sujato
+        work: "The Seven Suns (AN 7.66), translated by Bhikkhu Sujato"
+        repo: suttacentral/bilara-data
+        commit: 7c7e20eaccc418d431568ac9e27fbcdd1562f5bf
+        path: translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json
+        format: bilara
+        license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
+      - { <<: *bilara, id: sn16-13-sujato, work: "The Counterfeit of the True Teaching (SN 16.13), translated by Bhikkhu Sujato", path: translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json }
+      - { <<: *bilara, id: bv28-pli, work: "Buddhavamsa 28 (Pali, Mahasangiti edition)", path: root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json, license: "CC0 (SuttaCentral Mahasangiti Pali text)" }
+      - &cbeta
+        id: cbeta-t01n0001
+        work: "Dirgha Agama (T 1, Chinese), CBETA edition"
+        repo: cbeta-org/xml-p5
+        commit: 7a838f655fbcc8232caccf9c155857e658452779
+        path: T/T01/T01n0001.xml
+        format: cbeta-tei
+        license: "CBETA: 'Available for non-commercial use when distributed with this header intact.' The header is kept in the corpus file (entry teiHeader)"
+      - { <<: *cbeta, id: cbeta-t12n0396, work: "Foshuo fa miejin jing (T 396, Chinese), CBETA edition", path: T/T12/T12n0396.xml }
       - id: web-bud
         work: "Cited source pages (Chinese Agamas and Sanskrit Maitreya texts), dated copies"
         repo: cited web pages
