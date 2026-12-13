@@ -1,9 +1,9 @@
 {
   "checked_at": "2026-12-13T03:03:34Z",
-  "total": 504,
+  "total": 509,
   "counts": {
     "ok": 446,
-    "redirected": 25,
+    "redirected": 30,
     "blocked": 33,
     "dead": 0
   },
@@ -937,7 +937,9 @@
         "ISL-SUN-095 quotes[0]",
         "ISL-SUN-100 quotes[0]",
         "ISL-SUN-103 quotes[0]",
-        "ISL-SUN-108 quotes[0]"
+        "ISL-SUN-108 quotes[0]",
+        "ISL-SUN-113 quotes[0]",
+        "ISL-SUN-114 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1004,7 +1006,9 @@
         "ISL-SUN-106 quotes[0]",
         "ISL-SUN-107 quotes[0]",
         "ISL-SUN-110 quotes[0]",
-        "ISL-SUN-111 quotes[0]"
+        "ISL-SUN-111 quotes[0]",
+        "ISL-SUN-114 quotes[1]",
+        "ISL-SUN-117 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1067,7 +1071,11 @@
       "used_by": [
         "ISL-SUN-051 quotes[0]",
         "ISL-SUN-070 quotes[0]",
-        "ISL-SUN-094 quotes[0]"
+        "ISL-SUN-094 quotes[0]",
+        "ISL-SUN-112 quotes[0]",
+        "ISL-SUN-115 quotes[0]",
+        "ISL-SUN-116 quotes[0]",
+        "ISL-SUN-116 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -1920,6 +1928,78 @@
       "checked_at": "2026-12-13T04:51:27Z"
     },
     {
+      "url": "https://quran.com/17:58/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-112 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-isra/58/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/17/58/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/al-isra/58/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T05:30:58Z"
+    },
+    {
+      "url": "https://quran.com/17:79/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-114 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-isra/79/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/17/79/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/al-isra/79/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T05:30:58Z"
+    },
+    {
+      "url": "https://quran.com/18:105/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-115 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-kahf/105/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/18/105/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/al-kahf/105/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T05:30:58Z"
+    },
+    {
       "url": "https://quran.com/19:39/tafsirs/en-tafisr-ibn-kathir",
       "kinds": [
         "evidence"
@@ -1963,6 +2043,30 @@
       ]
     },
     {
+      "url": "https://quran.com/21:104/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-113 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/al-anbiya/104/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/21/104/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/al-anbiya/104/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T05:30:58Z"
+    },
+    {
       "url": "https://quran.com/27/82?translations=20",
       "kinds": [
         "passage"
@@ -2004,6 +2108,30 @@
         }
       ],
       "checked_at": "2026-12-13T04:34:47Z"
+    },
+    {
+      "url": "https://quran.com/30:55/tafsirs/en-tafisr-ibn-kathir",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-116 evidence[0]"
+      ],
+      "status": 200,
+      "class": "redirected",
+      "dead": false,
+      "final_url": "https://quran.com/ar-rum/55/tafsirs/en-tafisr-ibn-kathir",
+      "redirects": [
+        {
+          "status": 308,
+          "to": "https://quran.com/30/55/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "status": 308,
+          "to": "https://quran.com/ar-rum/55/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+      "checked_at": "2026-12-13T05:30:58Z"
     },
     {
       "url": "https://quran.com/43/61?translations=20",
