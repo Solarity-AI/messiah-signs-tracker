@@ -6,11 +6,11 @@
     "summary": "In the Pāli discourse, Metteyya appears as a fully awakened Buddha and teaches as Gotama did. The Buddhavaṃsa also names him among the Buddhas of this fortunate eon.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "DN 26:25.1–25.6",
+        "locator": "dn26:25.1",
         "text": "Metteyya will arise in the world",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://suttacentral.net/dn26/en/sujato#25.1"
       },
       {
@@ -38,7 +38,7 @@
         "date": "2019-03-14"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -182,11 +182,11 @@
     "summary": "At the low point of the cycle, DN 26 says people perceive one another as beasts and kill one another with swords for seven days. The Chinese parallel also specifies seven days, but describes sticks and grass turning into weapons.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "DN 26:21.1–21.4",
+        "locator": "dn26:21.1",
         "text": "an interregnum of swords lasting seven days.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://suttacentral.net/dn26/en/sujato#21.1"
       },
       {
@@ -208,7 +208,7 @@
         "date": "2024"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -264,11 +264,11 @@
     "summary": "In DN 26, Varanasi is renamed Ketumatī and becomes foremost among 84,000 cities in Jambudīpa. Food is plentiful, and the settlements are described as close enough for a chicken to fly between them.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "DN 26:23.6–23.9",
+        "locator": "dn26:23.8",
         "text": "Varanasi, renamed Ketumatī.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://suttacentral.net/dn26/en/sujato#23.8"
       }
     ],
@@ -288,7 +288,7 @@
         "date": "2026-03-10"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -451,11 +451,11 @@
     "summary": "DN 26 names six flavors that disappear in the ten-year era, including honey and salt. Millet then takes the place that fine rice with meat holds in the narrator’s time.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Sujato",
-        "locator": "DN 26:19.3–19.6",
+        "locator": "dn26:19.4",
         "text": "ghee, butter, oil, honey, molasses, and salt.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://suttacentral.net/dn26/en/sujato#19.3"
       }
     ],
@@ -469,7 +469,7 @@
         "date": "2024"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,

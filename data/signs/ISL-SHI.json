@@ -68,8 +68,14 @@
       }
     ],
     "status": "disputed",
-    "status_reason": "Some adherents identify a living claimant (name withheld) as the Yamani; scholars have challenged that identification, and the existence of a following establishes the claim, not the role.",
+    "status_reason": "Followers of Ahmad al-Hassan al-Yamani claim that he is the Yamani; scholars have challenged that identification, and a following establishes the claim, not the role.",
     "evidence": [
+      {
+        "claim": "Pargoo documents followers in Iraq and Iran who claim that Ahmad al-Hassan al-Yamani, the movement’s leader, is the Yamani of these traditions.",
+        "source": "Mahmoud Pargoo, ABC Religion & Ethics",
+        "url": "https://www.abc.net.au/religion/meet-shia-islams-latest-claimant-of-messiah/10959614",
+        "date": "2019-04-01"
+      },
       {
         "claim": "The authors distinguish the Yamani from other figures in the movement’s interpretation and conclude that the identification lacks evidence.",
         "source": "Hussein Hashem Al Shanani and colleagues, Journal of Misan Researches",
@@ -83,10 +89,7 @@
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "figure",
-    "flags": [
-      "Living claimant: a news link that names him was removed (owner decision pending)"
-    ]
+    "category": "figure"
   },
   {
     "id": "ISL-SHI-003",

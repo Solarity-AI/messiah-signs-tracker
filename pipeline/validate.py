@@ -30,9 +30,23 @@ def normalize(text: str) -> str:
     return _SPACE.sub(" ", text).strip()
 
 
+_ELLIPSIS = re.compile(r"\s*(?:\.\.\.|…|\[\.\.\.\])\s*")
+
+
 def quote_matches(quote: str, texts: list[str]) -> bool:
-    q = normalize(quote)
-    return any(q in normalize(t) for t in texts)
+    """True when the quote is in 1 passage; a quote with an ellipsis matches when every part appears, in order."""
+    parts = [normalize(p) for p in _ELLIPSIS.split(quote) if normalize(p)]
+    for t in texts:
+        n, pos = normalize(t), 0
+        for part in parts:
+            pos = n.find(part, pos)
+            if pos < 0:
+                break
+            pos += len(part)
+        else:
+            if parts:
+                return True
+    return False
 
 
 def load_schema(name: str) -> Draft202012Validator:

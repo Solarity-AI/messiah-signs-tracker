@@ -13,6 +13,8 @@ import argparse
 import hashlib
 import json
 import sys
+import re
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -50,7 +52,55 @@ def parse_hadith_json(raw: dict) -> dict[str, list[str]]:
     return out
 
 
-PARSERS = {"quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json}
+def parse_bible_scrollmapper(raw: dict) -> dict[str, list[str]]:
+    """Verse entries ("Matthew 24:6") plus whole-chapter entries ("Matthew 24") for quotes spanning verses."""
+    out: dict[str, list[str]] = {}
+    for b in raw["books"]:
+        for ch in b["chapters"]:
+            verses = [v["text"] for v in ch["verses"]]
+            for v in ch["verses"]:
+                out[f"{b['name']} {ch['chapter']}:{v['verse']}"] = [v["text"]]
+            out[f"{b['name']} {ch['chapter']}"] = [" ".join(verses)]
+    return out
+
+
+def parse_bilara(raw: dict) -> dict[str, list[str]]:
+    """Segment entries ("dn26:25.1"), section entries ("dn26:25") and 1 whole-text entry."""
+    out: dict[str, list[str]] = {}
+    sections: dict[str, list[str]] = {}
+    for seg, text in raw.items():
+        out[seg] = [text]
+        sections.setdefault(seg.split(".")[0], []).append(text.strip())
+    for sec, texts in sections.items():
+        out[sec] = [" ".join(texts)]
+    out[next(iter(raw)).split(":")[0]] = [" ".join(t.strip() for t in raw.values())]
+    return out
+
+
+def parse_sefaria_books(raw: dict) -> dict[str, list[str]]:
+    out: dict[str, list[str]] = {}
+    for book, chapters in raw.items():
+        for ci, verses in enumerate(chapters, 1):
+            clean = [re.sub(r"<[^>]+>", "", v) for v in verses]
+            for vi, v in enumerate(clean, 1):
+                out[f"{book} {ci}:{vi}"] = [v]
+            out[f"{book} {ci}"] = [" ".join(clean)]
+    return out
+
+
+PARSERS = {"quran-tanzil": parse_quran_tanzil, "hadith-json": parse_hadith_json, "bible-scrollmapper": parse_bible_scrollmapper,
+           "bilara": parse_bilara, "sefaria-api": parse_sefaria_books}
+
+
+def download_sefaria(source: dict) -> bytes:
+    """Sefaria has no pinned git export, so this takes a dated snapshot of whole books through its public API."""
+    books = {}
+    for book in source["path"].split(","):
+        ref = urllib.parse.quote(book.strip())
+        ver = urllib.parse.quote(f"english|{source['version']}")
+        with urllib.request.urlopen(f"https://www.sefaria.org/api/v3/texts/{ref}?version={ver}", timeout=120) as resp:
+            books[book.strip()] = json.loads(resp.read())["versions"][0]["text"]
+    return json.dumps(books, ensure_ascii=False, sort_keys=True).encode("utf-8")
 
 
 def fetch(source: dict, force: bool) -> bool:
@@ -65,8 +115,11 @@ def fetch(source: dict, force: bool) -> bool:
             return True
     url = f"https://raw.githubusercontent.com/{source['repo']}/{source['commit']}/{source['path']}"
     try:
-        with urllib.request.urlopen(url, timeout=120) as resp:
-            body = resp.read()
+        if source["format"] == "sefaria-api":
+            body = download_sefaria(source)
+        else:
+            with urllib.request.urlopen(url, timeout=120) as resp:
+                body = resp.read()
     except Exception as exc:  # noqa: BLE001 - report every network failure the same way
         print(f"{R}❌ {source['id']}: download failed: {exc}{X}")
         return False

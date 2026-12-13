@@ -6,19 +6,19 @@
     "summary": "Matthew depicts Jesus warning that his hearers will hear of wars and threatened wars. He explicitly tells them not to take this news to mean that the end has arrived.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:6",
         "text": "And ye shall hear of wars and rumours of wars: see that ye be not troubled:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-6/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Mark 13:7",
         "text": "but the end shall not be yet.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV"
       }
     ],
@@ -38,7 +38,7 @@
         "date": "2021-11-15"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -53,19 +53,19 @@
     "summary": "Luke lists large earthquakes in different places among the troubles Jesus describes. The passage specifies neither an increasing frequency nor a date.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Luke 21:11",
         "text": "And great earthquakes shall be in divers places,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-11/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Mark 13:8",
         "text": "there shall be earthquakes in divers places,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV"
       }
     ],
@@ -79,7 +79,7 @@
         "date": "2019-06-26"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -94,19 +94,19 @@
     "summary": "Matthew and Mark include famines among the initial troubles. Neither passage says that each successive famine must be worse than the last.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:7",
         "text": "and there shall be famines,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-7/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Mark 13:8",
         "text": "and there shall be famines and troubles: these are the beginnings of sorrows.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV"
       }
     ],
@@ -120,7 +120,7 @@
         "date": "2019-04-25"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -135,11 +135,11 @@
     "summary": "Luke names pestilences alongside famines and earthquakes. The wording does not identify a particular disease or require outbreaks to become more frequent.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Luke 21:11",
         "text": "and famines, and pestilences;",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-11/"
       }
     ],
@@ -153,7 +153,7 @@
         "date": "2006"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -168,11 +168,11 @@
     "summary": "Luke gives the encirclement of Jerusalem a specific meaning: it signals danger to the city. The immediate instruction is for people to leave, not to calculate the date of Christ’s return.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Luke 21:20",
         "text": "And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-20/"
       }
     ],
@@ -192,7 +192,7 @@
         "date": "1997"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -207,11 +207,11 @@
     "summary": "Matthew opens the discourse with Jesus speaking about the Temple buildings. His statement that no stone will remain upon another prompts the disciples’ question about his coming and the end.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:2",
         "text": "There shall not be left here one stone upon another, that shall not be thrown down.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Matthew+24&version=KJV"
       }
     ],
@@ -231,7 +231,7 @@
         "date": "2011"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -254,11 +254,11 @@
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-9/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Mark 13:12",
         "text": "Now the brother shall betray the brother to death, and the father the son;",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Mark-13-12/"
       }
     ],
@@ -272,7 +272,7 @@
         "date": "2022"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -287,11 +287,11 @@
     "summary": "Matthew warns against people it calls false messiahs and false prophets, including those who offer impressive signs. The labels express the Gospel’s judgment, not a historian’s verdict on a claimant.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:24",
         "text": "For there shall arise false Christs, and false prophets, and shall shew great signs and wonders;",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-24/"
       }
     ],
@@ -305,7 +305,7 @@
         "date": "2021-12-08"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -320,11 +320,11 @@
     "summary": "Matthew makes proclamation of the gospel of the kingdom to all nations a condition preceding the end. The stated condition is an opportunity for witness, not universal conversion.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:14",
         "text": "And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-14/"
       }
     ],
@@ -344,7 +344,7 @@
         "date": "2011-12-19"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -359,19 +359,19 @@
     "summary": "Matthew invokes Daniel’s language about a desecrated sanctuary. In Matthew, seeing the sacrilege is the signal for those in Judea to flee.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:15",
         "text": "the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-15/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Daniel 11:31",
         "text": "and shall take away the daily sacrifice, and they shall place the abomination that maketh desolate.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Daniel-11-31/"
       }
     ],
@@ -391,7 +391,7 @@
         "date": "2011"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -406,19 +406,19 @@
     "summary": "Matthew describes suffering unequalled both before and afterward. Daniel also speaks of an unprecedented time of trouble, in connection with the deliverance of Daniel’s people.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:21",
         "text": "For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-21/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Daniel 12:1",
         "text": "there shall be a time of trouble, such as never was since there was a nation even to that same time:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Daniel-12-1/"
       }
     ],
@@ -432,7 +432,7 @@
         "date": "1997"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -447,19 +447,19 @@
     "summary": "Matthew places the darkening of the sun and moon, falling stars and shaking heavens immediately after the tribulation. Luke pairs signs in the sky with roaring seas and distress among nations.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:29",
         "text": "Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-29/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Luke 21:25",
         "text": "and upon the earth distress of nations, with perplexity; the sea and the waves roaring;",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-25/"
       }
     ],
@@ -479,7 +479,7 @@
         "date": "2024-04-08"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -494,19 +494,19 @@
     "summary": "Matthew distinguishes a sign in heaven from the sight of the Son of Man coming in the clouds, without describing a separate shape for the sign. Revelation likewise describes a publicly visible coming and mourning.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:30",
         "text": "And then shall appear the sign of the Son of man in heaven:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-30/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 1:7",
+        "locator": "Revelation of John 1:7",
         "text": "Behold, he cometh with clouds; and every eye shall see him,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Revelation-1-7/"
       }
     ],
@@ -520,7 +520,7 @@
         "date": "2024-09-23"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -535,19 +535,19 @@
     "summary": "First Thessalonians describes the Lord descending with a shout, an archangel’s voice and God’s trumpet, and says the dead in Christ rise first. First Corinthians also connects a final trumpet with the raising of the dead.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "1 Thessalonians 4:16",
+        "locator": "I Thessalonians 4:16",
         "text": "with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/1-Thessalonians-4-16/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "1 Corinthians 15:52",
+        "locator": "I Corinthians 15:52",
         "text": "for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/1-Corinthians-15-52/"
       }
     ],
@@ -561,7 +561,7 @@
         "date": "2023-01-11"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -576,19 +576,19 @@
     "summary": "Matthew describes angels gathering the elect from every direction after the Son of Man appears. First Thessalonians describes the living joining those raised from the dead to meet the Lord in the air.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:31",
         "text": "they shall gather together his elect from the four winds,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-31/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "1 Thessalonians 4:17",
+        "locator": "I Thessalonians 4:17",
         "text": "shall be caught up together with them in the clouds, to meet the Lord in the air:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/1-Thessalonians-4-17/"
       }
     ],
@@ -602,7 +602,7 @@
         "date": "2023-01-11"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -617,19 +617,19 @@
     "summary": "Second Thessalonians says a rebellion must precede the day in question, without supplying a count or date. First Timothy separately describes some people departing from the faith under what the letter calls spiritual deception.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "2 Thessalonians 2:3",
+        "locator": "II Thessalonians 2:3",
         "text": "for that day shall not come, except there come a falling away first,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=2+Thessalonians+2&version=KJV"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "1 Timothy 4:1",
+        "locator": "I Timothy 4:1",
         "text": "in the latter times some shall depart from the faith, giving heed to seducing spirits,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/1-Timothy-4-1/"
       }
     ],
@@ -649,7 +649,7 @@
         "date": "2023-01-19"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -664,19 +664,19 @@
     "summary": "Second Thessalonians describes a figure who exalts himself in God’s temple and whom the Lord destroys at his coming. The letter calls him the man of sin in the KJV; it does not call him Antichrist.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "2 Thessalonians 2:4",
+        "locator": "II Thessalonians 2:4",
         "text": "he as God sitteth in the temple of God, shewing himself that he is God.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/2-Thessalonians-2-4/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "2 Thessalonians 2:8",
+        "locator": "II Thessalonians 2:8",
         "text": "and shall destroy with the brightness of his coming:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/2-Thessalonians-2-7/"
       }
     ],
@@ -690,7 +690,7 @@
         "date": "2023-01-19"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -705,11 +705,11 @@
     "summary": "Second Thessalonians says that something or someone presently holds back the lawless figure. The letter tells its first readers they know what this means but does not name the restrainer.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "2 Thessalonians 2:7",
+        "locator": "II Thessalonians 2:7",
         "text": "only he who now letteth will let, until he be taken out of the way.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/2-Thessalonians-2-7/"
       }
     ],
@@ -723,7 +723,7 @@
         "date": "2023-01-19"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -738,19 +738,19 @@
     "summary": "Matthew says that increasing wrongdoing causes many people’s love to cool. Second Timothy describes the last days through examples of conduct, including selfishness, greed and boasting.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Matthew 24:12",
         "text": "And because iniquity shall abound, the love of many shall wax cold.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Matthew-24-12/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "2 Timothy 3:2",
+        "locator": "II Timothy 3:2",
         "text": "For men shall be lovers of their own selves, covetous, boasters, proud,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/2-Timothy-3-2/"
       }
     ],
@@ -764,7 +764,7 @@
         "date": "2023"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -779,11 +779,11 @@
     "summary": "Luke distinguishes the siege from its aftermath: death, captivity and Jerusalem under Gentile domination for an unspecified period. The passage does not name a modern state or date for the period’s end.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Luke 21:24",
         "text": "Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-24/"
       }
     ],
@@ -797,7 +797,7 @@
         "date": "1997"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -812,19 +812,19 @@
     "summary": "First John recalls an expectation that antichrist will come but calls the presence of many antichrists evidence of the last time already underway. The author uses the term in a dispute over what to confess about Jesus.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "1 John 2:18",
+        "locator": "I John 2:18",
         "text": "even now are there many antichrists; whereby we know that it is the last time.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/1-John-2-18/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "1 John 2:22",
+        "locator": "I John 2:22",
         "text": "Who is a liar but he that denieth that Jesus is the Christ? He is antichrist, that denieth the Father and the Son.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/1-John-2-22/"
       }
     ],
@@ -838,7 +838,7 @@
         "date": "2011"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -853,19 +853,19 @@
     "summary": "In Acts, Peter invokes Joel to interpret Pentecost: God’s Spirit is poured out across generations and social divisions. Acts presents this as the last days already beginning, not solely as a future warning.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Acts 2:17",
         "text": "in the last days, saith God, I will pour out of my Spirit upon all flesh:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Acts-2-17/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
         "locator": "Joel 2:28",
         "text": "your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Joel-2-28/"
       }
     ],
@@ -879,7 +879,7 @@
         "date": "2006"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -894,11 +894,11 @@
     "summary": "Second Peter describes people it calls scoffers asking why the promised coming has not occurred. It gives their stated argument: earlier generations have died and the world appears to continue as before.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "2 Peter 3:4",
+        "locator": "II Peter 3:4",
         "text": "Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/2-Peter-3-4/"
       }
     ],
@@ -912,7 +912,7 @@
         "date": "1927"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -927,19 +927,19 @@
     "summary": "Revelation depicts four horses and riders as the Lamb opens successive seals. The scenes portray conquest, loss of peace, costly grain and Death; the text grants authority over a fourth of the earth rather than reporting that a fourth of humanity dies.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 6:2",
+        "locator": "Revelation of John 6:2",
         "text": "he went forth conquering, and to conquer.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Revelation+6&version=KJV"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 6:8",
+        "locator": "Revelation of John 6:8",
         "text": "And power was given unto them over the fourth part of the earth,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Revelation+6&version=KJV"
       }
     ],
@@ -953,7 +953,7 @@
         "date": "2009"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -968,11 +968,11 @@
     "summary": "Revelation gives two witnesses 1,260 days to prophesy in sackcloth. A beast kills them; three and a half days later they stand again and are taken up to heaven.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 11:3",
+        "locator": "Revelation of John 11:3",
         "text": "And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Revelation-11-3/"
       },
       {
@@ -994,7 +994,7 @@
         "date": "2005"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -1009,19 +1009,19 @@
     "summary": "Revelation distinguishes two beasts: the first receives authority over peoples and makes war on the saints; the second promotes worship of the first. Refusal to worship its image carries a death penalty in the vision.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 13:7",
+        "locator": "Revelation of John 13:7",
         "text": "and power was given him over all kindreds, and tongues, and nations.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Revelation-13-7/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 13:15",
+        "locator": "Revelation of John 13:15",
         "text": "as many as would not worship the image of the beast should be killed.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=KJV"
       }
     ],
@@ -1035,7 +1035,7 @@
         "date": "2009"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -1050,19 +1050,19 @@
     "summary": "Revelation describes a mark on the right hand or forehead and restricts trade to those bearing the mark, the beast’s name or its number. The KJV gives the number as 666.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 13:16",
+        "locator": "Revelation of John 13:16",
         "text": "to receive a mark in their right hand, or in their foreheads:",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Revelation-13-17/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 13:17",
+        "locator": "Revelation of John 13:17",
         "text": "that no man might buy or sell, save he that had the mark,",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Revelation+13&version=KJV"
       }
     ],
@@ -1076,7 +1076,7 @@
         "date": "2009-02-01"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,
@@ -1091,19 +1091,19 @@
     "summary": "During the sixth bowl vision, Revelation describes spirits summoning the world’s kings to battle. Armageddon is explicitly named as the gathering place; verse 16 does not narrate a battle there.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 16:14",
+        "locator": "Revelation of John 16:14",
         "text": "unto the kings of the earth and of the whole world, to gather them to the battle of that great day of God Almighty.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Revelation-16-14/"
       },
       {
-        "source_id": null,
+        "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Revelation 16:16",
+        "locator": "Revelation of John 16:16",
         "text": "And he gathered them together into a place called in the Hebrew tongue Armageddon.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Revelation+16&version=KJV"
       }
     ],
@@ -1117,7 +1117,7 @@
         "date": "2021-01-15"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
       "claude_audit": null,

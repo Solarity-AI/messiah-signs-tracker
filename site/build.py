@@ -159,7 +159,7 @@ def method() -> str:
 <section class="hero small"><p class="eyebrow">Method</p><h1>How a sign gets its status</h1>
 <p class="lede">The rules every record follows, and how each quote is checked.</p></section>
 <section class="prose">
-<details class="card" open><summary>Stance: a neutral evidence audit</summary><p>The site reports what each tradition's texts say and what historians record. It never states or implies that any religion, prophecy or messianic claim is true or false, and it never names a living person as a claimed messiah.</p></details>
+<details class="card" open><summary>Stance: a neutral evidence audit</summary><p>The site reports what each tradition's texts say and what historians record. It never states or implies that any religion, prophecy or messianic claim is true or false. It names claimants, living or dead, and always presents their identification as a claim.</p></details>
 <details class="card" open><summary>The 7 statuses</summary><table><thead><tr><th>Status</th><th>When it applies</th></tr></thead><tbody>{rows}</tbody></table></details>
 <details class="card" open><summary>Every quote is checked by a script</summary><table><thead><tr><th>Step</th><th>Rule</th></tr></thead><tbody>
 <tr><td>Find</td><td>AI deep research proposes each sign, its passages, its status and its evidence</td></tr>

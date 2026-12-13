@@ -6,11 +6,11 @@
     "summary": "Jeremiah describes a future descendant of David who governs justly. Maimonides identifies the restoration of David’s dynasty as a task of the messianic king.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Jeremiah",
-        "locator": "23:5",
+        "locator": "Jeremiah 23:5",
         "text": "I will raise unto David a righteous shoot, and he shall reign as king and prosper",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1123.htm"
       },
       {
@@ -38,7 +38,7 @@
         "date": "2013"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -100,11 +100,11 @@
     "summary": "Ezekiel envisions a lasting sanctuary among the people. Writing after the Second Temple’s destruction, Maimonides says the Messiah builds the sanctuary on its site and that sacrificial worship resumes.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "37:26",
+        "locator": "Ezekiel 37:26",
         "text": "and will set My sanctuary in the midst of them for ever.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1237.htm"
       },
       {
@@ -132,7 +132,7 @@
         "date": "2025-04-16"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -188,11 +188,11 @@
     "summary": "Isaiah pictures knowledge of God spreading throughout the earth. Zephaniah describes peoples calling on God and serving together; neither passage says that everyone becomes Jewish.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Isaiah",
-        "locator": "11:9",
+        "locator": "Isaiah 11:9",
         "text": "the earth shall be full of the knowledge of the LORD",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1011.htm"
       },
       {
@@ -220,7 +220,7 @@
         "date": "2025-06-09"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -348,11 +348,11 @@
     "summary": "Deuteronomy places a wholehearted return to God before the gathering of the dispersed. In the Talmud, Rabbi Eliezer makes redemption conditional on repentance; Rabbi Yehoshua asks whether adversity might itself bring repentance about.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Deuteronomy",
-        "locator": "30:2",
+        "locator": "Deuteronomy 30:2",
         "text": "thou and thy children, with all thy heart, and with all thy soul",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt0530.htm"
       },
       {
@@ -374,7 +374,7 @@
         "date": "2024-07-04"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -389,19 +389,19 @@
     "summary": "Ezekiel depicts Gog of the land of Magog leading many peoples against Israel in the latter days. The invaders fall on Israel’s mountains; the text does not name a modern state.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "38:16",
+        "locator": "Ezekiel 38:16",
         "text": "thou shalt come up against My people Israel, as a cloud to cover the land",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1238.htm"
       },
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "39:4",
+        "locator": "Ezekiel 39:4",
         "text": "Thou shalt fall upon the mountains of Israel, thou, and all thy bands, and the peoples that are with thee",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1239.htm"
       }
     ],
@@ -415,7 +415,7 @@
         "date": "2017-06-08"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -430,11 +430,11 @@
     "summary": "Daniel describes many, not explicitly all, of the dead awakening to different destinies. The passage does not say that the Messiah performs the resurrection.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Daniel",
-        "locator": "12:2",
+        "locator": "Daniel 12:2",
         "text": "many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to reproaches and everlasting abhorrence.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt3412.htm"
       }
     ],
@@ -448,7 +448,7 @@
         "date": "2019-03-28"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -496,11 +496,11 @@
     "summary": "Isaiah pictures predators living beside their usual prey. Maimonides reads the animals as an image of Israel living securely among formerly threatening peoples, not as a necessary change in animal behavior.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Isaiah",
-        "locator": "11:6",
+        "locator": "Isaiah 11:6",
         "text": "the wolf shall dwell with the lamb",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1011.htm"
       },
       {
@@ -522,7 +522,7 @@
         "date": "1986"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -537,11 +537,11 @@
     "summary": "Ezekiel addresses the mountains themselves, linking their fruit to the people’s approaching return. Rabbi Abba explicitly cites this verse when asked how the end can be recognized.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Ezekiel",
-        "locator": "36:8",
+        "locator": "Ezekiel 36:8",
         "text": "yield your fruit to My people Israel; for they are at hand to come.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1236.htm"
       },
       {
@@ -563,7 +563,7 @@
         "date": "2018-10-11"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -691,11 +691,11 @@
     "summary": "Zechariah describes an attack on Jerusalem and God’s intervention. The surviving members of the attacking nations then come to Jerusalem each year to worship and observe Sukkot, the Feast of Booths.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Zechariah",
-        "locator": "14:2",
+        "locator": "Zechariah 14:2",
         "text": "For I will gather all nations against Jerusalem to battle",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt2314.htm"
       },
       {
@@ -717,7 +717,7 @@
         "date": "2025"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -771,19 +771,19 @@
     "summary": "Daniel’s final vision describes the profanation of the Jerusalem sanctuary and the removal of its regular offering. Daniel 12:11 uses that interruption as a starting point for counting days; the historical status here concerns the interruption, not the countdown.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Daniel",
-        "locator": "11:31",
+        "locator": "Daniel 11:31",
         "text": "they shall profane the sanctuary, even the stronghold, and shall take away the continual burnt-offering",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt3411.htm"
       },
       {
-        "source_id": null,
+        "source_id": "tanakh-jps1917",
         "work": "Daniel",
-        "locator": "12:11",
+        "locator": "Daniel 12:11",
         "text": "from the time that the continual burnt-offering shall be taken away",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt3412.htm"
       }
     ],
@@ -803,7 +803,7 @@
         "date": "2019-03-28"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,

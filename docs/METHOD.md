@@ -6,7 +6,7 @@ This page is the rule book for every record on the site. Every record shows how 
 
 The site is a neutral evidence audit. It reports what each tradition's own texts say and what the historical record shows.
 
-It never states or implies that any religion, prophecy or messianic claim is true or false.
+It never states or implies that any religion, prophecy or messianic claim is true or false. It names claimants, living or dead, and always presents their identification as a claim.
 
 "Matches the wording" means only that: an event fits the words of the text. It does not mean a prophecy was fulfilled.
 
@@ -42,7 +42,7 @@ Each record carries exactly 1 status, its evidence (sources with links) and 1 ne
 
 - Attribute every belief: "Sunni sources describe…", never "The Mahdi will…".
 
-- Never name a living person as a claimed messiah or as the fulfilment of a sign. Such a record stops the pipeline until the owner decides.
+- Claimants are named, living or dead, and always as a claim: "Followers of X claim that he is…", never "X is…". Owner decision 2026-12-12.
 
 ## 5. Review
 
@@ -57,7 +57,5 @@ Each record carries exactly 1 status, its evidence (sources with links) and 1 ne
 ## 6. When the process stops and asks the owner
 
 - A source's license forbids reuse.
-
-- A record would name a living person as a claimed messiah.
 
 - Scholars dispute the method itself for a tradition (for example whether its texts make predictions at all).

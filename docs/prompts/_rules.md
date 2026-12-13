@@ -10,7 +10,7 @@
 
 4. Prefer primary texts. For hadith, give the grading and who graded it; include weak (da'if) narrations only when well known, with their grading.
 
-5. Never name a living person as a claimed messiah or as the fulfilment of a sign. If a source does, write "living claimant (name withheld)" and add the item to "flags".
+5. Name every claimant, living or dead, and always frame the identification as a claim ("Followers of X claim that he is the Mahdi"), never as a fact.
 
 6. Historical evidence must come from sources independent of the claim (encyclopedias, peer-reviewed work, official statistics, reputable news archives), each with a URL.
 

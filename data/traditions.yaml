@@ -45,14 +45,28 @@ traditions:
     figure: The Second Coming of Christ
     order: 2
     sources:
-      - { id: bible-kjv, work: Bible (King James Version), repo: scrollmapper/bible_databases, commit: null, path: null, format: pending, license: Public domain (KJV) }
+      - id: bible-kjv
+        work: Bible (King James Version, 1769)
+        repo: scrollmapper/bible_databases
+        commit: 59b18c5af5845728c275d5b7178ad0d024172b1f
+        path: formats/json/KJV.json
+        format: bible-scrollmapper
+        license: Public domain (KJV)
 
   - code: JUD
     name: Judaism
     figure: The Messiah (Mashiach) and the messianic age
     order: 3
     sources:
-      - { id: sefaria, work: Tanakh and Talmud (Sefaria export), repo: Sefaria/Sefaria-Export, commit: null, path: null, format: pending, license: "Per text in Sefaria; owner decision 2026-12-12" }
+      - id: tanakh-jps1917
+        work: Tanakh (JPS 1917 translation, via Sefaria)
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Deuteronomy,Isaiah,Jeremiah,Ezekiel,Joel,Micah,Zephaniah,Zechariah,Malachi,Daniel"
+        version: "The Holy Scriptures: A New Translation (JPS 1917)"
+        format: sefaria-api
+        license: Public domain (JPS 1917, as marked by Sefaria)
+      - { id: talmud-mishneh-torah, work: "Talmud, Mishnah and Mishneh Torah (Sefaria)", repo: null, commit: null, path: null, format: pending, license: "Per text in Sefaria; owner decision 2026-12-12" }
 
   - code: ISL-SHI
     name: Shia Islam (Twelver)
@@ -73,7 +87,14 @@ traditions:
     figure: Maitreya, the future Buddha
     order: 6
     sources:
-      - { id: suttacentral, work: Pali Canon (SuttaCentral bilara-data), repo: suttacentral/bilara-data, commit: null, path: null, format: pending, license: "Per text in SuttaCentral; owner decision 2026-12-12" }
+      - id: dn26-sujato
+        work: Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato
+        repo: suttacentral/bilara-data
+        commit: 7c7e20eaccc418d431568ac9e27fbcdd1562f5bf
+        path: translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json
+        format: bilara
+        license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
+      - { id: other-buddhist, work: "Chinese Agamas and Sanskrit Maitreya texts", repo: null, commit: null, path: null, format: pending, license: To be found }
 
   - code: ZOR
     name: Zoroastrianism

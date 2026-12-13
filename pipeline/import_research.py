@@ -41,25 +41,25 @@ def main(code: str) -> int:
     for i, sign in enumerate(data.get("signs", []), 1):
         quotes = []
         for p in sign.get("passages", []):
-            sid = p.get("source_id") if p.get("source_id") in pinned else None
             text = (p.get("quote") or "").strip()
             if not text:
                 continue
-            verification, locator = "not_checked", str(p.get("locator") or "")
-            if sid:
-                if sid not in corpus:
-                    corpus[sid] = json.loads((ROOT / "corpus" / f"{sid}.json").read_text(encoding="utf-8"))
-                verification = "unmatched"
-                for loc in locators(locator):
-                    texts = corpus[sid]["entries"].get(loc)
-                    if texts and quote_matches(text, texts):
-                        verification, locator = "matched", loc
-                        break
-                else:
-                    # Numbering differs between editions: find the quote anywhere in the same pinned work and use that locator.
-                    found = next((loc for loc, texts in corpus[sid]["entries"].items() if quote_matches(text, texts)), None)
-                    if found:
-                        verification, locator = "matched", found
+            verification, locator, sid = "not_checked", str(p.get("locator") or ""), None
+            given = p.get("source_id") if p.get("source_id") in pinned else None
+            work = str(p.get("work") or "")
+            for cand in ([given] if given else sorted(pinned)):
+                if cand not in corpus:
+                    corpus[cand] = json.loads((ROOT / "corpus" / f"{cand}.json").read_text(encoding="utf-8"))
+                entries = corpus[cand]["entries"]
+                tries = locators(locator) + [f"{work} {locator}", f"{work.split(',')[0]} {locator}"]
+                hit = next((loc for loc in tries if entries.get(loc) and quote_matches(text, entries[loc])), None)
+                # Numbering differs between editions: find the quote anywhere in the same pinned work and use that locator.
+                hit = hit or next((loc for loc, texts in entries.items() if quote_matches(text, texts)), None)
+                if hit:
+                    verification, locator, sid = "matched", hit, cand
+                    break
+            if verification != "matched" and given:
+                verification, sid = "unmatched", given
             counts[verification] += 1
             q = {"source_id": sid, "work": p.get("work") or sid or "", "locator": locator or "?", "text": text, "verification": verification}
             if p.get("grading"):
