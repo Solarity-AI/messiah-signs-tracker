@@ -1,0 +1,23 @@
+{
+  "BUD-003": {
+    "passages": {
+      "1": {
+        "locator": "verse 61"
+      }
+    }
+  },
+  "BUD-008": {
+    "passages": {
+      "1": {
+        "locator": "verse 35"
+      }
+    }
+  },
+  "BUD-010": {
+    "passages": {
+      "1": {
+        "locator": "verse 81"
+      }
+    }
+  }
+}
