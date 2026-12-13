@@ -890,5 +890,297 @@
     },
     "category": "social",
     "verification": "matched"
+  },
+  {
+    "id": "ZOR-020",
+    "tradition": "ZOR",
+    "title": "Earth, water, plants and fire are asked to supply the body",
+    "summary": "The Indian Bundahishn describes a preparation for resurrection: bone is requested from the spirit of earth, blood from water, hair from plants and life from fire. The request is distinct from the dead actually rising.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880)",
+        "locator": "Bundahis XXX.4",
+        "text": "After Sôshyans comes they prepare the raising of the dead",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=201",
+        "corpus_locator": "Bundahis XXX.4"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880)",
+        "locator": "Bundahis XXX.6",
+        "text": "one will demand the bone from the spirit of earth, the blood from the water, the hair from the plants, and the life from fire",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
+        "corpus_locator": "Bundahis XXX.6"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Section XXX.4 places the preparations after the arrival of Sôshyans, and XXX.6 specifies what is to be requested.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09dde41d48809931006b1e058c94a087d1964667db25bb4338",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-021",
+    "tradition": "ZOR",
+    "title": "Fifteen men and fifteen young women come to assist Sôshyans",
+    "summary": "The Indian Bundahishn identifies two equal groups who come to the aid of the final savior. Their role is to assist Sôshyans, not to accompany Peshotan on his return.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880)",
+        "locator": "Bundahis XXX.17",
+        "text": "fifteen men and fifteen damsels, will come to the assistance of Sôshyans.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=205",
+        "corpus_locator": "Bundahis XXX.17"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence contains no independent record of two groups of fifteen coming to assist Sôshyans as described.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_09dde41d48809931006b1e058c94a087d1964667db25bb4338",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-022",
+    "tradition": "ZOR",
+    "title": "The Saoshyant’s gaze confers immortality",
+    "summary": "The Zamyâd Yast describes a specific act of Astvat-ereta, the final Saoshyant: he looks upon the whole living world, and the text attributes the immortality of its creatures to that look.",
+    "quotes": [
+      {
+        "source_id": "zamyad-yasht-darmesteter-1883",
+        "work": "Zamyâd Yast (Yasht 19), James Darmesteter (1883), selected passages",
+        "locator": "Yasht 19.94",
+        "text": "he shall look upon the whole living world with the eye of plenty, and his look shall deliver to immortality the whole of the living creatures.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_23.djvu?page=326",
+        "corpus_locator": "Yasht 19.94"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse attributes immortality to the savior’s gaze, a causal link for which it gives no independent test.",
+    "evidence": [
+      {
+        "claim": "Malandra identifies Astvat-ereta as the individual called the Victorious Saoshyant in the later Avesta and connects his role with the final renovation.",
+        "source": "William W. Malandra, Encyclopaedia Iranica, “Saošyant”",
+        "url": "https://www.iranicaonline.org/articles/saosyant/",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": []
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-023",
+    "tradition": "ZOR",
+    "title": "All embodied beings are assigned a single class",
+    "summary": "The Indian Bundahishn distinguishes the recovery of bodies from what follows it: once all material living beings have their forms again, they are assigned a single class. The passage does not name the class.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.8",
+        "text": "Afterwards, when all material living beings assume again their bodies and forms, then they assign (barâ yehabûnd) them a single class.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
+        "corpus_locator": "Bundahis XXX.8"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage’s “when … then” wording explicitly places assignment to a single class after the recovery of bodies and forms.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-024",
+    "tradition": "ZOR",
+    "title": "The righteous are set apart, and bodily punishment lasts three days and nights",
+    "summary": "In the Indian Bundahishn, seeing one’s deeds at the assembly is followed by a judgment: the righteous are set apart from the wicked, and the text specifies a three-day and three-night term of bodily punishment in hell.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.10",
+        "text": "in that assembly every one sees his own good deeds and his own evil deeds",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
+        "corpus_locator": "Bundahis XXX.10"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.12",
+        "text": "Afterwards, they set the righteous man apart from the wicked",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+        "corpus_locator": "Bundahis XXX.12"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.13",
+        "text": "Three days and nights they inflict punishment bodily in hell",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+        "corpus_locator": "Bundahis XXX.13"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places the separation “Afterwards,” following the assembly, and gives the duration of bodily punishment in the next section.",
+    "evidence": [
+      {
+        "claim": "Shaked distinguishes the division of humanity at the final judgment from the allotment of an individual soul to an abode after death.",
+        "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
+        "url": "https://www.iranicaonline.org/articles/eschatology-i/",
+        "date": "1998",
+        "event_date": {
+          "not_stated": true,
+          "checked": []
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-025",
+    "tradition": "ZOR",
+    "title": "Humanity praises Aûharmazd and the archangels with one voice",
+    "summary": "The Indian Bundahishn describes a collective act of worship in its account of the renovation: all humanity joins in loud praise of Aûharmazd and the archangels.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.23",
+        "text": "All men become of one voice and administer loud praise to Aûharmazd and the archangels.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=206",
+        "corpus_locator": "Bundahis XXX.23"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document all humanity joining in the specified praise; worship by a congregation alone would not meet the passage’s universal wording.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-026",
+    "tradition": "ZOR",
+    "title": "Those who reached adult size are restored at age forty",
+    "summary": "The Indian Bundahishn specifies an age at restoration for those who had attained adult size. The statement concerns the age at which they are restored, rather than whether they age afterward.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.26",
+        "text": "whoever has been the size of a man, they restore him then with an age of forty years",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=206",
+        "corpus_locator": "Bundahis XXX.26"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent evidence supplied for this pass records the restoration at age forty of all who had reached adult size.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-027",
+    "tradition": "ZOR",
+    "title": "Each person receives recompense suited to their deeds",
+    "summary": "The Indian Bundahishn describes the granting of a reward to each person according to their deeds, not merely the disclosure of those deeds at the earlier assembly.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.27",
+        "text": "give every man the reward and recompense suitable to his deeds",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=207",
+        "corpus_locator": "Bundahis XXX.27"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The clause gives no independent criterion for deciding what recompense is suitable to each person’s deeds.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-028",
+    "tradition": "ZOR",
+    "title": "Metal burns away the pollution of hell",
+    "summary": "The Indian Bundahishn gives the metal a role distinct from the ordeal through which people pass: it burns away the stench and pollution of hell itself, leaving the place pure.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.31",
+        "text": "the stench and pollution which were in hell are burned in that metal, and it (hell) becomes quite pure.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=209",
+        "corpus_locator": "Bundahis XXX.31"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The stated result is a change in hell itself, for which the passage supplies no independently observable test.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]

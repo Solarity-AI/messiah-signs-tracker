@@ -1695,5 +1695,513 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-046",
+    "tradition": "HIN",
+    "title": "The Seven Sages hold their position for a hundred human years",
+    "summary": "The Viṣṇu Purāṇa describes how to identify a lunar mansion by its position between two rising stars of the Seven Sages. It says the Sages remain in that position for a century. The rule does not depend on the mansion being Maghā or Pūrvāṣāḍhā.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "4.24.25",
+        "text": "When the first two stars of the Seven Sages (Ursa Major) are seen to rise in the heavens, and a certain lunar mansion appears at an equal distance between them at night, then the Seven Sages will remain fixed in that position for one hundred years of men.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence contains no independent series of observations showing both the specified alignment and its persistence for a hundred years.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-047",
+    "tradition": "HIN",
+    "title": "A century of drought ends life on earth at the close of a thousand cycles",
+    "summary": "In the Viṣṇu Purāṇa’s account of cosmic dissolution, a drought lasting a hundred years deprives all living things on earth of nourishment. This is not the Kali-age famine in which people survive by foraging.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.14",
+        "text": "At the end of a thousand cycles, when the earth is generally exhausted, there’ll be a dreadful drought that lasts a hundred years.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.15",
+        "text": "As a result, all living things on earth, lacking nourishment, proceed to their destruction, best of sages, driven by their suffering.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied historical evidence records a century-long drought at the stated cycle boundary that deprived all terrestrial life of nourishment.",
+    "evidence": [
+      {
+        "claim": "González-Reimann distinguishes the four-age cycle from the longer cycle of cosmic destruction; this establishes the distinction in timing, not a historical occurrence of the drought.",
+        "source": "Luis González-Reimann, “Cosmology,” Oxford Bibliographies in Hinduism",
+        "url": "https://academic.oup.com/reference/62357/reference-article-abstract/554510780",
+        "date": "2011-01-27",
+        "event_date": {
+          "not_stated": true,
+          "checked": []
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-048",
+    "tradition": "HIN",
+    "title": "Seven water-bearing rays give rise to seven suns",
+    "summary": "In the Viṣṇu Purāṇa, Viṣṇu drinks the waters through seven solar rays. Strengthened by the water, the rays produce seven suns that scorch the threefold worlds and dry even their seas and rivers.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.17",
+        "text": "Lord Viṣṇu, occupying seven solar rays, then imbibes the waters, best of sages.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.20",
+        "text": "Next, with his power, those seven rays, strengthened by the added water, give rise to seven suns.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.22",
+        "text": "The threefold worlds, with mountains, seas and rivers, brahmin, being scorched by those blazing suns, will lose their moisture.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Verse 6.3.20 explicitly places the appearance of the seven suns after the rays have taken up water.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-049",
+    "tradition": "HIN",
+    "title": "A whirling fire spreads upward to earth and the heavens",
+    "summary": "The Viṣṇu Purāṇa describes a blaze that rises from realms it has already burned, destroys what is on earth’s surface, and consumes the atmosphere and heavens. Its upward path distinguishes it from the preceding scorching by the suns.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.25",
+        "text": "When that blaze has burned those realms, it spreads up here and destroys all things upon the surface of the earth.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.26",
+        "text": "A great, cruel whirling wreath of flames consumes the world, the atmospheric realms and heavens.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Verse 6.3.25 places the destruction of earth’s surface after the same blaze has burned the realms below.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-050",
+    "tradition": "HIN",
+    "title": "Rain quenches the fires and turns the threefold universe into one ocean",
+    "summary": "In the Viṣṇu Purāṇa, clouds extinguish the fires and pour down rain for a hundred years or more. Drops as large as dice flood the earth; the waters rise through the heavens and stop at the dwelling of the Seven Sages.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.38",
+        "text": "They douse the flames, then pour down rain for a hundred years or more, best of sages, inundating this whole world.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.39",
+        "text": "When all the earth is filled with raindrops as big as dice, the waters flood the atmospheric realm and then the heavens, brahmin.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.1",
+        "text": "When they reach the dwelling of the Seven Sages, the waters cease to rise, great seer, and all this threefold universe becomes a single ocean.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places the prolonged inundation after the quenching of the flames and identifies where the waters finally cease to rise.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-051",
+    "tradition": "HIN",
+    "title": "Wind from Viṣṇu’s breath disperses the clouds and blows for a century",
+    "summary": "The Viṣṇu Purāṇa attributes the clearing of the flood clouds to wind from Viṣṇu’s mouth. It says the wind blows for another hundred years before the lord absorbs it.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.2",
+        "text": "Wind born as breath from Viṣṇu’s mouth dispels the clouds, Maitreya, and blows for yet another hundred years.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.3",
+        "text": "then absorbs the wind in its entirety.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The wind disperses the clouds responsible for the preceding flood, and its absorption follows its century of blowing.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-052",
+    "tradition": "HIN",
+    "title": "Earth, water and fire dissolve as each loses its defining quality",
+    "summary": "In the Viṣṇu Purāṇa’s account of elemental dissolution, water takes earth’s scent, water loses taste and merges with fire, and air takes fire’s form. The loss of a quality marks the end of each element as a distinct element.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.14",
+        "text": "The waters swallow up the quality previously possessed by earth, the phenomenon of scent, and, when the element of earth is robbed of scent, it is destroyed.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.18",
+        "text": "When the waters lose their taste, they become one with fire and, when this happens, fire overtakes the world.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.20",
+        "text": "When the universe above, below and on all sides is burned by fire, the element of air then swallows form, the ultimate quality of fire.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verses describe one cosmic element taking another’s defining quality, without an independent observational test for that transfer.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-053",
+    "tradition": "HIN",
+    "title": "The cosmic egg dissolves in the waters that surround it",
+    "summary": "The Viṣṇu Purāṇa distinguishes the oceans inside the cosmic egg from the waters outside it: the egg dissolves, together with its continents, oceans, realms and mountains, into that outer layer of water.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.4.31",
+        "text": "The cosmic egg is dissolved in the waters that surround it, along with the seven continents and oceans, the realms and mountain ranges.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no independent observational criterion for identifying the cosmic egg or the waters outside it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0f78bd272afc84d7006b1e04f65f7887d1b25cf03022a9392c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-054",
+    "tradition": "HIN",
+    "title": "Residents imitate the conduct of their kings",
+    "summary": "In the Viṣṇu Purāṇa’s account of Kali, residents come into contact with rulers whom the text describes as unjust and begin to copy their conduct. The sign is the rulers’ influence on their subjects, rather than moral decline in general.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "4.24.16",
+        "text": "Inhabitants of the various settlements will mix with them and ape their behaviour.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied historical sources do not trace a change in residents’ conduct to contact with the rulers described in the passage.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-055",
+    "tradition": "HIN",
+    "title": "Self-chosen fasting, austerities and donations count as virtue",
+    "summary": "The Viṣṇu Purāṇa says that in Kali these practices count as virtue when people undertake them because they feel the need. The verse describes what counts as virtue, not how much merit a practice earns compared with earlier ages.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.15",
+        "text": "Fasting, austerities and donations made by those who feel the need will amount to virtue at this time.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Fasting and donations can be recorded, but the verse judges their moral worth rather than predicting a measurable change in their frequency.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-056",
+    "tradition": "HIN",
+    "title": "Wives leave husbands who lose their wealth and marry men with money",
+    "summary": "The Viṣṇu Purāṇa portrays a husband’s loss of wealth as grounds for a wife to leave him, and money as sufficient reason to marry another man.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.18",
+        "text": "Wives will abandon husbands when they lose their wealth, but will marry any man with money in this age.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source links a husband’s loss of wealth to both the separation and the choice of a new spouse for his money.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-057",
+    "tradition": "HIN",
+    "title": "Forest ascetics take villagers’ food",
+    "summary": "In its description of Kali, the Viṣṇu Purāṇa identifies villagers as the source of food taken by forest ascetics. It does not say whether the villagers give the food willingly.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.33 · “Ascetics in the forests will take the food of villagers”",
+        "text": "Ascetics in the forests will take the food of villagers",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records forest ascetics taking villagers’ food.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-058",
+    "tradition": "HIN",
+    "title": "Mendicants remain emotionally attached to family and friends",
+    "summary": "The Viṣṇu Purāṇa describes affection as a bond that still ties mendicants to relatives and friends in Kali; it does not say that they return to live with them.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.33 · “mendicants will be bound by bonds of sentiment to family and friends.”",
+        "text": "mendicants will be bound by bonds of sentiment to family and friends.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence contains no independent account of mendicants describing such attachments to family and friends.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-059",
+    "tradition": "HIN",
+    "title": "Vaiśyas leave trade and farming to become artisans",
+    "summary": "The Viṣṇu Purāṇa predicts a change of livelihood in Kali: vaiśyas leave trade and farming for artisan work, which the text assigns to śūdras.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.36",
+        "text": "Vaiśyas will leave their natural occupations in trade and farming and will take on roles of śūdras and live as artisans.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied occupational history identifies vaiśyas moving from trade and farming into artisan work.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-060",
+    "tradition": "HIN",
+    "title": "Tax and famine drive people to lands rich in wheat and barley",
+    "summary": "The Viṣṇu Purāṇa describes migration under the combined pressure of taxation and famine. Unlike the flight to mountains and forests in HIN-008, the destination here is a place where grain remains abundant.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.38",
+        "text": "Miserable people, gravely oppressed by the weight of tax and famine, will flee to lands still rich in wheat and barley.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "partial",
+    "status_reason": "Barani records peasant flight during revenue campaigns, but the cited account does not establish that famine also drove those peasants to a region still rich in wheat and barley.",
+    "evidence": [
+      {
+        "claim": "Ziauddin Barani describes peasants fleeing during Muhammad Tughlaq’s revenue campaigns in northern India around 1332–1334.",
+        "source": "Ziauddin Barani, translated in The Cambridge Economic History of India, vol. 1, p. 64, reproduced by Indira Gandhi National Open University",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/73308/1/Unit-9.pdf#page=8",
+        "date": "1982",
+        "event_date": {
+          "not_stated": true,
+          "checked": []
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
   }
 ]

@@ -1375,5 +1375,482 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "BUD-035",
+    "tradition": "BUD",
+    "title": "Saṅkha has Mahāpanāda’s sacrificial post raised",
+    "summary": "In the Theravāda Pali discourse’s account of Metteyya’s time, King Saṅkha orders a sacrificial post raised. The text identifies it as a post built by an earlier king, Mahāpanāda, and recounts this act before Saṅkha’s abdication.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:26.1",
+        "text": "Then King Saṅkha will have the sacrificial post once built by King Mahāpanāda raised up.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#26.1",
+        "corpus_locator": "dn26:26.1"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source identifies Mahāpanāda’s post and records Saṅkha ordering it raised.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-036",
+    "tradition": "BUD",
+    "title": "Those who took refuge in Maitreya receive a prophecy after his awakening",
+    "summary": "In the Tibetan Kangyur sūtra, the Buddha tells Upāli that people who take refuge in Maitreya as a bodhisattva will later see his light and receive a prophecy. The passage does not specify what the prophecy says.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.28",
+        "text": "those people will see the light of that thus-gone one and receive a prophecy.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The sūtra explicitly places receipt of the prophecy after Maitreya attains buddhahood.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-037",
+    "tradition": "BUD",
+    "title": "Maitreya attains ten trillion dhāraṇī gateways on hearing the Buddha",
+    "summary": "The Tibetan sūtra depicts Maitreya as a listener in the Buddha’s assembly: his attainment takes place as he hears the teaching, not when he later teaches as a buddha himself.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.3",
+        "text": "attained ten trillion dhāraṇī gateways at the very instant that he heard what the Blessed One taught.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The sūtra gives a number for Maitreya’s spiritual attainment but no independent means of counting the gateways he attained.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-038",
+    "tradition": "BUD",
+    "title": "Purification is promised to those who invoke Maitreya and confess",
+    "summary": "The Tibetan sūtra addresses people who have broken vows or committed misdeeds. It promises purification to those who hear and call on Maitreya’s name, prostrate themselves, and confess with an undistracted mind.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.27",
+        "text": "place their full body on the ground, and confess with an undistracted mind, the entirety of their misdeeds will swiftly be purified.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Prostration and confession can be witnessed, but the passage gives no observable criterion for the purification of all prior misdeeds.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-039",
+    "tradition": "BUD",
+    "title": "Maitreya’s devotees are promised successive rebirths where the Three Jewels are honored",
+    "summary": "Speaking of his retinues after his nirvāṇa, the Buddha in the Tibetan sūtra describes the future lifetimes of those who hear Maitreya’s name and venerate him. The promise concerns the community into which they will be born in every lifetime, rather than a single welcome in the Heaven of Joy.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.26",
+        "text": "Such people will be reborn in every lifetime where the view is proper, the retinue is abundant, and the Three Jewels are never disgraced.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The promise concerns every successive rebirth of the same devotees, a condition that cannot be established by observing any one community.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-040",
+    "tradition": "BUD",
+    "title": "The heavenly wheel’s appearance marks a king as a wheel-turning monarch",
+    "summary": "In the Pali discourse’s account of an earlier royal succession, the new king recalls how a wheel-turning monarch is recognized: the heavenly wheel-treasure appears to him. The passage does not identify this king as Saṅkha.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:5.14",
+        "text": "when the heavenly wheel-treasure appears to a king in this way, he becomes a wheel-turning monarch.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#5.14",
+        "corpus_locator": "dn26:5.14"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source records the appearance of the heavenly wheel to a ruler; depictions of wheel-turning kings do not document that event.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-041",
+    "tradition": "BUD",
+    "title": "The wheel’s retreat warns Daḷhanemi that he has little time left",
+    "summary": "The Pali discourse describes a man seeing the heavenly wheel move back from its place. King Daḷhanemi interprets this movement as a warning about his remaining life, rather than as a sign of Metteyya’s arrival.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:3.4",
+        "text": "that man saw that the heavenly wheel-treasure had receded back from its place.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#3.4",
+        "corpus_locator": "dn26:3.4"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:3.9",
+        "text": "when this happens to a wheel-turning monarch, he does not have long to live.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#3.9",
+        "corpus_locator": "dn26:3.9"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent account records both the wheel’s retreat and the short remaining life it is said to signal.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-042",
+    "tradition": "BUD",
+    "title": "People report that the king now beheads thieves instead of paying them",
+    "summary": "In the Pali discourse’s account of social decline, people first say that the king gives money to those who steal and later say that he has them beheaded. The change is in the ruler’s response to theft, distinct from the spread of theft or killing among his subjects.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:12.2",
+        "text": "It seems the king is providing money to anyone who steals from others!",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#12.2",
+        "corpus_locator": "dn26:12.2"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:13.2",
+        "text": "It seems the king is chopping the head off anyone who steals from others!",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#13.2",
+        "corpus_locator": "dn26:13.2"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source identifies the ruler and documents this change in his treatment of thieves.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ac486721fc0fefc006b1e0469c9fc87d1b5ca81565146e606",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-043",
+    "tradition": "BUD",
+    "title": "Rain ceases before the additional suns appear",
+    "summary": "In the Theravāda Aṅguttara Nikāya, the first change in the Seven Suns sequence is a failure of rainfall. The long interval in the passage precedes the failure; it is not a stated duration for the drought.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "Sattasūriyasutta, AN 7.66 (Bhikkhu Sujato)",
+        "locator": "an7.66:3.2",
+        "text": "There comes a time when, after a very long period has passed—many years, many hundreds, many thousands, many hundreds of thousands of years—the heavens fail to rain.",
+        "verification": "matched",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not independently document a cessation of rainfall on the scale described by the sutta.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-044",
+    "tradition": "BUD",
+    "title": "The heavenly wheel disappears after Daḷhanemi renounces the throne",
+    "summary": "The Theravāda Dīgha Nikāya distinguishes two events: while Daḷhanemi is king, the wheel moves from its place; seven days after he goes forth, it vanishes. The disappearance, rather than the earlier warning, is the new sign.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:3.5",
+        "text": "your heavenly wheel-treasure has receded back from its place.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#3.5",
+        "corpus_locator": "dn26:3.5"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:3.14",
+        "text": "Seven days later the heavenly wheel-treasure vanished.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#3.14",
+        "corpus_locator": "dn26:3.14"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The sutta explicitly places the vanishing later than the reported movement of the still-visible wheel.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-045",
+    "tradition": "BUD",
+    "title": "Golden light rains flowers over Śrāvastī",
+    "summary": "In the Tibetan Kangyur version of the Maitreya sūtra, light from the teaching Buddha fills the sky and showers the city with golden flowers. This opens the discourse: emanated buddhas appear in the light and speak of the buddhas of the eon. The sūtra does not attribute this light to Maitreya.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.1",
+        "text": "then a golden light filled the sky like clouds, raining down golden flowers all over Śrāvastī",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The sūtra narrates a shower over a named city, but no independent source supplied here records flowers falling over Śrāvastī from a golden light.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-046",
+    "tradition": "BUD",
+    "title": "The gods’ crowns become palaces in the Heaven of Joy",
+    "summary": "In the Tibetan Kangyur account, the gods offer their crowns in honor of the bodhisattva whose awakening has been foretold. The transformation of the crowns into palaces answers their collective prayer.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.6",
+        "text": "With our priceless jewels and divine crowns, we wish to worship the great bodhisattva.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.7",
+        "text": "As soon as all the gods had made this prayer, all their jeweled crowns transformed into five hundred quintillion palaces.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The sūtra locates the transformation in the Heaven of Joy and specifies no earthly observation by which to test it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-047",
+    "tradition": "BUD",
+    "title": "Wind-stirred trees sound out Buddhist teachings",
+    "summary": "The Tibetan Kangyur account describes jeweled trees in the palace grounds prepared in honor of Maitreya. When a breeze moves the trees, their sound conveys teachings, including impermanence and selflessness.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.8",
+        "text": "Natural breezes caused the trees to sway to and fro, so that they resounded with the words of impermanence, suffering, emptiness, selflessness, and all the perfections",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The claim concerns intelligible words sounded by trees in a divine realm, not the observable rustling of terrestrial trees.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-048",
+    "tradition": "BUD",
+    "title": "Jewels appear in answer to Laodubati’s request for a sign",
+    "summary": "In the Tibetan Kangyur account, King Laodubati asks for gems to appear between his eyebrows if he has the merit to build Maitreya a Dharma palace. The next section reports the appearance of a billion jewels.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.9",
+        "text": "may precious gems spontaneously appear from between my eyebrows!",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.10",
+        "text": "As soon as he made this prayer, one billion jewels appeared.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The gems serve as a sign of Laodubati’s merit within the heavenly narrative, which gives no independent means of testing that connection.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-049",
+    "tradition": "BUD",
+    "title": "A many-colored incense cloud circles the palace seven times",
+    "summary": "In the Tibetan Kangyur description of Maitreya’s palace, the king called Incense Voice releases sandalwood incense from his body. The incense takes the form of a cloud that makes seven circuits of the palace.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.16 · “The incense forms a cloud with hundreds of colors, which circles the palace seven times.”",
+        "text": "The incense forms a cloud with hundreds of colors, which circles the palace seven times.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The seven circuits take place around a palace in the Heaven of Joy, with no terrestrial counterpart specified.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-050",
+    "tradition": "BUD",
+    "title": "A shower of jewels gives voice to teachings",
+    "summary": "In the same Tibetan Kangyur passage, a different king, Joyous Bliss, releases wish-fulfilling jewels. Unlike the incense cloud, the jewels settle on flags and streamers and sound out teachings, including refuge in the Three Jewels and aids to Maitreya’s awakening.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.16 · “A rain of wish-fulfilling jewels is released from his body. Each jewel naturally finds its place atop the flags and streamers, where it resounds with teachings on seeking refuge in the Buddha, Dharma, and Saṅgha”",
+        "text": "A rain of wish-fulfilling jewels is released from his body. Each jewel naturally finds its place atop the flags and streamers, where it resounds with teachings on seeking refuge in the Buddha, Dharma, and Saṅgha",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The sūtra describes the jewels falling and teaching in a divine palace, not at a place where the event could be independently checked.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]
