@@ -18,7 +18,9 @@ The site publishes 550 records across 7 traditions. 4 traditions currently reach
 | Buddhism | 53 | 47 |
 | Zoroastrianism | 33 | 67 |
 
-The project ledger records $70.94 in known charges. The $100 cap includes the owner’s $50 opening balance and $33.41 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $88.41. The ledger includes 102 completed themed passes.
+Paid research has stopped at the current $50 cap. The ledger records $70.944611 in earlier charges across the project, including 102 completed themed passes. The historical opening balance adjustment of $12.460790 and a $5 reservation for a failed request with unknown usage bring the total counted toward the cap to $88.405401.
+
+At the handoff estimate of 20 additional records per run and $2.50 per run, Hinduism would need 2 runs ($5.00), Buddhism 3 ($7.50) and Zoroastrianism 4 ($10.00). Those 9 runs ($22.50) assume new eligible primary passages become available. The other 4 traditions meet the target.
 
 | Tradition | Known resumed charges (USD) | All known charges (USD) |
 | --- | ---: | ---: |
