@@ -125,7 +125,7 @@ traditions:
         commit: 6d50a8635cbbde6ae197be42df0feb1259ff3d33
         path: V2/ThaqalaynData/1.json
         format: thaqalayn-json
-        license: "Thaqalayn texts as exported by ThaqalaynAPI (repository GPL-3.0); translations keep their own terms; owner decision 2026-12-12 (legal advice received)"
+        license: "CC BY 4.0 (thaqalayn.net/terms: Stichting Thaqalayn licenses its library content, including translations); credit Thaqalayn and the translator. Export tool repository: GPL-3.0"
       - { <<: *thaqalayn, id: thaqalayn-kafi-8, work: "Al-Kafi, volume 8, al-Rawda (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn", path: V2/ThaqalaynData/8.json }
       - { <<: *thaqalayn, id: thaqalayn-ghayba-numani, work: "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn", path: V2/ThaqalaynData/22.json }
       - { <<: *thaqalayn, id: thaqalayn-ghayba-tusi, work: "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn", path: V2/ThaqalaynData/27.json }

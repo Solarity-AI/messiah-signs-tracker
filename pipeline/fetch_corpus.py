@@ -10,6 +10,7 @@ Usage: python pipeline/fetch_corpus.py --tradition ISL-SUN [--force]
 from __future__ import annotations
 
 import argparse
+import functools
 import hashlib
 import json
 import sys
@@ -92,11 +93,17 @@ def parse_web_snapshot(raw: dict) -> dict[str, list[str]]:
     return {url: [text] for url, text in raw.items() if text and not text.lstrip().startswith("%PDF")}
 
 
-def parse_thaqalayn(raw: list) -> dict[str, list[str]]:
-    """Thaqalayn hadith keyed by their thaqalayn.net path ("27/1/51/18" = book/volume/chapter/hadith)."""
+def parse_thaqalayn(raw: list, book: str = "") -> dict[str, list[str]]:
+    """Thaqalayn hadith keyed by their thaqalayn.com path ("27/1/51/18" = book/part/chapter/hadith).
+
+    The export's own URLs give Al-Kafi volume 8 as book 1, while thaqalayn.com cites it as book 8, so the first
+    part comes from the file's book number (its file name).
+    """
     out: dict[str, list[str]] = {}
     for h in raw:
         key = re.sub(r"^.*?/hadith/", "", h.get("URL") or "").strip("/") or str(h["id"])
+        if book and "/" in key:
+            key = f"{book}/{key.split('/', 1)[1]}"
         texts = [h.get(k) for k in ("englishText", "arabicText", "thaqalaynMatn") if h.get(k)]
         out.setdefault(key, []).extend(texts)  # a few hadith share 1 address; keep every text
     return out
@@ -274,7 +281,10 @@ def fetch(source: dict, force: bool) -> bool:
         print(f"{R}❌ {source['id']}: download failed: {exc}{X}")
         return False
     text = body.decode("utf-8-sig")
-    entries = PARSERS[source["format"]](text if source["format"] in TEXT_FORMATS else json.loads(text))
+    parser = PARSERS[source["format"]]
+    if source["format"] == "thaqalayn-json":
+        parser = functools.partial(parse_thaqalayn, book=Path(source["path"]).stem)
+    entries = parser(text if source["format"] in TEXT_FORMATS else json.loads(text))
     CORPUS.mkdir(exist_ok=True)
     target.write_text(
         json.dumps(
