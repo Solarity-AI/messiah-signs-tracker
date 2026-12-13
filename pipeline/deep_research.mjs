@@ -248,11 +248,14 @@ async function submit(code, stage, window) {
   if (exceedsCap(budget.reservePerRunUsd)) return;
   let input = promptText(code, stage);
   const themed = themedStage(stage);
-  const packetStage = themed ? 'more-' + themed.theme : stage;
-  const packetArgs = ['-X', 'utf8', P('pipeline', 'research_sources.py'), code, packetStage, '--fetch-evidence'];
+  const packetArgs = ['-X', 'utf8', P('pipeline', 'research_sources.py'), code, stage, '--fetch-evidence'];
   if (!themed) packetArgs.push('--baseline');
   const pack = execFileSync('python', packetArgs, {encoding: 'utf8', maxBuffer: 4 * 1024 * 1024});
-  if (!JSON.parse(pack).passages?.length) {
+  const packet = JSON.parse(pack);
+  if (packet.tradition !== code || packet.stage !== stage || !Array.isArray(packet.passages)) {
+    throw new Error('Invalid research source packet');
+  }
+  if (!packet.passages.length) {
     console.log(`source hold: no eligible primary passages for ${run}`);
     return;
   }
@@ -266,6 +269,13 @@ async function submit(code, stage, window) {
   const count = await api('POST', '/responses/input_tokens', {model: payload.model, input: payload.input});
   const reserve = reservation(count.input_tokens, payload.max_output_tokens, budget.reservePerRunUsd);
   if (exceedsCap(reserve)) return;
+  if (themed) {
+    const receipt = P('raw', 'source-packets', run + '.json');
+    mkdirSync(dirname(receipt), {recursive: true});
+    writeFileSync(receipt + '.tmp', pack);
+    renameSync(receipt + '.tmp', receipt);
+    payload.metadata.packet_sha256 = createHash('sha256').update(pack).digest('hex');
+  }
   // Prepare sources during the spacing interval. The ledger lock covers the actual submission.
   if (Date.now() < nextSubmission) await new Promise(resolve => setTimeout(resolve, nextSubmission - Date.now()));
   const row = {submitted_at: new Date().toISOString(), run, window, status: 'submitting', reserve_usd: reserve};
