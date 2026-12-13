@@ -66,7 +66,11 @@
           },
           "locator": {
             "type": "string",
-            "description": "Chapter:verse for scripture, the hadith number in its book for hadith, e.g. 18:94 or 7121"
+            "description": "Passage location in the cited work. An exact quoted clause distinguishes multiple events at the same location."
+          },
+          "corpus_locator": {
+            "type": "string",
+            "description": "Lookup key in the pinned corpus, which may index an entire source page or use a different edition's numbering."
           },
           "text": {
             "type": "string",
