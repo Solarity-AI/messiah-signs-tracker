@@ -3903,5 +3903,361 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-084",
+    "tradition": "ISL-SUN",
+    "title": "Muhammad compares his mission and the Hour to two adjoining fingers",
+    "summary": "In Jabir’s report of Muhammad’s sermons, Muhammad holds his forefinger and middle finger together to illustrate the relationship between his mission and the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "1897",
+        "text": "\"The Last Hour and I have been sent like these two.\" And he would join his forefinger and middle finger",
+        "verification": "matched",
+        "grading": "Sahih by Muslim’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "1897"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The gesture expresses proximity without assigning a measurable interval between Muhammad’s mission and the Hour.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07661ce9fe835143006b1e259c5dbc87d181bb52e3827f495d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-085",
+    "tradition": "ISL-SUN",
+    "title": "Muhammad reports a small opening in the barrier of Gog and Magog",
+    "summary": "In Zainab bint Jahsh’s account, Muhammad says that a hole has opened that day and indicates its size with his fingers. The report describes damage to the barrier, not Gog and Magog passing through it.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "6866",
+        "text": "Today a hole \nhas been opened in the dam of Gog and Magog like this.\" The Prophet (ﷺ) made a circle with his index \nfinger and thumb.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "6866"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The hadith records the announcement, but the supplied evidence does not independently identify the barrier or document an opening on the occasion described.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07661ce9fe835143006b1e259c5dbc87d181bb52e3827f495d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-086",
+    "tradition": "ISL-SUN",
+    "title": "Muslim transmits a saying about twelve caliphs from Quraysh",
+    "summary": "In Muslim’s report, Jabir bin Samura recalls a saying about twelve caliphs, all from Quraysh. The wording connects their rule with the duration of the religion using “or”; it neither names the rulers nor says the Hour immediately follows the twelfth.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "4580",
+        "text": "The Islamic religion will continue until the Hour has been established, or you have been ruled over by twelve Caliphs, all of them being from the Quraish.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "4580"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report gives no names or starting point that would distinguish a particular group of twelve rulers in the historical record.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07661ce9fe835143006b1e259c5dbc87d181bb52e3827f495d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-087",
+    "tradition": "ISL-SUN",
+    "title": "People divide into two camps before the Dajjal’s appearance",
+    "summary": "Abu Dawud transmits a report describing two camps in terms of faith and hypocrisy. It places their formation after a period of trials and close to the Dajjal’s appearance.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud",
+        "locator": "4243",
+        "text": "the people will be in two camps: the camp of faith which will contain no hypocrisy, and the camp of hypocrisy which will contain no faith. When that happens, expect the Antichrist (Dajjal) that day or the next.",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/abudawud.json",
+        "corpus_locator": "4243"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report places the division after earlier trials and says to expect the Dajjal on the day the two camps form or the following day.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07661ce9fe835143006b1e259c5dbc87d181bb52e3827f495d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-088",
+    "tradition": "ISL-SUN",
+    "title": "Black banners come from the east after three caliphs’ sons fail to gain a treasure",
+    "summary": "In a weak report attributed to Thawban, three sons of caliphs contend unsuccessfully for a treasure before black banners come from the east. The report later mentions the Mahdi, but the narrator says he does not remember part of the intervening account.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah",
+        "locator": "3821",
+        "text": "Three will fight one another for your treasure, each one of\nthem the\nson of a caliph, but none of them will gain it. Then the\nblack banners\nwill come from the east",
+        "verification": "matched",
+        "grading": "Da'if (Darussalam).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/ibnmajah.json",
+        "corpus_locator": "3821"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The word “Then” places the arrival of the eastern banners after the unsuccessful contest for the treasure; this sequence does not depend on identifying a historical army or Mahdi claimant.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07661ce9fe835143006b1e259c5dbc87d181bb52e3827f495d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-089",
+    "tradition": "ISL-SUN",
+    "title": "Two groups with the same claim fight a war with heavy casualties",
+    "summary": "Al-Bukhari reports a prediction of one war before the Hour, distinguished by the two sides’ shared claim or religion and the number of casualties. The report does not say this war continues until the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "3457",
+        "text": "The Hour will not be established till there is a war between two groups among \nwhom there will be a great number of casualties, though the claims (or religion) of both of them will \nbe one and the same.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "3457"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account supplies neither names nor a place or period that would distinguish the predicted conflict from other wars between groups sharing a claim.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-090",
+    "tradition": "ISL-SUN",
+    "title": "People on earth believe when they see the sun rise from the west",
+    "summary": "Abu Dawud transmits a report from Abu Huraira that places a change of belief among those on earth after they see the sun rising in the west.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud",
+        "locator": "4314",
+        "text": "When it rises (there) and the people see it, those who are on it (the earth) will believe.",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/abudawud.json",
+        "corpus_locator": "4314"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report places this response after the sun rises where it ordinarily sets.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-091",
+    "tradition": "ISL-SUN",
+    "title": "Poor emigrants enter Paradise forty years before rich emigrants",
+    "summary": "Muslim transmits a saying that places poorer emigrants’ entry into Paradise forty years before that of wealthy emigrants.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7278",
+        "text": "The destitute amongst the emigrants would precede the rich emigrants by forty years in getting into Paradise on the Day of Resurrection.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7278"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The forty years separate two entries into Paradise in the report, not two events that historical records could date.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-092",
+    "tradition": "ISL-SUN",
+    "title": "A flag marks each person’s treachery at judgment",
+    "summary": "Muslim reports that a breach of trust will be made visible by a flag raised in proportion to the betrayal. The same report singles out a ruler’s betrayal as especially grave.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "4406",
+        "text": "On the Day of Judgment there will be a flag for every person guilty of the breach of faith. It will be raised in proportion to the extent of his guilt;",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "4406"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Historical evidence could establish a betrayal but not the flag that the report assigns to it on the Day of Judgment.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-093",
+    "tradition": "ISL-SUN",
+    "title": "Those who suffered a wrong receive the wrongdoer’s good deeds",
+    "summary": "Muslim describes a person whose acts of worship do not cancel injuries done to others: credit for good deeds passes to those harmed. Al-Bukhari’s version adds that if the wrongdoer has no good deeds, the wronged person’s sins are placed on the wrongdoer.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "6417",
+        "text": "his virtues would be credited to the account of one (who suffered at his hand).",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "6417"
+      },
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "2353",
+        "text": "if he has good deeds, those good deeds will be taken from him \naccording to his oppression which he has done, and if he has no good deeds, the sins of the oppressed \nperson will be loaded on him.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "2353"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The two reports describe restitution through the transfer of deeds at resurrection, not compensation observable in a court or financial record.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-094",
+    "tradition": "ISL-SUN",
+    "title": "A person who misappropriates property carries it at the resurrection",
+    "summary": "Quran 3:161 describes a person arriving with what was taken unlawfully in the context of war booty. A Sunni report in Muslim gives a related warning about public funds, in response to a collector who set aside gifts for himself.",
+    "quotes": [
+      {
+        "source_id": "quran-en-saheeh",
+        "work": "Quran (English, Saheeh International, via QuranEnc)",
+        "locator": "3:161",
+        "text": "And whoever betrays, [taking unlawfully], will come with what he took on the Day of Resurrection.",
+        "verification": "matched",
+        "grading": "Not applicable (Quran).",
+        "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+        "corpus_locator": "3:161"
+      },
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "4608",
+        "text": "any one of you will not take anything from (the public funds) without any justification, but will meet his Lord carrying it on himself on the Day of judgment.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "4608"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "An audit could establish what someone took, but not the act of carrying that property at resurrection described in both passages.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-095",
+    "tradition": "ISL-SUN",
+    "title": "Wealth on which zakat was withheld appears as a snake",
+    "summary": "Al-Bukhari transmits a report in which the wealth of a person who withheld zakat, the obligatory alms, takes the form of a snake at the resurrection.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "1356",
+        "text": "Whoever is made wealthy by Allah and does not pay the Zakat of his wealth, \nthen on the Day of Resurrection his wealth will be made like a baldheaded poisonous male snake with \ntwo black spots over the eyes.",
+        "verification": "matched",
+        "grading": "Sahih by al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "1356"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Nonpayment of zakat could be recorded, but the reported transformation of that wealth occurs on the Day of Resurrection.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ba630eebe0dffe7006b1e27143be087d1a5c3f8e6945d7821",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
   }
 ]

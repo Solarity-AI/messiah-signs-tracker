@@ -2744,5 +2744,113 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-065",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa describes people watching the sky in fear of drought",
+    "summary": "In its account of Kali, the Vaiṣṇava Viṣṇu Purāṇa says that people look continually at the sky because they fear drought and the famine it brings.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.24",
+        "text": "All will live in fear of drought—the cause of famine—always looking at the sky.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent record of the continual sky-watching attributed to this age.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_055254e569956936006b1e25e825c487d1b87ad4086ad5b66b",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-066",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa describes the end of offerings of water to ancestors",
+    "summary": "The Viṣṇu Purāṇa names an omitted ancestral rite as a sign of Kali: people no longer present water to the ancestors.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.27",
+        "text": "nor will they offer water to the ancestors when this age arrives.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent evidence documenting the general cessation of ancestral water offerings described in the passage.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_055254e569956936006b1e25e825c487d1b87ad4086ad5b66b",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-067",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa describes unordained people taking mendicant vows",
+    "summary": "In Taylor’s translation of the Viṣṇu Purāṇa, the text describes members of the śūdra social class wearing monastic signs without ordination. The negative assessment of their practice belongs to the text.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.37",
+        "text": "The lowliest śūdras will take the vows of mendicants and, bearing outward signs of wandering monkhood, will lead a life of heresy, being unordained.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent evidence documenting the particular combination of vows, outward monastic signs and lack of ordination specified in the verse.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_055254e569956936006b1e25e825c487d1b87ad4086ad5b66b",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-068",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa links Kali’s rise to the disappearance of virtuous people’s efforts",
+    "summary": "In Taylor’s translation, the Viṣṇu Purāṇa says the learned recognize Kali’s rise when the endeavors of men who practice virtue disappear. The verse describes the loss of their endeavors while still calling the men virtuous.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.46",
+        "text": "When the endeavours of men who practise virtue vanish, then the rise of the age of Kali is inferred by the learned.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verse does not identify the endeavours or say how an observer could determine that they had vanished.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_044e6e1a40f049b3006b1e275f22ec87d18968b6136db9b3ff",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
   }
 ]
