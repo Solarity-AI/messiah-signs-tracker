@@ -165,3 +165,5 @@ blockquote cite { margin-right: 10px; }
   .row-title { font-size: 22px; }
   .chip, .vchip { font-size: 15px; }
 }
+.prose .card p, .prose blockquote p { max-width: 75ch; }
+cite { color: #c9d0f0; font-size: 15px; }
