@@ -114,7 +114,17 @@ function writeLedger(rows) {
   mkdirSync(dirname(LEDGER), { recursive: true });
   const tmp = LEDGER + '.' + process.pid + '.tmp';
   writeFileSync(tmp, [COLS.join(','), ...rows.map(r => COLS.map(k => r[k] ?? '').join(','))].join('\n') + '\n');
-  renameSync(tmp, LEDGER);
+  // Windows readers and antivirus software can briefly deny replacement of an open file.
+  // Keep the complete temporary ledger (including a paid response ID) on a lasting error.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      renameSync(tmp, LEDGER);
+      return;
+    } catch (error) {
+      if (!['EACCES', 'EPERM', 'EBUSY'].includes(error.code) || attempt === 25) throw error;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200);
+    }
+  }
 }
 function cost(u, window) {
   const p = u.input > PRICE.longAbove ? PRICE.long : PRICE.short;
