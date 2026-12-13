@@ -1459,5 +1459,1814 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "ZOR-035",
+    "tradition": "ZOR",
+    "title": "Large towns shrink to villages",
+    "summary": "The Bahman Yast depicts settlements shrinking at the end of the millennium, with districts reduced to towns and towns to villages.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.27, p. 202",
+        "text": "And that which is a great district will become a town; that which is a great town, a village",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=282",
+        "corpus_locator": "Bahman Yast II.27, p. 202"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no boundaries or population thresholds for comparing these settlements.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-036",
+    "tradition": "ZOR",
+    "title": "Rulers lose the trust of those who rely on them",
+    "summary": "The Bahman Yast describes a period in Iran when the authorities offer no security and people lose confidence in their promises of support.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.29, p. 203",
+        "text": "they preserve no security, and on the support they provide no one relies",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=283",
+        "corpus_locator": "Bahman Yast II.29, p. 203"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text supplies no measure of confidence in the rulers or date for its loss.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-037",
+    "tradition": "ZOR",
+    "title": "Birth size and physical strength decline",
+    "summary": "The Bahman Yast describes people born smaller and growing up with less strength and skill during the final period of the millennium.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.32, p. 204",
+        "text": "And men are born smaller, and their skill and strength are less",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=284",
+        "corpus_locator": "Bahman Yast II.32, p. 204"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage identifies no comparison population or baseline for the change in size and strength.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-038",
+    "tradition": "ZOR",
+    "title": "Gifts to others become scarce",
+    "summary": "The Bahman Yast associates the closing period of the millennium with infrequent gifts and neglect of duties toward others.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.33, p. 204",
+        "text": "gifts are few among their deeds, and duties and good works proceed but little from their hands",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=284",
+        "corpus_locator": "Bahman Yast II.33, p. 204"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no standard for how few gifts or acts of service would count as a match.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-039",
+    "tradition": "ZOR",
+    "title": "Law prescribes burial and washing of the dead worldwide",
+    "summary": "The Bahman Yast describes the universal adoption of burial and a legal requirement to wash and bury the dead.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.34, p. 204",
+        "text": "all the world will be burying and clothing the dead, and burying the dead and washing the dead will be by law",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=284",
+        "corpus_locator": "Bahman Yast II.34, p. 204"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No evidence in the catalog establishes such a worldwide legal requirement.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-040",
+    "tradition": "ZOR",
+    "title": "A ceremony with just 2 men becomes permissible",
+    "summary": "The Bahman Yast says that in the last times a rite with 2 men becomes acceptable to preserve religious practice.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.37, p. 206",
+        "text": "with two men, so that this religion may not come to nothing and collapse",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=286",
+        "corpus_locator": "Bahman Yast II.37, p. 206"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no dated decision or identifiable authority by which to check the change in ritual rules.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-041",
+    "tradition": "ZOR",
+    "title": "Marriages cross the boundaries of rank",
+    "summary": "The Bahman Yast describes men of lower social rank marrying daughters of nobles and priests during a reversal of fortunes.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.38, p. 206",
+        "text": "the lower orders take in marriage the daughters of nobles, grandees, and priests",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=286",
+        "corpus_locator": "Bahman Yast II.38, p. 206"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage specifies no timeframe or frequency that would distinguish this shift from individual marriages.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-042",
+    "tradition": "ZOR",
+    "title": "Slander gains credibility in sworn testimony",
+    "summary": "In the Bahman Yast, people accept the words of slanderers and repeat falsehoods under oath as the millennium draws to a close.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.39, p. 207",
+        "text": "they take an oath, although with falsehood, and thereby give false evidence",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=287",
+        "corpus_locator": "Bahman Yast II.39, p. 207"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no specific proceedings or dates against which to check the testimony.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-043",
+    "tradition": "ZOR",
+    "title": "Priests leave promised ceremonies unperformed",
+    "summary": "The Bahman Yast describes priests and disciples who accept responsibility for rites and then leave them undone.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.40, p. 207",
+        "text": "the ceremonies they undertake they do not perform, and they have no fear of hell",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=287",
+        "corpus_locator": "Bahman Yast II.40, p. 207"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage associates the omission with an inward lack of fear that records of a ceremony cannot establish.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-044",
+    "tradition": "ZOR",
+    "title": "Livestock become less fertile",
+    "summary": "The Bahman Yast describes difficult births and declining fertility among working animals and sheep in the closing period of the millennium.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.43, p. 208",
+        "text": "the beast of burden and ox and sheep bring forth more painfully and awkwardly, and acquire less fruitfulness",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=288",
+        "corpus_locator": "Bahman Yast II.43, p. 208"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text names no herds or comparison period for measuring the decline in fertility.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-045",
+    "tradition": "ZOR",
+    "title": "Fear displaces conversation and joy among children",
+    "summary": "The Bahman Yast depicts a period of misrule in which young people grow apprehensive and lose their inclination to talk and laugh together.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.44, p. 208",
+        "text": "youths and children will be apprehensive, and gossiping chitchat and gladness of heart do not arise among them",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=288",
+        "corpus_locator": "Bahman Yast II.44, p. 208"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "No period, population or measure of fear is specified for the children in the account.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-046",
+    "tradition": "ZOR",
+    "title": "Seasonal festivals continue despite doubts",
+    "summary": "The Bahman Yast portrays worshippers who continue traditional seasonal ceremonies while doubting the practices they observe.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.45, p. 208",
+        "text": "the prayers and ceremonies of the season festivals and guardian spirits, in various places, yet that which they practise they do not believe in unhesitatingly",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=288",
+        "corpus_locator": "Bahman Yast II.45, p. 208"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Participation in the festivals alone cannot establish the private convictions the passage describes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-047",
+    "tradition": "ZOR",
+    "title": "Displaced benefactors perish in the north",
+    "summary": "The Bahman Yast describes local benefactors leaving their homes and families, with 9 in 10 of the group dying in the north.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.47, p. 209",
+        "text": "nine in ten of these men will perish in the northern quarter",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=289",
+        "corpus_locator": "Bahman Yast II.47, p. 209"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog identifies no independently documented displacement with this death rate and destination.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-048",
+    "tradition": "ZOR",
+    "title": "The earth opens and exposes buried gems and metals",
+    "summary": "The Bahman Yast pictures the earth opening during a period of misrule and revealing every jewel and metal.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.48, p. 209",
+        "text": "the earth of Spendarmad opens its mouth wide, and every jewel and metal becomes exposed",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=289",
+        "corpus_locator": "Bahman Yast II.48, p. 209"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent account in the catalog documents all buried gems and metals becoming exposed together.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-049",
+    "tradition": "ZOR",
+    "title": "Rulers equate a human death with that of a fly",
+    "summary": "The Bahman Yast uses a comparison with killing a fly to describe a ruler’s indifference to the death of someone the text calls righteous.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.50, p. 210",
+        "text": "when they kill a righteous man who is virtuous and a fly, it is all one in their eyes",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=290",
+        "corpus_locator": "Bahman Yast II.50, p. 210"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The comparison concerns the value rulers privately assign to life, which cannot be measured from a death alone.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-050",
+    "tradition": "ZOR",
+    "title": "Control of Iran’s border forces changes hands",
+    "summary": "The Bahman Yast describes Iran’s frontier troops and their standards coming under the control of rulers from outside Iran.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.51, p. 210",
+        "text": "the army and standards of the frontiers come to them",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=290",
+        "corpus_locator": "Bahman Yast II.51, p. 210"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account supplies no date or named frontier unit by which to identify a specific transfer of control.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-051",
+    "tradition": "ZOR",
+    "title": "Rulers conceal hoards underground",
+    "summary": "The Bahman Yast depicts the rulers of the period accumulating wealth and hiding it below ground.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.52, p. 210",
+        "text": "they form hoards of the world’s wealth, and conceal them underground",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=290",
+        "corpus_locator": "Bahman Yast II.52, p. 210"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account gives no site or date by which to identify a particular buried hoard.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-052",
+    "tradition": "ZOR",
+    "title": "The year, month and day shorten by a third",
+    "summary": "The Bahman Yast describes brighter nights and a reduction of one third in the length of the year, month and day.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.53, p. 211",
+        "text": "the year, month, and day will diminish one-third",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=291",
+        "corpus_locator": "Bahman Yast II.53, p. 211"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No observations in the catalog document all 3 cycles shortening by a third together.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-053",
+    "tradition": "ZOR",
+    "title": "The evil spirit intensifies its oppression before its end",
+    "summary": "The Bahman Yast describes the evil spirit becoming more oppressive as its own end approaches.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.54, p. 211",
+        "text": "that wicked evil spirit, when it shall be necessary for him to perish, becomes more oppressive and more tyrannical",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=291",
+        "corpus_locator": "Bahman Yast II.54, p. 211"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account attributes the increase in oppression to a supernatural agent whose activity cannot be measured independently.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-054",
+    "tradition": "ZOR",
+    "title": "Horsemen overrun the towns of Iran",
+    "summary": "The Bahman Yast likens the devastation of every town in Iran at the end of the millennium to ploughing by horses’ hooves.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast II.63, p. 214",
+        "text": "all the towns of Iran will be ploughed up by their horses’ hoofs",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=294",
+        "corpus_locator": "Bahman Yast II.63, p. 214"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The description of towns as ploughed fields supplies no way to measure the extent of damage.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-055",
+    "tradition": "ZOR",
+    "title": "The moon displays multiple colours",
+    "summary": "The Bahman Yast describes an appearance of the moon in several colours as a red-bannered force advances.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.4, p. 216",
+        "text": "the sun and the dark show signs, and the moon becomes manifest of various colours",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=296",
+        "corpus_locator": "Bahman Yast III.4, p. 216"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text specifies neither the colours nor the interval over which the moon displays them.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-056",
+    "tradition": "ZOR",
+    "title": "Three forces converge for a final contest",
+    "summary": "The Bahman Yast places the third of a series of confrontations at the end of Zoroaster’s millennium, bringing together groups it calls Turk, Arab and Roman.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.9, p. 218",
+        "text": "when all the three, Tûrk, Arab, and Rûman, come to this place",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=298",
+        "corpus_locator": "Bahman Yast III.9, p. 218"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text leaves the location uncertain and supplies no independently dated meeting of the 3 forces.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-057",
+    "tradition": "ZOR",
+    "title": "People flee toward Padashkhvârgar",
+    "summary": "The Bahman Yast describes people leaving their homes in Iran for Padashkhvârgar under pressure from the forces it calls the race of Wrath.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.10, p. 218",
+        "text": "come from their own place unto Padashkhvârgar, owing to those of the race of Wrath",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=298",
+        "corpus_locator": "Bahman Yast III.10, p. 218"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage links the movement to a mythic adversary whose role cannot be verified from migration records.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-058",
+    "tradition": "ZOR",
+    "title": "A black sign appears in the east",
+    "summary": "The Bahman Yast describes a black sign accompanying the appearance of a demon in the east before its account of Hûshêdar’s birth.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.13, p. 220",
+        "text": "in the eastern quarter, first a black token becomes manifest",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=300",
+        "corpus_locator": "Bahman Yast III.13, p. 220"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no physical description that would distinguish the token from other dark objects.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-059",
+    "tradition": "ZOR",
+    "title": "A woman rules while the prince grows up",
+    "summary": "The Bahman Yast records an interpretation in which a woman takes power while the young prince grows up among the women of the royal household.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.16, p. 221",
+        "text": "they rear him with the damsels of the king, and a woman becomes ruler",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=301",
+        "corpus_locator": "Bahman Yast III.16, p. 221"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage does not identify the woman or provide a dated succession against which to check the account.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-060",
+    "tradition": "ZOR",
+    "title": "Jupiter’s triumph over Venus marks a succession",
+    "summary": "The Bahman Yast links the prince’s accession to Jupiter reaching its highest point and casting down Venus.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.18, p. 222",
+        "text": "casts Venus down, the sovereignty comes to the prince",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=302",
+        "corpus_locator": "Bahman Yast III.18, p. 222"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text supplies no astronomical criterion for Jupiter casting down Venus.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-061",
+    "tradition": "ZOR",
+    "title": "The fighting leaves a shortage of men",
+    "summary": "The Bahman Yast depicts the aftermath of the eastern army’s campaign as a time when 1,000 women can find only 1 man.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.22, p. 223",
+        "text": "a thousand women can afterwards see and kiss but one man",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=303",
+        "corpus_locator": "Bahman Yast III.22, p. 223"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places this imbalance after the mounted force advances against the demons.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-062",
+    "tradition": "ZOR",
+    "title": "The evil spirit comes to the aid of its allies",
+    "summary": "In the Bahman Yast, the evil spirit and a company of demons intervene in support of their allies at the end of the conflict.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.24, p. 224",
+        "text": "with speed rushes the evil spirit, with the vilest races of demons and Wrath with infuriate spear",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=304",
+        "corpus_locator": "Bahman Yast III.24, p. 224"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A military encounter cannot independently establish the intervention of the supernatural figures named here.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-063",
+    "tradition": "ZOR",
+    "title": "Aûharmazd and the archangels arrive on a mountain",
+    "summary": "The Bahman Yast places Aûharmazd and the archangels on Mount Hûkairyâd as aid is ordered for Peshotan.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.31, p. 227",
+        "text": "I, the creator Aûharmazd, come to Mount Hûkairyâd with the archangels",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=307",
+        "corpus_locator": "Bahman Yast III.31, p. 227"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account describes divine beings whose presence on the mountain is not independently observable.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-064",
+    "tradition": "ZOR",
+    "title": "Three sacred fires overcome a fiend",
+    "summary": "The Bahman Yast attributes the defeat of a powerful fiend to the action of 3 named sacred fires as Peshotan advances.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.37, p. 229",
+        "text": "the fire Frôbâ, the fire Gûsnâsp, and the triumphant fire Bûrzîn-Mitrô will smite the fiend of excessive strength",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=309",
+        "corpus_locator": "Bahman Yast III.37, p. 229"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The role of sacred fires as agents in a supernatural conflict cannot be independently measured.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-065",
+    "tradition": "ZOR",
+    "title": "West reads the passage as Vahrâm driving out hatred and envy",
+    "summary": "In West’s translation of the Bahman Yast, Vahrâm removes hatred and envy as he restores Iran. West flags the verb as uncertain in his note on this passage.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.39, p. 230",
+        "text": "he drives away from the world covetousness, want, hatred, wrath, lust, envy, and wickedness",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=310",
+        "corpus_locator": "Bahman Yast III.39, p. 230"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The worldwide absence of feelings such as hatred and envy cannot be independently established.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-066",
+    "tradition": "ZOR",
+    "title": "Three sacred fires return to their appointed places",
+    "summary": "The Bahman Yast describes the reestablishment of 3 named fires and the resumption of their care with fuel and incense.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.40, p. 230",
+        "text": "they establish the fire Frôbâ, the fire Gûsnâsp, and the fire Bûrzîn-Mitrô again at their proper places",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=310",
+        "corpus_locator": "Bahman Yast III.40, p. 230"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage places the restoration of the fires at the transition from the wolf period to the sheep period described after Vahrâm’s return.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-067",
+    "tradition": "ZOR",
+    "title": "Hûshêdar receives the religion in a divine meeting",
+    "summary": "In the Bahman Yast, Hûshêdar receives religious instruction from Aûharmazd at the age of 30.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.44, p. 231",
+        "text": "at thirty years of age he comes to a conference with me, Aûharmazd, and receives the religion",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=311",
+        "corpus_locator": "Bahman Yast III.44, p. 231"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account describes a private divine encounter that age or identity records cannot corroborate.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-068",
+    "tradition": "ZOR",
+    "title": "All humanity adopts the Mazdayasnian faith",
+    "summary": "The Bahman Yast depicts universal belief in the Mazdayasnian religion when the sun resumes its course at Hûshêdar’s command.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.49, p. 232",
+        "text": "all mankind fully believe in the good religion of the Mazdayasnians",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=312",
+        "corpus_locator": "Bahman Yast III.49, p. 232"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places this universal belief after the sun’s 10-day standstill and return to motion.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-069",
+    "tradition": "ZOR",
+    "title": "Peshotan becomes high priest of the world",
+    "summary": "In the Bahman Yast, Peshotan takes up the office of high priest over the world during Hûshêdar-mâh’s millennium.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.52, p. 233",
+        "text": "becomes, in like manner, high-priest and primate (rad) of the world",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=313",
+        "corpus_locator": "Bahman Yast III.52, p. 233"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage assigns the office to Peshotan only once the millennium of Hûshêdar-mâh has begun.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-070",
+    "tradition": "ZOR",
+    "title": "West describes remedies that avert death in Hûshêdar-mâh’s millennium",
+    "summary": "In West’s reading of the Bahman Yast, remedies keep people alive even at the point of death. His note describes the sentence as obscure and the interpretation as tentative.",
+    "quotes": [
+      {
+        "source_id": "bahman-yast-west-1880",
+        "work": "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)",
+        "locator": "Bahman Yast III.53, p. 233",
+        "text": "when they are confessedly at the point of death they do not thereupon die",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=313",
+        "corpus_locator": "Bahman Yast III.53, p. 233"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage explicitly places this degree of medical knowledge in Hûshêdar-mâh’s millennium.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-071",
+    "tradition": "ZOR",
+    "title": "The officiating priest falls into poverty",
+    "summary": "The Dînkard describes rulers withholding approval from the Zoti, the chief officiant at ceremonies, who then falls into need.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.8, p. 96",
+        "text": "the non-approval of the Zoti who is well-disposed and wise, the coming of the Zoti to want",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=148",
+        "corpus_locator": "Dînkard VII.VIII.8, p. 96"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text identifies a ritual office without specifying an individual or a measure of material hardship.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-072",
+    "tradition": "ZOR",
+    "title": "Young people turn against a learned elder",
+    "summary": "In its portrayal of the age mingled with iron, the Dînkard describes youths treating an elderly scholar with hostility when he approaches them in public.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.12, p. 96",
+        "text": "owing to the evil times in which that man who is learned is born, they are unfriendly to him",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=148",
+        "corpus_locator": "Dînkard VII.VIII.12, p. 96"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account identifies no particular gathering or date that could distinguish it from other intergenerational conflicts.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-073",
+    "tradition": "ZOR",
+    "title": "Priests lose authority over public affairs",
+    "summary": "The Dînkard describes speakers undermining the standing of religious leaders and depriving their pronouncements of force in the age mingled with iron.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.13, p. 97",
+        "text": "they shall make the statements of priests and high-priests useless",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=149",
+        "corpus_locator": "Dînkard VII.VIII.13, p. 97"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no institutional setting or measure of the authority these statements lose.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-074",
+    "tradition": "ZOR",
+    "title": "Conspirators seize a poor person’s property",
+    "summary": "The Dînkard describes people recruiting an accomplice to take a poor person’s possessions and then cheating the victim again on complaint.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.15, p. 97",
+        "text": "they make that other one defraud the poor man (so that they shall seize upon his property)",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=149",
+        "corpus_locator": "Dînkard VII.VIII.15, p. 97"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account describes a pattern of conduct without identifying a case or a date for the loss.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-075",
+    "tradition": "ZOR",
+    "title": "An epidemic spreads as rainfall dwindles",
+    "summary": "The Dînkard describes an initially hidden outbreak of disease causing many deaths in Iran during a period of scant rainfall.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.19, p. 98",
+        "text": "rain becomes scanty and pestilence is secretly advancing and deceiving, so that deaths become numerous",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=150",
+        "corpus_locator": "Dînkard VII.VIII.19, p. 98"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text supplies no disease, rainfall threshold or precise interval by which to identify an outbreak.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-076",
+    "tradition": "ZOR",
+    "title": "Opponents weaken the standing of scripture and commentary",
+    "summary": "The Dînkard describes damage to the Avesta and its interpretation, the Zand, in its account of the period before the first savior’s arrival.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.22, p. 99",
+        "text": "injure this discourse of thine, the Avesta and Zand, so that they shall make it thoroughly weak",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=151",
+        "corpus_locator": "Dînkard VII.VIII.22, p. 99"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no method for gauging how far the authority of the texts declines.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-077",
+    "tradition": "ZOR",
+    "title": "The fiend of Greed gives rise to accomplices",
+    "summary": "The Dînkard portrays those who aid wrongdoing in the last 2 centuries of the millennium as taking shape in the womb of Greed, a personified fiend.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.32, p. 101",
+        "text": "it is in her womb that they are to be fashioned, they who assist those who would be vicious",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=153",
+        "corpus_locator": "Dînkard VII.VIII.32, p. 101"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The description of people forming inside a personification of greed has no independent physical test.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-078",
+    "tradition": "ZOR",
+    "title": "Excessive fighting comes to be praised",
+    "summary": "The Dînkard portrays people near the close of Zoroaster’s millennium as promoting fighting as the highest pursuit.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.VIII.37, p. 102",
+        "text": "they say the best work for mankind is immoderate fighting",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=154",
+        "corpus_locator": "Dînkard VII.VIII.37, p. 102"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage sets no threshold for how widespread that judgment must become.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-079",
+    "tradition": "ZOR",
+    "title": "The fiend of the four-legged race perishes",
+    "summary": "The Dînkard lists the death of a fiend associated with four-legged creatures among the events of Aûshêdar’s millennium.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.2, p. 107",
+        "text": "the perishing of the fiend of the four-legged race",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=159",
+        "corpus_locator": "Dînkard VII.IX.2, p. 107"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The chapter places this event after Aûshêdar’s arrival and before the end of his millennium.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-080",
+    "tradition": "ZOR",
+    "title": "Cattle yield abundant milk after the winters",
+    "summary": "The Dînkard describes a recovery in milk production after the winters of Mahrkûs, providing ample nourishment for people.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.5, p. 108",
+        "text": "After those winters, the abundant and great increase in the milk of cattle, and the abundant nourishment of mankind by milk",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=160",
+        "corpus_locator": "Dînkard VII.IX.5, p. 108"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage places the increase after the destructive winters and the opening of Yim’s enclosure.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-081",
+    "tradition": "ZOR",
+    "title": "A black wild animal approaches the worshippers",
+    "summary": "The Dînkard describes a wide-ranging black animal approaching the community of Mazda worshippers once the destructive winter has passed.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.7, p. 109",
+        "text": "then a wild beast, black and wide-travelling, walks up to the Mazda-worshippers",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=161",
+        "corpus_locator": "Dînkard VII.IX.7, p. 109"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text ties the animal’s approach to the end of the winter of Mahrkûs.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-082",
+    "tradition": "ZOR",
+    "title": "A voice from above warns against slaughtering cattle",
+    "summary": "In the Dînkard, Ashavahistô addresses the worshippers from above and asks them to change their treatment of cattle.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.8, p. 109",
+        "text": "let no one of you become such a slaughterer of cattle as the slaughterers you have been before",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=161",
+        "corpus_locator": "Dînkard VII.IX.8, p. 109"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The narrative places the address after the winter of Mahrkûs and the arrival of the black animal.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-083",
+    "tradition": "ZOR",
+    "title": "Two thirds of Iran’s inhabitants are described as righteous",
+    "summary": "The Dînkard assigns a ratio of 2 to 1 to those it calls righteous and wicked in Iran at the close of the fifth century of the second millennium.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.13, p. 110",
+        "text": "two-thirds in the land of Irân are righteous and one-third wicked",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=162",
+        "corpus_locator": "Dînkard VII.IX.13, p. 110"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives a numerical ratio but no independently measurable definition of righteousness.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-084",
+    "tradition": "ZOR",
+    "title": "The sun hides at the end of the first century of the second millennium",
+    "summary": "The Dînkard describes the sun concealing itself as the sign marking the first century after the first millennium of the Mazda-worshippers’ religion.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.14–15, p. 110",
+        "text": "And Aûharmazd spoke thus: ‘The sun conceals itself.’",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=162",
+        "corpus_locator": "Dînkard VII.IX.14–15, p. 110"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no duration or physical description that would identify a particular darkening of the sun.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-085",
+    "tradition": "ZOR",
+    "title": "Aûshêdar-mâh confers with the archangels",
+    "summary": "The Dînkard describes Aûshêdar-mâh meeting the archangels at age 30 near the beginning of his millennium.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.IX.23, p. 112",
+        "text": "When that man becomes thirty years old, he confers with the archangels",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=164",
+        "corpus_locator": "Dînkard VII.IX.23, p. 112"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The meeting with archangels is outside the scope of independent historical observation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-086",
+    "tradition": "ZOR",
+    "title": "Peace and humility increase in the last millennium",
+    "summary": "The Dînkard associates the era of Aûshêdar-mâh with greater peace, humility and generosity.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.X.3, p. 113",
+        "text": "the increase of humility and peace, and the perfection of liberality and enjoyment in the world",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=165",
+        "corpus_locator": "Dînkard VII.X.3, p. 113"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The chapter assigns the change to the period that begins with the arrival of Aûshêdar-mâh.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-087",
+    "tradition": "ZOR",
+    "title": "Only old age and a specific form of violence cause death",
+    "summary": "In West’s reading of the Dînkard, deaths in the last millennium occur only through old age or what he translates as a scaffold weapon.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.X.7, p. 114",
+        "text": "no one passes away in the last millennium, other than those whom they smite with a scaffold weapon, and those who pass away from old age",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=166",
+        "corpus_locator": "Dînkard VII.X.7, p. 114"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text assigns this restriction on causes of death to the millennium that follows Aûshêdar-mâh’s arrival.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-088",
+    "tradition": "ZOR",
+    "title": "Kaî-Khûsrô and his companions join the renovator",
+    "summary": "The Dînkard describes the arrival of Kaî-Khûsrô and his companions to help Sôshâns renew the universe.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.X.10, p. 114",
+        "text": "the arrival of Kaî-Khûsrô and his companions for the assistance of Sôshâns in the production of the renovation of the universe",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=166",
+        "corpus_locator": "Dînkard VII.X.10, p. 114"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places the group’s arrival in the millennium that follows Aûshêdar-mâh’s appearance.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-089",
+    "tradition": "ZOR",
+    "title": "Vegetation stays green and grows continuously",
+    "summary": "The Dînkard describes continual green growth during the 57 years of Sôshâns that lead up to the renovation.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.XI.4, p. 117",
+        "text": "there arise a perpetual verdant growth of vegetation and the primitive gift of joyfulness",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=169",
+        "corpus_locator": "Dînkard VII.XI.4, p. 117"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The chapter places this change in vegetation after the arrival of Sôshâns.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-090",
+    "tradition": "ZOR",
+    "title": "The Triumphant Benefiter brings down tyrants",
+    "summary": "The Dînkard describes the figure it calls the Triumphant Benefiter defeating people it portrays as tyrants after leaving the water with companions.",
+    "quotes": [
+      {
+        "source_id": "dinkard-vii-west-1897",
+        "work": "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)",
+        "locator": "Dînkard VII.XI.8, p. 118",
+        "text": "he smites the wicked people who are tyrannical, and annihilates them",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=170",
+        "corpus_locator": "Dînkard VII.XI.8, p. 118"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage places the defeat after the figure’s emergence from the water at the end of the third millennium.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-091",
+    "tradition": "ZOR",
+    "title": "The seven renovators confer across distant regions",
+    "summary": "The Dâdistân-î Dînîk describes seven figures who coordinate the renovation. It credits them with the ability to hear one another as if they were face to face.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVI.6",
+        "text": "they converse from region unto region, every one together with the six others",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_36",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVI.6"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text attributes their communication to extraordinary powers of hearing that cannot be independently verified.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-092",
+    "tradition": "ZOR",
+    "title": "People forgive one another after the ordeal",
+    "summary": "In the Dâdistân-î Dînîk, the account of cleansing in molten metal leads to a description of mutual forgiveness extending to everyone.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.112",
+        "text": "they (men) all see all, they all forgive",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.112"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage places this universal forgiveness after the ordeal in molten metal.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-093",
+    "tradition": "ZOR",
+    "title": "The world supplies its own light",
+    "summary": "The Dâdistân-î Dînîk describes a renewed world in which the sun and moon remain, but daylight no longer needs to return because the world and its creatures give light.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.126",
+        "text": "the world is a dispenser (vakhtâr) of all light, and all creatures, too, are brilliant",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.126"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The account places this change in illumination after the renovation of the universe.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-094",
+    "tradition": "ZOR",
+    "title": "Wrath turns the demons against one another",
+    "summary": "The Dâdistân-î Dînîk says that when Wrath can no longer provoke conflict among people, he incites fighting among the demons themselves.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.104",
+        "text": "he makes the demons and fiends fight together",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.104"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The participants and the agency of personified Wrath lie outside independent historical observation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-095",
+    "tradition": "ZOR",
+    "title": "Space opens on every side of the sky",
+    "summary": "In the Dâdistân-î Dînîk, the righteous spread around the sky of skies as space opens on each side. The account describes that space in multiples of the earth.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.117",
+        "text": "there arises, for the sake of margin, three times as much space as the earth created by Aûharmazd",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.117"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account supplies no measurable boundary for the sky of skies against which to check the stated proportion.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-096",
+    "tradition": "ZOR",
+    "title": "Children born near the renovation have different bodies",
+    "summary": "The Dâdistân-î Dînîk describes children born to people who have stopped eating near the renovation. West translates the description of the children’s bodies as durable and blood-exhausted.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXV.3",
+        "text": "the offspring who are born from them are those of an immortal, for they possess durable and blood-exhausted (khûn-girâî) bodies",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_35",
+        "corpus_locator": "Dâdistân-î Dînîk XXXV.3"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The account places these births in the period when people already live without food.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-097",
+    "tradition": "ZOR",
+    "title": "Animals return to life alongside people",
+    "summary": "The Dâdistân-î Dînîk includes dead animals among the beings restored to life as the renovation approaches.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.107",
+        "text": "they cause men and animals to exist, though passed away and dead",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.107"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account gives no independently verifiable time or means for this collective restoration of animal life.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-098",
+    "tradition": "ZOR",
+    "title": "Bodily blows no longer cause pain",
+    "summary": "The Dâdistân-î Dînîk illustrates the change in bodily sensation after the renovation with the example of a blow that no longer hurts.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.124",
+        "text": "there is no pain or discomfort whatever corresponding to that present pain",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.124"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text describes this loss of sensitivity to injury as a condition of the renewed world.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-099",
+    "tradition": "ZOR",
+    "title": "The inhabitants of hell are released",
+    "summary": "The Dâdistân-î Dînîk describes the release of those punished in hell when the period of retribution ends.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.110",
+        "text": "They are let out from hell, though their sins are thus accumulated by the demons",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.110"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage concerns a release from an afterlife state for which there is no independent historical test.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-100",
+    "tradition": "ZOR",
+    "title": "All creatures share the same will and power",
+    "summary": "The Dâdistân-î Dînîk portrays the creatures of the renewed world as alike in will and power, with each content with its own share.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.127",
+        "text": "every creature, too, is of like will and like power",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.127"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text situates this equality among creatures after the renovation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-101",
+    "tradition": "ZOR",
+    "title": "Guardian spirits help adorn creation",
+    "summary": "In the closing description of the renovation, the Dâdistân-î Dînîk portrays angels, souls and guardian spirits as adorning creation together.",
+    "quotes": [
+      {
+        "source_id": "dadistan-west-1882",
+        "work": "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)",
+        "locator": "Dâdistân-î Dînîk XXXVII.131",
+        "text": "they have comforted and decorated the creation",
+        "verification": "matched",
+        "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+        "corpus_locator": "Dâdistân-î Dînîk XXXVII.131"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage attributes the action to spiritual beings whose participation cannot be established by historical observation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

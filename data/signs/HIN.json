@@ -2933,5 +2933,977 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-072",
+    "tradition": "HIN",
+    "title": "Kalki summons warriors and equipment by thought",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya says that Kalki has troops, transport and equipment at his disposal the moment he thinks of them.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶4, sentence 11",
+        "text": "vehicles and weapons, and warriors and arms, and coats of mail will be at his disposal as soon as he will think of them",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶4, sentence 11"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The appearance of equipment or troops alone could not establish that Kalki summoned them by thought.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-073",
+    "tradition": "HIN",
+    "title": "Kalki gives the earth to the Brahmanas at a horse sacrifice",
+    "summary": "Mārkaṇḍeya tells Yudhiṣṭhira in the Mahābhārata that Kalki gives the earth to the Brahmanas at a horse sacrifice after defeating the robbers.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 1",
+        "text": "Kalki will, at a great Horse-sacrifice, duly give away this earth to the Brahmanas",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3190/",
+        "corpus_locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places the gift after Kalki’s campaign against the robbers, an earlier event for which the catalog has no documented match.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-074",
+    "tradition": "HIN",
+    "title": "Schools for Brahmanic learning and temples reappear everywhere",
+    "summary": "The Mahābhārata describes the return of places of learning and worship throughout the world in the renewed Kṛta age.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 4",
+        "text": "educational centres for the cultivation of Brahmanic lore and ponds and temples will re-appear everywhere",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3190/",
+        "corpus_locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 4"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage puts this rebuilding in the age that follows Kalki’s campaign.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-075",
+    "tradition": "HIN",
+    "title": "Every crop grows in every season",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya describes the new Kṛta age as a time when all seeds germinate and crops grow regardless of season.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 7",
+        "text": "all seeds, sown on earth, will grow, and, O monarch, every kind of crop will grow in every season",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3190/",
+        "corpus_locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 7"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The narrative places such harvests after Kalki’s intervention and the return of Kṛta.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-076",
+    "tradition": "HIN",
+    "title": "The rider vanishes and the earth is left without a ruler",
+    "summary": "In the Devī Bhāgavata Purāṇa, Nārāyaṇa’s mounted incarnation disappears after a campaign lasting three nights. The text describes a period without a sovereign in which robbers abound.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 836, prose ¶2, sentence 53",
+        "text": "Then he will disappear from the face of the Earth and She will be without any sovereign and be filled with robbers.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 836, prose ¶2, sentence 53"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The passage places the loss of government after the three-night campaign of Nārāyaṇa’s incarnation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-077",
+    "tradition": "HIN",
+    "title": "Initiation in the Goddess’s mantras resumes in the Satya age",
+    "summary": "The Devī Bhāgavata Purāṇa describes Brahmin, Kṣatriya and Vaiśya families receiving instruction in sacred formulas addressed to the Goddess when Satya returns.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 836, prose ¶2, sentence 62",
+        "text": "be initiated in Devī Mantras and all will meditate on the Devī",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 836, prose ¶2, sentence 62"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places these initiations after the flood and the appearance of twelve suns.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-078",
+    "tradition": "HIN",
+    "title": "Rāhu covers the sun from sunrise to sunset",
+    "summary": "The Mahābhārata names Rāhu as the being that envelops the sun for an entire day near the end of the age.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 98",
+        "text": "the Sun, from the hour of his rising to that of setting, will be enveloped by Rahu",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 98"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "An observation of a darkened sun could not establish the role the passage assigns to Rāhu.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-079",
+    "tradition": "HIN",
+    "title": "Unsettled winds accompany a sky full of meteors",
+    "summary": "Mārkaṇḍeya’s account in the Mahābhārata pairs a change in the winds with a profusion of meteors as the age ends.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 95",
+        "text": "the course of the winds will be confused and agitated, and innumerable meteors will flash through the sky",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 95"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage sets no threshold for wind changes or meteor counts that would distinguish this omen from other episodes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-080",
+    "tradition": "HIN",
+    "title": "The horizon blazes as the stars lose their brilliance",
+    "summary": "The Mahābhārata describes light around the entire horizon at the same time that stars and constellations grow dim.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 94",
+        "text": "all the points of the horizon will be ablaze, and the stars and stellar groups will be destitute of brilliancy",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 94"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no date, viewing location or brightness measure for identifying the contrast it describes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-081",
+    "tradition": "HIN",
+    "title": "Flowers grow within flowers and fruits within fruits",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya names nested flowers and fruits as a sign of the end of the age.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 84",
+        "text": "flowers will be begot within flowers, and fruits within fruits, then will the Yuga come to an end",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 84"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account gives no extent or frequency by which to identify this as the end of a particular age.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-082",
+    "tradition": "HIN",
+    "title": "Birds and snakes sound discordant cries",
+    "summary": "The Mahābhārata groups crows, vultures, kites and snakes among the creatures whose calls mark the end of the age.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 108",
+        "text": "crows and snakes and vultures and kites and other animals and birds will utter frightful and dissonant cries",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 108"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The description depends on how a listener experiences the calls and supplies no acoustic measure or time window.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-083",
+    "tradition": "HIN",
+    "title": "Mountains break apart during the rising flood",
+    "summary": "In the Mahābhārata’s account of dissolution, Mārkaṇḍeya describes mountain ranges breaking into fragments as the ocean spreads over land.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVII, prose ¶3, sentence 21",
+        "text": "the Ocean oversteps his continents, the mountains sunder in fragments, and the Earth sinks under the increasing flood",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3187/",
+        "corpus_locator": "Vana Parva CLXXXVII, prose ¶3, sentence 21"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text puts the breakup of the mountains after the seven suns and the fire that consumes the world.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-084",
+    "tradition": "HIN",
+    "title": "Nārāyaṇa’s sleep leaves all creatures insensible",
+    "summary": "In the Mahābhārata, Nārāyaṇa tells Mārkaṇḍeya that his sleep lasts a thousand times the length of the ages and overtakes all creatures.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 47",
+        "text": "I who am the Universal Soul sleep overwhelming all creatures in insensibility",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3188/",
+        "corpus_locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 47"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The link between every creature’s loss of awareness and the sleep of a divine being is beyond independent observation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-085",
+    "tradition": "HIN",
+    "title": "Nārāyaṇa remains in a child’s form until Brahmā wakes",
+    "summary": "The Mahābhārata presents the child whom Mārkaṇḍeya encounters during the flood as Nārāyaṇa, who says that he keeps this form until Brahmā wakes.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 48",
+        "text": "I stay here thus for all time, in the form of a boy though I am old, until Brahma waketh up",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3188/",
+        "corpus_locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 48"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Identifying the child as Nārāyaṇa and relating his appearance to Brahmā’s sleep depends on the narrative’s account of divine identities.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-086",
+    "tradition": "HIN",
+    "title": "Brahmā wakes and Nārāyaṇa creates embodied beings anew",
+    "summary": "In the Mahābhārata, Nārāyaṇa tells Mārkaṇḍeya that he creates embodied beings, the sky and the earth anew when Brahmā wakes.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 56",
+        "text": "when that Grandsire of all creatures awaketh up, I will then, O best of Brahmanas, alone create all creatures endued with bodies",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3188/",
+        "corpus_locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 56"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text makes renewed creation follow Brahmā’s awakening after the world’s dissolution.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-087",
+    "tradition": "HIN",
+    "title": "Brahmā, Viṣṇu, Maheśvara and sages merge into Para Brahmā",
+    "summary": "In the Devī Bhāgavata Purāṇa’s account of cosmic dissolution at the end of Brahmā’s life, deities and sages merge into the supreme reality called Para Brahmā.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 837, prose ¶2, sentence 77",
+        "text": "Brahmā, Viṣṇu, Maheśvara and the other wise Ṛṣis get diluted in Para Brahmā",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 837, prose ¶2, sentence 77"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The union of divine beings with a supreme reality is a metaphysical claim without an independent observational test.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-088",
+    "tradition": "HIN",
+    "title": "Three goddesses relinquish their river forms after 5,000 years of Kali",
+    "summary": "The Devī Bhāgavata Purāṇa says that Sarasvatī, Gaṅgā and Lakṣmī leave their river forms and return to Hari after five thousand years of Kali.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 833, prose ¶1, sentence 17",
+        "text": "Remaining for five thousand years of Kali, all them will quit their river appearances and go back to Hari.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 833, prose ¶1, sentence 17"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Changes in a river’s course cannot establish whether a goddess has left it to return to Hari.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-089",
+    "tradition": "HIN",
+    "title": "Śiva, Śiva Śakti and Jagannātha leave Bhārata",
+    "summary": "The Devī Bhāgavata Purāṇa places the departure of these divine presences from Bhārata at the end of ten thousand years of Kali.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 19",
+        "text": "Śiva, and Śiva Śakti and Puruṣottama Jagannātha will leave the soil of Bhārata and go to their respective places",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 19"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The presence or absence of a deity in a land cannot be established through observation of its shrines.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-090",
+    "tradition": "HIN",
+    "title": "Worship no longer includes tulasī leaves",
+    "summary": "In its account of Kali, the Devī Bhāgavata Purāṇa says that any worship still performed omits leaves of tulasī, or holy basil.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 26",
+        "text": "If anybody worships, his worship will be void of Tulasī leaves.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 26"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent evidence that all worshippers have ceased to use tulasī leaves.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-091",
+    "tradition": "HIN",
+    "title": "People delegate sacrifices, gifts and vows to representatives",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya describes people sending others to undertake religious obligations on their behalf near the end of Kali.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVII, prose ¶2, sentence 20",
+        "text": "sacrifices and gifts and vows, instead of being performed by principals are suffered to be performed by representatives",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3187/",
+        "corpus_locator": "Vana Parva CLXXXVII, prose ¶2, sentence 20"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no date or scale for distinguishing the change it describes from individual acts of delegation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-092",
+    "tradition": "HIN",
+    "title": "The human population dwindles across large regions",
+    "summary": "The Mahābhārata describes human populations shrinking over large areas as wild animals, including predators, become numerous in every direction.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVII, prose ¶2, sentence 33",
+        "text": "the human population dwindles away over large tracts of country",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3187/",
+        "corpus_locator": "Vana Parva CLXXXVII, prose ¶2, sentence 33"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account gives no baseline or geographical boundaries for the decline in human population.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-093",
+    "tradition": "HIN",
+    "title": "Cows become extinct",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya describes a diet based on fish, milk, goats and sheep and attributes it to the extinction of cows.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 21",
+        "text": "men will live on fish and milk, goats and sheep, for cows will be extinct",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 21"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog contains no independent record of the extinction of cows described in the passage.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-094",
+    "tradition": "HIN",
+    "title": "Yearling calves pull ploughs and carry loads",
+    "summary": "The Mahābhārata describes farmers using cows and one-year-old calves for ploughing and transport as the age nears its end.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 31",
+        "text": "employ cows and calves that are one year old, in drawing the plough and carrying burthens",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 31"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no location or prevalence by which to identify an age-wide change in farm work.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-095",
+    "tradition": "HIN",
+    "title": "The entire world relies on a single kind of food",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya lists a worldwide reduction to one kind of food among conditions near the end of the age.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 48",
+        "text": "the whole world will have but one kind of food",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 48"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent account of the entire world subsisting on a single kind of food.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-096",
+    "tradition": "HIN",
+    "title": "People cultivate dried river and lake beds",
+    "summary": "The Devī Bhāgavata Purāṇa describes people turning exposed riverbeds and lake beds into farmland when the rains fail during Kali.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 14",
+        "text": "The beds of rivers and lakes will become dry owing to want of rains and will be cultivated.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 14"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage identifies no waterway or time window that would distinguish the episode from other instances of farming during drought.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-097",
+    "tradition": "HIN",
+    "title": "Hair turns grey by the sixteenth year",
+    "summary": "The Devī Bhāgavata Purāṇa describes greying hair in the sixteenth year as a general feature of ageing during Kali.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 21",
+        "text": "The hairs will turn out grey no sooner the people reach their sixteenth year.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 21"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent evidence of a population generally going grey at the age specified.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-098",
+    "tradition": "HIN",
+    "title": "Social orders merge into one",
+    "summary": "The Mahābhārata describes the disappearance of the distinctions between its social orders near the end of the age.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 51",
+        "text": "all men towards the end of the Yuga will become members of one common order, without distinction of any kind",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 51"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent record of the universal merger of social orders that the passage describes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-099",
+    "tradition": "HIN",
+    "title": "Brahmanas turn to Shudras for scriptural guidance",
+    "summary": "In the Mahābhārata, Mārkaṇḍeya describes Brahmanas turning to Shudra interpreters of scripture to decide how to perform their duties.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 77",
+        "text": "Sudras will expound the scriptures, and Brahmanas will wait upon and listen to them",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 77"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account sets no place or measure for identifying a general change in who provides religious instruction.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-100",
+    "tradition": "HIN",
+    "title": "People turn from the gods to relics kept in walls",
+    "summary": "The Mahābhārata describes people abandoning worship of the gods and venerating bones and other relics enclosed in walls.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 79",
+        "text": "renouncing the gods, men will worship bones and other relics deposited within walls",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 79"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A deposit of relics by itself cannot establish that worshippers gave up worship of the gods.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-101",
+    "tradition": "HIN",
+    "title": "Disciples try to harm their teachers",
+    "summary": "Mārkaṇḍeya’s account in the Mahābhārata describes pupils rejecting their teachers’ instructions and seeking to hurt them.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 90",
+        "text": "disciples will set at naught the instructions of preceptors, and seek even to injure them",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 90"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives no date, place or scale that would distinguish an episode involving pupils and teachers as the event described.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-102",
+    "tradition": "HIN",
+    "title": "Inheritance from father to son ceases",
+    "summary": "The Devī Bhāgavata Purāṇa describes property as belonging only to those who acquire it. The translation explains this as an end to inheritance from father to son.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 29",
+        "text": "there will cease to be any inheritance from father to son",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 29"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent account of a complete end to this form of inheritance.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-103",
+    "tradition": "HIN",
+    "title": "Donors reclaim gifts made for public recognition",
+    "summary": "The Devī Bhāgavata Purāṇa portrays donors seeking fame through gifts and later taking back what they gave.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 31",
+        "text": "Persons will make gifts for name and fame and ultimately will take back what they had made as gifts.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 31"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account ties the return of gifts to a private motive that a transaction record alone cannot establish.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-104",
+    "tradition": "HIN",
+    "title": "Religious merit from repeating Hari’s name requires money",
+    "summary": "The Devī Bhāgavata Purāṇa describes a stage in Kali when repeating Hari’s name brings religious merit only to those with money.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 30",
+        "text": "No one will be able, without money, to collect the merits by repeating the name of Hari.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 30"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The religious merit attributed to recitation has no independent observable measure.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-105",
+    "tradition": "HIN",
+    "title": "People destroy trees and gardens without remorse",
+    "summary": "The Mahābhārata includes the destruction of trees and gardens without regret among its descriptions of the age’s end.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 70",
+        "text": "people will, without compunction, destroy trees and gardens",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+        "corpus_locator": "Vana Parva CLXXXIX, prose ¶3, sentence 70"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Evidence of damage to gardens cannot establish whether those involved felt remorse.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-106",
+    "tradition": "HIN",
+    "title": "Forms of address change between Shudras and Brahmanas",
+    "summary": "The Mahābhārata describes Shudras using the greeting “Bho” while Brahmanas address Shudras with an honorific in Ganguli’s translation.",
+    "quotes": [
+      {
+        "source_id": "mahabharata-ganguli-vana",
+        "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+        "locator": "Vana Parva CLXXXVII, prose ¶2, sentence 35",
+        "text": "The Sudras address Brahmanas, saying, Bho, while the Brahmanas address Sudras, saying Respected Sir.",
+        "verification": "matched",
+        "url": "https://www.swaveda.com/texts/mahabharata/3187/",
+        "corpus_locator": "Vana Parva CLXXXVII, prose ¶2, sentence 35"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage supplies no date, area or prevalence for identifying the change in speech as an end-of-age event.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "HIN-107",
+    "tradition": "HIN",
+    "title": "Forests overtake towns as people settle in the jungle",
+    "summary": "The Devī Bhāgavata Purāṇa describes a reversal in where people live and where forests grow during Kali.",
+    "quotes": [
+      {
+        "source_id": "devi-bhagavata-vijnanananda",
+        "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 12",
+        "text": "Villages and towns will be jungles and jungles will become filled with men.",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+        "corpus_locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 12"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage names no settlement, forest or interval over which to measure the exchange.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
   }
 ]

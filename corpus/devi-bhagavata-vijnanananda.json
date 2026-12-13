@@ -1,0 +1,66 @@
+{
+  "source_id": "devi-bhagavata-vijnanananda",
+  "work": "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition",
+  "license": "Public domain in the United States. Swami Vijñanananda, The Śrīmad Devī Bhāgavatam (1921), Book 9. Excerpts from the translation only.",
+  "repo": "www.wisdomlib.org",
+  "path": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+  "captured": "2026-12-13",
+  "locator_note": "Count prose paragraphs (HTML p elements) from 1 after the section heading. Exclude the printed lead-in 1-110. in Book 9. Each sentence number is counted from 1 in its paragraph after flattening whitespace and splitting on sentence boundaries using the Python regex supplied. Numbers are editorial, not Sanskrit verse numbers.",
+  "sentence_boundary": "(?<=[.!?]) +(?=[A-ZṚŚĀĪŪṬḌṄṢṂĪ“‘])|(?<=[.!?][’”]) +(?=[A-Z])|(?<=\\.\\[\\d\\d\\]) +(?=[A-Z])",
+  "page_sha256": {
+    "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html": "e6b9f3ab2bb8499424648ed7ca1c60a2b8cfc4dce1d920550288feede60f7ccb"
+  },
+  "entries": {
+    "Book 9, chapter 8, p. 836, prose ¶2, sentence 53": [
+      "Then he will disappear from the face of the Earth and She will be without any sovereign and be filled with robbers."
+    ],
+    "Book 9, chapter 8, p. 836, prose ¶2, sentence 62": [
+      "Again the Brāhmins, Kṣattriyas, and Vaiśyas and their families will have Bhakti towards the Devī, be initiated in Devī Mantras and all will meditate on the Devī."
+    ],
+    "Book 9, chapter 8, p. 837, prose ¶2, sentence 77": [
+      "The earth is not visible then. (The dissolution of Prakriti takes place.) The whole Brāhmaṇḍa is deluged by water; Brahmā, Viṣṇu, Maheśvara and the other wise Ṛṣis get diluted in Para Brahmā whose substance is all truth and consciousness."
+    ],
+    "Book 9, chapter 8, p. 833, prose ¶1, sentence 17": [
+      "Remaining for five thousand years of Kali, all them will quit their river appearances and go back to Hari."
+    ],
+    "Book 9, chapter 8, p. 834, prose ¶1, sentence 19": [
+      "Next at the expiry of the ten thousand years of Kali, Śālagrāma Śilā (the stone piece worshipped as Nārāyaṇa) Śiva, and Śiva Śakti and Puruṣottama Jagannātha will leave the soil of Bhārata and go to their respective places, (i.e. the Māhātmyas of those will be extinct from Bhārata)."
+    ],
+    "Book 9, chapter 8, p. 834, prose ¶1, sentence 26": [
+      "If anybody worships, his worship will be void of Tulasī leaves."
+    ],
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 14": [
+      "The beds of rivers and lakes will become dry owing to want of rains and will be cultivated."
+    ],
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 21": [
+      "The hairs will turn out grey no sooner the people reach their sixteenth year."
+    ],
+    "Book 9, chapter 8, p. 834, prose ¶1, sentence 29": [
+      "Properties will be only of those that will make them (i. e. there will cease to be any inheritance from father to son and so forth )."
+    ],
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 31": [
+      "Persons will make gifts for name and fame and ultimately will take back what they had made as gifts."
+    ],
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 30": [
+      "No one will be able, without money, to collect the merits by repeating the name of Hari."
+    ],
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 12": [
+      "Villages and towns will be jungles and jungles will become filled with men."
+    ]
+  },
+  "entry_urls": {
+    "Book 9, chapter 8, p. 836, prose ¶2, sentence 53": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 836, prose ¶2, sentence 62": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 837, prose ¶2, sentence 77": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 833, prose ¶1, sentence 17": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 834, prose ¶1, sentence 19": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 834, prose ¶1, sentence 26": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 14": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 21": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 834, prose ¶1, sentence 29": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 31": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 30": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+    "Book 9, chapter 8, p. 835, prose ¶2, sentence 12": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html"
+  },
+  "commit": "sha256-60d99462d9f45f2e6e53423bc36bf9d5d25ea3ab5432c51c73db2ca53139ce53"
+}

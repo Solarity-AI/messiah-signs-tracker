@@ -1,0 +1,117 @@
+{
+  "source_id": "mahabharata-ganguli-vana",
+  "work": "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition",
+  "license": "Public domain. Kisari Mohan Ganguli, The Mahabharata of Krishna-Dwaipayana Vyasa (1883–1896), Book 3. Swaveda credits the Project Gutenberg transcription.",
+  "repo": "www.swaveda.com",
+  "path": "https://www.swaveda.com/texts/mahabharata/3187/,https://www.swaveda.com/texts/mahabharata/3188/,https://www.swaveda.com/texts/mahabharata/3189/,https://www.swaveda.com/texts/mahabharata/3190/",
+  "captured": "2026-12-13",
+  "locator_note": "Count prose paragraphs (HTML p elements) from 1 after the section heading. Exclude the printed lead-in 1-110. in Book 9. Each sentence number is counted from 1 in its paragraph after flattening whitespace and splitting on sentence boundaries using the Python regex supplied. Numbers are editorial, not Sanskrit verse numbers.",
+  "sentence_boundary": "(?<=[.!?]) +(?=[A-ZṚŚĀĪŪṬḌṄṢṂĪ“‘])|(?<=[.!?][’”]) +(?=[A-Z])|(?<=\\.\\[\\d\\d\\]) +(?=[A-Z])",
+  "page_sha256": {
+    "https://www.swaveda.com/texts/mahabharata/3187/": "0b473f7c2ffd9afeff19c05a7926ed3d144131fbc0309b6ccebff82374a71a5a",
+    "https://www.swaveda.com/texts/mahabharata/3188/": "d56ac1fdd9273f22a98a66830bec517926e71ca2c99df22ca8ee43f364420dbd",
+    "https://www.swaveda.com/texts/mahabharata/3189/": "ccb8431a346c172bf1f975fc86a3645df81c7af3350123653e9bf33b308ee8a9",
+    "https://www.swaveda.com/texts/mahabharata/3190/": "cd962fb1f86f5dc6e217e3884681f343bbb692ba53c9e21846e8e5abc26c699f"
+  },
+  "entries": {
+    "Vana Parva CLXXXIX, prose ¶4, sentence 11": [
+      "And vehicles and weapons, and warriors and arms, and coats of mail will be at his disposal as soon as he will think of them."
+    ],
+    "Vana Parva 190 (printed CLXL), prose ¶1, sentence 1": [
+      "“Markandeya continued, ‘Having exterminated the thieves and robbers, Kalki will, at a great Horse-sacrifice, duly give away this earth to the Brahmanas, and having established anew the blessed rectitude ordained by the Self-create, Kalki, of sacred deeds and illustrious reputation, will enter a delightful forest, and the people of this earth will imitate his conduct, and when the Brahmanas will have exterminated the thieves and robbers, there will be prosperity everywhere (on earth)."
+    ],
+    "Vana Parva 190 (printed CLXL), prose ¶1, sentence 4": [
+      "And in the age that will set in, viz., the Krita, well-planted gardens and sacrificial compounds and large tanks and educational centres for the cultivation of Brahmanic lore and ponds and temples will re-appear everywhere."
+    ],
+    "Vana Parva 190 (printed CLXL), prose ¶1, sentence 7": [
+      "And all seeds, sown on earth, will grow, and, O monarch, every kind of crop will grow in every season."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 98": [
+      "And the Sun, from the hour of his rising to that of setting, will be enveloped by Rahu."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 95": [
+      "And the course of the winds will be confused and agitated, and innumerable meteors will flash through the sky, foreboding evil."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 94": [
+      "And all the points of the horizon will be ablaze, and the stars and stellar groups will be destitute of brilliancy, and the planets and planetary conjunctions will be inauspicious."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 84": [
+      "And, O monarch, when flowers will be begot within flowers, and fruits within fruits, then will the Yuga come to an end."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 108": [
+      "And when the end of the Yuga comes, crows and snakes and vultures and kites and other animals and birds will utter frightful and dissonant cries."
+    ],
+    "Vana Parva CLXXXVII, prose ¶3, sentence 21": [
+      "And then, O Bharata, the Ocean oversteps his continents, the mountains sunder in fragments, and the Earth sinks under the increasing flood."
+    ],
+    "Vana Parva CLXXXVIII, prose ¶1, sentence 47": [
+      "O regenerate Rishi, for a period measured by a thousand times the length of the Yugas, I who am the Universal Soul sleep overwhelming all creatures in insensibility."
+    ],
+    "Vana Parva CLXXXVIII, prose ¶1, sentence 48": [
+      "And, O best of regenerate Rishis, I stay here thus for all time, in the form of a boy though I am old, until Brahma waketh up."
+    ],
+    "Vana Parva CLXXXVIII, prose ¶1, sentence 56": [
+      "And when that Grandsire of all creatures awaketh up, I will then, O best of Brahmanas, alone create all creatures endued with bodies, the firmament, the earth, light, the atmosphere, water, and indeed all else of mobile and immobile creatures (that thou mayst have seen) on the earth!’"
+    ],
+    "Vana Parva CLXXXVII, prose ¶2, sentence 20": [
+      "O son of Pritha, then sacrifices and gifts and vows, instead of being performed by principals are suffered to be performed by representatives!"
+    ],
+    "Vana Parva CLXXXVII, prose ¶2, sentence 33": [
+      "And the human population dwindles away over large tracts of country, and the regions of the earth, North and South, and East and West, become crowded with animals and beasts of prey."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 21": [
+      "And men will live on fish and milk, goats and sheep, for cows will be extinct."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 31": [
+      "And men will till low lands for cultivation and employ cows and calves that are one year old, in drawing the plough and carrying burthens."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 48": [
+      "And full of avarice and folly the whole world will have but one kind of food."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 51": [
+      "And all men towards the end of the Yuga will become members of one common order, without distinction of any kind."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 77": [
+      "And Sudras will expound the scriptures, and Brahmanas will wait upon and listen to them, and settle their course of duty accepting such interpretations as their guides."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 79": [
+      "And renouncing the gods, men will worship bones and other relics deposited within walls."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 90": [
+      "And disciples will set at naught the instructions of preceptors, and seek even to injure them."
+    ],
+    "Vana Parva CLXXXIX, prose ¶3, sentence 70": [
+      "And people will, without compunction, destroy trees and gardens."
+    ],
+    "Vana Parva CLXXXVII, prose ¶2, sentence 35": [
+      "The Sudras address Brahmanas, saying, Bho, while the Brahmanas address Sudras, saying Respected Sir."
+    ]
+  },
+  "entry_urls": {
+    "Vana Parva CLXXXIX, prose ¶4, sentence 11": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva 190 (printed CLXL), prose ¶1, sentence 1": "https://www.swaveda.com/texts/mahabharata/3190/",
+    "Vana Parva 190 (printed CLXL), prose ¶1, sentence 4": "https://www.swaveda.com/texts/mahabharata/3190/",
+    "Vana Parva 190 (printed CLXL), prose ¶1, sentence 7": "https://www.swaveda.com/texts/mahabharata/3190/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 98": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 95": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 94": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 84": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 108": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXVII, prose ¶3, sentence 21": "https://www.swaveda.com/texts/mahabharata/3187/",
+    "Vana Parva CLXXXVIII, prose ¶1, sentence 47": "https://www.swaveda.com/texts/mahabharata/3188/",
+    "Vana Parva CLXXXVIII, prose ¶1, sentence 48": "https://www.swaveda.com/texts/mahabharata/3188/",
+    "Vana Parva CLXXXVIII, prose ¶1, sentence 56": "https://www.swaveda.com/texts/mahabharata/3188/",
+    "Vana Parva CLXXXVII, prose ¶2, sentence 20": "https://www.swaveda.com/texts/mahabharata/3187/",
+    "Vana Parva CLXXXVII, prose ¶2, sentence 33": "https://www.swaveda.com/texts/mahabharata/3187/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 21": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 31": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 48": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 51": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 77": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 79": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 90": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXIX, prose ¶3, sentence 70": "https://www.swaveda.com/texts/mahabharata/3189/",
+    "Vana Parva CLXXXVII, prose ¶2, sentence 35": "https://www.swaveda.com/texts/mahabharata/3187/"
+  },
+  "commit": "sha256-e499a24c1cbed768fbfd54a2b940634db9b31a2ed721d764ecdaef166ee75208"
+}

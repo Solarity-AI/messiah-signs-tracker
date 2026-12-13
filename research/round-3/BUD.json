@@ -1,0 +1,305 @@
+{
+  "tradition": "BUD",
+  "date": "2026-12-13",
+  "before": 53,
+  "after": 100,
+  "method": "Direct themed review of primary passages. Each ID points to the accepted wording, quotation and status in data/signs/BUD.json.",
+  "paid_requests": 0,
+  "cost_usd": "0.000000",
+  "passes": {
+    "major": [
+      {
+        "id": "BUD-057",
+        "key": "sa-kha-reaches-the-goal-of-monastic-life",
+        "source_id": "dn26-sujato",
+        "locator": "dn26:26.3"
+      },
+      {
+        "id": "BUD-058",
+        "key": "the-last-disciple-with-a-spiritual-attainment-dies",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 482, Disappearance of the attainments"
+      },
+      {
+        "id": "BUD-059",
+        "key": "the-last-keeper-of-the-precepts-dies-or-abandons-them",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 483, Disappearance of the method"
+      },
+      {
+        "id": "BUD-061",
+        "key": "a-king-finds-no-one-who-can-recite-a-single-stanza",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 484, Disappearance of learning, the royal proclamation"
+      },
+      {
+        "id": "BUD-064",
+        "key": "relics-move-in-search-of-places-of-worship",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 484, Disappearance of the relics, loss of veneration"
+      },
+      {
+        "id": "BUD-065",
+        "key": "relics-assemble-into-an-image-of-the-buddha",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 485, Disappearance of the relics, the image"
+      },
+      {
+        "id": "BUD-068",
+        "key": "care-for-parents-is-linked-to-meeting-metteyya",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 486, Folio ba, seeing Metteyya"
+      },
+      {
+        "id": "BUD-069",
+        "key": "listeners-to-metteyya-s-teaching-attain-saintship",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 486, Folio ba, hearing Metteyya"
+      },
+      {
+        "id": "BUD-070",
+        "key": "a-group-of-ten-future-buddhas-attains-awakening-in-turn",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 486, Closing verses on future Buddhas"
+      }
+    ],
+    "social": [
+      {
+        "id": "BUD-060",
+        "key": "novices-lose-instruction-when-support-for-the-monks-fails",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 483, Disappearance of learning, support for novices"
+      },
+      {
+        "id": "BUD-062",
+        "key": "a-monk-takes-up-a-trade-and-supports-a-family",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 484, Disappearance of the symbols, household life"
+      },
+      {
+        "id": "BUD-063",
+        "key": "the-last-monastic-emblem-is-discarded-as-hunting-begins",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 484, Disappearance of the symbols, forest animals"
+      },
+      {
+        "id": "BUD-076",
+        "key": "mendicants-stockpile-goods-for-personal-use",
+        "source_id": "an5-80-sujato",
+        "locator": "an5.80:6.3"
+      },
+      {
+        "id": "BUD-083",
+        "key": "monastics-accept-money-land-and-livestock",
+        "source_id": "thag17-1-sujato",
+        "locator": "thag17.1:9.1–9.4"
+      },
+      {
+        "id": "BUD-084",
+        "key": "monastics-travel-with-painted-eyes-and-pale-robes",
+        "source_id": "thag17-1-sujato",
+        "locator": "thag17.1:12.1–12.4"
+      },
+      {
+        "id": "BUD-085",
+        "key": "monks-and-nuns-disparage-those-who-practice-loving-kindness",
+        "source_id": "thag17-1-sujato",
+        "locator": "thag17.1:26.1–26.4"
+      },
+      {
+        "id": "BUD-088",
+        "key": "harsh-and-idle-speech-spread-during-the-decline-in-lifespan",
+        "source_id": "dn26-sujato",
+        "locator": "dn26:17.6"
+      },
+      {
+        "id": "BUD-089",
+        "key": "kinship-boundaries-lose-recognition",
+        "source_id": "dn26-sujato",
+        "locator": "dn26:20.1"
+      },
+      {
+        "id": "BUD-100",
+        "key": "those-who-transmit-the-lotus-s-tra-anticipate-assaults",
+        "source_id": "lotus-kern-1884",
+        "locator": "Lotus Sūtra, chapter 12, verse 3 (Kern)"
+      }
+    ],
+    "cosmic": [
+      {
+        "id": "BUD-066",
+        "key": "gods-from-ten-thousand-worlds-gather-for-a-final-teaching",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 485, Disappearance of the relics, the audience"
+      },
+      {
+        "id": "BUD-067",
+        "key": "fire-from-the-relics-consumes-the-image",
+        "source_id": "anagatavamsa-warren-1896",
+        "locator": "§102, p. 485, Disappearance of the relics, the fire"
+      },
+      {
+        "id": "BUD-086",
+        "key": "beings-pass-to-a-luminous-realm-as-the-cosmos-contracts",
+        "source_id": "dn27-sujato",
+        "locator": "dn27:10.2"
+      },
+      {
+        "id": "BUD-087",
+        "key": "beings-return-from-a-luminous-realm-as-the-cosmos-expands",
+        "source_id": "dn27-sujato",
+        "locator": "dn27:10.5"
+      }
+    ],
+    "schools": [
+      {
+        "id": "BUD-071",
+        "key": "teachers-ordain-disciples-they-cannot-guide",
+        "source_id": "an5-79-sujato",
+        "locator": "an5.79:2.3–2.4"
+      },
+      {
+        "id": "BUD-072",
+        "key": "listeners-turn-away-from-discourses-on-emptiness",
+        "source_id": "an5-79-sujato",
+        "locator": "an5.79:5.2"
+      },
+      {
+        "id": "BUD-073",
+        "key": "younger-mendicants-imitate-elders-who-neglect-seclusion",
+        "source_id": "an5-79-sujato",
+        "locator": "an5.79:6.2–6.3"
+      },
+      {
+        "id": "BUD-077",
+        "key": "misplaced-words-enter-memorized-discourses",
+        "source_id": "an5-156-sujato",
+        "locator": "an5.156:1.3"
+      },
+      {
+        "id": "BUD-078",
+        "key": "monastics-become-unwilling-to-accept-correction",
+        "source_id": "an5-156-sujato",
+        "locator": "an5.156:2.1"
+      },
+      {
+        "id": "BUD-079",
+        "key": "the-death-of-reciters-breaks-the-chain-of-transmission",
+        "source_id": "an5-156-sujato",
+        "locator": "an5.156:3.1–3.2"
+      },
+      {
+        "id": "BUD-080",
+        "key": "the-gotam-discourse-gives-the-teaching-a-five-hundred-year-span",
+        "source_id": "an8-51-sujato",
+        "locator": "an8.51:26.3"
+      },
+      {
+        "id": "BUD-082",
+        "key": "untrained-speakers-gain-control-of-monastic-proceedings",
+        "source_id": "thag17-1-sujato",
+        "locator": "thag17.1:7.1–7.4"
+      },
+      {
+        "id": "BUD-099",
+        "key": "bodhisattvas-pledge-to-proclaim-the-lotus-s-tra-in-the-last-period",
+        "source_id": "lotus-kern-1884",
+        "locator": "Lotus Sūtra, chapter 12, verse 2 (Kern)"
+      },
+      {
+        "id": "BUD-101",
+        "key": "rival-teachers-accuse-transmitters-of-the-lotus-s-tra-of-plagiarism",
+        "source_id": "lotus-kern-1884",
+        "locator": "Lotus Sūtra, chapter 12, verse 9 (Kern)"
+      },
+      {
+        "id": "BUD-102",
+        "key": "a-keeper-of-the-lotus-s-tra-dreams-of-monks-and-nuns-teaching-from-thrones",
+        "source_id": "lotus-kern-1884",
+        "locator": "Lotus Sūtra, chapter 13, verse 60 (Kern)"
+      },
+      {
+        "id": "BUD-103",
+        "key": "monastics-stop-reflecting-on-teachings-they-have-memorized",
+        "source_id": "an5-155-sujato",
+        "locator": "an5.155:5.1–5.2"
+      }
+    ],
+    "minor": [
+      {
+        "id": "BUD-074",
+        "key": "mendicants-move-into-towns-and-solicit-robes",
+        "source_id": "an5-80-sujato",
+        "locator": "an5.80:2.4"
+      },
+      {
+        "id": "BUD-075",
+        "key": "a-preference-for-fine-food-displaces-the-alms-round",
+        "source_id": "an5-80-sujato",
+        "locator": "an5.80:3.1–3.2"
+      },
+      {
+        "id": "BUD-081",
+        "key": "m-ra-finds-an-opening-as-mendicants-sleep-late",
+        "source_id": "sn20-8-sujato",
+        "locator": "sn20.8:3.4–3.5"
+      }
+    ],
+    "commentary": [
+      {
+        "id": "BUD-090",
+        "key": "thunderclouds-disperse-without-bringing-rain",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 1"
+      },
+      {
+        "id": "BUD-091",
+        "key": "older-parents-lose-control-of-the-family-estate",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 3"
+      },
+      {
+        "id": "BUD-092",
+        "key": "kings-appoint-inexperienced-judges-who-abandon-office",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 4"
+      },
+      {
+        "id": "BUD-093",
+        "key": "judges-accept-bribes-from-both-parties",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 5"
+      },
+      {
+        "id": "BUD-094",
+        "key": "royal-granaries-overflow-while-farmers-barns-stand-empty",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 8"
+      },
+      {
+        "id": "BUD-095",
+        "key": "taxation-drives-people-from-the-center-to-the-borders",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 9"
+      },
+      {
+        "id": "BUD-096",
+        "key": "flood-drought-and-good-harvests-occur-within-one-kingdom",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 10"
+      },
+      {
+        "id": "BUD-097",
+        "key": "public-preaching-becomes-a-means-of-earning-money",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 11"
+      },
+      {
+        "id": "BUD-098",
+        "key": "royal-favorites-use-the-courts-to-seize-inherited-estates",
+        "source_id": "mahasupina-chalmers-1895",
+        "locator": "Jātaka 77, interpretation of dream 16"
+      }
+    ]
+  }
+}

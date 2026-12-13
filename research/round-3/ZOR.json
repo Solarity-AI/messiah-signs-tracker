@@ -1,0 +1,425 @@
+{
+  "tradition": "ZOR",
+  "date": "2026-12-13",
+  "before": 33,
+  "after": 100,
+  "method": "Direct themed review of primary passages. Each ID points to the accepted wording, quotation and status in data/signs/ZOR.json.",
+  "paid_requests": 0,
+  "cost_usd": "0.000000",
+  "passes": {
+    "social": [
+      {
+        "id": "ZOR-035",
+        "key": "large-towns-shrink-to-villages",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.27, p. 202"
+      },
+      {
+        "id": "ZOR-036",
+        "key": "rulers-lose-the-trust-of-those-who-rely-on-them",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.29, p. 203"
+      },
+      {
+        "id": "ZOR-038",
+        "key": "gifts-to-others-become-scarce",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.33, p. 204"
+      },
+      {
+        "id": "ZOR-039",
+        "key": "law-prescribes-burial-and-washing-of-the-dead-worldwide",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.34, p. 204"
+      },
+      {
+        "id": "ZOR-041",
+        "key": "marriages-cross-the-boundaries-of-rank",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.38, p. 206"
+      },
+      {
+        "id": "ZOR-042",
+        "key": "slander-gains-credibility-in-sworn-testimony",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.39, p. 207"
+      },
+      {
+        "id": "ZOR-045",
+        "key": "fear-displaces-conversation-and-joy-among-children",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.44, p. 208"
+      },
+      {
+        "id": "ZOR-047",
+        "key": "displaced-benefactors-perish-in-the-north",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.47, p. 209"
+      },
+      {
+        "id": "ZOR-049",
+        "key": "rulers-equate-a-human-death-with-that-of-a-fly",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.50, p. 210"
+      },
+      {
+        "id": "ZOR-050",
+        "key": "control-of-irans-border-forces-changes-hands",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.51, p. 210"
+      },
+      {
+        "id": "ZOR-051",
+        "key": "rulers-conceal-hoards-underground",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.52, p. 210"
+      },
+      {
+        "id": "ZOR-057",
+        "key": "people-flee-toward-padashkhvargar",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.10, p. 218"
+      },
+      {
+        "id": "ZOR-061",
+        "key": "the-fighting-leaves-a-shortage-of-men",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.22, p. 223"
+      },
+      {
+        "id": "ZOR-065",
+        "key": "vahram-removes-hatred-and-envy-from-the-world",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.39, p. 230"
+      },
+      {
+        "id": "ZOR-072",
+        "key": "young-people-turn-against-a-learned-elder",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.12, p. 96"
+      },
+      {
+        "id": "ZOR-073",
+        "key": "priests-lose-authority-over-public-affairs",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.13, p. 97"
+      },
+      {
+        "id": "ZOR-074",
+        "key": "conspirators-seize-a-poor-persons-property",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.15, p. 97"
+      },
+      {
+        "id": "ZOR-078",
+        "key": "excessive-fighting-comes-to-be-praised",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.37, p. 102"
+      },
+      {
+        "id": "ZOR-083",
+        "key": "two-thirds-of-irans-inhabitants-are-described-as-righteous",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.13, p. 110"
+      },
+      {
+        "id": "ZOR-086",
+        "key": "peace-and-humility-increase-in-the-last-millennium",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.X.3, p. 113"
+      },
+      {
+        "id": "ZOR-092",
+        "key": "general-forgiveness",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.112"
+      },
+      {
+        "id": "ZOR-100",
+        "key": "equal-will",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.127"
+      }
+    ],
+    "minor": [
+      {
+        "id": "ZOR-037",
+        "key": "birth-size-and-physical-strength-decline",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.32, p. 204"
+      },
+      {
+        "id": "ZOR-044",
+        "key": "livestock-become-less-fertile",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.43, p. 208"
+      },
+      {
+        "id": "ZOR-054",
+        "key": "horsemen-overrun-the-towns-of-iran",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.63, p. 214"
+      },
+      {
+        "id": "ZOR-058",
+        "key": "a-black-sign-appears-in-the-east",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.13, p. 220"
+      },
+      {
+        "id": "ZOR-070",
+        "key": "medical-skill-averts-death-at-the-point-of-dying",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.53, p. 233"
+      },
+      {
+        "id": "ZOR-075",
+        "key": "an-epidemic-spreads-as-rainfall-dwindles",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.19, p. 98"
+      },
+      {
+        "id": "ZOR-077",
+        "key": "the-fiend-of-greed-gives-rise-to-accomplices",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.32, p. 101"
+      },
+      {
+        "id": "ZOR-080",
+        "key": "cattle-yield-abundant-milk-after-the-winters",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.5, p. 108"
+      },
+      {
+        "id": "ZOR-081",
+        "key": "a-black-wild-animal-approaches-the-worshippers",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.7, p. 109"
+      },
+      {
+        "id": "ZOR-087",
+        "key": "only-old-age-and-a-specific-form-of-violence-cause-death",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.X.7, p. 114"
+      },
+      {
+        "id": "ZOR-094",
+        "key": "wrath-incites-demons",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.104"
+      },
+      {
+        "id": "ZOR-096",
+        "key": "offspring-renovation",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXV.3"
+      }
+    ],
+    "schools": [
+      {
+        "id": "ZOR-040",
+        "key": "a-ceremony-with-just-2-men-becomes-permissible",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.37, p. 206"
+      },
+      {
+        "id": "ZOR-043",
+        "key": "priests-leave-promised-ceremonies-unperformed",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.40, p. 207"
+      },
+      {
+        "id": "ZOR-046",
+        "key": "seasonal-festivals-continue-despite-doubts",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.45, p. 208"
+      },
+      {
+        "id": "ZOR-064",
+        "key": "three-sacred-fires-overcome-a-fiend",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.37, p. 229"
+      },
+      {
+        "id": "ZOR-066",
+        "key": "three-sacred-fires-return-to-their-appointed-places",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.40, p. 230"
+      },
+      {
+        "id": "ZOR-068",
+        "key": "all-humanity-adopts-the-mazdayasnian-faith",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.49, p. 232"
+      },
+      {
+        "id": "ZOR-071",
+        "key": "the-officiating-priest-falls-into-poverty",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.8, p. 96"
+      },
+      {
+        "id": "ZOR-076",
+        "key": "opponents-weaken-the-standing-of-scripture-and-commentary",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.VIII.22, p. 99"
+      },
+      {
+        "id": "ZOR-082",
+        "key": "a-voice-from-above-warns-against-slaughtering-cattle",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.8, p. 109"
+      },
+      {
+        "id": "ZOR-101",
+        "key": "guardians-adorn",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.131"
+      }
+    ],
+    "cosmic": [
+      {
+        "id": "ZOR-048",
+        "key": "the-earth-opens-and-exposes-buried-gems-and-metals",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.48, p. 209"
+      },
+      {
+        "id": "ZOR-052",
+        "key": "the-year-month-and-day-shorten-by-a-third",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.53, p. 211"
+      },
+      {
+        "id": "ZOR-055",
+        "key": "the-moon-displays-multiple-colours",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.4, p. 216"
+      },
+      {
+        "id": "ZOR-060",
+        "key": "jupiters-triumph-over-venus-marks-a-succession",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.18, p. 222"
+      },
+      {
+        "id": "ZOR-084",
+        "key": "the-sun-hides-at-a-century-boundary",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.14–15, p. 110"
+      },
+      {
+        "id": "ZOR-089",
+        "key": "vegetation-stays-green-and-grows-continuously",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.XI.4, p. 117"
+      },
+      {
+        "id": "ZOR-093",
+        "key": "world-gives-light",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.126"
+      },
+      {
+        "id": "ZOR-095",
+        "key": "sky-expands",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.117"
+      }
+    ],
+    "major": [
+      {
+        "id": "ZOR-053",
+        "key": "the-evil-spirit-intensifies-its-oppression-before-its-end",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast II.54, p. 211"
+      },
+      {
+        "id": "ZOR-056",
+        "key": "three-forces-converge-for-a-final-contest",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.9, p. 218"
+      },
+      {
+        "id": "ZOR-062",
+        "key": "the-evil-spirit-comes-to-the-aid-of-its-allies",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.24, p. 224"
+      },
+      {
+        "id": "ZOR-063",
+        "key": "auharmazd-and-the-archangels-arrive-on-a-mountain",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.31, p. 227"
+      },
+      {
+        "id": "ZOR-067",
+        "key": "hushedar-receives-the-religion-in-a-divine-meeting",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.44, p. 231"
+      },
+      {
+        "id": "ZOR-069",
+        "key": "peshotan-becomes-high-priest-of-the-world",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.52, p. 233"
+      },
+      {
+        "id": "ZOR-079",
+        "key": "the-fiend-of-the-four-legged-race-perishes",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.2, p. 107"
+      },
+      {
+        "id": "ZOR-085",
+        "key": "aushedar-mah-confers-with-the-archangels",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.IX.23, p. 112"
+      },
+      {
+        "id": "ZOR-088",
+        "key": "kai-khusro-and-his-companions-join-the-renovator",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.X.10, p. 114"
+      },
+      {
+        "id": "ZOR-090",
+        "key": "the-triumphant-benefiter-brings-down-tyrants",
+        "source_id": "dinkard-vii-west-1897",
+        "locator": "Dînkard VII.XI.8, p. 118"
+      },
+      {
+        "id": "ZOR-091",
+        "key": "seven-converse",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVI.6"
+      },
+      {
+        "id": "ZOR-097",
+        "key": "animal-return",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.107"
+      },
+      {
+        "id": "ZOR-099",
+        "key": "release-from-hell",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.110"
+      }
+    ],
+    "commentary": [
+      {
+        "id": "ZOR-059",
+        "key": "a-woman-rules-while-the-prince-grows-up",
+        "source_id": "bahman-yast-west-1880",
+        "locator": "Bahman Yast III.16, p. 221"
+      },
+      {
+        "id": "ZOR-098",
+        "key": "blows-no-pain",
+        "source_id": "dadistan-west-1882",
+        "locator": "Dâdistân-î Dînîk XXXVII.124"
+      }
+    ]
+  }
+}

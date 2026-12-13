@@ -1,0 +1,27 @@
+{
+  "source_id": "an5-79-sujato",
+  "work": "Numbered Discourses 5.79, Future Perils (3rd), translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/an/an5/an5.79_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "8156646c3a2a5e6dd7b14affd5d556441b4d99804338159ccc65024a35a99033",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "an5.79:2.3–2.4": [
+      "They will ordain others, but be unable to guide them in the higher ethics, mind, and wisdom."
+    ],
+    "an5.79:5.2": [
+      "When discourses spoken by the Realized One—deep, profound, transcendent, dealing with emptiness—are being recited they won’t want to listen. They won’t actively listen or try to understand, nor will they think those teachings are worth learning and memorizing."
+    ],
+    "an5.79:6.2–6.3": [
+      "The senior mendicants will be indulgent and slack, leaders in backsliding, neglecting seclusion, not rousing energy for attaining the unattained, achieving the unachieved, and realizing the unrealized. Those who come after them will follow their example."
+    ]
+  },
+  "entry_urls": {
+    "an5.79:2.3–2.4": "https://suttacentral.net/an5.79/en/sujato#2.3",
+    "an5.79:5.2": "https://suttacentral.net/an5.79/en/sujato#5.2",
+    "an5.79:6.2–6.3": "https://suttacentral.net/an5.79/en/sujato#6.2"
+  },
+  "commit": "sha256-72432ca6848efed7252a6c81e844728ee38f7e2584f0cf7671fd616940659b4c"
+}

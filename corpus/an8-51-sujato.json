@@ -1,0 +1,19 @@
+{
+  "source_id": "an8-51-sujato",
+  "work": "Numbered Discourses 8.51, With Gotamī, translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/an/an8/an8.51_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "67b17e6f530ad8a77026cbabf4aa74f0b973f326642d7840811a7bd16652805e",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "an8.51:26.3": [
+      "The true teaching will remain only five hundred years."
+    ]
+  },
+  "entry_urls": {
+    "an8.51:26.3": "https://suttacentral.net/an8.51/en/sujato#26.3"
+  },
+  "commit": "sha256-03d41295cc0e7086f8742d0d9adea4c9653f740b104ed2947d92894f8240fa10"
+}

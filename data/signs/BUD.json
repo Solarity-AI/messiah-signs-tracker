@@ -2208,5 +2208,1274 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "BUD-057",
+    "tradition": "BUD",
+    "title": "Saṅkha reaches the goal of monastic life",
+    "summary": "The Wheel-Turning Monarch discourse says Saṅkha attains the goal of the spiritual path soon after joining the community in Metteyya’s presence.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:26.3",
+        "text": "Soon after going forth, living withdrawn, diligent, keen, and resolute, he will realize the supreme culmination of the spiritual path in this very life.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#26.3",
+        "corpus_locator": "dn26:26.3"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The discourse places this attainment after Metteyya’s appearance and Saṅkha’s renunciation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-058",
+    "tradition": "BUD",
+    "title": "The last disciple with a spiritual attainment dies",
+    "summary": "In the mixed recension of the Anāgatavaṃsa, the death of the last disciple to reach what Warren calls “conversion” ends the first of five forms of loss.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 482, Disappearance of the attainments",
+        "text": "with the death of the last disciple that has attained to conversion the attainments will have disappeared.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_482",
+        "corpus_locator": "§102, p. 482, Disappearance of the attainments"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account gives no independent way to identify the last person to reach that spiritual state.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-059",
+    "tradition": "BUD",
+    "title": "The last keeper of the precepts dies or abandons them",
+    "summary": "The Anāgatavaṃsa identifies the end of religious practice with the loss of the last monk who observes the remaining prohibitions.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 483, Disappearance of the method",
+        "text": "when the last priest shall break the precepts, or shall die, the method will have disappeared.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_483",
+        "corpus_locator": "§102, p. 483, Disappearance of the method"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no date or means of establishing that no practitioner anywhere still observes these precepts.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-060",
+    "tradition": "BUD",
+    "title": "Novices lose instruction when support for the monks fails",
+    "summary": "The Anāgatavaṃsa traces an interruption in the training of novices to failing crops and the resulting loss of material support for the community.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 483, Disappearance of learning, support for novices",
+        "text": "And the priests, not receiving the reliances, will not teach the novices",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_483",
+        "corpus_locator": "§102, p. 483, Disappearance of learning, support for novices"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text names no kingdom or period in which to test this sequence of harvest failure and lost instruction.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-061",
+    "tradition": "BUD",
+    "title": "A king finds no one who can recite a single stanza",
+    "summary": "In the Anāgatavaṃsa a king offers an elephant and a thousand coins for a stanza of Buddhist teaching. The failure to find anyone who knows four lines marks the loss of learning.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 484, Disappearance of learning, the royal proclamation",
+        "text": "and yet shall fail to find anyone who knows a four-line stanza",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_484",
+        "corpus_locator": "§102, p. 484, Disappearance of learning, the royal proclamation"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent account of the specified proclamation and its unsuccessful outcome.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-062",
+    "tradition": "BUD",
+    "title": "A monk takes up a trade and supports a family",
+    "summary": "The Anāgatavaṃsa describes a monk keeping a fragment of his robe while taking up farming or trade and supporting a household.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 484, Disappearance of the symbols, household life",
+        "text": "devote himself to husbandry or trade and the like, and to taking care of wife and children.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_484",
+        "corpus_locator": "§102, p. 484, Disappearance of the symbols, household life"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The narrative gives no time or place that would identify this household as part of the predicted loss of monastic symbols.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-063",
+    "tradition": "BUD",
+    "title": "The last monastic emblem is discarded as hunting begins",
+    "summary": "The Anāgatavaṃsa marks the disappearance of monastic symbols with the abandonment of the final scrap of yellow cloth and the pursuit of forest animals.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 484, Disappearance of the symbols, forest animals",
+        "text": "they will throw away the piece of yellow cloth and persecute the wild animals and birds of the forest",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_484",
+        "corpus_locator": "§102, p. 484, Disappearance of the symbols, forest animals"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account gives no date or location at which the loss of the last such emblem could be established.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-064",
+    "tradition": "BUD",
+    "title": "Relics move in search of places of worship",
+    "summary": "The Anāgatavaṃsa describes relics moving to places where they still receive offerings as veneration declines.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 484, Disappearance of the relics, loss of veneration",
+        "text": "the relics will begin to fail of honor and worship, and will go wherever they can receive honor and worship.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_484",
+        "corpus_locator": "§102, p. 484, Disappearance of the relics, loss of veneration"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A change in a relic’s location would not establish that it sought out worship on its own.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-065",
+    "tradition": "BUD",
+    "title": "Relics assemble into an image of the Buddha",
+    "summary": "In the Anāgatavaṃsa the scattered relics gather under the awakening tree and form an image of the Buddha after the teaching has disappeared.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 485, Disappearance of the relics, the image",
+        "text": "having congregated together at the throne under the Great Bo-tree, they will make an effigy of The Buddha",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_485",
+        "corpus_locator": "§102, p. 485, Disappearance of the relics, the image"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The text places the formation of the image after the disappearance of the religious tradition it describes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-066",
+    "tradition": "BUD",
+    "title": "Gods from ten thousand worlds gather for a final teaching",
+    "summary": "The Anāgatavaṃsa describes an audience of gods from ten thousand worlds, with no humans present, listening to the teaching at the awakening tree.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 485, Disappearance of the relics, the audience",
+        "text": "all the gods from ten thousand worlds will come together and listen to the Doctrine",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_485",
+        "corpus_locator": "§102, p. 485, Disappearance of the relics, the audience"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The audience in this account consists entirely of celestial beings beyond independent observation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-067",
+    "tradition": "BUD",
+    "title": "Fire from the relics consumes the image",
+    "summary": "According to the Anāgatavaṃsa, fire from the relics consumes the image of the Buddha after the gods hear the teaching.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 485, Disappearance of the relics, the fire",
+        "text": "Then the relics will put forth flames of fire and burn up that effigy without remainder.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_485",
+        "corpus_locator": "§102, p. 485, Disappearance of the relics, the fire"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The account places the fire after the relics have formed the image and addressed the gathering of gods.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-068",
+    "tradition": "BUD",
+    "title": "Care for parents is linked to meeting Metteyya",
+    "summary": "The closing passage of the Anāgatavaṃsa includes people who care for their parents and elders among those who are to see Metteyya.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 486, Folio ba, seeing Metteyya",
+        "text": "Those who wait on their mothers and their fathers, and perform respectful duties for their elders among their kinsfolk shall see him.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_486",
+        "corpus_locator": "§102, p. 486, Folio ba, seeing Metteyya"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage connects present conduct with a future encounter across lives, a connection that cannot be independently traced.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-069",
+    "tradition": "BUD",
+    "title": "Listeners to Metteyya’s teaching attain saintship",
+    "summary": "In the Anāgatavaṃsa those described as meeting Metteyya attain what Warren translates as “saintship” on hearing his teaching.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 486, Folio ba, hearing Metteyya",
+        "text": "And when they have listened to the Doctrine of The Blessed Metteyya, they shall attain to saintship.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_486",
+        "corpus_locator": "§102, p. 486, Folio ba, hearing Metteyya"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The account places the attainment after Metteyya appears and those listeners hear him teach.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-070",
+    "tradition": "BUD",
+    "title": "A group of ten future Buddhas attains awakening in turn",
+    "summary": "The closing verses of the Anāgatavaṃsa name Metteyya, Rāma and eight others as future Buddhas who attain supreme wisdom in due course.",
+    "quotes": [
+      {
+        "source_id": "anagatavamsa-warren-1896",
+        "work": "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102",
+        "locator": "§102, p. 486, Closing verses on future Buddhas",
+        "text": "These ten are Future Buddhas now, And in due course, in time to come, Wisdom Supreme shall they attain.",
+        "verification": "matched",
+        "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_486",
+        "corpus_locator": "§102, p. 486, Closing verses on future Buddhas"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text gives no independent test for the attainment of supreme wisdom by the ten figures in the verses.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-071",
+    "tradition": "BUD",
+    "title": "Teachers ordain disciples they cannot guide",
+    "summary": "The third Future Perils discourse describes a succession of teachers who ordain others without the ability to guide their ethical and contemplative training.",
+    "quotes": [
+      {
+        "source_id": "an5-79-sujato",
+        "work": "Numbered Discourses 5.79, Future Perils (3rd), translated by Bhikkhu Sujato",
+        "locator": "an5.79:2.3–2.4",
+        "text": "They will ordain others, but be unable to guide them in the higher ethics, mind, and wisdom.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.79/en/sujato#2.3",
+        "corpus_locator": "an5.79:2.3–2.4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The warning sets no time frame or independent measure of the guidance expected across these generations.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-072",
+    "tradition": "BUD",
+    "title": "Listeners turn away from discourses on emptiness",
+    "summary": "The third Future Perils discourse says some mendicants lose interest in discourses on emptiness and favor compositions with elaborate language.",
+    "quotes": [
+      {
+        "source_id": "an5-79-sujato",
+        "work": "Numbered Discourses 5.79, Future Perils (3rd), translated by Bhikkhu Sujato",
+        "locator": "an5.79:5.2",
+        "text": "When discourses spoken by the Realized One—deep, profound, transcendent, dealing with emptiness—are being recited they won’t want to listen.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.79/en/sujato#5.2",
+        "corpus_locator": "an5.79:5.2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage sets no time or extent of the change in listening habits by which a historical match could be identified.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-073",
+    "tradition": "BUD",
+    "title": "Younger mendicants imitate elders who neglect seclusion",
+    "summary": "The third Future Perils discourse describes the example of senior mendicants who abandon solitary practice passing to the next generation.",
+    "quotes": [
+      {
+        "source_id": "an5-79-sujato",
+        "work": "Numbered Discourses 5.79, Future Perils (3rd), translated by Bhikkhu Sujato",
+        "locator": "an5.79:6.2–6.3",
+        "text": "The senior mendicants will be indulgent and slack, leaders in backsliding, neglecting seclusion, not rousing energy for attaining the unattained, achieving the unachieved, and realizing the unrealized. Those who come after them will follow their example.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.79/en/sujato#6.2",
+        "corpus_locator": "an5.79:6.2–6.3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage identifies neither a lineage nor a period in which to test this account of imitation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-074",
+    "tradition": "BUD",
+    "title": "Mendicants move into towns and solicit robes",
+    "summary": "The fourth Future Perils discourse describes mendicants settling in towns and seeking clothing in ways the text considers improper.",
+    "quotes": [
+      {
+        "source_id": "an5-80-sujato",
+        "work": "Numbered Discourses 5.80, Future Perils (4th), translated by Bhikkhu Sujato",
+        "locator": "an5.80:2.4",
+        "text": "They will come down to the villages, towns, and capital cities and make their homes there. And they will employ many kinds of improper solicitation for the sake of a robe.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.80/en/sujato#2.4",
+        "corpus_locator": "an5.80:2.4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The warning gives no date or community by which to distinguish this migration and its motive.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-075",
+    "tradition": "BUD",
+    "title": "A preference for fine food displaces the alms round",
+    "summary": "The fourth Future Perils discourse describes mendicants who prefer fine food giving up the custom of walking for alms.",
+    "quotes": [
+      {
+        "source_id": "an5-80-sujato",
+        "work": "Numbered Discourses 5.80, Future Perils (4th), translated by Bhikkhu Sujato",
+        "locator": "an5.80:3.1–3.2",
+        "text": "Furthermore, in a future time there will be mendicants who like nice almsfood. They will neglect the practice of walking for almsfood and the practice of frequenting remote lodgings in the wilderness and the forest.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.80/en/sujato#3.1",
+        "corpus_locator": "an5.80:3.1–3.2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text specifies no place or time and makes the reason for abandoning the round part of the warning.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-076",
+    "tradition": "BUD",
+    "title": "Mendicants stockpile goods for personal use",
+    "summary": "The fourth Future Perils discourse associates growing familiarity with monastery attendants and novices with setting aside supplies for private use.",
+    "quotes": [
+      {
+        "source_id": "an5-80-sujato",
+        "work": "Numbered Discourses 5.80, Future Perils (4th), translated by Bhikkhu Sujato",
+        "locator": "an5.80:6.3",
+        "text": "they will engage in storing up goods for their own use, and making obvious hints about digging the earth and cutting plants.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.80/en/sujato#6.3",
+        "corpus_locator": "an5.80:6.3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "No date, location or scale distinguishes the warning from individual instances of storing supplies.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-077",
+    "tradition": "BUD",
+    "title": "Misplaced words enter memorized discourses",
+    "summary": "The third discourse on the decline of the true teaching links mistakes in memorized wording to changes in how listeners understand the teaching.",
+    "quotes": [
+      {
+        "source_id": "an5-156-sujato",
+        "work": "Numbered Discourses 5.156, The Decline of the True Teaching (3rd), translated by Bhikkhu Sujato",
+        "locator": "an5.156:1.3",
+        "text": "It’s when the mendicants memorize discourses that they learned incorrectly, with misplaced words and phrases.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.156/en/sujato#1.3",
+        "corpus_locator": "an5.156:1.3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The discourse identifies no particular textual variant or date that would establish the decline it describes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-078",
+    "tradition": "BUD",
+    "title": "Monastics become unwilling to accept correction",
+    "summary": "The third discourse on the decline of the true teaching lists impatience with correction among the conditions that lead to that decline.",
+    "quotes": [
+      {
+        "source_id": "an5-156-sujato",
+        "work": "Numbered Discourses 5.156, The Decline of the True Teaching (3rd), translated by Bhikkhu Sujato",
+        "locator": "an5.156:2.1",
+        "text": "Furthermore, the mendicants are hard to admonish, having qualities that make them hard to admonish. They’re impatient, and don’t take instruction respectfully.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.156/en/sujato#2.1",
+        "corpus_locator": "an5.156:2.1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The warning supplies no period or measure of resistance to instruction for comparison.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-079",
+    "tradition": "BUD",
+    "title": "The death of reciters breaks the chain of transmission",
+    "summary": "The third discourse on the decline of the true teaching describes learned monks failing to train successors, leaving no one to preserve their discourses.",
+    "quotes": [
+      {
+        "source_id": "an5-156-sujato",
+        "work": "Numbered Discourses 5.156, The Decline of the True Teaching (3rd), translated by Bhikkhu Sujato",
+        "locator": "an5.156:3.1–3.2",
+        "text": "Furthermore, the mendicants who are very learned—inheritors of the heritage, who have memorized the teachings, the monastic law, and the outlines—don’t carefully make others recite the discourses. When they pass away, the discourses are cut off at the root, with no one to preserve them.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.156/en/sujato#3.1",
+        "corpus_locator": "an5.156:3.1–3.2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The text names no particular line of reciters or collection of discourses whose transmission could be traced.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-080",
+    "tradition": "BUD",
+    "title": "The Gotamī discourse gives the teaching a five-hundred-year span",
+    "summary": "In its account of women joining the monastic order, the Gotamī discourse states that what it calls the true teaching lasts five hundred years.",
+    "quotes": [
+      {
+        "source_id": "an8-51-sujato",
+        "work": "Numbered Discourses 8.51, With Gotamī, translated by Bhikkhu Sujato",
+        "locator": "an8.51:26.3",
+        "text": "The true teaching will remain only five hundred years.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an8.51/en/sujato#26.3",
+        "corpus_locator": "an8.51:26.3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The passage gives a duration but no independent criterion for deciding when the teaching ceases to be true.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-081",
+    "tradition": "BUD",
+    "title": "Māra finds an opening as mendicants sleep late",
+    "summary": "The Wood Blocks discourse says that when mendicants grow accustomed to soft beds and sleeping until sunrise, Māra finds an opportunity.",
+    "quotes": [
+      {
+        "source_id": "sn20-8-sujato",
+        "work": "Linked Discourses 20.8, Wood Blocks, translated by Bhikkhu Sujato",
+        "locator": "sn20.8:3.4–3.5",
+        "text": "They’ll sleep on soft beds with down pillows until the sun comes up. Māra the Wicked will find a vulnerability and get an opportunity.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/sn20.8/en/sujato#3.4",
+        "corpus_locator": "sn20.8:3.4–3.5"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The action attributed to Māra cannot be established by evidence about sleeping habits.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-082",
+    "tradition": "BUD",
+    "title": "Untrained speakers gain control of monastic proceedings",
+    "summary": "In the Verses of the Senior Monks, Phussa describes speakers with little learning gaining influence over how the community conducts its business.",
+    "quotes": [
+      {
+        "source_id": "thag17-1-sujato",
+        "work": "Verses of the Senior Monks 17.1, Phussa, translated by Bhikkhu Sujato",
+        "locator": "thag17.1:7.1–7.4",
+        "text": "Though bereft of good qualities, unlearned prattlers, too sure of themselves, will become powerful in running Saṅgha proceedings.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/thag17.1/en/sujato#7.1",
+        "corpus_locator": "thag17.1:7.1–7.4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verses give no date or measure for deciding when influence passes to the speakers Phussa describes.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-083",
+    "tradition": "BUD",
+    "title": "Monastics accept money, land and livestock",
+    "summary": "Phussa’s verses describe members of the future community accepting valuables, land, animals and bonded servants.",
+    "quotes": [
+      {
+        "source_id": "thag17-1-sujato",
+        "work": "Verses of the Senior Monks 17.1, Phussa, translated by Bhikkhu Sujato",
+        "locator": "thag17.1:9.1–9.4",
+        "text": "In the future, simpletons will accept currency and gold, fields and land, goats and sheep, and bonded servants, male and female.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/thag17.1/en/sujato#9.1",
+        "corpus_locator": "thag17.1:9.1–9.4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The poem does not identify a time or community in which the full list of acquisitions could be assessed.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-084",
+    "tradition": "BUD",
+    "title": "Monastics travel with painted eyes and pale robes",
+    "summary": "Phussa describes monastics traveling with oiled hair, painted eyes and ivory-colored robes in his account of the latter days.",
+    "quotes": [
+      {
+        "source_id": "thag17-1-sujato",
+        "work": "Verses of the Senior Monks 17.1, Phussa, translated by Bhikkhu Sujato",
+        "locator": "thag17.1:12.1–12.4",
+        "text": "With hair sleeked back with oil, fickle, their eyes painted with eyeshadow, they’ll travel on the high-road, wrapped in robes of ivory color.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/thag17.1/en/sujato#12.1",
+        "corpus_locator": "thag17.1:12.1–12.4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The verses provide no date or location by which to identify the travelers as members of the future community described.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-085",
+    "tradition": "BUD",
+    "title": "Monks and nuns disparage those who practice loving-kindness",
+    "summary": "In Phussa’s account of the latter days, monks and nuns speak against people the poem describes as having loving hearts.",
+    "quotes": [
+      {
+        "source_id": "thag17-1-sujato",
+        "work": "Verses of the Senior Monks 17.1, Phussa, translated by Bhikkhu Sujato",
+        "locator": "thag17.1:26.1–26.4",
+        "text": "In the future, monks and nuns with corrupt hearts, lacking regard for others, will disparage those with hearts of loving-kindness.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/thag17.1/en/sujato#26.1",
+        "corpus_locator": "thag17.1:26.1–26.4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The prediction depends on the inner qualities of both groups, which cannot be independently established.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-086",
+    "tradition": "BUD",
+    "title": "Beings pass to a luminous realm as the cosmos contracts",
+    "summary": "The discourse What Came First describes most beings moving to a realm of light during the contraction of the cosmos.",
+    "quotes": [
+      {
+        "source_id": "dn27-sujato",
+        "work": "Long Discourses 27, What Came First, translated by Bhikkhu Sujato",
+        "locator": "dn27:10.2",
+        "text": "As the cosmos contracts, sentient beings are mostly headed for the realm of sublime luminosity.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn27/en/sujato#10.2",
+        "corpus_locator": "dn27:10.2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The transfer of beings to a realm of sublime luminosity is outside independent observation.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-087",
+    "tradition": "BUD",
+    "title": "Beings return from a luminous realm as the cosmos expands",
+    "summary": "The discourse What Came First describes beings leaving the company of luminous deities and returning to this realm when the cosmos expands again.",
+    "quotes": [
+      {
+        "source_id": "dn27-sujato",
+        "work": "Long Discourses 27, What Came First, translated by Bhikkhu Sujato",
+        "locator": "dn27:10.5",
+        "text": "As the cosmos expands, sentient beings mostly pass away from that host of luminous deities and come back to this realm.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn27/en/sujato#10.5",
+        "corpus_locator": "dn27:10.5"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The described passage between divine and human realms cannot be checked by measuring cosmic expansion.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-088",
+    "tradition": "BUD",
+    "title": "Harsh and idle speech spread during the decline in lifespan",
+    "summary": "The Wheel-Turning Monarch discourse places a spread of harsh and idle speech in a generation said to live for five thousand years.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:17.6",
+        "text": "harsh speech and talking nonsense.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#17.6",
+        "corpus_locator": "dn26:17.6"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent evidence for a human generation with the specified lifespan and change in speech.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-089",
+    "tradition": "BUD",
+    "title": "Kinship boundaries lose recognition",
+    "summary": "In the ten-year era of the Wheel-Turning Monarch discourse, people cease recognizing restrictions associated with close relatives and the partners of respected figures.",
+    "quotes": [
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:20.1",
+        "text": "There’ll be no recognition of the status of mother, aunts, or wives and partners of tutors and respected people.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/dn26/en/sujato#20.1",
+        "corpus_locator": "dn26:20.1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The discourse places this change in the period after human lifespans have fallen to ten years.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-090",
+    "tradition": "BUD",
+    "title": "Thunderclouds disperse without bringing rain",
+    "summary": "In Jātaka 77, four bulls that approach but do not fight represent storm clouds that gather and disperse without rain in a future period of misrule.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 1",
+        "text": "the thunder shall bellow, the lightning shall flash from the clouds,—but even as the bulls in your dream, that fought not, so the clouds shall flee away without raining.",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 1"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The comparison in the dream gives no date or place distinguishing its storms from other dry thunderstorms.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-091",
+    "tradition": "BUD",
+    "title": "Older parents lose control of the family estate",
+    "summary": "Jātaka 77 interprets cows nursing from calves as a future reversal in which children control the estate and decide whether to provide for their parents.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 3",
+        "text": "Then shall the old folks, destitute and dependent, exist by favour of their own children",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 3"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream supplies no date or scale for identifying the reversal as a historical change.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-092",
+    "tradition": "BUD",
+    "title": "Kings appoint inexperienced judges who abandon office",
+    "summary": "In Jātaka 77 young steers unable to pull a cart represent inexperienced court appointees who give up their duties while older advisers stand aside.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 4",
+        "text": "they shall honour the very young and foolish, and appoint such to preside in the courts.",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream does not identify a court or period in which to check the sequence of appointments and resignations.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-093",
+    "tradition": "BUD",
+    "title": "Judges accept bribes from both parties",
+    "summary": "In Jātaka 77 a horse eating through two mouths represents future judges taking payments from both parties to a case.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 5",
+        "text": "shall take bribes from both sides as they sit in the seat of judgment",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 5"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream identifies no case, ruler or date by which one instance of bribery could be linked to its imagery.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-094",
+    "tradition": "BUD",
+    "title": "Royal granaries overflow while farmers’ barns stand empty",
+    "summary": "In Jātaka 77 people pouring water into a full pitcher represent subjects compelled to work for the crown while their own stores go unfilled.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 8",
+        "text": "they shall fill the royal garners to overflowing, not giving so much as a glance at their own empty barns at home.",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 8"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream names no kingdom or period in which to compare royal stores with household supplies.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-095",
+    "tradition": "BUD",
+    "title": "Taxation drives people from the center to the borders",
+    "summary": "Jātaka 77 interprets a pool with a muddy center and clear edges as a kingdom whose people flee heavy taxes by moving to its frontiers.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 9",
+        "text": "the heart of the land shall be a wilderness, while the borders shall teem with people",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 9"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream gives no location or period that would identify the migration it depicts.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-096",
+    "tradition": "BUD",
+    "title": "Flood, drought and good harvests occur within one kingdom",
+    "summary": "Jātaka 77 compares unevenly cooked rice to crops in a single kingdom that receive sharply different amounts of rain under a future ruler.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 10",
+        "text": "here the crops shall be spoiled by a heavy downpour, there wither for very drought, and here again thrive apace with kindly showers to water them.",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 10"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream provides no time or geographical boundary distinguishing this account from other uneven harvests.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-097",
+    "tradition": "BUD",
+    "title": "Public preaching becomes a means of earning money",
+    "summary": "In Jātaka 77 the exchange of sandalwood for buttermilk represents teachers asking for payment for sermons as the doctrine wanes.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 11",
+        "text": "shall stoop to preach for money, yea for mere coined kahapanas, half-kahapanas, padas, or masakas!",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 11"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream does not date the decline or specify how widespread paid preaching must become.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-098",
+    "tradition": "BUD",
+    "title": "Royal favorites use the courts to seize inherited estates",
+    "summary": "Jātaka 77 interprets a reversal of predator and prey as a time when royal favorites use their influence in court to take property from established families.",
+    "quotes": [
+      {
+        "source_id": "mahasupina-chalmers-1895",
+        "work": "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)",
+        "locator": "Jātaka 77, interpretation of dream 16",
+        "text": "shall claim perforce the ancestral estates, the raiment, and all the property of the old nobility.",
+        "verification": "matched",
+        "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+        "corpus_locator": "Jātaka 77, interpretation of dream 16"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The dream supplies neither a reign nor a legal proceeding by which to identify this transfer of property.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-099",
+    "tradition": "BUD",
+    "title": "Bodhisattvas pledge to proclaim the Lotus Sūtra in the last period",
+    "summary": "In the Lotus Sūtra, bodhisattvas vow to proclaim the text in the final period of the world after the Buddha’s passing.",
+    "quotes": [
+      {
+        "source_id": "lotus-kern-1884",
+        "work": "The Lotus of the True Law, translated by H. Kern, Sacred Books of the East, vol. 21 (1884)",
+        "locator": "Lotus Sūtra, chapter 12, verse 2 (Kern)",
+        "text": "Be at ease, O Lord. After thy complete extinction, in the horrible last period of the world, we will proclaim this sublime Sûtra.",
+        "verification": "matched",
+        "url": "https://buddhism.name/2/Lotus_Sutra.htm",
+        "corpus_locator": "Lotus Sūtra, chapter 12, verse 2 (Kern)"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The vow names a final period without providing dates by which to identify it.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-100",
+    "tradition": "BUD",
+    "title": "Those who transmit the Lotus Sūtra anticipate assaults",
+    "summary": "The bodhisattvas in the Lotus Sūtra say they expect threats and blows as they proclaim the text in the last period.",
+    "quotes": [
+      {
+        "source_id": "lotus-kern-1884",
+        "work": "The Lotus of the True Law, translated by H. Kern, Sacred Books of the East, vol. 21 (1884)",
+        "locator": "Lotus Sūtra, chapter 12, verse 3 (Kern)",
+        "text": "We will suffer, patiently endure, O Lord, the injuries, threats, blows and threats with sticks at the hands of foolish men.",
+        "verification": "matched",
+        "url": "https://buddhism.name/2/Lotus_Sutra.htm",
+        "corpus_locator": "Lotus Sūtra, chapter 12, verse 3 (Kern)"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The vow specifies neither a community nor a date against which reported attacks could be compared.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-101",
+    "tradition": "BUD",
+    "title": "Rival teachers accuse transmitters of the Lotus Sūtra of plagiarism",
+    "summary": "In the Lotus Sūtra, the speakers expect opponents to compose new scriptures and then accuse the speakers of copying them in front of the assembly.",
+    "quotes": [
+      {
+        "source_id": "lotus-kern-1884",
+        "work": "The Lotus of the True Law, translated by H. Kern, Sacred Books of the East, vol. 21 (1884)",
+        "locator": "Lotus Sūtra, chapter 12, verse 9 (Kern)",
+        "text": "Prompted by greed of profit and honour they will compose Sûtras of their own invention and then, in the midst of the assembly, accuse us of plagiarism.",
+        "verification": "matched",
+        "url": "https://buddhism.name/2/Lotus_Sutra.htm",
+        "corpus_locator": "Lotus Sūtra, chapter 12, verse 9 (Kern)"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account names no rival text, assembly or date through which the accusation could be identified.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-102",
+    "tradition": "BUD",
+    "title": "A keeper of the Lotus Sūtra dreams of monks and nuns teaching from thrones",
+    "summary": "The Lotus Sūtra describes a person who preserves the text after the Buddha’s passing seeing enthroned monks and nuns teaching in a dream.",
+    "quotes": [
+      {
+        "source_id": "lotus-kern-1884",
+        "work": "The Lotus of the True Law, translated by H. Kern, Sacred Books of the East, vol. 21 (1884)",
+        "locator": "Lotus Sūtra, chapter 13, verse 60 (Kern)",
+        "text": "In his sleep he sees visions in the shape of Buddha; he sees monks and nuns appearing on thrones and proclaiming the many-sided law.",
+        "verification": "matched",
+        "url": "https://buddhism.name/2/Lotus_Sutra.htm",
+        "corpus_locator": "Lotus Sūtra, chapter 13, verse 60 (Kern)"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "This is a private dream vision that cannot be independently observed.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "BUD-103",
+    "tradition": "BUD",
+    "title": "Monastics stop reflecting on teachings they have memorized",
+    "summary": "The second discourse on the decline of the true teaching identifies the loss of reflection on material already learned as a cause of that decline.",
+    "quotes": [
+      {
+        "source_id": "an5-155-sujato",
+        "work": "Numbered Discourses 5.155, The Decline of the True Teaching (2nd), translated by Bhikkhu Sujato",
+        "locator": "an5.155:5.1–5.2",
+        "text": "Furthermore, the mendicants don’t think about and consider the teaching in their hearts, examining it with their minds as they learned and memorized it. This is the fifth thing that leads to the decline and disappearance of the true teaching.",
+        "verification": "matched",
+        "url": "https://suttacentral.net/an5.155/en/sujato#5.1",
+        "corpus_locator": "an5.155:5.1–5.2"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Whether practitioners privately examine what they have memorized cannot be established from the survival of the text.",
+    "evidence": [],
+    "review": {
+      "research_run": null,
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

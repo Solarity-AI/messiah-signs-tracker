@@ -1,0 +1,237 @@
+{
+  "tradition": "HIN",
+  "date": "2026-12-13",
+  "before": 64,
+  "after": 100,
+  "method": "Direct themed review of primary passages. Each ID points to the accepted wording, quotation and status in data/signs/HIN.json.",
+  "paid_requests": 0,
+  "cost_usd": "0.000000",
+  "passes": {
+    "major": [
+      {
+        "id": "HIN-072",
+        "key": "kalki-summons-warriors-and-equipment-by-thought",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶4, sentence 11"
+      },
+      {
+        "id": "HIN-073",
+        "key": "kalki-gives-the-earth-to-the-brahmanas-at-a-horse-sacrifice",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 1"
+      },
+      {
+        "id": "HIN-074",
+        "key": "schools-for-brahmanic-learning-and-temples-reappear-everywhere",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 4"
+      },
+      {
+        "id": "HIN-075",
+        "key": "every-crop-grows-in-every-season",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva 190 (printed CLXL), prose ¶1, sentence 7"
+      },
+      {
+        "id": "HIN-076",
+        "key": "the-rider-vanishes-and-the-earth-is-left-without-a-ruler",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 836, prose ¶2, sentence 53"
+      }
+    ],
+    "schools": [
+      {
+        "id": "HIN-077",
+        "key": "initiation-in-the-goddesss-mantras-resumes-in-the-satya-age",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 836, prose ¶2, sentence 62"
+      },
+      {
+        "id": "HIN-088",
+        "key": "three-goddesses-relinquish-their-river-forms-after-5-000-years-of-kali",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 833, prose ¶1, sentence 17"
+      },
+      {
+        "id": "HIN-089",
+        "key": "siva-siva-sakti-and-jagannatha-leave-bharata",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 19"
+      },
+      {
+        "id": "HIN-090",
+        "key": "worship-no-longer-includes-tulasi-leaves",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 26"
+      },
+      {
+        "id": "HIN-104",
+        "key": "religious-merit-from-repeating-haris-name-requires-money",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 30"
+      }
+    ],
+    "cosmic": [
+      {
+        "id": "HIN-078",
+        "key": "rahu-covers-the-sun-from-sunrise-to-sunset",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 98"
+      },
+      {
+        "id": "HIN-079",
+        "key": "unsettled-winds-accompany-a-sky-full-of-meteors",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 95"
+      },
+      {
+        "id": "HIN-080",
+        "key": "the-horizon-blazes-as-the-stars-lose-their-brilliance",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 94"
+      },
+      {
+        "id": "HIN-081",
+        "key": "flowers-grow-within-flowers-and-fruits-within-fruits",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 84"
+      },
+      {
+        "id": "HIN-082",
+        "key": "birds-and-snakes-sound-discordant-cries",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 108"
+      },
+      {
+        "id": "HIN-083",
+        "key": "mountains-break-apart-during-the-rising-flood",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVII, prose ¶3, sentence 21"
+      },
+      {
+        "id": "HIN-084",
+        "key": "narayanas-sleep-leaves-all-creatures-insensible",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 47"
+      },
+      {
+        "id": "HIN-085",
+        "key": "narayana-remains-in-a-childs-form-until-brahma-wakes",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 48"
+      },
+      {
+        "id": "HIN-086",
+        "key": "brahma-wakes-and-narayana-creates-embodied-beings-anew",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVIII, prose ¶1, sentence 56"
+      },
+      {
+        "id": "HIN-087",
+        "key": "brahma-visnu-mahesvara-and-sages-merge-into-para-brahma",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 837, prose ¶2, sentence 77"
+      }
+    ],
+    "minor": [
+      {
+        "id": "HIN-091",
+        "key": "people-delegate-sacrifices-gifts-and-vows-to-representatives",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVII, prose ¶2, sentence 20"
+      },
+      {
+        "id": "HIN-092",
+        "key": "the-human-population-dwindles-across-large-regions",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVII, prose ¶2, sentence 33"
+      },
+      {
+        "id": "HIN-093",
+        "key": "cows-become-extinct",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 21"
+      },
+      {
+        "id": "HIN-094",
+        "key": "yearling-calves-pull-ploughs-and-carry-loads",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 31"
+      },
+      {
+        "id": "HIN-095",
+        "key": "the-entire-world-relies-on-a-single-kind-of-food",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 48"
+      },
+      {
+        "id": "HIN-096",
+        "key": "people-cultivate-dried-river-and-lake-beds",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 14"
+      },
+      {
+        "id": "HIN-097",
+        "key": "hair-turns-grey-by-the-sixteenth-year",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 21"
+      },
+      {
+        "id": "HIN-107",
+        "key": "forests-overtake-towns-as-people-settle-in-the-jungle",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 12"
+      }
+    ],
+    "social": [
+      {
+        "id": "HIN-098",
+        "key": "social-orders-merge-into-one",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 51"
+      },
+      {
+        "id": "HIN-099",
+        "key": "brahmanas-turn-to-shudras-for-scriptural-guidance",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 77"
+      },
+      {
+        "id": "HIN-100",
+        "key": "people-turn-from-the-gods-to-relics-kept-in-walls",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 79"
+      },
+      {
+        "id": "HIN-101",
+        "key": "disciples-try-to-harm-their-teachers",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 90"
+      },
+      {
+        "id": "HIN-102",
+        "key": "inheritance-from-father-to-son-ceases",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 834, prose ¶1, sentence 29"
+      },
+      {
+        "id": "HIN-103",
+        "key": "donors-reclaim-gifts-made-for-public-recognition",
+        "source_id": "devi-bhagavata-vijnanananda",
+        "locator": "Book 9, chapter 8, p. 835, prose ¶2, sentence 31"
+      },
+      {
+        "id": "HIN-105",
+        "key": "people-destroy-trees-and-gardens-without-remorse",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXIX, prose ¶3, sentence 70"
+      },
+      {
+        "id": "HIN-106",
+        "key": "forms-of-address-change-between-shudras-and-brahmanas",
+        "source_id": "mahabharata-ganguli-vana",
+        "locator": "Vana Parva CLXXXVII, prose ¶2, sentence 35"
+      }
+    ]
+  }
+}

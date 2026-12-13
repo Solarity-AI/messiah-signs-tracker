@@ -1,0 +1,27 @@
+{
+  "source_id": "an5-156-sujato",
+  "work": "Numbered Discourses 5.156, The Decline of the True Teaching (3rd), translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/an/an5/an5.156_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "ff07a495a987896863221836329251f53044c6a1850809d89209f4c653ded024",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "an5.156:1.3": [
+      "It’s when the mendicants memorize discourses that they learned incorrectly, with misplaced words and phrases."
+    ],
+    "an5.156:2.1": [
+      "Furthermore, the mendicants are hard to admonish, having qualities that make them hard to admonish. They’re impatient, and don’t take instruction respectfully."
+    ],
+    "an5.156:3.1–3.2": [
+      "Furthermore, the mendicants who are very learned—inheritors of the heritage, who have memorized the teachings, the monastic law, and the outlines—don’t carefully make others recite the discourses. When they pass away, the discourses are cut off at the root, with no one to preserve them."
+    ]
+  },
+  "entry_urls": {
+    "an5.156:1.3": "https://suttacentral.net/an5.156/en/sujato#1.3",
+    "an5.156:2.1": "https://suttacentral.net/an5.156/en/sujato#2.1",
+    "an5.156:3.1–3.2": "https://suttacentral.net/an5.156/en/sujato#3.1"
+  },
+  "commit": "sha256-91bcbe3271364c785fd0aac04bddd022a8abceb50964635b105fdd41f47e69c3"
+}
