@@ -9,6 +9,9 @@
   const rows = [...list.children];
   const shown = document.querySelector("[data-shown]");
   const none = document.querySelector(".none");
+  const more = form.querySelector(".more");
+  const active = form.querySelector("[data-active]");
+  const reset = document.querySelector('button[type="reset"][form="filters"]');
   const KEYS = { tradition: "t", status: "s", category: "c", check: "v" };
   const STATUS_ORDER = ["documented", "partial", "trend", "disputed", "not_observed", "after_other_signs", "not_testable"];
   const fold = (x) => x.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/\s+/g, " ").trim();
@@ -42,6 +45,9 @@
     list.append(...[...rows].sort(sort));
     shown.textContent = n;
     none.hidden = n > 0;
+    const on = Object.keys(KEYS).filter((name) => form[name].value).length;
+    active.textContent = on ? `(${on} on)` : "";
+    reset.hidden = !(on || q.length || form.sort.value);
 
     const next = new URLSearchParams();
     for (const el of form.elements) if (el.name && el.value.trim()) next.set(el.name, el.value.trim());
@@ -52,6 +58,8 @@
   form.addEventListener("input", apply);
   form.addEventListener("submit", (ev) => ev.preventDefault());
   form.addEventListener("reset", () => setTimeout(apply));
+  // On a phone the filters start folded unless the address already sets one, so the first results show on screen 1.
+  if (matchMedia("(max-width: 760px)").matches && !Object.keys(KEYS).some((name) => form[name].value)) more.open = false;
   form.hidden = false;
   apply();
 })();

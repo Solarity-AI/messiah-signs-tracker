@@ -184,8 +184,8 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
   <p class="eyebrow">7 traditions · 1 method · every quote checked</p>
   <h1>What do the world's religions say comes before the end?</h1>
   <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes every sign word for word from its source, and rates each one against the historical record.</p>
-  <div class="stats"><div><b>7</b><small>traditions</small></div><div><b>{total}</b><small>signs listed</small></div><div><b>{pinned}</b><small>source texts pinned</small></div><div><b>7</b><small>evidence statuses</small></div></div>
   <p class="cta"><a class="button" href="signs.html">Search all {total} signs →</a></p>
+  <div class="stats"><div><b>7</b><small>traditions</small></div><div><b>{total}</b><small>signs listed</small></div><div><b>{pinned}</b><small>source texts pinned</small></div><div><b>7</b><small>evidence statuses</small></div></div>
 </section>
 <section><h2>The 7 traditions</h2><p class="hint">Open a tradition to see its signs and source texts.</p><div class="worlds">{worlds}</div></section>
 <section><h2>How each sign is rated</h2><ul class="legend">{legend}</ul>
@@ -230,16 +230,17 @@ def explorer(trads: list[dict], signs: dict[str, list[dict]]) -> str:
 <section class="hero compact"><p class="eyebrow">All signs</p><h1>Search every sign</h1>
 <p class="lede">Filter the {total} signs by tradition, status, category or quote check. The address keeps your filters, so a link shares the same view.</p></section>
 <section class="explorer">
-<form class="filters" role="search" aria-label="Search and filter signs" hidden>
+<form class="filters" id="filters" role="search" aria-label="Search and filter signs" hidden>
   <label class="f-q"><span>Search</span><input type="search" name="q" placeholder="A word, a name or a verse, e.g. Dajjal or 24:7" autocomplete="off"></label>
+  <details class="more" open><summary>Filters and sorting <span data-active></span></summary><div class="more-grid">
   <label><span>Tradition</span><select name="tradition">{option_list([(t["code"], t["name"]) for t in trads], count("tradition"), "All 7 traditions")}</select></label>
   <label><span>Status</span><select name="status">{option_list([(c, l) for c, l, _, _ in STATUSES], count("status"), "All statuses")}</select></label>
   <label><span>Category</span><select name="category">{option_list(CATEGORIES, count("category"), "All categories")}</select></label>
   <label><span>Quote check</span><select name="check">{option_list(CHECKS, count("verification", "not_checked"), "All checks")}</select></label>
   <label><span>Sort by</span><select name="sort">{"".join(f'<option value="{v}">{e(l)}</option>' for v, l in SORTS)}</select></label>
-  <button type="reset" class="button ghost">Clear filters</button>
+  </div></details>
 </form>
-<p class="count" aria-live="polite"><b data-shown>{total}</b> of {total} signs</p>
+<p class="count"><span aria-live="polite"><b data-shown>{total}</b> of {total} signs</span><button type="reset" form="filters" class="button ghost" hidden>Clear filters</button></p>
 <ol class="results">{rows}</ol>
 <p class="none" hidden>No sign matches these filters. <a href="signs.html">Clear filters</a></p>
 </section>"""
