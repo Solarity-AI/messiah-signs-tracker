@@ -45,6 +45,15 @@
         "figure"
       ]
     },
+    "related_signs": {
+      "type": "array",
+      "minItems": 2,
+      "description": "Complete original events in this group, including the primary event, ordered by stable ID. Every member ID maps to the primary ID. Status, rationale, category and title at the top describe only the primary event; passages and evidence cover the whole group.",
+      "items": {
+        "$ref": "#",
+        "not": {"required": ["related_signs"]}
+      }
+    },
     "quotes": {
       "type": "array",
       "minItems": 1,
@@ -66,7 +75,7 @@
           },
           "locator": {
             "type": "string",
-            "description": "Passage location in the cited work. An exact quoted clause distinguishes multiple events at the same location."
+            "description": "The bibliographic passage location in the cited work."
           },
           "corpus_locator": {
             "type": "string",

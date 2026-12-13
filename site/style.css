@@ -68,6 +68,9 @@ th { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spa
 blockquote { margin: 12px 0; padding: 12px 18px; border-left: 3px solid var(--accent); background: rgba(255, 255, 255, .05); border-radius: 0 12px 12px 0; }
 cite { color: var(--muted); font-size: 14px; }
 .prose { display: grid; gap: 18px; }
+.event-record { margin-block: 28px 0; scroll-margin-top: 24px; }
+.event-record h3 { font: 700 clamp(21px, 2.2vw, 27px)/1.15 var(--serif); margin: 0 0 12px; }
+.primary-label { align-self: center; font-size: .85rem; font-weight: 700; }
 .card { background: rgba(255, 255, 255, .06); border: 1px solid var(--line); border-radius: var(--r); padding: 8px 28px 20px; }
 .card > summary { font: 700 22px var(--serif); padding: 16px 0; cursor: pointer; }
 footer { max-width: 1240px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 72px) 64px; color: var(--muted); border-top: 1px solid var(--line); font-size: 15px; }
