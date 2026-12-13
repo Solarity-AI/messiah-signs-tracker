@@ -908,7 +908,9 @@
         "ISL-SUN-045 quotes[0]",
         "ISL-SUN-059 quotes[0]",
         "ISL-SUN-072 quotes[0]",
-        "ISL-SUN-073 quotes[0]"
+        "ISL-SUN-073 quotes[0]",
+        "ISL-SUN-087 quotes[0]",
+        "ISL-SUN-090 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -927,7 +929,11 @@
         "ISL-SUN-066 quotes[0]",
         "ISL-SUN-068 quotes[0]",
         "ISL-SUN-071 quotes[0]",
-        "ISL-SUN-082 quotes[0]"
+        "ISL-SUN-082 quotes[0]",
+        "ISL-SUN-085 quotes[0]",
+        "ISL-SUN-089 quotes[0]",
+        "ISL-SUN-093 quotes[1]",
+        "ISL-SUN-095 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -948,7 +954,8 @@
         "ISL-SUN-049 quotes[0]",
         "ISL-SUN-057 quotes[0]",
         "ISL-SUN-064 quotes[0]",
-        "ISL-SUN-079 quotes[0]"
+        "ISL-SUN-079 quotes[0]",
+        "ISL-SUN-088 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -980,7 +987,13 @@
         "ISL-SUN-078 quotes[0]",
         "ISL-SUN-080 quotes[0]",
         "ISL-SUN-081 quotes[0]",
-        "ISL-SUN-083 quotes[0]"
+        "ISL-SUN-083 quotes[0]",
+        "ISL-SUN-084 quotes[0]",
+        "ISL-SUN-086 quotes[0]",
+        "ISL-SUN-091 quotes[0]",
+        "ISL-SUN-092 quotes[0]",
+        "ISL-SUN-093 quotes[0]",
+        "ISL-SUN-094 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -1037,7 +1050,8 @@
       ],
       "used_by": [
         "ISL-SUN-051 quotes[0]",
-        "ISL-SUN-070 quotes[0]"
+        "ISL-SUN-070 quotes[0]",
+        "ISL-SUN-094 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1116,7 +1130,13 @@
         "CHR-078 quotes[0]",
         "CHR-078 quotes[1]",
         "CHR-079 quotes[0]",
-        "CHR-079 quotes[1]"
+        "CHR-079 quotes[1]",
+        "CHR-080 quotes[0]",
+        "CHR-081 quotes[0]",
+        "CHR-081 quotes[1]",
+        "CHR-081 quotes[2]",
+        "CHR-082 quotes[0]",
+        "CHR-083 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1762,7 +1782,11 @@
         "HIN-060 quotes[0]",
         "HIN-061 quotes[0]",
         "HIN-062 quotes[0]",
-        "HIN-064 quotes[0]"
+        "HIN-064 quotes[0]",
+        "HIN-065 quotes[0]",
+        "HIN-066 quotes[0]",
+        "HIN-067 quotes[0]",
+        "HIN-068 quotes[0]"
       ],
       "status": 200,
       "class": "ok",

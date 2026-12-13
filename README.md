@@ -12,19 +12,19 @@ Compare the end-times signs described by 7 religious traditions. Each record ide
 
 ## Current catalog
 
-The live catalog contains **485 records**. Across their cited passages, 702 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
+The live catalog contains **505 records**. Across their cited passages, 726 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
-| Sunni Islam | 66 | 34 |
-| Christianity | 76 | 24 |
+| Sunni Islam | 78 | 22 |
+| Christianity | 80 | 20 |
 | Judaism | 100 | 0 |
 | Shia Islam (Twelver) | 100 | 0 |
-| Hinduism | 57 | 43 |
+| Hinduism | 61 | 39 |
 | Buddhism | 53 | 47 |
 | Zoroastrianism | 33 | 67 |
 
-The project ledger records $57.01 in known charges. The $100 cap includes the owner’s $50 opening balance and $19.48 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $74.48. 366 of 485 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
+The project ledger records $61.32 in known charges. The $100 cap includes the owner’s $50 opening balance and $23.78 in known resumed charges. A further $5.00 remains reserved for 1 failed request without reported usage. The total counted toward the cap is $78.78. 366 of 505 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
 
 ## How the catalog is built
 

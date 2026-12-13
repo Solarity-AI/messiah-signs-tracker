@@ -3230,5 +3230,131 @@
     },
     "category": "figure",
     "verification": "matched"
+  },
+  {
+    "id": "CHR-080",
+    "tradition": "CHR",
+    "title": "Luke describes reports of civil disturbances before the end",
+    "summary": "Luke pairs reports of wars with reports of public disturbances. Jesus tells his hearers that these events must come first and that their occurrence does not mark the immediate end.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Luke 21:9",
+        "text": "But when ye shall hear of wars and commotions, be not terrified: for these things must first come to pass; but the end is not by and by.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Luke 21:9"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "Luke gives neither a distinguishing feature of the commotions nor an interval by which a particular disturbance could be identified as the one described.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0034e27c8318fdc3006b1e267e398487d18eef475009270789",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-081",
+    "tradition": "CHR",
+    "title": "The King counts care for the least of his brethren as care for himself",
+    "summary": "In Matthew’s judgment scene, those at the King’s right ask when they visited him sick or in prison. He tells them that care given to one of the least of his brethren was given to him.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 25:34",
+        "text": "Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world:",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 25:34"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 25:39",
+        "text": "Or when saw we thee sick, or in prison, and came unto thee?",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 25:39"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Matthew 25:40",
+        "text": "Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Matthew 25:40"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A visit to a sick or imprisoned person can be documented, but that record cannot establish the King’s judgment that he himself received the visit.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0034e27c8318fdc3006b1e267e398487d18eef475009270789",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-082",
+    "tradition": "CHR",
+    "title": "Guests are invited to the Lamb’s marriage supper",
+    "summary": "In Revelation, John is told to write that the guests invited to the Lamb’s wedding meal are blessed.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 19:9",
+        "text": "Write, Blessed are they which are called unto the marriage supper of the Lamb.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 19:9"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The vision declares the invited guests blessed but gives no independent means of identifying that invitation or blessing.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0034e27c8318fdc3006b1e267e398487d18eef475009270789",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-083",
+    "tradition": "CHR",
+    "title": "Israel and its kings cease defiling the Lord’s holy name",
+    "summary": "In Ezekiel’s temple vision, the Lord promises to dwell among Israel forever and says that neither the people nor their kings will continue the practices described as defiling his name.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Ezekiel 43:7",
+        "text": "where I will dwell in the midst of the children of Israel for ever, and my holy name, shall the house of Israel no more defile, neither they, nor their kings, by their whoredom, nor by the carcases of their kings in their high places.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Ezekiel 43:7"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A record of changed practices over a finite period could not establish the oracle’s claim that the holy name will be defiled no more.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0034e27c8318fdc3006b1e267e398487d18eef475009270789",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
   }
 ]
