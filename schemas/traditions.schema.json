@@ -83,6 +83,7 @@
                 "format": {
                   "enum": [
                     "web-snapshot",
+                    "passage-snapshot",
                     "zoroastrian-print",
                     "quran-tanzil",
                     "hadith-json",

@@ -1,0 +1,31 @@
+{
+  "source_id": "thag17-1-sujato",
+  "work": "Verses of the Senior Monks 17.1, Phussa, translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/kn/thag/thag17.1_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "3544b058c08e8690acf2c6d66cc852115dbd3e5cc63657a1a4ad890363fb44c1",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "thag17.1:7.1–7.4": [
+      "Though bereft of good qualities, unlearned prattlers, too sure of themselves, will become powerful in running Saṅgha proceedings."
+    ],
+    "thag17.1:9.1–9.4": [
+      "In the future, simpletons will accept currency and gold, fields and land, goats and sheep, and bonded servants, male and female."
+    ],
+    "thag17.1:12.1–12.4": [
+      "With hair sleeked back with oil, fickle, their eyes painted with eyeshadow, they’ll travel on the high-road, wrapped in robes of ivory color."
+    ],
+    "thag17.1:26.1–26.4": [
+      "In the future, monks and nuns with corrupt hearts, lacking regard for others, will disparage those with hearts of loving-kindness."
+    ]
+  },
+  "entry_urls": {
+    "thag17.1:7.1–7.4": "https://suttacentral.net/thag17.1/en/sujato#7.1",
+    "thag17.1:9.1–9.4": "https://suttacentral.net/thag17.1/en/sujato#9.1",
+    "thag17.1:12.1–12.4": "https://suttacentral.net/thag17.1/en/sujato#12.1",
+    "thag17.1:26.1–26.4": "https://suttacentral.net/thag17.1/en/sujato#26.1"
+  },
+  "commit": "sha256-de350e7037793feebe381c7f8efb3fa994a3cf02125d4d7b8bd65cb5133e6727"
+}

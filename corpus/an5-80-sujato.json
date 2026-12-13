@@ -1,0 +1,27 @@
+{
+  "source_id": "an5-80-sujato",
+  "work": "Numbered Discourses 5.80, Future Perils (4th), translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/an/an5/an5.80_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "552285ebf0becf40a1bdb58268347c2342506696c4cd3efba40d8b61778eec80",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "an5.80:2.4": [
+      "They will come down to the villages, towns, and capital cities and make their homes there. And they will employ many kinds of improper solicitation for the sake of a robe."
+    ],
+    "an5.80:3.1–3.2": [
+      "Furthermore, in a future time there will be mendicants who like nice almsfood. They will neglect the practice of walking for almsfood and the practice of frequenting remote lodgings in the wilderness and the forest."
+    ],
+    "an5.80:6.3": [
+      "they will engage in storing up goods for their own use, and making obvious hints about digging the earth and cutting plants."
+    ]
+  },
+  "entry_urls": {
+    "an5.80:2.4": "https://suttacentral.net/an5.80/en/sujato#2.4",
+    "an5.80:3.1–3.2": "https://suttacentral.net/an5.80/en/sujato#3.1",
+    "an5.80:6.3": "https://suttacentral.net/an5.80/en/sujato#6.3"
+  },
+  "commit": "sha256-b00a2bd50d5c4e6ec217a8135f29cba845850113886de3009bc12f2e0cef5270"
+}

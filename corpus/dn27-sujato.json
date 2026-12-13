@@ -1,0 +1,23 @@
+{
+  "source_id": "dn27-sujato",
+  "work": "Long Discourses 27, What Came First, translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/dn/dn27_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "760011f798dd670408c341b213a1c99d277276d4d9572517a8a7234fb8dd92aa",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "dn27:10.2": [
+      "As the cosmos contracts, sentient beings are mostly headed for the realm of sublime luminosity."
+    ],
+    "dn27:10.5": [
+      "As the cosmos expands, sentient beings mostly pass away from that host of luminous deities and come back to this realm."
+    ]
+  },
+  "entry_urls": {
+    "dn27:10.2": "https://suttacentral.net/dn27/en/sujato#10.2",
+    "dn27:10.5": "https://suttacentral.net/dn27/en/sujato#10.5"
+  },
+  "commit": "sha256-e3101e042f3a836dfbc15f92516816f6f53aa342ede98300211836d0dcb53f25"
+}

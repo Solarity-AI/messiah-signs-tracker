@@ -1,0 +1,19 @@
+{
+  "source_id": "sn20-8-sujato",
+  "work": "Linked Discourses 20.8, Wood Blocks, translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/sn/sn20/sn20.8_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "36c214cfc403f28ee057dca02e493a5633cf4ef207e822d3b86ade5a219e895f",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "sn20.8:3.4–3.5": [
+      "They’ll sleep on soft beds with down pillows until the sun comes up. Māra the Wicked will find a vulnerability and get an opportunity."
+    ]
+  },
+  "entry_urls": {
+    "sn20.8:3.4–3.5": "https://suttacentral.net/sn20.8/en/sujato#3.4"
+  },
+  "commit": "sha256-468ec9324d209f702b395c84bacc7dd4642bec431ccbca569ca6885e790210ee"
+}

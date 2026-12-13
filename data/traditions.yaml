@@ -141,6 +141,20 @@ traditions:
         path: HIN
         format: web-snapshot
         license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
+      - id: mahabharata-ganguli-vana
+        work: "Mahābhārata, Vana Parva, translated by Kisari Mohan Ganguli (1883–1896), Swaveda edition"
+        repo: "www.swaveda.com"
+        commit: "sha256-e499a24c1cbed768fbfd54a2b940634db9b31a2ed721d764ecdaef166ee75208"
+        path: "https://www.swaveda.com/texts/mahabharata/3187/,https://www.swaveda.com/texts/mahabharata/3188/,https://www.swaveda.com/texts/mahabharata/3189/,https://www.swaveda.com/texts/mahabharata/3190/"
+        format: "passage-snapshot"
+        license: "Public domain. Kisari Mohan Ganguli, The Mahabharata of Krishna-Dwaipayana Vyasa (1883–1896), Book 3. Swaveda credits the Project Gutenberg transcription."
+      - id: devi-bhagavata-vijnanananda
+        work: "Devī Bhāgavata Purāṇa, translated by Swami Vijñanananda (1921), Wisdomlib edition"
+        repo: "www.wisdomlib.org"
+        commit: "sha256-60d99462d9f45f2e6e53423bc36bf9d5d25ea3ab5432c51c73db2ca53139ce53"
+        path: "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html"
+        format: "passage-snapshot"
+        license: "Public domain in the United States. Swami Vijñanananda, The Śrīmad Devī Bhāgavatam (1921), Book 9. Excerpts from the translation only."
 
   - code: BUD
     name: Buddhism
@@ -171,6 +185,83 @@ traditions:
         path: BUD
         format: web-snapshot
         license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
+      - id: anagatavamsa-warren-1896
+        work: "Anāgatavaṃsa, mixed prose and verse recension, translated in Henry Clarke Warren, Buddhism in Translations (1896), §102"
+        repo: "obo.genaud.net"
+        commit: "sha256-4faf6160b5cd1c5372d077e19fa92d66c9dbf1d74f887c94769ebace3c869166"
+        path: "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm"
+        format: "passage-snapshot"
+        license: "Public domain. Henry Clarke Warren, Buddhism in Translations (1896), pp. 481–486. Excerpts from the translation only."
+      - id: an5-79-sujato
+        work: "Numbered Discourses 5.79, Future Perils (3rd), translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-72432ca6848efed7252a6c81e844728ee38f7e2584f0cf7671fd616940659b4c"
+        path: "translation/en/sujato/sutta/an/an5/an5.79_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: an5-80-sujato
+        work: "Numbered Discourses 5.80, Future Perils (4th), translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-b00a2bd50d5c4e6ec217a8135f29cba845850113886de3009bc12f2e0cef5270"
+        path: "translation/en/sujato/sutta/an/an5/an5.80_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: an5-156-sujato
+        work: "Numbered Discourses 5.156, The Decline of the True Teaching (3rd), translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-91bcbe3271364c785fd0aac04bddd022a8abceb50964635b105fdd41f47e69c3"
+        path: "translation/en/sujato/sutta/an/an5/an5.156_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: an8-51-sujato
+        work: "Numbered Discourses 8.51, With Gotamī, translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-03d41295cc0e7086f8742d0d9adea4c9653f740b104ed2947d92894f8240fa10"
+        path: "translation/en/sujato/sutta/an/an8/an8.51_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: sn20-8-sujato
+        work: "Linked Discourses 20.8, Wood Blocks, translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-468ec9324d209f702b395c84bacc7dd4642bec431ccbca569ca6885e790210ee"
+        path: "translation/en/sujato/sutta/sn/sn20/sn20.8_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: thag17-1-sujato
+        work: "Verses of the Senior Monks 17.1, Phussa, translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-de350e7037793feebe381c7f8efb3fa994a3cf02125d4d7b8bd65cb5133e6727"
+        path: "translation/en/sujato/sutta/kn/thag/thag17.1_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: dn27-sujato
+        work: "Long Discourses 27, What Came First, translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-e3101e042f3a836dfbc15f92516816f6f53aa342ede98300211836d0dcb53f25"
+        path: "translation/en/sujato/sutta/dn/dn27_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
+      - id: mahasupina-chalmers-1895
+        work: "Mahāsupina Jātaka (Jātaka 77), translated by Robert Chalmers, The Jātaka, vol. 1 (1895)"
+        repo: "www.dhammatalks.net"
+        commit: "sha256-fc3ca1affd43c4a86e78b53064a0a6608ea38ce8af3592ed6db78576e66ea638"
+        path: "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html"
+        format: "passage-snapshot"
+        license: "Public domain. The SuttaCentral edition credits Robert Chalmers (1895) and identifies the translations as public domain."
+      - id: lotus-kern-1884
+        work: "The Lotus of the True Law, translated by H. Kern, Sacred Books of the East, vol. 21 (1884)"
+        repo: "buddhism.name"
+        commit: "sha256-8e89a15b9368e890c0255c973b7203ef995fdb4f777ecccbb29a1a325e8d7d54"
+        path: "https://buddhism.name/2/Lotus_Sutra.htm"
+        format: "passage-snapshot"
+        license: "Public domain. H. Kern, The Saddharma-Puṇḍarīka, or The Lotus of the True Law (1884)."
+      - id: an5-155-sujato
+        work: "Numbered Discourses 5.155, The Decline of the True Teaching (2nd), translated by Bhikkhu Sujato"
+        repo: "suttacentral/bilara-data"
+        commit: "sha256-1bd8f07d87748595b04f28ba51d754d88a6107e12b25e23405024d5154e6538b"
+        path: "translation/en/sujato/sutta/an/an5/an5.155_translation-en-sujato.json"
+        format: "passage-snapshot"
+        license: "CC0 (SuttaCentral translations by Bhikkhu Sujato)"
 
   - code: ZOR
     name: Zoroastrianism
@@ -205,3 +296,24 @@ traditions:
         path: ZOR
         format: web-snapshot
         license: "Each page keeps its own terms; owner decision 2026-12-12 (legal advice received)"
+      - id: bahman-yast-west-1880
+        work: "Bahman Yast, chapters II–III, E. W. West, Pahlavi Texts, Part I (1880)"
+        repo: "Wikimedia Commons original print scan"
+        commit: "sha256-f798f7bec0d2b0eaa4c63b3be67bd983ed9767ddd4f1e6402246cb110b7fa170"
+        path: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sacred_Books_of_the_East_-_Volume_5.djvu"
+        format: "passage-snapshot"
+        license: "Public domain. E. W. West, Pahlavi Texts, Part I, Sacred Books of the East V, Oxford, Clarendon Press, 1880. Selected extracts transcribed directly from the printed pages, omitting footnote calls and joining lines."
+      - id: dinkard-vii-west-1897
+        work: "Dînkard, Book VII, chapters VIII–XI, E. W. West, Pahlavi Texts, Part V (1897)"
+        repo: "Wikimedia Commons original print scan"
+        commit: "sha256-4cbfd650da0a547c2aeb31251b2df6e3c2b0a5d183ecf9b7ea6e58cdb719760a"
+        path: "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf"
+        format: "passage-snapshot"
+        license: "Public domain. E. W. West, Pahlavi Texts, Part V, Sacred Books of the East XLVII, Oxford, Clarendon Press, 1897. Selected extracts transcribed directly from the printed pages, omitting footnote calls and joining lines."
+      - id: dadistan-west-1882
+        work: "Dâdistân-î Dînîk, E. W. West, Pahlavi Texts, Part II (1882)"
+        repo: "urantiapedia.org"
+        commit: "sha256-059f16853a76ba1e50537bccc63ff6d95ac0f6a98ade5f58da743c577a354a8e"
+        path: "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_35,https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_36,https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37"
+        format: "passage-snapshot"
+        license: "Public domain. E. W. West, Sacred Books of the East, vol. XVIII, Oxford, Clarendon Press, 1882. English translation only."

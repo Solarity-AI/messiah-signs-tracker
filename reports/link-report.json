@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-13T03:03:34Z",
-  "total": 509,
+  "total": 583,
   "counts": {
-    "ok": 446,
+    "ok": 520,
     "redirected": 30,
     "blocked": 33,
     "dead": 0
@@ -392,6 +392,22 @@
       ]
     },
     {
+      "url": "https://buddhism.name/2/Lotus_Sutra.htm",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-099 quotes[0]",
+        "BUD-100 quotes[0]",
+        "BUD-101 quotes[0]",
+        "BUD-102 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
       "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_23.djvu?page=326",
       "kinds": [
         "passage"
@@ -501,6 +517,518 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=282",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-035 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=283",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-036 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=284",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-037 quotes[0]",
+        "ZOR-038 quotes[0]",
+        "ZOR-039 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=286",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-040 quotes[0]",
+        "ZOR-041 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:59Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=287",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-042 quotes[0]",
+        "ZOR-043 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:59Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=288",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-044 quotes[0]",
+        "ZOR-045 quotes[0]",
+        "ZOR-046 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:00Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=289",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-047 quotes[0]",
+        "ZOR-048 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:01Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=290",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-049 quotes[0]",
+        "ZOR-050 quotes[0]",
+        "ZOR-051 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:02Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=291",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-052 quotes[0]",
+        "ZOR-053 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:03Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=294",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-054 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:04Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=296",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-055 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:05Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=298",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-056 quotes[0]",
+        "ZOR-057 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:06Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=300",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-058 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:07Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=301",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-059 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:07Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=302",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-060 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:08Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=303",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-061 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:09Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=304",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-062 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:10Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=307",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-063 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:10Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=309",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-064 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:11Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=310",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-065 quotes[0]",
+        "ZOR-066 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:12Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=311",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-067 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:13Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=312",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-068 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:14Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=313",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-069 quotes[0]",
+        "ZOR-070 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:14Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=148",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-071 quotes[0]",
+        "ZOR-072 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:07Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=149",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-073 quotes[0]",
+        "ZOR-074 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:09Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=150",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-075 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:10Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=151",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-076 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:12Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=153",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-077 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:13Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=154",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-078 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:15Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=159",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-079 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:16Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=160",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-080 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:18Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=161",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-081 quotes[0]",
+        "ZOR-082 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:20Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=162",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-083 quotes[0]",
+        "ZOR-084 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:21Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=164",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-085 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:23Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=165",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-086 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:24Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=166",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-087 quotes[0]",
+        "ZOR-088 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:25Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=169",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-089 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:27Z"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_sacred_books_of_the_East_%28IA_1922707.0047.005.umich.edu%29.pdf?page=170",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-090 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:28:28Z"
     },
     {
       "url": "https://doi.org/10.1017/CHOL9780521772488.042",
@@ -1600,6 +2128,79 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_482",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-058 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_483",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-059 quotes[0]",
+        "BUD-060 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_484",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-061 quotes[0]",
+        "BUD-062 quotes[0]",
+        "BUD-063 quotes[0]",
+        "BUD-064 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_485",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-065 quotes[0]",
+        "BUD-066 quotes[0]",
+        "BUD-067 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://obo.genaud.net/dhamma-vinaya/bit/bit-102.htm#page_486",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-068 quotes[0]",
+        "BUD-069 quotes[0]",
+        "BUD-070 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
     },
     {
       "url": "https://openphilology.eu/media/pages/publications-jonathan-silk/1078072974-1705591841/articles_2019d_maitreya.pdf#page=18",
@@ -2876,6 +3477,149 @@
       "note": "checked with curl; Python's client got HTTP 403"
     },
     {
+      "url": "https://suttacentral.net/an5.155/en/sujato#5.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-103 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.156/en/sujato#1.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-077 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.156/en/sujato#2.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-078 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.156/en/sujato#3.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-079 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.79/en/sujato#2.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-071 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.79/en/sujato#5.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-072 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.79/en/sujato#6.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-073 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.80/en/sujato#2.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-074 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.80/en/sujato#3.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-075 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://suttacentral.net/an5.80/en/sujato#6.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-076 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://suttacentral.net/an8.51/en/sujato#26.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-080 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:59Z"
+    },
+    {
       "url": "https://suttacentral.net/dn26/en/sujato#12.2",
       "kinds": [
         "passage"
@@ -2922,6 +3666,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#17.6",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-088 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:00Z"
     },
     {
       "url": "https://suttacentral.net/dn26/en/sujato#17.7",
@@ -2973,6 +3730,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#20.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-089 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:00Z"
     },
     {
       "url": "https://suttacentral.net/dn26/en/sujato#21.1",
@@ -3034,6 +3804,19 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#26.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-057 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:00Z"
     },
     {
       "url": "https://suttacentral.net/dn26/en/sujato#3.14",
@@ -3118,6 +3901,97 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn27/en/sujato#10.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-086 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:01Z"
+    },
+    {
+      "url": "https://suttacentral.net/dn27/en/sujato#10.5",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-087 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:01Z"
+    },
+    {
+      "url": "https://suttacentral.net/sn20.8/en/sujato#3.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-081 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:02Z"
+    },
+    {
+      "url": "https://suttacentral.net/thag17.1/en/sujato#12.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-084 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:03Z"
+    },
+    {
+      "url": "https://suttacentral.net/thag17.1/en/sujato#26.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-085 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:03Z"
+    },
+    {
+      "url": "https://suttacentral.net/thag17.1/en/sujato#7.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-082 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:03Z"
+    },
+    {
+      "url": "https://suttacentral.net/thag17.1/en/sujato#9.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-083 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:26:03Z"
     },
     {
       "url": "https://svs.gsfc.nasa.gov/4710/",
@@ -4189,6 +5063,53 @@
       "note": "timed out"
     },
     {
+      "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_35",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-096 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
+      "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_36",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-091 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://urantiapedia.org/en/book/Zoroastrianism/Pahlavi_Texts_Part_2/Dadistan_i_Dinik_37",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-092 quotes[0]",
+        "ZOR-093 quotes[0]",
+        "ZOR-094 quotes[0]",
+        "ZOR-095 quotes[0]",
+        "ZOR-097 quotes[0]",
+        "ZOR-098 quotes[0]",
+        "ZOR-099 quotes[0]",
+        "ZOR-100 quotes[0]",
+        "ZOR-101 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
       "url": "https://vedabase.io/en/library/sb/1/3/25/",
       "kinds": [
         "passage"
@@ -4830,6 +5751,27 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja77.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-090 quotes[0]",
+        "BUD-091 quotes[0]",
+        "BUD-092 quotes[0]",
+        "BUD-093 quotes[0]",
+        "BUD-094 quotes[0]",
+        "BUD-095 quotes[0]",
+        "BUD-096 quotes[0]",
+        "BUD-097 quotes[0]",
+        "BUD-098 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
     },
     {
       "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html",
@@ -7034,6 +7976,78 @@
       "dead": false
     },
     {
+      "url": "https://www.swaveda.com/texts/mahabharata/3187/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-083 quotes[0]",
+        "HIN-091 quotes[0]",
+        "HIN-092 quotes[0]",
+        "HIN-106 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
+    },
+    {
+      "url": "https://www.swaveda.com/texts/mahabharata/3188/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-084 quotes[0]",
+        "HIN-085 quotes[0]",
+        "HIN-086 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:57Z"
+    },
+    {
+      "url": "https://www.swaveda.com/texts/mahabharata/3189/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-072 quotes[0]",
+        "HIN-078 quotes[0]",
+        "HIN-079 quotes[0]",
+        "HIN-080 quotes[0]",
+        "HIN-081 quotes[0]",
+        "HIN-082 quotes[0]",
+        "HIN-093 quotes[0]",
+        "HIN-094 quotes[0]",
+        "HIN-095 quotes[0]",
+        "HIN-098 quotes[0]",
+        "HIN-099 quotes[0]",
+        "HIN-100 quotes[0]",
+        "HIN-101 quotes[0]",
+        "HIN-105 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:58Z"
+    },
+    {
+      "url": "https://www.swaveda.com/texts/mahabharata/3190/",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-073 quotes[0]",
+        "HIN-074 quotes[0]",
+        "HIN-075 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:59Z"
+    },
+    {
       "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
       "kinds": [
         "passage"
@@ -7168,6 +8182,30 @@
       "status": 200,
       "class": "ok",
       "dead": false
+    },
+    {
+      "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57321.html",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "HIN-076 quotes[0]",
+        "HIN-077 quotes[0]",
+        "HIN-087 quotes[0]",
+        "HIN-088 quotes[0]",
+        "HIN-089 quotes[0]",
+        "HIN-090 quotes[0]",
+        "HIN-096 quotes[0]",
+        "HIN-097 quotes[0]",
+        "HIN-102 quotes[0]",
+        "HIN-103 quotes[0]",
+        "HIN-104 quotes[0]",
+        "HIN-107 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false,
+      "checked_at": "2026-12-13T17:25:56Z"
     },
     {
       "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",

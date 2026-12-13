@@ -19,6 +19,7 @@ from jsonschema import Draft202012Validator
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from event_dates import check_event_date  # noqa: E402
+from passage_snapshot import check_snapshot  # noqa: E402
 from sign_groups import bibliographic_keys, combined_record, events, plain_locator  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -111,11 +112,20 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
                         errors.append(f"{fname} {rid}: corpus/{sid}.json missing (run fetch_corpus.py)")
                         continue
                     corpus_cache[sid] = json.loads(path.read_text(encoding="utf-8"))
+                    if sources[sid][1].get("format") == "passage-snapshot":
+                        try:
+                            check_snapshot(sources[sid][1], corpus_cache[sid])
+                        except ValueError as exc:
+                            errors.append(f"{fname} {rid}: {sid}: {exc}")
                 corpus = corpus_cache[sid]
                 if corpus.get("commit") != sources[sid][1]["commit"]:
                     errors.append(f"{fname} {rid}: corpus/{sid}.json is from another commit (run fetch_corpus.py --force)")
                     continue
                 lookup = q.get("corpus_locator", q.get("locator", ""))
+                if sources[sid][1].get("format") == "passage-snapshot" and (
+                        q.get("work") != corpus.get("work") or q["locator"] != lookup
+                        or q.get("url") != corpus.get("entry_urls", {}).get(lookup)):
+                    errors.append(f"{fname} {rid}: citation differs from {sid} {lookup}")
                 texts = corpus["entries"].get(lookup)
                 if texts is None:
                     errors.append(f"{fname} {rid}: {sid} has no passage at {lookup}")

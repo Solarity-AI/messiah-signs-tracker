@@ -422,6 +422,18 @@ def download_wikisource(source: dict) -> bytes:
 
 def fetch(source: dict, force: bool) -> bool:
     target = CORPUS / f"{source['id']}.json"
+    if source["format"] == "passage-snapshot":
+        # A live page cannot reproduce a dated selection. Even --force must preserve the witness.
+        from passage_snapshot import check_snapshot
+
+        try:
+            snapshot = json.loads(target.read_text(encoding="utf-8"))
+            check_snapshot(source, snapshot)
+        except (OSError, ValueError) as exc:
+            print(f"{R}❌ {source['id']}: {exc}. Restore the checked-in snapshot from Git.{X}")
+            return False
+        print(f"{G}✅ {source['id']}: verified {len(snapshot['entries'])} pinned passages{X}")
+        return True
     if source["commit"] is None or source["format"] == "pending":
         print(f"{Y}⚠ {source['id']}: not pinned yet, skipped{X}")
         return True

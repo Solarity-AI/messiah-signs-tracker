@@ -1,0 +1,30 @@
+{
+  "source_id": "lotus-kern-1884",
+  "work": "The Lotus of the True Law, translated by H. Kern, Sacred Books of the East, vol. 21 (1884)",
+  "license": "Public domain. H. Kern, The Saddharma-Puṇḍarīka, or The Lotus of the True Law (1884).",
+  "repo": "buddhism.name",
+  "path": "https://buddhism.name/2/Lotus_Sutra.htm",
+  "captured": "2026-12-13",
+  "raw_sha256": "390e845c609655aeec9d130acf28f92ae143f3184931f9ea951fc0ced429a43e",
+  "entries": {
+    "Lotus Sūtra, chapter 12, verse 2 (Kern)": [
+      "Be at ease, O Lord. After thy complete extinction, in the horrible last period of the world, we will proclaim this sublime Sûtra."
+    ],
+    "Lotus Sūtra, chapter 12, verse 3 (Kern)": [
+      "We will suffer, patiently endure, O Lord, the injuries, threats, blows and threats with sticks at the hands of foolish men."
+    ],
+    "Lotus Sūtra, chapter 12, verse 9 (Kern)": [
+      "Prompted by greed of profit and honour they will compose Sûtras of their own invention and then, in the midst of the assembly, accuse us of plagiarism."
+    ],
+    "Lotus Sūtra, chapter 13, verse 60 (Kern)": [
+      "In his sleep he sees visions in the shape of Buddha; he sees monks and nuns appearing on thrones and proclaiming the many-sided law."
+    ]
+  },
+  "entry_urls": {
+    "Lotus Sūtra, chapter 12, verse 2 (Kern)": "https://buddhism.name/2/Lotus_Sutra.htm",
+    "Lotus Sūtra, chapter 12, verse 3 (Kern)": "https://buddhism.name/2/Lotus_Sutra.htm",
+    "Lotus Sūtra, chapter 12, verse 9 (Kern)": "https://buddhism.name/2/Lotus_Sutra.htm",
+    "Lotus Sūtra, chapter 13, verse 60 (Kern)": "https://buddhism.name/2/Lotus_Sutra.htm"
+  },
+  "commit": "sha256-8e89a15b9368e890c0255c973b7203ef995fdb4f777ecccbb29a1a325e8d7d54"
+}

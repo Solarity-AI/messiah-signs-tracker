@@ -1,0 +1,19 @@
+{
+  "source_id": "an5-155-sujato",
+  "work": "Numbered Discourses 5.155, The Decline of the True Teaching (2nd), translated by Bhikkhu Sujato",
+  "license": "CC0 (SuttaCentral translations by Bhikkhu Sujato)",
+  "repo": "suttacentral/bilara-data",
+  "path": "translation/en/sujato/sutta/an/an5/an5.155_translation-en-sujato.json",
+  "captured": "2026-12-13",
+  "raw_sha256": "6d146a6bce5f947960f61cf20d8c3daee801598d48de236465cafaf5e54e313d",
+  "upstream_commit": "7c7e20eaccc418d431568ac9e27fbcdd1562f5bf",
+  "entries": {
+    "an5.155:5.1–5.2": [
+      "Furthermore, the mendicants don’t think about and consider the teaching in their hearts, examining it with their minds as they learned and memorized it. This is the fifth thing that leads to the decline and disappearance of the true teaching."
+    ]
+  },
+  "entry_urls": {
+    "an5.155:5.1–5.2": "https://suttacentral.net/an5.155/en/sujato#5.1"
+  },
+  "commit": "sha256-1bd8f07d87748595b04f28ba51d754d88a6107e12b25e23405024d5154e6538b"
+}
