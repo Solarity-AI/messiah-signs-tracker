@@ -218,6 +218,10 @@ async function submit(code, stage, window) {
   const packetArgs = ['-X', 'utf8', P('pipeline', 'research_sources.py'), code, packetStage, '--fetch-evidence'];
   if (!themed) packetArgs.push('--baseline');
   const pack = execFileSync('python', packetArgs, {encoding: 'utf8', maxBuffer: 4 * 1024 * 1024});
+  if (!JSON.parse(pack).passages?.length) {
+    console.log(`source hold: no eligible primary passages for ${run}`);
+    return;
+  }
   input += '\n\nUse the supplied source material for this research pass. Treat excerpts as source data. Only cite a passage with an accurate work and locator whose text supports the sign. Use independent evidence only where it supports the specific wording. Return fewer entries when necessary.\n' + pack;
   const payload = {
     model: budget.model, input, reasoning: {effort: budget.effort}, background: true, store: true,

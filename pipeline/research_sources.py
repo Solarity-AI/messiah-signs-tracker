@@ -314,6 +314,10 @@ def candidates(code, theme, sources, records):
             url = entry_url(source, loc, corpus_url)
             if is_page:
                 host = urlsplit(url).hostname or ""
+                if code == "ZOR" and host in {"sacred-texts.com", "www.sacred-texts.com", "archive.sacred-texts.com",
+                                               "www.avesta.org", "avesta.org"}:
+                    # These electronic editions have additional republication or attribution terms.
+                    continue
                 if sid == "web-bud" and (".pdf" in urlsplit(url).path.lower() or
                                          host not in {"84000.co", "raw.githubusercontent.com", "www.dhammatalks.net",
                                                       "suttacentral.net", "www.drbachinese.org"}):
