@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Solarity-AI/messiah-signs-tracker/schemas/audit.schema.json",
+  "title": "Status audit file",
+  "description": "data/audit/<CODE>.json: the Claude status audit of 1 tradition against docs/METHOD.md section 2. A JSON array, 1 entry per audited sign; the orchestrator applies it through the importer.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "audit_date"
+    ],
+    "anyOf": [
+      {
+        "required": [
+          "new_status"
+        ]
+      },
+      {
+        "required": [
+          "reason"
+        ]
+      }
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[A-Z]{3}(-[A-Z]{3})?-[0-9]{3}$",
+        "description": "The audited sign's id, e.g. ISL-SUN-001; its tradition code must match the file name"
+      },
+      "new_status": {
+        "enum": [
+          "documented",
+          "partial",
+          "trend",
+          "disputed",
+          "not_observed",
+          "after_other_signs",
+          "not_testable"
+        ],
+        "description": "The status the audit sets; leave out when the status stays"
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 10,
+        "maxLength": 400,
+        "description": "1 neutral sentence: why the status changes, or what the audit found (judging words, belief stated as fact)"
+      },
+      "audit_date": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+        "description": "Date of the audit, YYYY-MM-DD"
+      }
+    }
+  }
+}

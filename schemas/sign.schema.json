@@ -165,6 +165,12 @@
           ],
           "description": "Date of the Claude audit, YYYY-MM-DD"
         },
+        "audit_note": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 400,
+          "description": "A neutral audit finding recorded while keeping the sign's published status and rationale."
+        },
         "owner_signoff": {
           "type": [
             "string",
