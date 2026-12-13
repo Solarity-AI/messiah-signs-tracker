@@ -17,3 +17,22 @@ Each tradition is its own color world: a gradient panel, a round emblem, big num
 - Showpiece: the hero with its 4 big numbers.
 
 - Generous spacing: 88 px between sections, 20 px between cards.
+
+## Pages
+
+| Page | What it holds |
+| --- | --- |
+| `index.html` | Hero, the 7 tradition worlds, the status legend |
+| `signs.html` | All signs: search, 4 filters, sorting, a count ("12 of 149"), filter state in the address |
+| `sign/<id>.html` | 1 page per sign, in its tradition's color world, with previous and next links |
+| `method.html` | The rules, from docs/METHOD.md |
+
+## All signs page
+
+- Every sign is in the HTML, so the page reads without JavaScript; `site/app.js` only hides, shows and reorders rows.
+
+- The address holds the filters (`?q=&tradition=&status=&category=&check=&sort=`); an unknown value is ignored.
+
+- Each row: a left bar in its tradition's accent, the title, then status and quote-check chips and 2 numbers (quotes, sources).
+
+- Search ignores case and accents ("sankha" finds "Saṅkha").
