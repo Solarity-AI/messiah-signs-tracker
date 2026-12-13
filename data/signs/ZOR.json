@@ -1279,5 +1279,158 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "ZOR-029",
+    "tradition": "ZOR",
+    "title": "The Bundahishn describes shame over a failure to give instruction",
+    "summary": "In the Indian Bundahishn’s account of the resurrection assembly, even a righteous person can suffer shame. The passage makes that shame conditional on having failed to instruct someone else.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.11",
+        "text": "if he who is righteous did not inform him, then it is necessary for him to suffer shame accordingly in that assembly",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+        "corpus_locator": "Bundahis XXX.11"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The condition concerns shame experienced at the resurrection assembly, not a consequence that can be established by observing whether someone gave instruction in life.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ed467047c9cebe5006b1e1aa03b4887d1a5b3b758ca578c78",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-030",
+    "tradition": "ZOR",
+    "title": "The Bundahishn describes the righteous weeping for the wicked at the assembly",
+    "summary": "The Indian Bundahishn describes tears running down everyone’s legs, but distinguishes whom the mourners grieve for: the righteous weep for others, while each wicked person weeps for himself.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.14",
+        "text": "the tears of every one, thereupon, run down unto his legs.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+        "corpus_locator": "Bundahis XXX.14"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.15",
+        "text": "they suffer, every one for his own deeds, and weep, the righteous for the wicked, and the wicked about himself",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=205",
+        "corpus_locator": "Bundahis XXX.15"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent record of this collective mourning at the resurrection judgment or of whom each group mourns.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ed467047c9cebe5006b1e1aa03b4887d1a5b3b758ca578c78",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "moral",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-031",
+    "tradition": "ZOR",
+    "title": "The Bundahishn likens the earth’s distress to a sheep attacked by a wolf",
+    "summary": "During its account of the renovation, the Indian Bundahishn attributes distress to the earth itself. It describes that distress by comparing the earth to a sheep under attack.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.18",
+        "text": "the distress of the earth becomes such-like as that of a sheep when a wolf falls upon it.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=205",
+        "corpus_locator": "Bundahis XXX.18"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The comparison conveys the earth’s suffering without giving a physical criterion by which to identify that suffering.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ed467047c9cebe5006b1e1aa03b4887d1a5b3b758ca578c78",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-032",
+    "tradition": "ZOR",
+    "title": "In the Bundahishn, relatives question one another after the molten-metal passage",
+    "summary": "The Indian Bundahishn distinguishes the risen people’s earlier recognition of their families from a later, affectionate gathering. Here relatives and friends speak to one another, and the body questions the first soul it sees.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.21",
+        "text": "Afterwards, with the greatest affection, all men come together, father and son and brother and friend ask one another thus",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=206",
+        "corpus_locator": "Bundahis XXX.21"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.22",
+        "text": "The first soul the body sees, it enquires of it with those words",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=206",
+        "corpus_locator": "Bundahis XXX.22"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "West’s XXX.21 opens with “Afterwards,” placing this exchange after the passage through molten metal in XXX.18–20.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ed467047c9cebe5006b1e1aa03b4887d1a5b3b758ca578c78",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ZOR-033",
+    "tradition": "ZOR",
+    "title": "The Bundahishn describes heavenly angels providing clothing",
+    "summary": "In its account of future existence, the Indian Bundahishn says that heavenly angels provide a person with the use of his clothing.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.28",
+        "text": "the heavenly angels provide him the use of his clothing.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=207",
+        "corpus_locator": "Bundahis XXX.28"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The claim specifies heavenly angels as the providers, an agency that the presence of clothing would not independently establish.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0ed467047c9cebe5006b1e1aa03b4887d1a5b3b758ca578c78",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

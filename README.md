@@ -12,19 +12,19 @@ Compare the end-times signs described by 7 religious traditions. Each record ide
 
 ## Current catalog
 
-The live catalog contains **370 records**. Across their cited passages, 565 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
+The live catalog contains **401 records**. Across their cited passages, 599 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
-| Sunni Islam | 45 | 55 |
+| Sunni Islam | 52 | 48 |
 | Christianity | 53 | 47 |
 | Judaism | 80 | 20 |
-| Shia Islam (Twelver) | 61 | 39 |
-| Hinduism | 53 | 47 |
+| Shia Islam (Twelver) | 77 | 23 |
+| Hinduism | 56 | 44 |
 | Buddhism | 51 | 49 |
-| Zoroastrianism | 27 | 73 |
+| Zoroastrianism | 32 | 68 |
 
-The project ledger records $38.71. The owner counted $50 toward the $100 cap when research resumed. With $1.17 in subsequent charges, $51.17 counts toward the cap. 366 of 370 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
+The project ledger records $42.19. The owner counted $50 toward the $100 cap when research resumed. With $4.65 in subsequent charges, $54.65 counts toward the cap. 366 of 401 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
 
 ## How the catalog is built
 

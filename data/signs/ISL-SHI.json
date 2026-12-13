@@ -3689,5 +3689,476 @@
     },
     "category": "social",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-083",
+    "tradition": "ISL-SHI",
+    "title": "Auf Salmi appears in Jazira and is killed in Damascus",
+    "summary": "In al-Tusi’s report, Ali ibn Husayn answers a question about the Mahdi’s signs by naming Auf Salmi. His appearance in Jazira, stay in Tikrit and death in a mosque in Damascus form one identifying sequence.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/15",
+        "text": "Before his advent, a man will appear whose name is Auf Salmi, in the land of Jazira, who will stay in Tikrit and will be killed in the Masjid of Damascus;",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/15",
+        "corpus_locator": "27/1/51/15"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source identifies one person by this name and documents all three places in the stated order.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-084",
+    "tradition": "ISL-SHI",
+    "title": "Al-Khurasani and al-Sufyani bring about the Abbasids’ downfall",
+    "summary": "Al-Nuʿmani transmits a report in which the Khurasani and Sufyani converge on Kufa and the narrator attributes the decline of Abbasid rule to them.",
+    "quotes": [
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 18",
+        "text": "Al-Khurasani and al-Sufyani will rise against them. One will come from the east and the other from the west. They will hurry towards Kufa as tow racehorses. The decline of the Abbasids will be caused by these two leaders.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report puts the downfall after the two leaders rise against the Abbasids and approach Kufa; evidence of Abbasid civil conflict alone would not establish that sequence.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-085",
+    "tradition": "ISL-SHI",
+    "title": "A red star appears at al-Qa’im’s reappearance",
+    "summary": "Al-Nuʿmani transmits a narration that lists the appearance of a red star among the events accompanying al-Qaʾim’s return from concealment.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/10/4",
+        "text": "He will reappear, after his disappearance, with the appearance of the red star",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/10/4",
+        "corpus_locator": "22/2/10/4"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied observation identifies a red star in conjunction with the reappearance described in the report.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-086",
+    "tradition": "ISL-SHI",
+    "title": "Nine tenths of people perish before al-Qa’im appears",
+    "summary": "Al-Nu'mani’s narration makes a specified proportion of deaths a condition of the appearance. The clause does not attribute those deaths to plague, war or famine.",
+    "quotes": [
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 54",
+        "text": "Al-Qa'im will not appear unless nine tenths of people perish.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence contains no demographic record establishing the stated proportion in connection with the appearance.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-087",
+    "tradition": "ISL-SHI",
+    "title": "Twelve banners rise that people cannot distinguish",
+    "summary": "Al-Nu'mani attributes to Ja‘far al-Sadiq a description of uncertainty during concealment in which twelve banners cannot be told apart. The report does not name their bearers.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/10/9",
+        "text": "Twelve suspicious banners will be raised, none of which will be distinguished from the other.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/10/9",
+        "corpus_locator": "22/2/10/9"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source identifies a set of twelve banners meeting the report’s description.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-088",
+    "tradition": "ISL-SHI",
+    "title": "A written message is found beneath the sleeper’s head",
+    "summary": "In al-Saduq’s narration, Abdullah ibn Ijlan asks how al-Qa’im’s advent will be known. The answer specifies where the recipient will find a slip of paper on waking and what it will say.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/54/22",
+        "text": "When you get up in the morning, a slip of paper will be found below your head with the following written on it: Obedience with recognition.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/54/22",
+        "corpus_locator": "39/2/54/22"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent account documents the discovery of that message under the stated circumstances as a sign of the advent.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-089",
+    "tradition": "ISL-SHI",
+    "title": "Three hundred and thirteen companions gather without prior arrangement",
+    "summary": "Al-Nu'mani’s report distinguishes the companions’ unplanned assembly from the subsequent act of homage. It attributes the gathering itself to Allah.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/14/67",
+        "text": "Allah will make his (al-Mahdi’s) three hundred and thirteen companions join him without any previous appointment.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/14/67",
+        "corpus_locator": "22/2/14/67"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied record independently establishes the gathering, its count and its lack of prior arrangement.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-090",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im invokes Allah by a Hebrew name during the call to prayer",
+    "summary": "In al-Nu'mani’s report from Abu Abdullah, this is an invocation made by the Imam himself before his companions receive permission to join him, not a heavenly voice announcing his identity.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/20/2",
+        "text": "When the imam (al-Mahdi) calls out the azan, he will invoke Allah with His Hebrew name and then his companions, who will be three hundred and thirteen men, will be permitted to join him.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/20/2",
+        "corpus_locator": "22/2/20/2"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent evidence documents that invocation by the Imam in the setting described.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-091",
+    "tradition": "ISL-SHI",
+    "title": "Swords bearing their users’ names are brought down",
+    "summary": "Al-Nu'mani attributes to Ja‘far al-Sadiq a report that, when al-Qa’im rises, each sword bears both its intended user’s name and his father’s name.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/13/44",
+        "text": "When al-Qa’im rises, the swords will be brought down. On each sword there will be the name of the man, who will use it in fighting, and the name of his father.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/13/44",
+        "corpus_locator": "22/2/13/44"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent record documents swords brought down at the rising with both sets of names.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-092",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im comes with relics of earlier prophets",
+    "summary": "Al-Saduq transmits one narration describing the Mahdi’s arrival with prophetic relics and another, attributed to Ali al-Rida, specifying the staff of Moses and the seal ring of Solomon. The objects are identifying signs in these reports, not separate advents.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/25/5",
+        "text": "He will come with the relics of the prophets (as)",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/25/5",
+        "corpus_locator": "39/2/25/5"
+      },
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/33/8",
+        "text": "The staff of Prophet Musa and the seal ring of Prophet Sulaiman (a.s.) are with him.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpts.",
+        "url": "https://thaqalayn.com/hadith/39/2/33/8",
+        "corpus_locator": "39/2/33/8"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied evidence independently establishes the provenance of both relics and their possession by al-Qa’im.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-093",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im rises without owing allegiance to anyone",
+    "summary": "Al-Nuʿmani attributes to Jaʿfar al-Sadiq a report that the Imam owes no oath or covenant to a ruler at the time of his rising.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/10/84",
+        "text": "Al-Qa’im will rise and he has not paid homage to any one nor has he had a bond or a covenant with anyone at all.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/10/84",
+        "corpus_locator": "22/2/10/84"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The independent scholarly source documents the teaching about independence from temporal powers, not a historical rising at which the absence of prior allegiance was established.",
+    "evidence": [
+      {
+        "claim": "Amir-Moezzi lists independence from temporal powers among the reasons Imami tradition gives for the occultation.",
+        "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+        "date": "2007",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-094",
+    "tradition": "ISL-SHI",
+    "title": "Al-Nuʿmani’s report describes angels, believers and terror as three armies",
+    "summary": "Al-Nu'mani attributes to Ja‘far al-Sadiq a reading of a Qur’anic passage in which support for al-Qa’im takes three forms. The narration itself calls them armies and counts terror among them.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/13/42",
+        "text": "It is our matter (the appearance of al-Qa’im). Allah has ordered not to hasten it until it is assisted with three armies; the angels, the believers and terror.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/13/42",
+        "corpus_locator": "22/2/13/42"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "A record of human supporters or public fear could not establish the angelic assistance that the narration includes as an essential part of the sign.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-095",
+    "tradition": "ISL-SHI",
+    "title": "People give up idolatry and join the Imam",
+    "summary": "Al-Tusi transmits a report attributed to Ja‘far al-Sadiq in which some of the Imam’s supporters are people who had continued to worship idols until his reappearance.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/32",
+        "text": "When he reappears, there will be people who had till date been idolaters, but they will give up idolatry and join the Imam.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/32",
+        "corpus_locator": "27/1/51/32"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied material does not independently document such a group changing its practice and joining the Imam at his reappearance.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-096",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im judges in the manner of David and Solomon",
+    "summary": "In al-Nu'mani’s narration, the announced distinction is judicial: the Mahdi judges as David and Solomon did and is not asked to produce evidence for his judgments.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/20/4",
+        "text": "This is al-Mahdi. He judges with the judgments of Prophet David (as) and Prophet Solomon (as). He is not asked to show evidence for his judgements.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/20/4",
+        "corpus_locator": "22/2/20/4"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied independent source documents this judicial practice by the figure described in the report.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-097",
+    "tradition": "ISL-SHI",
+    "title": "A day during al-Qa’im’s rule lasts as long as ten ordinary days",
+    "summary": "Al-Tusi’s report attributes a tenfold lengthening of the day to a slowing of the heavens during al-Qa’im’s rule, rather than to a change in the direction of sunrise.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/52/16",
+        "text": "The Almighty Allah would command the heavens to reduce their rotation during the tenure of his rule, thus a day of that time would be equal to ten days of your period",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/52/16",
+        "corpus_locator": "27/1/52/16"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No supplied astronomical evidence records the stated tenfold change in day length during the described reign.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-098",
+    "tradition": "ISL-SHI",
+    "title": "Twelve Mahdis from al-Husayn’s descendants follow al-Qa’im",
+    "summary": "Al-Tusi transmits a report attributed to Ja‘far al-Sadiq about twelve figures after al-Qa’im. It calls them Mahdis and identifies their descent; it does not call them a second series of twelve Imams.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/52/22",
+        "text": "O Abu Hamza, after Imam Qaim (a.s) there will be twelve Mahdis from us, the descendants of Imam Husain (a.s).",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/52/22",
+        "corpus_locator": "27/1/52/22"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report expressly places the twelve Mahdis after al-Qa’im rather than among the signs preceding his return.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0e97b28987d275f8006b1e1b36317487d1acd9f61cdcb60285",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
   }
 ]

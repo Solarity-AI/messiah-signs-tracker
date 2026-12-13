@@ -6,30 +6,30 @@
 Primary passages → dated or pinned texts → checked catalog → public tracker
 ```
 
-The site publishes 370 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
+The site publishes 401 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
 
 | Tradition | Published records | To reach 100 |
 | --- | ---: | ---: |
-| Sunni Islam | 45 | 55 |
+| Sunni Islam | 52 | 48 |
 | Christianity | 53 | 47 |
 | Judaism | 80 | 20 |
-| Shia Islam (Twelver) | 61 | 39 |
-| Hinduism | 53 | 47 |
+| Shia Islam (Twelver) | 77 | 23 |
+| Hinduism | 56 | 44 |
 | Buddhism | 51 | 49 |
-| Zoroastrianism | 27 | 73 |
+| Zoroastrianism | 32 | 68 |
 
-The project ledger records $38.71. The owner counted $50 toward the $100 cap when research resumed. With $1.17 in subsequent charges, $51.17 counts toward the cap. The ledger includes 30 completed themed passes.
+The project ledger records $42.19. The owner counted $50 toward the $100 cap when research resumed. With $4.65 in subsequent charges, $54.65 counts toward the cap. The ledger includes 36 completed themed passes.
 
 | Tradition | Resumed research (USD) | All ledger entries (USD) |
 | --- | ---: | ---: |
-| Sunni Islam | 0.000000 | 5.690606 |
-| Christianity | 0.448274 | 4.580070 |
+| Sunni Islam | 0.976554 | 6.667160 |
+| Christianity | 0.877488 | 5.009284 |
 | Judaism | 0.397824 | 5.406630 |
-| Shia Islam (Twelver) | 0.000000 | 10.126556 |
-| Hinduism | 0.000000 | 5.202118 |
-| Buddhism | 0.323424 | 4.630070 |
-| Zoroastrianism | 0.000000 | 3.072682 |
-| Total | 1.169522 | 38.708732 |
+| Shia Islam (Twelver) | 1.209814 | 11.336370 |
+| Hinduism | 0.409294 | 5.611412 |
+| Buddhism | 0.492928 | 4.799574 |
+| Zoroastrianism | 0.286544 | 3.359226 |
+| Total | 4.650446 | 42.189656 |
 
 ## 2. Five-minute summary
 
