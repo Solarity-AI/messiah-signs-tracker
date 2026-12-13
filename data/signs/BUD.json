@@ -100,11 +100,11 @@
     "summary": "DN 26 distinguishes two figures: Saṅkha is the wheel-turning king who rules justly without force; Maitreya is the Buddha under whom he becomes a renunciant. The Maitreyavyākaraṇa likewise describes the king giving gifts and leaving royal life.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Anālayo",
-        "locator": "DN 26:24.1–24.5; The Genesis of the Bodhisattva Ideal, p. 101",
+        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103",
         "text": "a King by the name of Saṅkha will arise in the royal capital of Ketumatī.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103"
       },
       {
@@ -126,7 +126,7 @@
         "date": "2026-03-10"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -190,11 +190,11 @@
         "url": "https://suttacentral.net/dn26/en/sujato#21.1"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King, translated by Bhikkhu Anālayo",
-        "locator": "DĀ 6; T 1, vol. 1, 41a27–29; translation p. 11",
+        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
         "text": "For seven days they will turn to mutual harming.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
       }
     ],
@@ -208,7 +208,7 @@
         "date": "2024"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -231,11 +231,11 @@
         "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/dn26.html"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King, translated by Bhikkhu Anālayo",
-        "locator": "DĀ 6; T 1, vol. 1, 41b09–12; translation p. 12",
+        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
         "text": "We will not kill living beings.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
       }
     ],
@@ -249,7 +249,7 @@
         "date": "2024"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -377,11 +377,11 @@
     "summary": "DN 26 describes a monastic community numbering in the thousands. The Maitreyavyākaraṇa distinguishes three congregations and gives each a much larger number; the three gatherings are not specified in DN 26.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti Sutta, translated by Bhikkhu Anālayo",
-        "locator": "DN 26:25.6; The Genesis of the Bodhisattva Ideal, p. 102",
+        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=103",
         "text": "a community of several thousands of monks",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/genesis-bodhisattva.pdf#page=104"
       },
       {
@@ -403,7 +403,7 @@
         "date": "2019"
       }
     ],
-    "verification": "not_checked",
+    "verification": "partly_matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -418,11 +418,11 @@
     "summary": "DN 26 says that in the ten-year era the ten wholesome courses of action disappear, even the word for good is lost, and people who dishonor parents and elders receive praise.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by Piya Tan",
-        "locator": "DN 26:19.8–19.11; Tan §§19.1–19.2",
+        "locator": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
         "text": "there will be no word for ‘good’",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf#page=41"
       }
     ],
@@ -436,7 +436,7 @@
         "date": "2019"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -492,11 +492,11 @@
         "url": "https://www.drbachinese.org/vbs/1_100/vbs777879/77_7.html"
       },
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Dīrgha Āgama, Discourse on the Wheel-Turning King, translated by Bhikkhu Anālayo",
-        "locator": "DĀ 6; T 1, vol. 1, 41c27–28; translation p. 14",
+        "locator": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf",
         "text": "the five grains will be common and cheap",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/maitreya.pdf"
       }
     ],
@@ -510,7 +510,7 @@
         "date": "2025-06-11"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,
@@ -525,11 +525,11 @@
     "summary": "In the 80,000-year era, the Pāli discourse lists just three afflictions, rendered by Piya Tan as desire, lack of appetite and ageing. The Chinese Dīrgha Āgama lists nine instead, including cold, heat, hunger and thirst.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-bud",
         "work": "Cakkavatti-Sīhanāda Sutta, translated by Piya Tan",
-        "locator": "DN 26:23.5; Tan §23.2",
+        "locator": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf",
         "text": "desire, lack of appetite, and ageing [decay].",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2010/02/36.10-Cakkavatti-Sihanada-S-d26-piya.pdf"
       },
       {
@@ -551,7 +551,7 @@
         "date": "2025-12-19"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff",
       "claude_audit": null,

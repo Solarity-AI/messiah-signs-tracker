@@ -209,11 +209,11 @@
     "summary": "The Greater Bundahishn names three sons of Zoroaster: Ushedar, Ushedarmah, and the final Saoshyant. Each is born in his own era after a virgin enters the water of Kayansah, where Zoroaster's glory has been preserved.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Greater Bundahishn, Iranian recension",
-        "locator": "33:36–38",
+        "locator": "https://www.avesta.org/mp/grb.pdf",
         "text": "will mingle within her body, and she will be pregnant.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/pahlavi/grb.pdf"
       }
     ],
@@ -227,7 +227,7 @@
         "date": "2000"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -242,11 +242,11 @@
     "summary": "The Greater Bundahishn assigns a sign to each savior: the sun remains at the zenith for ten days and nights with Ushedar, twenty with Ushedarmah, and thirty with the final Saoshyant. The Denkard places the last standstill when the Saoshyant is thirty years old.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Greater Bundahishn, Iranian recension",
-        "locator": "33:29, 32, 34",
+        "locator": "https://www.avesta.org/mp/grb.pdf",
         "text": "the sun will stand at the zenith of the sky",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/pahlavi/grb.pdf"
       },
       {
@@ -268,7 +268,7 @@
         "date": "2016"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,
@@ -431,11 +431,11 @@
     "summary": "The Greater Bundahishn says relatives recognize one another after their bodies are restored. At an assembly each person sees their deeds, and the righteous and wicked are separated for three days and nights.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-zor",
         "work": "Greater Bundahishn, Iranian recension",
-        "locator": "34:9–13",
+        "locator": "https://www.avesta.org/mp/grb.pdf",
         "text": "good deeds and evil deeds",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.avesta.org/mp/grb.pdf"
       }
     ],
@@ -449,7 +449,7 @@
         "date": "1998"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
       "claude_audit": null,

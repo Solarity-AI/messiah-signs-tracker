@@ -108,14 +108,28 @@ def _page_text(url: str) -> str:
     from urllib.parse import urlparse
 
     u = urlparse(url)
+    ref = None
     if u.netloc.endswith("sefaria.org"):
-        ref = u.path.strip("/")
-        with urllib.request.urlopen(f"https://www.sefaria.org/api/v3/texts/{urllib.parse.quote(ref)}?version=english", timeout=40) as r:
+        ref = urllib.parse.unquote(u.path.strip("/"))
+    elif u.netloc.endswith("chabad.org") and ("Melachim" in u.path or "Kings" in u.path):
+        # Chabad blocks automated copies (HTTP 403); Sefaria carries the same Touger translation of Kings and Wars.
+        m = re.search(r"Chapter-(\d+)", u.path)
+        ref = "Mishneh_Torah,_Kings_and_Wars" + (f".{m.group(1)}" if m else "")
+    if ref:
+        with urllib.request.urlopen(f"https://www.sefaria.org/api/v3/texts/{urllib.parse.quote(ref, safe=',._')}?version=english%7Call", timeout=40) as r:
             versions = json.loads(r.read()).get("versions", [])
         return " ".join(re.sub(r"<[^>]+>", " ", t) for v in versions for t in _flatten(v.get("text")))
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (research corpus snapshot)"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        page = r.read().decode("utf-8", "replace")
+    with urllib.request.urlopen(req, timeout=90) as r:
+        body = r.read()
+    if body.lstrip()[:4] == b"%PDF":
+        import io
+
+        from pypdf import PdfReader
+
+        text = "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(body)).pages)
+        return re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", text)  # join words hyphenated across lines
+    page = body.decode("utf-8", "replace")
     page = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", page)
     return unescape(re.sub(r"<[^>]+>", " ", page))
 

@@ -14,11 +14,11 @@
         "url": "https://mechon-mamre.org/p/pt/pt1123.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
-        "locator": "11:1",
+        "locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
         "text": "renew the Davidic dynasty, restoring it to its initial sovereignty.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.chabad.org/library/article_cdo/aid/1188356/jewish/Melachim-uMilchamot-Chapter-11.htm"
       }
     ],
@@ -38,7 +38,7 @@
         "date": "2013"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -315,11 +315,11 @@
     "summary": "Maimonides describes the established messianic age as a time without famine, when goods are plentiful. This is a feature of the age, not a preliminary famine announcing its arrival.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
-        "locator": "12:5",
+        "locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
         "text": "At that time there will be no famines and no wars, no envy and no competition.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.11.5?lang=en&lang2=en&ven=english%7CLaws_of_Kings_and_Wars._trans._Reuven_Brauner%2C_2012&with=Sheets"
       }
     ],
@@ -333,7 +333,7 @@
         "date": "2024"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -504,11 +504,11 @@
         "url": "https://mechon-mamre.org/p/pt/pt1011.htm"
       },
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Mishneh Torah, Kings and Wars",
-        "locator": "12:1",
+        "locator": "https://www.chabad.org/library/article_cdo/aid/101744/jewish/Laws-Concerning-Kings-and-the-Messiah.htm",
         "text": "these words are a metaphor and a parable.",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.chabad.org/library/article_cdo/aid/1188357/jewish/Melachim-uMilchamot-Chapter-12.htm"
       }
     ],
@@ -522,7 +522,7 @@
         "date": "1986"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,
@@ -578,11 +578,11 @@
     "summary": "The Mishnah’s account of the Messiah’s approaching footsteps describes growing insolence, loss of respect for elders, and conflict within households.",
     "quotes": [
       {
-        "source_id": null,
+        "source_id": "web-jud",
         "work": "Mishnah, Sotah",
-        "locator": "9:15",
+        "locator": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts",
         "text": "youths will put old men to shame, the old will stand up in the presence of the young",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts"
       }
     ],
@@ -596,7 +596,7 @@
         "date": "2023"
       }
     ],
-    "verification": "not_checked",
+    "verification": "matched",
     "review": {
       "research_run": "resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85",
       "claude_audit": null,

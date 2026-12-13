@@ -14,11 +14,11 @@
         "url": "https://vedabase.io/en/library/sb/12/2/18/"
       },
       {
-        "source_id": null,
+        "source_id": "web-hin",
         "work": "Kalki Purana",
-        "locator": "2.15",
+        "locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25",
         "text": "the twelfth day during the fortnight of the waxing moon",
-        "verification": "not_checked",
+        "verification": "matched",
         "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=25"
       }
     ],
@@ -32,7 +32,7 @@
         "date": "2025-08-05"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
       "claude_audit": null,
