@@ -19,7 +19,8 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_BYTES = 88000
+MAX_BYTES = 280_000
+MAX_PASSAGES = 280
 THEMES = {
     "minor": "before precede signs tribulation turmoil trial spread cease multiply increase scarcity deception famine discord",
     "major": "coming advent revealer return resurrection appearance judgment renew kingdom arise king conquer deliver gather",
@@ -292,6 +293,10 @@ def candidates(code, theme, sources, records):
     items = []
     for source in sources:
         sid = source["id"]
+        if code == "ZOR" and (source["format"] == "sacred-texts-sbe" or source["repo"] in {
+            "archive.sacred-texts.com", "sacred-texts.com", "www.sacred-texts.com", "avesta.org", "www.avesta.org",
+        }):
+            continue
         path = ROOT / "corpus" / (sid + ".json")
         if not path.exists() or sid == "quran-ar-uthmani" or (code == "CHR" and sid == "web-chr"):
             continue
@@ -311,7 +316,7 @@ def candidates(code, theme, sources, records):
                 continue
             if source["format"] == "cbeta-tei" and not re.fullmatch(r"\d{4}[abc]\d{2}", loc):
                 continue
-            url = entry_url(source, loc, corpus_url)
+            url = corpus.get("entry_urls", {}).get(loc) or entry_url(source, loc, corpus_url)
             if is_page:
                 host = urlsplit(url).hostname or ""
                 if code == "ZOR" and host in {"sacred-texts.com", "www.sacred-texts.com", "archive.sacred-texts.com",
@@ -349,7 +354,7 @@ def candidates(code, theme, sources, records):
                     marker_count += 1
                 section = ((code == "CHR" and CHRISTIAN_SECTIONS.search(loc))
                            or (code == "JUD" and JEWISH_SECTIONS.search(loc))
-                           or (code == "ZOR" and ref.startswith("Bahman Yasht ")))
+                           or (code == "ZOR" and (ref.startswith("Bahman Yasht ") or source["format"] == "zoroastrian-print")))
                 if not (marker_count or section or is_page or sid == "dn26-sujato"):
                     continue
                 topical = len(set(m.group().lower() for m in terms.finditer(excerpt)))
@@ -394,8 +399,11 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
         relevant = sorted(evidence.values(), key=lambda item: -len(set(theme_terms.findall(
             (item.get("claim", "") + " " + item.get("source", "") + " " + item["url"]).lower()))))
         selected = [item["url"] for item in relevant if approved_url(item["url"])][:9]
-        overview = ("https://www.iranicaonline.org/articles/denkard/" if code == "ZOR"
+        overview = ("https://www.iranicaonline.org/articles/eschatology-i/" if code == "ZOR"
                     else "https://www.cdamm.org/articles/apocalypticism")
+        if code == "ZOR":
+            selected += ["https://www.iranicaonline.org/articles/frasokrti/",
+                         "https://www.iranicaonline.org/articles/zamyad-yast/"]
         selected = list(dict.fromkeys([*selected, overview]))
         traditions_in_overview = {"BUD": r"buddhis|buddha|maitreya|metteyya", "HIN": r"hindu|kali yuga",
                                   "JUD": r"jewish|judaism", "CHR": r"christian|christ|gospel|revelation",
@@ -412,22 +420,32 @@ def packet(code, theme, fetch_evidence=False, baseline=False):
     if baseline:
         result["instructions"] = result["instructions"].replace("Do not reuse a sign already published.", "Inventory and evidence stages may revisit previously published signs.")
     rows = candidates(code, theme, tradition["sources"], [] if baseline else records)
-    for limit in (6, 15, 45):
+    seen_sections = set()
+    # Round-robin by work: a large edition can fill unused slots only after other
+    # works have had a chance. The final round is useful for single-work traditions.
+    for limit in (6, 18, 48, MAX_PASSAGES):
         for _, _, item in rows:
             lookup = item.get("corpus_locator", item["locator"])
-            group = (urlunsplit(urlsplit(lookup)._replace(fragment="")) if lookup.startswith("https:")
-                     else item["source_id"] + ":" + lookup.split(":")[0].split(" ")[0])
+            sid = item["source_id"]
+            if lookup.startswith("https:"):
+                group = urlunsplit(urlsplit(lookup)._replace(fragment=""))
+            elif sid in {"bible-kjv", "tanakh-jps1917"}:
+                group = sid + ":" + lookup.rsplit(" ", 1)[0]
+            else:
+                group = sid
+            section = (sid, lookup, item["locator"])
             fingerprint = normalized(item["excerpt"])
-            if groups[group] >= limit or fingerprint in seen:
+            if groups[group] >= limit or section in seen_sections or fingerprint in seen:
                 continue
             size = len(json.dumps(item, ensure_ascii=False).encode("utf-8")) + 2
             if size > remaining:
                 continue
             result["passages"].append(item)
             seen.add(fingerprint)
+            seen_sections.add(section)
             groups[group] += 1
             remaining -= size
-            if len(seen) >= 120:
+            if len(seen) >= MAX_PASSAGES:
                 return result
     return result
 

@@ -207,7 +207,8 @@ async function submit(code, stage, window) {
   const run = `${code}-stage-${stage}`;
   if (rows.some(r => !r.response_id && !r.cost_usd)) throw new Error('reconcile the open reservation with no response ID first');
   if (rows.some(r => r.run === run && (!r.cost_usd || !RETRYABLE.has(r.status)))) throw new Error('already submitted: ' + run);
-  if (rows.some(r => Date.now() - Date.parse(r.submitted_at) < 75_000)) throw new Error('allow 75 seconds between submissions');
+  const nextSubmission = Math.max(0, ...rows.map(r => Date.parse(r.submitted_at) + 75_000));
+  if (Date.now() < nextSubmission && !process.argv.includes('--wait-slot')) throw new Error('allow 75 seconds between submissions');
   const s = spent(rows);
   if (s.open >= 3) throw new Error('3 runs already in flight');
   if (!Object.hasOwn(DISCOUNT, window)) throw new Error('invalid completion window');
@@ -242,6 +243,8 @@ async function submit(code, stage, window) {
   const count = await api('POST', '/responses/input_tokens', {model: payload.model, input: payload.input});
   const reserve = reservation(count.input_tokens, payload.max_output_tokens, budget.reservePerRunUsd);
   if (exceedsCap(reserve)) return;
+  // Prepare sources during the spacing interval. The ledger lock covers the actual submission.
+  if (Date.now() < nextSubmission) await new Promise(resolve => setTimeout(resolve, nextSubmission - Date.now()));
   const row = {submitted_at: new Date().toISOString(), run, window, status: 'submitting', reserve_usd: reserve};
   rows.push(row);
   writeLedger(rows); // Preserve the reservation if the network outcome is ambiguous.

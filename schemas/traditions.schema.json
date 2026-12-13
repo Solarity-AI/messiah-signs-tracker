@@ -72,7 +72,7 @@
                     "string",
                     "null"
                   ],
-                  "pattern": "^([0-9a-f]{40}|snapshot-[0-9]{4}-[0-9]{2}-[0-9]{2})$"
+                  "pattern": "^([0-9a-f]{40}|sha256-[0-9a-f]{64}|snapshot-[0-9]{4}-[0-9]{2}-[0-9]{2})$"
                 },
                 "path": {
                   "type": [
@@ -83,6 +83,7 @@
                 "format": {
                   "enum": [
                     "web-snapshot",
+                    "zoroastrian-print",
                     "quran-tanzil",
                     "hadith-json",
                     "bible-scrollmapper",

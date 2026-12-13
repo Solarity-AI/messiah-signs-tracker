@@ -177,6 +177,20 @@ traditions:
     figure: The Saoshyant and Frashokereti (the final renovation)
     order: 7
     sources:
+      - id: bundahis-west-1880
+        work: "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages"
+        repo: "Wikimedia Commons original print scan"
+        commit: "sha256-6b286603dc2c95dd4b53940d04adee91b8a85537f5484deb63b5fcf7135e4fff"
+        path: "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sacred_Books_of_the_East_-_Volume_5.djvu"
+        format: "zoroastrian-print"
+        license: "Public domain. E. W. West, Pahlavi Texts, Part I, Sacred Books of the East V, Oxford: Clarendon Press, 1880, pp. 120–130. The original scan carries the Public Domain Mark 1.0: https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu"
+      - id: zamyad-yasht-darmesteter-1883
+        work: "Zamyâd Yast (Yasht 19), James Darmesteter (1883), selected passages"
+        repo: "Wikimedia Commons original print scan"
+        commit: "sha256-1eeab73ceb52468930f2f24b2145e60645f6ce5ad017ad88ffe3de59a5e6df61"
+        path: "https://upload.wikimedia.org/wikipedia/commons/4/42/Sacred_Books_of_the_East_-_Volume_23.djvu"
+        format: "zoroastrian-print"
+        license: "Public domain. James Darmesteter, The Zend-Avesta, Part II: The Sîrôzahs, Yasts, and Nyâyis, Sacred Books of the East XXIII, Oxford: Clarendon Press, 1883, pp. 306–308. The original scan carries the Public Domain Mark 1.0: https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_23.djvu"
       - id: avesta-sbe04-vendidad-1895
         work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, Clarendon Press 1895, per the Wikisource scan index), via Wikisource, dated copy"
         repo: en.wikisource.org
