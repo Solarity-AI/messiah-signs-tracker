@@ -73,6 +73,22 @@ traditions:
         version: "The Holy Scriptures: A New Translation (JPS 1917)"
         format: sefaria-api
         license: Public domain (JPS 1917, as marked by Sefaria)
+      - id: mishnah-sotah-kulp
+        work: "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria"
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Mishnah Sotah"
+        version: "Mishnah Yomit by Dr. Joshua Kulp"
+        format: sefaria-api
+        license: "CC-BY (as marked by Sefaria)"
+      - id: mishneh-torah-kings-brauner
+        work: "Mishneh Torah, Kings and Wars, translated by Reuven Brauner, via Sefaria"
+        repo: sefaria.org API
+        commit: snapshot-2026-12-12
+        path: "Mishneh Torah, Kings and Wars"
+        version: "Laws of Kings and Wars. trans. Reuven Brauner, 2012"
+        format: sefaria-api
+        license: "CC-BY (as marked by Sefaria)"
       - id: web-jud
         work: "Cited source pages (Talmud, Mishnah, Mishneh Torah), dated copies"
         repo: cited web pages
@@ -86,6 +102,18 @@ traditions:
     figure: The return of the Twelfth Imam (al-Mahdi)
     order: 4
     sources:
+      - &thaqalayn
+        id: thaqalayn-kafi-1
+        work: "Al-Kafi, volume 1 (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn"
+        repo: MohammedArab1/ThaqalaynAPI
+        commit: 6d50a8635cbbde6ae197be42df0feb1259ff3d33
+        path: V2/ThaqalaynData/1.json
+        format: thaqalayn-json
+        license: "CC BY 4.0 (thaqalayn.net/terms: Stichting Thaqalayn licenses its library content, including translations); credit Thaqalayn and the translator. Export tool repository: GPL-3.0"
+      - { <<: *thaqalayn, id: thaqalayn-kafi-8, work: "Al-Kafi, volume 8, al-Rawda (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn", path: V2/ThaqalaynData/8.json }
+      - { <<: *thaqalayn, id: thaqalayn-ghayba-numani, work: "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn", path: V2/ThaqalaynData/22.json }
+      - { <<: *thaqalayn, id: thaqalayn-ghayba-tusi, work: "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn", path: V2/ThaqalaynData/27.json }
+      - { <<: *thaqalayn, id: thaqalayn-kamal-al-din, work: "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn", path: V2/ThaqalaynData/39.json }
       - id: web-isl-shi
         work: "Cited source pages (Al-Kafi, Kitab al-Ghayba and other Shia sources), dated copies"
         repo: cited web pages
@@ -99,6 +127,13 @@ traditions:
     figure: Kalki, the final avatar of Vishnu
     order: 5
     sources:
+      - id: vishnu-purana-wilson
+        work: "Vishnu Purana, translated by H. H. Wilson (1840), book 4 chapter 24 and book 6 chapter 1, via Wisdomlib"
+        repo: wisdomlib.org pages
+        commit: snapshot-2026-12-12
+        path: "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html,https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116062.html"
+        format: web-pages
+        license: "Wilson's 1840 translation is public domain; page layout by wisdomlib.org; owner decision 2026-12-12 (legal advice received)"
       - id: web-hin
         work: "Cited source pages (Vishnu, Bhagavata and Kalki Puranas), dated copies"
         repo: cited web pages
@@ -119,6 +154,16 @@ traditions:
         path: translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json
         format: bilara
         license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
+      - &bilara
+        id: an7-66-sujato
+        work: "The Seven Suns (AN 7.66), translated by Bhikkhu Sujato"
+        repo: suttacentral/bilara-data
+        commit: 7c7e20eaccc418d431568ac9e27fbcdd1562f5bf
+        path: translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json
+        format: bilara
+        license: CC0 (SuttaCentral translations by Bhikkhu Sujato)
+      - { <<: *bilara, id: sn16-13-sujato, work: "The Counterfeit of the True Teaching (SN 16.13), translated by Bhikkhu Sujato", path: translation/en/sujato/sutta/sn/sn16/sn16.13_translation-en-sujato.json }
+      - { <<: *bilara, id: bv28-pli, work: "Buddhavamsa 28 (Pali, Mahasangiti edition)", path: root/pli/ms/sutta/kn/bv/bv28_root-pli-ms.json, license: "CC0 (SuttaCentral Mahasangiti Pali text)" }
       - id: web-bud
         work: "Cited source pages (Chinese Agamas and Sanskrit Maitreya texts), dated copies"
         repo: cited web pages
@@ -132,6 +177,13 @@ traditions:
     figure: The Saoshyant and Frashokereti (the final renovation)
     order: 7
     sources:
+      - id: avesta-sbe04-vendidad-1895
+        work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, Clarendon Press 1895, per the Wikisource scan index), via Wikisource, dated copy"
+        repo: en.wikisource.org
+        commit: snapshot-2026-12-12
+        path: "Sacred Books of the East/Volume 4/Fargard I@11272604,Sacred Books of the East/Volume 4/Fargard II@11371881,Sacred Books of the East/Volume 4/Fargard III@14726805"
+        format: wikisource
+        license: "Public domain (1895; translator died 1894). Wikisource text: CC BY-SA 4.0 for any added formatting"
       - id: web-zor
         work: "Cited source pages (Avesta and Pahlavi texts), dated copies"
         repo: cited web pages

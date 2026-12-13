@@ -88,6 +88,12 @@
                     "bible-scrollmapper",
                     "bilara",
                     "sefaria-api",
+                    "sefaria-talmud",
+                    "thaqalayn-json",
+                    "cbeta-tei",
+                    "web-pages",
+                    "sacred-texts-sbe",
+                    "wikisource",
                     "pending"
                   ]
                 },
