@@ -4310,5 +4310,552 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-104",
+    "tradition": "ISL-SHI",
+    "title": "The standards of Qays are carried in Egypt and those of Kinda in Khurasan",
+    "summary": "Muhammad ibn al-Hasan al-Tusi transmits a report in which Musa al-Kazim answers a question about the reappearance by pairing two peoples with two places. The report does not specify the color of either standard or say that the two peoples fight each other.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/27",
+        "text": "(It will be) when the standards of Qays are carried in Egypt and the standards of Kinda in Khurasan,",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/27",
+        "corpus_locator": "27/1/51/27"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document both sets of standards in their respective places in connection with the reappearance.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-105",
+    "tradition": "ISL-SHI",
+    "title": "Many flags rise between Mecca and Medina during the Imam’s absence",
+    "summary": "Muhammad ibn Ali ibn Babawayh, known as al-Saduq, transmits a report from Jaʿfar al-Sadiq placing the flags between the two sanctuaries during the occultation. It does not identify their bearers or describe the Imam’s journey between the cities.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/31/41",
+        "text": "There will come upon people a time when the Imam will go from among you. At that time many flags will arise between the two masjids, that is Mecca and Medina, like snakes enter their holes.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/39/2/31/41",
+        "corpus_locator": "39/2/31/41"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent account supplied for this pass identifies a gathering of flags between the two sanctuaries as the event described.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-106",
+    "tradition": "ISL-SHI",
+    "title": "Saruwi rises from Armenia and Azerbaijan and fights Maruzi",
+    "summary": "Al-Saduq transmits a narrative naming Saruwi and Maruzi as adversaries and relating their conflict to the expectation of the Master of the Age.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/41/22",
+        "text": "Then Saruwi will rise from Armenia and Azerbaijan who try to reach the black mountains at the rear of Rayy. These mountains are facing the red mountains and just next to the Taliqan district. After that there will be a fierce battle between him and Maruzi,",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/39/2/41/22",
+        "corpus_locator": "39/2/41/22"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence identifies no independently recorded battle between these two figures matching the narrative.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-107",
+    "tradition": "ISL-SHI",
+    "title": "A man undergoes a transformation in his family’s presence",
+    "summary": "Al-Nuʿmani attributes to Jaʿfar al-Sadiq a description of a family weeping because a man has been transformed at home. Asked whether this happens before or after al-Qa’im’s appearance, he answers that it happens before; he does not specify the form the man takes.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/14/41",
+        "text": "when a man is in his house and among his family and then his family begins to cry and weep and people ask what the matter is to be said to them that that man is metamorphosed?",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/22/2/14/41",
+        "corpus_locator": "22/2/14/41"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The account leaves the man’s reported transformation unspecified, so it supplies no criterion for testing a historical case.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-108",
+    "tradition": "ISL-SHI",
+    "title": "The Euphrates floods the lanes of Kufa in the year of reappearance",
+    "summary": "Al-Tusi transmits a saying attributed to Jaʿfar al-Sadiq that identifies the river, the extent of the inundation, and its timing relative to the reappearance.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/34",
+        "text": "In the year of the reappearance, there will be such a terrible flood in the Euphrates that even the lanes of Kufa will be inundated.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/34",
+        "corpus_locator": "27/1/51/34"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "A Euphrates flood alone would not establish a match, and no supplied independent evidence records the inundation of Kufa’s lanes in the specified year.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-109",
+    "tradition": "ISL-SHI",
+    "title": "The Mahdi’s standard unfurls on its own and speaks",
+    "summary": "In al-Saduq’s account, Ubayy asks the Prophet about the Imam’s signs. The reply singles out the standard itself as the speaker and places its unfurling near the reappearance, rather than describing a caller in the sky.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/24/11",
+        "text": "He will have a standard. When the time of his reappearance nears, this standard will unfurl on its own and Allah, the Blessed and High, will give it the power of speech.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/39/2/24/11",
+        "corpus_locator": "39/2/24/11"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report attributes speech to a standard through divine agency, which it gives no independent way to test.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-110",
+    "tradition": "ISL-SHI",
+    "title": "The angels of Badr descend when al-Qa’im spreads the Prophet’s banner at Najaf",
+    "summary": "In al-Nuʿmani’s account, Muhammad al-Baqir describes angels associated with Badr joining al-Qaʾim after he unfurls the Prophet’s banner at Najaf.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/19/3",
+        "text": "When he comes to your Najaf, he will spread the banner of the Prophet (S) and then the angels of Badr will descend to him.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/22/2/19/3",
+        "corpus_locator": "22/2/19/3"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The word “then” places the angels’ descent after al-Qa’im spreads the banner at Najaf.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-111",
+    "tradition": "ISL-SHI",
+    "title": "Dead believers visit one another in their graves with news of the appearance",
+    "summary": "Al-Nuʿmani transmits a report in which deceased believers exchange news of al-Qa’im while still in their graves. It does not say that these believers return to life on earth.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/19/5",
+        "text": "Then every dead believer will feel happy in his grave. The dead will begin to visit each other in their graves and they bring the good news of the appearance of al-Qa’im to each other.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/22/2/19/5",
+        "corpus_locator": "22/2/19/5"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report describes communication among the dead in their graves and supplies no publicly observable test for it.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-112",
+    "tradition": "ISL-SHI",
+    "title": "Believers receive the strength of forty men",
+    "summary": "In a report al-Saduq attributes to Ali ibn Abi Talib, the returning figure strokes people’s heads. The report describes believers’ hearts through a comparison with steel and says that God gives each believer extraordinary strength.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/54/17",
+        "text": "He would stroke the heads of the people. Thus there would not remain any believer but that his heart would become as a strong as a mountain of steel and Allah, the Mighty and the High would give each of them the strength of forty men.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/39/2/54/17",
+        "corpus_locator": "39/2/54/17"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The narration gives neither a measure of strength nor a comparison group by which “the strength of forty men” could be tested.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-113",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im orders mosque minarets and enclosed prayer spaces removed",
+    "summary": "Al-Tusi attributes to Hasan al-Askari a report that al-Qa’im will order the removal of minarets and maqsurahs, or enclosed spaces in mosques. The report’s speaker calls these features innovations; that assessment belongs to the narration.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/33/15",
+        "text": "When the Qaim (a.s) stages an uprising he will order razing of the minarets and maqsoorahs of mosques.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/27/1/33/15",
+        "corpus_locator": "27/1/33/15"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent evidence supplied here documents an order by the returning Imam concerning both mosque features.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-114",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im orders a watercourse dug from behind Husayn’s tomb toward Najaf",
+    "summary": "In al-Tusi’s report from Muhammad al-Baqir, the Imam orders a channel to be dug toward the Ghariyyan so that water reaches Najaf. The account describes mills and bridges at its entrance, distinguishing the watercourse from a flood or a miraculous spring.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/52/3",
+        "text": "Then he will order a river to be dug from the rear of the tomb of Imam Husain (a.s), which would flow to the Ghariyyan, so that the water descends into Najaf. At its entrance bridges and mills will be working.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied.",
+        "url": "https://thaqalayn.com/hadith/27/1/52/3",
+        "corpus_locator": "27/1/52/3"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Al-Tusi’s narration places the order after the Mahdi enters Kufa and leads the Friday prayer.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a9b385522538a1f006b1e1f53e41887d1992edf588d2aa852",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-115",
+    "tradition": "ISL-SHI",
+    "title": "The last deputy leaves his office without appointing a successor",
+    "summary": "Al-Saduq transmits a letter attributed to the hidden Imam directing Ali ibn Muhammad al-Saymuri not to appoint anyone after him. In the accompanying report, the deputy is asked to name a successor and declines. The event concerns the end of an office, not the relative lengths of the two occultations.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/43/45",
+        "text": "So prepare your affairs, and do not appoint anyone to take your place after your death.",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/43/45",
+        "corpus_locator": "39/2/43/45"
+      },
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/40/12",
+        "text": "When as-Saymoori reached his demise, he was asked to designate a legatee, to which he replied: For Allah is the command. He is its patron.",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/40/12",
+        "corpus_locator": "39/2/40/12"
+      }
+    ],
+    "status": "partial",
+    "status_reason": "Historical scholarship identifies al-Saymuri as the last delegate and traces the letter to al-Saduq’s text, but reports its receipt and authorship as Twelver tradition rather than independently witnessed facts.",
+    "evidence": [
+      {
+        "claim": "Amir-Moezzi identifies the final letter in Kamal al-Din as the document by which Twelver tradition marks the end of personal representation, and explicitly qualifies the account as traditional.",
+        "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica, “Islam in Iran vii. The Concept of Mahdi in Twelver Shiʿism”",
+        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+        "date": "2007",
+        "event_date": {
+          "start": "940",
+          "precision": "year",
+          "circa": false,
+          "other_calendars": [
+            {
+              "calendar": "AH",
+              "text": "329"
+            }
+          ],
+          "from": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+          "stated_as": "According to official tradition, in 329/940, the fourth and last delegate received a final letter signed by the Hidden Imam"
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-116",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im’s companions undergo a trial by a river",
+    "summary": "Al-Nuʿmani transmits an interpretation attributed to Jaʿfar al-Sadiq that takes the river trial of Talut’s companions in Qur’an 2:249 as the precedent for a trial of al-Qa’im’s companions. Unlike the general sifting of believers, this report specifies the setting of the test.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/20/12",
+        "text": "The companions of Talut have been tried by the river. Allah has said, ‘Allah will try you by a river.’ The companions of al-Qa’im also will be tried like that.",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/20/12",
+        "corpus_locator": "22/2/20/12"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not independently identify a river trial undergone by al-Qa’im’s companions.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-117",
+    "tradition": "ISL-SHI",
+    "title": "Al-Husayn ibn Ali performs al-Qa’im’s funeral rites",
+    "summary": "In an interpretation of Qur’an 17:6 preserved in al-Kafi, believers first recognize the returned al-Husayn. The account then assigns him a distinct act: when death comes to al-Hujja, identified in the report as al-Qa’im, al-Husayn prepares his body and buries him.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kafi-8",
+        "work": "Al-Kafi, volume 8, al-Rawda (al-Kulayni), translated by Muhammad Sarwar, via Thaqalayn",
+        "locator": "8/1/250/1",
+        "text": "So the one (asws) who would be washing him (asws), and shrouding him (asws), and embalming him (asws), and burying him (asws) in his (asws) grave would be Al-Husayn Bin Ali (asws)",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/8/1/250/1",
+        "corpus_locator": "8/1/250/1"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report places al-Qa’im’s death and funeral after the believers have recognized al-Husayn, not at the moment of al-Husayn’s return.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-118",
+    "tradition": "ISL-SHI",
+    "title": "Al-Nuʿmani records a reading of Quran 55:41 about recognition by marks",
+    "summary": "Al-Nuʿmani attributes to Jaʿfar al-Sadiq a reading of Qur’an 55:41 in which al-Qa’im recognizes the people described in the verse by their marks. This is a means of recognition, not the cataloged claim about the manner in which he judges.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/13/38",
+        "text": "“The guilty shall be recognized by their marks:” “Allah recognizes them. But the verse has been revealed about al-Qa’im. He will recognize them by their marks",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/13/38",
+        "corpus_locator": "22/2/13/38"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report neither describes the marks nor gives an independent criterion for determining whom they identify as guilty.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-119",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im brings news of heaven and earth and teaches divine law",
+    "summary": "A report attributed to Abu Jaʿfar in Kamal al-Din interprets the question about the loss and return of flowing water in Qur’an 67:30 as referring to the Imam. What he brings people at his reappearance in this reading is news and knowledge, not a physical supply of water.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/31/3",
+        "text": "When he will reappear he will give you news of the heavens and the earth and knowledge of the lawful and the prohibited of Allah.",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/31/3",
+        "corpus_locator": "39/2/31/3"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent evidence supplied for this pass records the combined announcement and teaching attributed to the returning Imam.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-120",
+    "tradition": "ISL-SHI",
+    "title": "Al-Saduq’s report places disclosure of the reason for concealment after the return",
+    "summary": "Al-Saduq transmits an explanation attributed to Jaʿfar al-Sadiq that compares the occultation to the acts of Khizr in the account of Moses in Qur’an 18:71–82. The point of the comparison is the delayed explanation: knowing that the Imam is absent is not the same as knowing why.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/42/11",
+        "text": "Indeed the wisdom behind the occultation of His Eminence will not be known except after his reappearance",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/42/11",
+        "corpus_locator": "39/2/42/11"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The report expressly puts knowledge of the reason after the Imam’s reappearance.",
+    "evidence": [
+      {
+        "claim": "Amir-Moezzi distinguishes the tradition of a reason kept secret until the end of time from other Imami explanations, such as protection of the Imam’s life or the testing of believers.",
+        "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica, “Islam in Iran vii. The Concept of Mahdi in Twelver Shiʿism”",
+        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+        "date": "2007",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SHI-121",
+    "tradition": "ISL-SHI",
+    "title": "Al-Qa’im calls people to a new mission",
+    "summary": "In al-Nuʿmani’s collection, Abu Basir asks Jaʿfar al-Sadiq to explain the saying attributed to Ali that Islam will again be strange as it was at its beginning. The reported answer interprets that saying as a new invitation issued by al-Qa’im himself, analogous to the Prophet’s invitation. It does not say that al-Qa’im founds a different religion.",
+    "quotes": [
+      {
+        "source_id": "thaqalayn-ghayba-numani",
+        "work": "Kitab al-Ghayba (al-Nu'mani), translated by Abdullah al-Shahin, via Thaqalayn",
+        "locator": "22/2/22/5",
+        "text": "“Islam has begun strange and it will return strange as it has begun. Blessed are the strangers!” He said to me: “O Abu Muhammad, when al-Qa’im (as) appears, he will invite to a new mission as the Prophet (S) has done.”",
+        "verification": "matched",
+        "grading": "No grade or grader is stated in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/22/2/22/5",
+        "corpus_locator": "22/2/22/5"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not independently record the invitation attributed to al-Qa’im at his appearance.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0d81aeb5071e7df2006b1e221c990087d18a90b7af8f6be40a",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

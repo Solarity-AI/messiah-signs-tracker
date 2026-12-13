@@ -1432,5 +1432,32 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "ZOR-034",
+    "tradition": "ZOR",
+    "title": "The Bundahishn describes three days of satiety from one taste of consecrated food",
+    "summary": "West’s translation of the Indian Bundahishn describes a stage of diminished appetite when one taste of consecrated food suffices for three days and nights. The text places the later period without food further along in the sequence.",
+    "quotes": [
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.2",
+        "text": "the strength of appetite (âz) will thus diminish, when men will remain three days and nights in superabundance (sîrîh) through one taste of consecrated food.",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=201",
+        "corpus_locator": "Bundahis XXX.2"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent evidence documenting the specified duration of satiety after a single taste of consecrated food.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_0a8d42dedb3a5a43006b1e20ca916887d1b693c86a04a3ff04",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
   }
 ]

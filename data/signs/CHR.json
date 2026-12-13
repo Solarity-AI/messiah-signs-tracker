@@ -2754,5 +2754,94 @@
     },
     "category": "cosmic",
     "verification": "matched"
+  },
+  {
+    "id": "CHR-065",
+    "tradition": "CHR",
+    "title": "The martyrs reign with Christ for a thousand years",
+    "summary": "Revelation depicts the souls of those killed for their testimony to Jesus reigning with Christ for a thousand years. Augustine interprets this reign as including the faithful dead before bodily resurrection.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 20:4",
+        "text": "and they lived and reigned with Christ a thousand years.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 20:4"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "On Augustine of Hippo’s reading, the souls of the martyrs already reign with Christ, a claim that cannot be tested by counting years from an observable accession.",
+    "evidence": [
+      {
+        "claim": "In Book XX, chapter 9, Augustine comments specifically on John’s reference to the souls of the slain: he argues that the faithful dead share in Christ’s present reign rather than waiting for bodily resurrection to begin reigning.",
+        "source": "Augustine of Hippo, The City of God, XX.9, trans. Marcus Dods, Nicene and Post-Nicene Fathers, First Series, vol. 2",
+        "url": "https://www.newadvent.org/fathers/120120.htm",
+        "date": "1887",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://www.newadvent.org/fathers/120120.htm"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_08e7e7c91e69c88d006b1e2034b9b087d1adca7248f9a90972",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "CHR-066",
+    "tradition": "CHR",
+    "title": "The devil is cast into the lake of fire after the beast and false prophet",
+    "summary": "Revelation first describes the beast and false prophet being cast alive into the lake. It later describes the devil being cast into the same place, where the other two already are. Augustine reads the latter passage as the devil’s punishment at the last judgment.",
+    "quotes": [
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 19:20",
+        "text": "These both were cast alive into a lake of fire burning with brimstone.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 19:20"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Revelation of John 20:10",
+        "text": "And the devil that deceived them was cast into the lake of fire and brimstone, where the beast and the false prophet are, and shall be tormented day and night for ever and ever.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Revelation of John 20:10"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Revelation 20:10 explicitly places the beast and false prophet in the lake before the devil is cast there, establishing a sequence within the vision rather than a historical date.",
+    "evidence": [
+      {
+        "claim": "In Book XX, chapter 14, Augustine quotes Revelation 20:10 and reads the devil’s consignment to the lake as the sentence following the final persecution, not as the gathering of rulers for battle.",
+        "source": "Augustine of Hippo, The City of God, XX.14, trans. Marcus Dods, Nicene and Post-Nicene Fathers, First Series, vol. 2",
+        "url": "https://www.newadvent.org/fathers/120120.htm",
+        "date": "1887",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://www.newadvent.org/fathers/120120.htm"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_08e7e7c91e69c88d006b1e2034b9b087d1adca7248f9a90972",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
   }
 ]

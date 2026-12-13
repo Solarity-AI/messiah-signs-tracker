@@ -3528,5 +3528,380 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-072",
+    "tradition": "ISL-SUN",
+    "title": "A person loses faith between morning and evening",
+    "summary": "Abu Dawud transmits a report from Abu Musa al-Ashʿari describing upheavals before the Hour in which a person’s faith changes between morning and evening.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud",
+        "locator": "4260",
+        "text": "Before the Last Hour there will be commotions like pieces of a dark night in which a man will be a believer in the morning and an infidel in the evening, or a believer in the evening and infidel in the morning.",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/abudawud.json",
+        "corpus_locator": "4260"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The wording concerns a person’s state of faith at two points in time, not a publicly recorded change of religious affiliation.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-073",
+    "tradition": "ISL-SUN",
+    "title": "The caliphate settles in the holy land as upheavals draw near",
+    "summary": "Abu Dawud transmits a saying addressed to Ibn Hawalah in which the caliphate settling in the holy land marks the approach of upheavals and the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-abudawud",
+        "work": "Sunan Abi Dawud",
+        "locator": "2536",
+        "text": "when you see the caliphate has settled in the holy land, earthquakes, sorrows and serious matters will have drawn near and on that day the Last Hour will be nearer to mankind than this hand of mine is to your head.",
+        "verification": "matched",
+        "grading": "Sahih (al-Albani).",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/abudawud.json",
+        "corpus_locator": "2536"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "Evidence for a conquest of Jerusalem would not by itself document the caliphate settling there or the associated upheavals in this report.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "political",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-074",
+    "tradition": "ISL-SUN",
+    "title": "Extreme anger brings about the Dajjal’s appearance",
+    "summary": "In Muslim’s narration from Nafi‘, Hafsa warns Ibn ‘Umar after he angers Ibn Sayyad. She describes extreme anger as what will make the Dajjal appear; the report does not say that the encounter itself was that appearance.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7176",
+        "text": "why did you incite Ibn Sayyad in spite of the fact that you knew it would be the extreme anger which would make Dajjal appear in the world?",
+        "verification": "matched",
+        "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj’s Sahih; the quoted speaker is Hafsa.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7176"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The narrated incident supplies the occasion for Hafsa’s warning, not independent evidence that Ibn Sayyad’s anger brought about the Dajjal’s public appearance.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-075",
+    "tradition": "ISL-SUN",
+    "title": "Muslim recounts the Dajjal reviving a man outside Medina",
+    "summary": "In the same Abu Sa‘id narration, a man near Medina identifies the Dajjal. Muslim’s account says the Dajjal kills him and restores him to life, but cannot kill him a second time.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7191",
+        "text": "He would then kill (the man) and then bring him back to life.",
+        "verification": "matched",
+        "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj’s Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7191"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "Muslim places this confrontation after the Dajjal is barred from Medina’s passes and stops outside the city.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-076",
+    "tradition": "ISL-SUN",
+    "title": "People seek refuge from the Dajjal in the mountains",
+    "summary": "Muslim transmits a report from Umm Sharik that describes people fleeing to the mountains for shelter from the Dajjal.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7209",
+        "text": "The people would run away from the Dajjal seeking shelter in the mountains.",
+        "verification": "matched",
+        "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj’s Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7209"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent evidence supplied here identifies flight to mountain shelters specifically in response to the Dajjal.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "social",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-077",
+    "tradition": "ISL-SUN",
+    "title": "A violent gale drives people to the ocean",
+    "summary": "Muslim records two versions identified by Shuʿba. One mentions the descent of Jesus, and the other describes a gale driving people to the ocean.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7108",
+        "text": "there is a mention of the descent of Jesus Christ son of Mary in one version and in the other there is a mention of the blowing of a violent gale which would drive them to the ocean.",
+        "verification": "matched",
+        "grading": "Included by Muslim ibn al-Hajjaj in his Sahih; Shu‘ba expressly says the transmitters of this version did not trace it directly to Muhammad.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7108"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The supplied evidence does not document people being driven to the ocean by a gale identifiable with the event in this version.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "natural",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-078",
+    "tradition": "ISL-SUN",
+    "title": "The Hour interrupts ordinary tasks before they can be finished",
+    "summary": "In Muslim’s report from Abu Huraira, milk has not reached the brim, a clothing bargain remains unfinished, and someone has barely put a tank in order when the Hour arrives. These are illustrations of one event: its sudden onset.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7229",
+        "text": "The Last Hour would come (so sudden) that a person would be milking the she- camel and the (milk) would not reach the brim of the vessel that the Last Hour would come",
+        "verification": "matched",
+        "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj’s Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7229"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The report describes the onset of the Hour itself, not an ordinary disruption of work, and no independent match is supplied.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07607ad4d0c3160f006b1e1f083ee487d1b021e59fde558290",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-079",
+    "tradition": "ISL-SUN",
+    "title": "The Mahdi is set right in a single night",
+    "summary": "Ibn Majah transmits a report attributed to Ali in which God sets the Mahdi right in a single night.",
+    "quotes": [
+      {
+        "source_id": "hadith-ibnmajah",
+        "work": "Sunan Ibn Majah",
+        "locator": "3822",
+        "text": "Allah\nwill rectify him\nin a single night.",
+        "verification": "matched",
+        "grading": "Sahih according to al-Albani, Sahih al-Jamiʿ, no. 6735.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/ibnmajah.json",
+        "corpus_locator": "3822"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The saying describes divine action without specifying an observable change by which an individual case could be tested.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_037573786532b958006b1e21d1298087d1928c148a7a94d88c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "figure",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-080",
+    "tradition": "ISL-SUN",
+    "title": "Women of Daws resume worship at Dhu al-Khalasa",
+    "summary": "Muslim transmits a report from Abu Huraira describing women of Daws going around the sanctuary of Dhu al-Khalasa in worship before the Hour.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7119",
+        "text": "The Last Hour would not come until the women of the tribe of Daus would be seen going round Dhi al-Khalasa (for worship)",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7119"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "No independent evidence supplied for this pass documents women of Daws resuming the specified rite at Dhu al-Khalasa.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_037573786532b958006b1e21d1298087d1928c148a7a94d88c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-081",
+    "tradition": "ISL-SUN",
+    "title": "Muslim’s report describes Muhammad’s community at the cistern at the resurrection",
+    "summary": "In Muslim’s report from Anas, Muhammad recites Surat al-Kawthar and explains what his community will encounter on the Day of Resurrection. Ibn Kathir’s commentary on Quran 108:1 gives this report in explaining the connection between the promised river and the cistern to which people come.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "796",
+        "text": "It is a cistern and my people would come to it on the Day of Resurrection, and tumblers there would be equal to the number of stars.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "796"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The report places the gathering at the cistern on the Day of Resurrection rather than at a historically observable body of water.",
+    "evidence": [
+      {
+        "claim": "In his commentary on Quran 108:1, Ibn Kathir cites the report from Anas to explain al-Kawthar and the community’s approach to the cistern.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 108:1",
+        "url": "https://quran.com/108:1/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/108:1/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_037573786532b958006b1e21d1298087d1928c148a7a94d88c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-082",
+    "tradition": "ISL-SUN",
+    "title": "The recipient of an easy reckoning is shown the record without interrogation",
+    "summary": "In al-Bukhari’s report, Aisha asks how a warning about being called to account fits Quran 84:7–8, which promises an easy reckoning to the person given the record in the right hand. Ibn Kathir’s commentary on 84:8 uses the reply to distinguish being shown one’s account from being questioned about it.",
+    "quotes": [
+      {
+        "source_id": "hadith-bukhari",
+        "work": "Sahih al-Bukhari",
+        "locator": "6298",
+        "text": "That (Verse) means \nonly the presentation of the accounts, but anybody whose account (record) is questioned on the Day of \nResurrection, will surely be punished.",
+        "verification": "matched",
+        "grading": "Sahih by Muhammad ibn Ismaʿil al-Bukhari’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+        "corpus_locator": "6298"
+      }
+    ],
+    "status": "not_testable",
+    "status_reason": "The distinction concerns how an account is examined at divine judgment, not a proceeding accessible to historical observation.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir cites Aisha’s question when explaining why the presentation of a record counts as an easy reckoning.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 84:7–9",
+        "url": "https://quran.com/84:8/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/84:8/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_037573786532b958006b1e21d1298087d1928c148a7a94d88c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "religious",
+    "verification": "matched"
+  },
+  {
+    "id": "ISL-SUN-083",
+    "tradition": "ISL-SUN",
+    "title": "Death is brought out as a ram between Paradise and Hell",
+    "summary": "In Muslim’s account, the inhabitants of Paradise and Hell recognize the ram as death. Its slaughter is followed by an announcement to both groups that there will be no more death. Ibn Kathir cites this scene in explaining the Day of Regret in Quran 19:39, the verse recited at the end of the report.",
+    "quotes": [
+      {
+        "source_id": "hadith-muslim",
+        "work": "Sahih Muslim",
+        "locator": "7002",
+        "text": "Death would be brought on the Day of Resurrection. in the form of a white-coloured ram. Abu Kuraib made this addition: Then it would be made to stand between the Paradise and the Hell.",
+        "verification": "matched",
+        "grading": "Sahih by Muslim ibn al-Hajjaj’s inclusion in his Sahih.",
+        "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+        "corpus_locator": "7002"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "The account places the presentation of death after the inhabitants of Paradise and Hell have entered their respective abodes.",
+    "evidence": [
+      {
+        "claim": "Ibn Kathir connects Quran 19:39 with the report of death being shown to both groups and slaughtered before the announcement of everlasting life.",
+        "source": "Ibn Kathir, Tafsir Ibn Kathir (Abridged), Darussalam English edition, commentary on Quran 19:39",
+        "url": "https://quran.com/19:39/tafsirs/en-tafisr-ibn-kathir",
+        "date": "2000",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "https://quran.com/19:39/tafsirs/en-tafisr-ibn-kathir"
+          ]
+        }
+      }
+    ],
+    "review": {
+      "research_run": "resp_037573786532b958006b1e21d1298087d1928c148a7a94d88c",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]
