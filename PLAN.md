@@ -1,129 +1,54 @@
-# Messiah Signs Tracker: plan v3
-
-Status: approved 2026-12-12 17:37; phase 0 running · updated 2026-12-12 18:05 (Dallas) on Zeus by Claude Code.
-
-Owner answers (2026-12-12): site at messiah-signs.solarityai.com · OpenAI cap $50 · Claude alone checks quotes · statuses, traditions and prompts rebuilt as new decisions (the v2 zip was not found) · source texts committed to the repo (legal advice received).
-
-Built from the cloud-chat handoff text and the owner's answers of 2026-12-12.
-
-Plan v2 (`PLAN.md`), `DEEP-RESEARCH-PROMPTS.md` and `build_prompts.py` from `end-times-signs-tracker.zip` are not on this PC (searched Downloads, Desktop, Documents, OneDrive and all chat transcripts on 2026-12-12).
-
-So this plan does not copy v2. The 7 traditions, the 7 statuses, the record schema and the 4 stage prompts stay `<from v2>` placeholders until the zip is found; phase 0 merges them in.
+# Messiah Signs Tracker
 
 ## 1. One-minute summary
 
 ```text
- OpenAI deep research (API, run by Claude)      Open holy texts (Sefaria, SuttaCentral, Bible DBs, hadith, Quran)
-              │  candidate signs + references               │  pinned and committed
-              ▼                                             ▼
-        raw/ JSON ──► Claude checks every quote word for word ──► data/ records (schema-checked)
-                                                              │
-                                    owner sign-off per tradition
-                                                              ▼
-                        Static site (Astro) ──► GitHub Pages ──► messiah-signs.solarityai.com
+Primary passages → dated or pinned texts → checked catalog → public tracker
 ```
 
-| Item | Decision |
-| --- | --- |
-| Name and repo | Messiah Signs Tracker · public `Solarity-AI/messiah-signs-tracker` |
-| Stance | Neutral evidence audit |
-| Data | OpenAI deep research by API (no pastes), then Claude checks every quote |
-| Scope | All 7 traditions, Sunni Islam (ISL-SUN) first |
-| Review | Claude audit plus owner sign-off; scholars later |
-| Hosting | GitHub Pages at messiah-signs.solarityai.com (Cloudflare DNS) |
-| OpenAI cost | Hard cap $50 (`pipeline/budget.json`): 2 stages × 7 traditions = 14 runs, ~$1.5–3.5 each |
+The site publishes 366 records across 7 traditions. 0 traditions currently reach the target of 100 records. A sign can have multiple primary passages. Distinct events grouped at a shared location retain their own explanations and historical assessments.
+
+| Tradition | Published records | To reach 100 |
+| --- | ---: | ---: |
+| Sunni Islam | 45 | 55 |
+| Christianity | 53 | 47 |
+| Judaism | 80 | 20 |
+| Shia Islam (Twelver) | 61 | 39 |
+| Hinduism | 53 | 47 |
+| Buddhism | 47 | 53 |
+| Zoroastrianism | 27 | 73 |
+
+The paid research queue is closed for this cycle. The 27 completed themed passes and earlier research total $37.54 in the project ledger. The configured cap remains $50. The [budget checkpoint](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1#issuecomment-7664774643) gives the reservation that stopped the queue, the research counts and both estimates for the remaining work.
 
 ## 2. Five-minute summary
 
-### 2.1 How a sign gets onto the site
+```text
+OpenAI proposes records ──→ research/
+Pinned editions         ──→ corpus/       ──→ passage checks
+Editorial corrections   ──→ data/overrides/ ─┐
+Returned status audits  ──→ data/audit/     ─┴→ importer → data/signs/ → GitHub Pages
+```
 
-| Step | Who | Gate |
-| --- | --- | --- |
-| 1. Find candidate signs | OpenAI deep research, 4 stages per tradition | Valid JSON, every sign has a reference |
-| 2. Fetch the source text | `pipeline/fetch_corpus.py` | Source license allows reuse |
-| 3. Match each quote | `pipeline/check_quotes.py` | Exact or normalized match, else rejected |
-| 4. Give a status | Claude, by the method in `docs/METHOD.md` | 1 of the 7 statuses, with evidence |
-| 5. Sign off | Owner | Per tradition, before it goes live |
-| 6. Publish | CI builds and deploys | Schema check and build pass |
+Each themed pass receives a catalog of known events and excerpts from named editions. A paid request reserves its cost before submission. Input is counted with the provider, output is bounded, and the runner records actual usage when it collects the response. The project uses 75-second submission spacing and a ceiling of 3 open runs.
 
-### 2.2 Architecture
+The importer distinguishes a match to a specific passage from a hit elsewhere in a book. For newly proposed signs, passages without the required match stay in the research output. The earlier catalog includes 3 Buddhist quotations with known verse numbers and no reusable stored English edition. Their public label is unchecked.
 
-| Part | What it is |
-| --- | --- |
-| `schemas/` | JSON Schema for a tradition, a sign and a status |
-| `data/traditions.yaml` | The 7 traditions, their texts and license notes |
-| `data/signs/<TRAD>.json` | Checked records only; `raw/` keeps unverified AI output |
-| `pipeline/` | Python: fetch corpora, run deep research, check quotes, validate |
-| `site/` | Astro static site: 1 page per tradition, 1 per sign, a comparison table |
-| `.github/workflows/` | Validate plus build on PRs; deploy Pages on `main` |
+The site offers [search and filters](https://messiah-signs.solarityai.com/signs.html), [cross-tradition comparisons](https://messiah-signs.solarityai.com/compare.html) and individual sign pages. Evidence ratings express the project's published method and never settle a religious claim. 0 complete records have a returned audit. Owner sign-off is recorded separately.
 
-### 2.3 Why these choices
+The [original approved plan](https://github.com/Solarity-AI/messiah-signs-tracker/blob/34dec25dc6b32f0b25fc118d1b9bf350894dacc7/PLAN.md) records the earlier scope and owner decisions.
 
-| Choice | Why | Runner-up |
-| --- | --- | --- |
-| GitHub Pages + subdomain | Free for a public repo, no server, DNS already on Cloudflare | Cloudflare Pages: same cost, 1 more account to wire |
-| GitHub-hosted CI runners | Free on public repos; self-hosted runners on a public repo let fork PRs run code on my machines | Self-hosted Poseidon runners |
-| Corpora committed, pinned to a commit with SHA-256 | Owner decision after legal advice; makes every check reproducible | Fetch at build |
-| Own runner config and ledger | The Deep-Research runner appends engineering rules and shares the hourly top-up budget | Reuse it as is |
+## 3. Agent implementation and verification
 
-### 2.4 Risks
+1. Read [the method](docs/METHOD.md), [source registry](data/traditions.yaml) and [stage prompts](docs/prompts). Treat every AI research result as a proposal until its source, location and quotation have been checked.
 
-| Risk | Guard |
-| --- | --- |
-| A quote is invented or wrong | No record without a word-for-word match in the source |
-| A source's license is questioned | Owner has legal advice (2026-12-12); each source's terms are noted in traditions.yaml |
-| A record names a living person as a claimed messiah | Pipeline flags it; stop and ask the owner |
-| The site reads as taking sides | METHOD.md wording rules plus a neutrality check per tradition |
-| A religious site under the Solarity brand | Review point 3: subdomain or github.io address |
+2. Install dependencies with `python -m pip install -r requirements.txt`. The checked-in corpora support reproducible imports. When fetching an approved edition, use `python pipeline/fetch_corpus.py --tradition CODE`. Check its pin, attribution and reuse terms before publishing it.
 
-## 3. Agent spec (for a fresh agent)
+3. Inspect `node pipeline/deep_research.mjs status` and [the budget configuration](pipeline/budget.json) before any newly authorized paid cycle. The Windows runner reads the key from the profile's configured research key file. Use one coordinator checkout for paid operations. Preserve unresolved reservations and reconcile their original response IDs.
 
-### 3.1 Context
+4. Inspect `node pipeline/deep_research.mjs prompt CODE more-major` for an example. The stages cover preliminary signs, principal figures, cosmic and natural events, social changes, individual schools and commentaries. Repeated stages carry separate ledger entries. Collect accepted requests with `node pipeline/deep_research.mjs collect --wait`.
 
-- Owner: Solarity AI (GitHub org `Solarity-AI`, GitHub Free plan, no branch protection).
+5. Rebuild a tradition with `python pipeline/import_research.py CODE`. Keep textual corrections and reviewed event merges in [overrides](data/overrides). Apply dated [status audit files](schemas/audit.schema.json) through the same importer. Publish audit dates only for returned reviews.
 
-- Local folder: `C:\Users\atatu\Desktop\Projects\Messiah Signs Tracker` on Zeus (Windows 11).
+6. Run `python pipeline/validate.py --selftest --unique-locators`, `python -m unittest discover -s pipeline -p test_import_research.py` and `node --test pipeline/test_deep_research.mjs` for the corresponding data or pipeline changes. The [link checker](pipeline/check_links.py) records HTTP outcomes separately from passage verification.
 
-- OpenAI key file: `%USERPROFILE%\.config\deep-research\openai.key`. Never print, copy or commit it.
-
-- Reference runner to adapt: `C:\Users\atatu\Desktop\Projects\Deep-Research\run-research.mjs` (Responses API, `web_search`, background mode, cost ledger).
-
-- DNS for `solarityai.com` is on Cloudflare (nameservers autumn/brian.ns.cloudflare.com, checked 2026-12-12).
-
-- Rules: never invent a reference, quote or statistic; never state or imply that a religion is true or false; stop and ask on a license that forbids reuse, a living person named as a claimed messiah, or a dispute about the method itself.
-
-### 3.2 Phases
-
-| Phase | Outcome | Done when | Size |
-| --- | --- | --- | --- |
-| 0. Setup | Repo, issue 1, v2 files merged, schemas, METHOD.md, traditions.yaml, fetch_corpus.py, license table | `python pipeline/validate.py` passes; `fetch_corpus.py --tradition ISL-SUN` downloads and hashes its texts; every source has a license row | M |
-| 1. API runner | `pipeline/deep_research.mjs`: submit, collect, own `ledger.csv`, own budget cap | 1 pilot run (ISL-SUN stage 1) finishes and its cost is in the ledger | S |
-| 2. ISL-SUN data | Stages 1–4 run, quotes checked, statuses given | Every record in `data/signs/ISL-SUN.json` has a matched quote; rejected ones listed in `raw/ISL-SUN-rejected.json` | M |
-| 3. Site v1 | Astro site with ISL-SUN, method page, sources page | `npm run build` passes; the Pages URL returns 200 | M |
-| 4. Domain | Subdomain points at Pages with HTTPS | `curl -I https://<subdomain>` returns 200 | S |
-| 5. Other 6 traditions | Phase 2 repeated per tradition, 2 at a time | Each tradition passes the phase 2 check plus owner sign-off | L |
-| 6. Comparison | Cross-tradition table and filters | The table shows all 7 traditions from data, no hand-typed rows | S |
-
-Order: 0 → 1 → 2 → 3 → 4; phase 5 starts after the ISL-SUN pilot proves the method; 6 after 5.
-
-Parallel: phase 3 (site) can run beside phase 2 using a fixture file; in phase 5, 2 traditions at a time (different `data/signs/` files).
-
-### 3.3 Checks
-
-- Quote check: normalize Unicode (NFC), whitespace and diacritics only; anything else that differs is a mismatch.
-
-- Every record carries: source work, edition or translation, chapter and verse (or hadith number), the source URL, the corpus file hash, the status and its evidence.
-
-- CI: `validate` (schema plus quote-hash check) and `build` on every PR; `deploy` on `main` only. GitHub-hosted runners only.
-
-- Budget: the runner refuses a submit when the ledger total plus in-flight reserve would pass the cap in `pipeline/budget.json` (default `<cap: $250>`).
-
-### 3.4 Decisions rebuilt on 2026-12-12 (the v2 zip was not found)
-
-- 7 traditions, in build order: ISL-SUN, CHR, JUD, ISL-SHI, HIN, BUD, ZOR (`data/traditions.yaml`).
-
-- 7 statuses: documented, partial, trend, disputed, not_observed, after_other_signs, not_testable (`docs/METHOD.md` section 2).
-
-- 2 research stages per tradition instead of 4, to fit the $50 cap: stage 1 lists signs with locators only, and the script pulls the exact text from the pinned corpus, so the AI never types a quote; stage 2 finds evidence and proposes a status (`docs/prompts/`).
-
-- The shared rules live once in `docs/prompts/_rules.md` and are appended to every stage, so they stay identical.
+7. Build with `python site/build.py`. The Python builder writes static pages to `site/dist/`. GitHub-hosted checks validate pull requests, and GitHub Pages deploys changes to the data, site or assets on main. Compare the homepage's 7 counts to the catalog and check the sitemap, social preview and individual sign links after a release.

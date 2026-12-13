@@ -541,6 +541,33 @@
         "verification": "matched",
         "url": "https://www.avesta.org/mp/grb.pdf",
         "corpus_locator": "https://www.avesta.org/mp/grb.pdf"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.10",
+        "text": "in that assembly every one sees his own good deeds and his own evil deeds",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
+        "corpus_locator": "Bundahis XXX.10"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.12",
+        "text": "Afterwards, they set the righteous man apart from the wicked",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+        "corpus_locator": "Bundahis XXX.12"
+      },
+      {
+        "source_id": "bundahis-west-1880",
+        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+        "locator": "Bundahis XXX.13",
+        "text": "Three days and nights they inflict punishment bodily in hell",
+        "verification": "matched",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+        "corpus_locator": "Bundahis XXX.13"
       }
     ],
     "status": "after_other_signs",
@@ -558,6 +585,16 @@
             "https://www.iranicaonline.org/articles/eschatology-i/"
           ]
         }
+      },
+      {
+        "claim": "Shaked distinguishes the division of humanity at the final judgment from the allotment of an individual soul to an abode after death.",
+        "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
+        "url": "https://www.iranicaonline.org/articles/eschatology-i/",
+        "date": "1998",
+        "event_date": {
+          "not_stated": true,
+          "checked": []
+        }
       }
     ],
     "review": {
@@ -566,7 +603,106 @@
       "owner_signoff": null
     },
     "category": "religious",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "ZOR-012",
+        "tradition": "ZOR",
+        "title": "The risen recognize their families and see their deeds",
+        "summary": "The Greater Bundahishn says relatives recognize one another after their bodies are restored. At an assembly each person sees their deeds, and the righteous and wicked are separated for three days and nights.",
+        "quotes": [
+          {
+            "source_id": "web-zor",
+            "work": "Greater Bundahishn, Iranian recension",
+            "locator": "34:9–13",
+            "text": "good deeds and evil deeds",
+            "verification": "matched",
+            "url": "https://www.avesta.org/mp/grb.pdf",
+            "corpus_locator": "https://www.avesta.org/mp/grb.pdf"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The assembly requires the dead of different generations to be bodily present together after the resurrection; the text distinguishes it from an individual's judgment at death.",
+        "evidence": [
+          {
+            "claim": "Shaked places family recognition and the temporary separation of the righteous and wicked between resurrection and the ordeal of metal.",
+            "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
+            "url": "https://www.iranicaonline.org/articles/eschatology-i/",
+            "date": "1998",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://www.iranicaonline.org/articles/eschatology-i/"
+              ]
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0a28f959db53c2d9006b1de30cd25c87d1ab9ed47ce430f97f",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      },
+      {
+        "id": "ZOR-024",
+        "tradition": "ZOR",
+        "title": "The righteous are set apart, and bodily punishment lasts three days and nights",
+        "summary": "In the Indian Bundahishn, seeing one’s deeds at the assembly is followed by a judgment: the righteous are set apart from the wicked, and the text specifies a three-day and three-night term of bodily punishment in hell.",
+        "quotes": [
+          {
+            "source_id": "bundahis-west-1880",
+            "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+            "locator": "Bundahis XXX.10",
+            "text": "in that assembly every one sees his own good deeds and his own evil deeds",
+            "verification": "matched",
+            "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
+            "corpus_locator": "Bundahis XXX.10"
+          },
+          {
+            "source_id": "bundahis-west-1880",
+            "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+            "locator": "Bundahis XXX.12",
+            "text": "Afterwards, they set the righteous man apart from the wicked",
+            "verification": "matched",
+            "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+            "corpus_locator": "Bundahis XXX.12"
+          },
+          {
+            "source_id": "bundahis-west-1880",
+            "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
+            "locator": "Bundahis XXX.13",
+            "text": "Three days and nights they inflict punishment bodily in hell",
+            "verification": "matched",
+            "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+            "corpus_locator": "Bundahis XXX.13"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The text places the separation “Afterwards,” following the assembly, and gives the duration of bodily punishment in the next section.",
+        "evidence": [
+          {
+            "claim": "Shaked distinguishes the division of humanity at the final judgment from the allotment of an individual soul to an abode after death.",
+            "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
+            "url": "https://www.iranicaonline.org/articles/eschatology-i/",
+            "date": "1998",
+            "event_date": {
+              "not_stated": true,
+              "checked": []
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "ZOR-013",
@@ -1011,62 +1147,6 @@
     "status": "after_other_signs",
     "status_reason": "The passage’s “when … then” wording explicitly places assignment to a single class after the recovery of bodies and forms.",
     "evidence": [],
-    "review": {
-      "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
-    "verification": "matched"
-  },
-  {
-    "id": "ZOR-024",
-    "tradition": "ZOR",
-    "title": "The righteous are set apart, and bodily punishment lasts three days and nights",
-    "summary": "In the Indian Bundahishn, seeing one’s deeds at the assembly is followed by a judgment: the righteous are set apart from the wicked, and the text specifies a three-day and three-night term of bodily punishment in hell.",
-    "quotes": [
-      {
-        "source_id": "bundahis-west-1880",
-        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
-        "locator": "Bundahis XXX.10",
-        "text": "in that assembly every one sees his own good deeds and his own evil deeds",
-        "verification": "matched",
-        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
-        "corpus_locator": "Bundahis XXX.10"
-      },
-      {
-        "source_id": "bundahis-west-1880",
-        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
-        "locator": "Bundahis XXX.12",
-        "text": "Afterwards, they set the righteous man apart from the wicked",
-        "verification": "matched",
-        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
-        "corpus_locator": "Bundahis XXX.12"
-      },
-      {
-        "source_id": "bundahis-west-1880",
-        "work": "Bundahis (Indian Bundahishn), chapter XXX, E. W. West (1880), selected passages",
-        "locator": "Bundahis XXX.13",
-        "text": "Three days and nights they inflict punishment bodily in hell",
-        "verification": "matched",
-        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
-        "corpus_locator": "Bundahis XXX.13"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The text places the separation “Afterwards,” following the assembly, and gives the duration of bodily punishment in the next section.",
-    "evidence": [
-      {
-        "claim": "Shaked distinguishes the division of humanity at the final judgment from the allotment of an individual soul to an abode after death.",
-        "source": "Shaul Shaked, Encyclopaedia Iranica, “Eschatology i”",
-        "url": "https://www.iranicaonline.org/articles/eschatology-i/",
-        "date": "1998",
-        "event_date": {
-          "not_stated": true,
-          "checked": []
-        }
-      }
-    ],
     "review": {
       "research_run": "resp_0e182dfe200a74e8006b1e0622a2dc87d1bf5c17591ab4bd55",
       "claude_audit": null,

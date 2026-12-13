@@ -72,7 +72,7 @@
       {
         "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Luke 21:11 · “And great earthquakes shall be in divers places,”",
+        "locator": "Luke 21:11",
         "text": "And great earthquakes shall be in divers places,",
         "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-11/",
@@ -81,11 +81,38 @@
       {
         "source_id": "bible-kjv",
         "work": "Bible (King James Version)",
-        "locator": "Mark 13:8 · “there shall be earthquakes in divers places,”",
+        "locator": "Mark 13:8",
         "text": "there shall be earthquakes in divers places,",
         "verification": "matched",
         "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV",
         "corpus_locator": "Mark 13:8"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version)",
+        "locator": "Matthew 24:7",
+        "text": "and there shall be famines,",
+        "verification": "matched",
+        "url": "https://www.kingjamesbibleonline.org/Matthew-24-7/",
+        "corpus_locator": "Matthew 24:7"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version)",
+        "locator": "Mark 13:8",
+        "text": "and there shall be famines and troubles: these are the beginnings of sorrows.",
+        "verification": "matched",
+        "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV",
+        "corpus_locator": "Mark 13:8"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version)",
+        "locator": "Luke 21:11",
+        "text": "and famines, and pestilences;",
+        "verification": "matched",
+        "url": "https://www.kingjamesbibleonline.org/Luke-21-11/",
+        "corpus_locator": "Luke 21:11"
       }
     ],
     "status": "documented",
@@ -106,44 +133,7 @@
           "circa": false,
           "from": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900"
         }
-      }
-    ],
-    "review": {
-      "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
-  },
-  {
-    "id": "CHR-003",
-    "tradition": "CHR",
-    "title": "Famines in different places",
-    "summary": "Matthew and Mark include famines among the initial troubles. Neither passage says that each successive famine must be worse than the last.",
-    "quotes": [
-      {
-        "source_id": "bible-kjv",
-        "work": "Bible (King James Version)",
-        "locator": "Matthew 24:7",
-        "text": "and there shall be famines,",
-        "verification": "matched",
-        "url": "https://www.kingjamesbibleonline.org/Matthew-24-7/",
-        "corpus_locator": "Matthew 24:7"
       },
-      {
-        "source_id": "bible-kjv",
-        "work": "Bible (King James Version)",
-        "locator": "Mark 13:8 · “and there shall be famines and troubles: these are the beginnings of sorrows.”",
-        "text": "and there shall be famines and troubles: these are the beginnings of sorrows.",
-        "verification": "matched",
-        "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV",
-        "corpus_locator": "Mark 13:8"
-      }
-    ],
-    "status": "documented",
-    "status_reason": "Food-security assessments document famine in parts of Somalia in 2011 and South Sudan in 2017; these are examples of the named condition, not evidence of an end-times timetable.",
-    "evidence": [
       {
         "claim": "The World Food Programme identifies both famine declarations as based on Integrated Food Security Phase Classification assessments.",
         "source": "World Food Programme",
@@ -159,35 +149,7 @@
           "circa": false,
           "from": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no"
         }
-      }
-    ],
-    "review": {
-      "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
-  },
-  {
-    "id": "CHR-004",
-    "tradition": "CHR",
-    "title": "Outbreaks of epidemic disease",
-    "summary": "Luke names pestilences alongside famines and earthquakes. The wording does not identify a particular disease or require outbreaks to become more frequent.",
-    "quotes": [
-      {
-        "source_id": "bible-kjv",
-        "work": "Bible (King James Version)",
-        "locator": "Luke 21:11 · “and famines, and pestilences;”",
-        "text": "and famines, and pestilences;",
-        "verification": "matched",
-        "url": "https://www.kingjamesbibleonline.org/Luke-21-11/",
-        "corpus_locator": "Luke 21:11"
-      }
-    ],
-    "status": "documented",
-    "status_reason": "Historical epidemiology documents repeated large disease outbreaks, including three twentieth-century influenza pandemics, but supplies no basis for assigning them the religious significance of the passage.",
-    "evidence": [
+      },
       {
         "claim": "The historical review identifies worldwide influenza outbreaks in 1918, 1957 and 1968 and distinguishes them from more limited epidemics.",
         "source": "Emerging Infectious Diseases, U.S. Centers for Disease Control and Prevention",
@@ -212,7 +174,160 @@
       "owner_signoff": null
     },
     "category": "natural",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "CHR-002",
+        "tradition": "CHR",
+        "title": "Large earthquakes in different places",
+        "summary": "Luke lists large earthquakes in different places among the troubles Jesus describes. The passage specifies neither an increasing frequency nor a date.",
+        "quotes": [
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Luke 21:11",
+            "text": "And great earthquakes shall be in divers places,",
+            "verification": "matched",
+            "url": "https://www.kingjamesbibleonline.org/Luke-21-11/",
+            "corpus_locator": "Luke 21:11"
+          },
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Mark 13:8",
+            "text": "there shall be earthquakes in divers places,",
+            "verification": "matched",
+            "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV",
+            "corpus_locator": "Mark 13:8"
+          }
+        ],
+        "status": "documented",
+        "status_reason": "Instrumental records document large earthquakes in distinct regions, including Chile and Alaska, without identifying any particular era as the one described by the text.",
+        "evidence": [
+          {
+            "claim": "USGS lists the 1960 Valdivia earthquake in Chile at magnitude 9.5 and the 1964 southern Alaska earthquake at magnitude 9.2.",
+            "source": "U.S. Geological Survey",
+            "url": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900",
+            "date": "2019-06-26",
+            "event_date": {
+              "points": [
+                "1960-05-22",
+                "1964-03-28"
+              ],
+              "precision": "day",
+              "stated_as": "9.5 Bio-Bio, Chile Valdivia Earthquake 1960-05-22 19:11 38.14°S 73.41°W Kanamori & Anderson, 1975 2. 9.2 Southern Alaska 1964 Great Alaska Earthquake, Prince William Sound Earthquake, Good Friday Earthquake 1964-03-28",
+              "circa": false,
+              "from": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world-1900"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
+      {
+        "id": "CHR-003",
+        "tradition": "CHR",
+        "title": "Famines in different places",
+        "summary": "Matthew and Mark include famines among the initial troubles. Neither passage says that each successive famine must be worse than the last.",
+        "quotes": [
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Matthew 24:7",
+            "text": "and there shall be famines,",
+            "verification": "matched",
+            "url": "https://www.kingjamesbibleonline.org/Matthew-24-7/",
+            "corpus_locator": "Matthew 24:7"
+          },
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Mark 13:8",
+            "text": "and there shall be famines and troubles: these are the beginnings of sorrows.",
+            "verification": "matched",
+            "url": "https://www.biblegateway.com/passage/?search=Mark+13&version=KJV",
+            "corpus_locator": "Mark 13:8"
+          }
+        ],
+        "status": "documented",
+        "status_reason": "Food-security assessments document famine in parts of Somalia in 2011 and South Sudan in 2017; these are examples of the named condition, not evidence of an end-times timetable.",
+        "evidence": [
+          {
+            "claim": "The World Food Programme identifies both famine declarations as based on Integrated Food Security Phase Classification assessments.",
+            "source": "World Food Programme",
+            "url": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no",
+            "date": "2019-04-25",
+            "event_date": {
+              "points": [
+                "2011",
+                "2017"
+              ],
+              "precision": "year",
+              "stated_as": "the declaration of Famine in Somalia in 2011 and in South Sudan in 2017",
+              "circa": false,
+              "from": "https://www.wfp.org/news/new-guidelines-enhance-food-insecurity-and-malnutrition-analysis-including-areas-no"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
+      {
+        "id": "CHR-004",
+        "tradition": "CHR",
+        "title": "Outbreaks of epidemic disease",
+        "summary": "Luke names pestilences alongside famines and earthquakes. The wording does not identify a particular disease or require outbreaks to become more frequent.",
+        "quotes": [
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Luke 21:11",
+            "text": "and famines, and pestilences;",
+            "verification": "matched",
+            "url": "https://www.kingjamesbibleonline.org/Luke-21-11/",
+            "corpus_locator": "Luke 21:11"
+          }
+        ],
+        "status": "documented",
+        "status_reason": "Historical epidemiology documents repeated large disease outbreaks, including three twentieth-century influenza pandemics, but supplies no basis for assigning them the religious significance of the passage.",
+        "evidence": [
+          {
+            "claim": "The historical review identifies worldwide influenza outbreaks in 1918, 1957 and 1968 and distinguishes them from more limited epidemics.",
+            "source": "Emerging Infectious Diseases, U.S. Centers for Disease Control and Prevention",
+            "url": "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article",
+            "date": "2006",
+            "event_date": {
+              "points": [
+                "1918",
+                "1957",
+                "1968"
+              ],
+              "precision": "year",
+              "stated_as": "Three worldwide (pandemic) outbreaks of influenza occurred in the 20th century: in 1918, 1957, and 1968.",
+              "circa": false,
+              "from": "https://wwwnc.cdc.gov/eid/article/12/1/05-1254_article"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "CHR-005",
@@ -604,6 +719,24 @@
         "verification": "matched",
         "url": "https://www.kingjamesbibleonline.org/Luke-21-25/",
         "corpus_locator": "Luke 21:25"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:25",
+        "text": "and the powers that are in heaven shall be shaken.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:25"
+      },
+      {
+        "source_id": "bible-kjv",
+        "work": "Bible (King James Version, 1769)",
+        "locator": "Mark 13:26",
+        "text": "And then shall they see the Son of man coming in the clouds with great power and glory.",
+        "verification": "matched",
+        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+        "corpus_locator": "Mark 13:26"
       }
     ],
     "status": "after_other_signs",
@@ -642,7 +775,108 @@
       "owner_signoff": null
     },
     "category": "cosmic",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "CHR-012",
+        "tradition": "CHR",
+        "title": "The sun and moon darken and stars fall",
+        "summary": "Matthew places the darkening of the sun and moon, falling stars and shaking heavens immediately after the tribulation. Luke pairs signs in the sky with roaring seas and distress among nations.",
+        "quotes": [
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Matthew 24:29",
+            "text": "Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light,",
+            "verification": "matched",
+            "url": "https://www.kingjamesbibleonline.org/Matthew-24-29/",
+            "corpus_locator": "Matthew 24:29"
+          },
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version)",
+            "locator": "Luke 21:25",
+            "text": "and upon the earth distress of nations, with perplexity; the sea and the waves roaring;",
+            "verification": "matched",
+            "url": "https://www.kingjamesbibleonline.org/Luke-21-25/",
+            "corpus_locator": "Luke 21:25"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "Matthew places the combined signs after the unparalleled tribulation, for which no historical match can be established; an observed solar eclipse alone does not match that sequence.",
+        "evidence": [
+          {
+            "claim": "Bahr explains how scholars read the parallel imagery in Mark against earlier prophetic language rather than as a catalogue of astronomical observations.",
+            "source": "Lynne Moss Bahr, Critical Dictionary of Apocalyptic and Millenarian Movements",
+            "url": "https://www.cdamm.org/articles/little-apocalypse",
+            "date": "2024-09-23",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://www.cdamm.org/articles/little-apocalypse"
+              ]
+            }
+          },
+          {
+            "claim": "NASA documents the April 8, 2024 solar eclipse as the Moon blocking the Sun along a path across North America.",
+            "source": "NASA",
+            "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/",
+            "date": "2024-04-08",
+            "event_date": {
+              "start": "2024-04-08",
+              "precision": "day",
+              "circa": false,
+              "from": "note",
+              "stated_as": "NASA documents the April 8, 2024 solar eclipse"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
+      },
+      {
+        "id": "CHR-041",
+        "tradition": "CHR",
+        "title": "The powers of heaven are shaken before the Son of Man appears",
+        "summary": "Mark distinguishes the shaking of the heavenly powers from the falling of the stars. The next verse places the appearance of the Son of Man after this disturbance.",
+        "quotes": [
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version, 1769)",
+            "locator": "Mark 13:25",
+            "text": "and the powers that are in heaven shall be shaken.",
+            "verification": "matched",
+            "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+            "corpus_locator": "Mark 13:25"
+          },
+          {
+            "source_id": "bible-kjv",
+            "work": "Bible (King James Version, 1769)",
+            "locator": "Mark 13:26",
+            "text": "And then shall they see the Son of man coming in the clouds with great power and glory.",
+            "verification": "matched",
+            "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+            "corpus_locator": "Mark 13:26"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "Mark specifies when the shaking occurs in the narrative but does not identify the powers or say what observation would establish that they had been shaken.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "CHR-013",
@@ -1804,42 +2038,6 @@
       "owner_signoff": null
     },
     "category": "political",
-    "verification": "matched"
-  },
-  {
-    "id": "CHR-041",
-    "tradition": "CHR",
-    "title": "The powers of heaven are shaken before the Son of Man appears",
-    "summary": "Mark distinguishes the shaking of the heavenly powers from the falling of the stars. The next verse places the appearance of the Son of Man after this disturbance.",
-    "quotes": [
-      {
-        "source_id": "bible-kjv",
-        "work": "Bible (King James Version, 1769)",
-        "locator": "Mark 13:25",
-        "text": "and the powers that are in heaven shall be shaken.",
-        "verification": "matched",
-        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
-        "corpus_locator": "Mark 13:25"
-      },
-      {
-        "source_id": "bible-kjv",
-        "work": "Bible (King James Version, 1769)",
-        "locator": "Mark 13:26",
-        "text": "And then shall they see the Son of man coming in the clouds with great power and glory.",
-        "verification": "matched",
-        "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
-        "corpus_locator": "Mark 13:26"
-      }
-    ],
-    "status": "not_testable",
-    "status_reason": "Mark specifies when the shaking occurs in the narrative but does not identify the powers or say what observation would establish that they had been shaken.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0b4d27eb09d04d56006b1e01af68c487d18dcb1df2ad77d063",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "cosmic",
     "verification": "matched"
   },
   {

@@ -6,29 +6,36 @@
 ![~2,800 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
 
-A neutral, source-checked comparison of the end-times signs of 7 religious traditions: Sunni Islam, Christianity, Judaism, Shia Islam, Hinduism, Buddhism and Zoroastrianism.
+Compare the end-times signs described by 7 religious traditions. Each record identifies its primary passages, displays its quotation checks and explains the evidence status of the event. Beliefs and claimed identifications are attributed to their sources.
 
-Every sign quotes its primary text word for word, and every quote is checked by a script against a pinned copy of that text. Each sign gets 1 of 7 evidence-based statuses. The site never states or implies that any religion is true or false.
+[Browse the tracker](https://messiah-signs.solarityai.com/) · [Search the signs](https://messiah-signs.solarityai.com/signs.html) · [Compare traditions](https://messiah-signs.solarityai.com/compare.html)
 
-Status: phase 0 (data rules and pipeline). The site goes live at https://messiah-signs.solarityai.com in phase 3.
+## Current catalog
 
-## How it works
+The live catalog contains **366 records**. Across their cited passages, 559 quotations match the stored text, 0 differ and 3 are unchecked. The quotation label measures the wording. The evidence status describes the event. For records that share a passage, the site preserves the individual assessments.
 
-| Folder | What it holds |
-| --- | --- |
-| [docs/METHOD.md](docs/METHOD.md) | The rules: stance, the 7 statuses, sources, wording |
-| [data/traditions.yaml](data/traditions.yaml) | The 7 traditions and their pinned source texts |
-| `data/signs/` | Checked sign records, 1 file per tradition |
-| `corpus/` | The pinned source texts, by locator |
-| `research/` | Unverified AI research output and its cost ledger |
-| [pipeline/](pipeline) | Fetch texts, run research, check every quote |
+| Tradition | Published records | To reach 100 |
+| --- | ---: | ---: |
+| Sunni Islam | 45 | 55 |
+| Christianity | 53 | 47 |
+| Judaism | 80 | 20 |
+| Shia Islam (Twelver) | 61 | 39 |
+| Hinduism | 53 | 47 |
+| Buddhism | 47 | 53 |
+| Zoroastrianism | 27 | 73 |
 
-## Run the checks
+The project recorded $37.54 against its $50 OpenAI research cap. 0 of 366 records have a returned status audit covering the complete record. [Research ledger](research/ledger.csv) · [Tracking issue and remaining coverage](https://github.com/Solarity-AI/messiah-signs-tracker/issues/1)
 
-```bash
-pip install -r requirements.txt
-python pipeline/fetch_corpus.py --tradition ISL-SUN
-python pipeline/validate.py --selftest
+## How the catalog is built
+
+The [method](docs/METHOD.md) defines the 7 statuses and the quotation checks. The [source list](data/traditions.yaml) identifies editions and reuse terms. The [research outputs](research/) contain proposals, and the [published records](data/signs/) contain the imported results. The [project plan](PLAN.md) describes the research, publishing and review workflow.
+
+Run these checks from the repository root with Python, Node.js and the provided dependencies.
+
+```sh
+python -m pip install -r requirements.txt
+python pipeline/validate.py --selftest --unique-locators
+python site/build.py
 ```
 
 ## License

@@ -1462,6 +1462,24 @@
         "verification": "matched",
         "url": "https://mechon-mamre.org/p/pt/pt1804.htm",
         "corpus_locator": "https://mechon-mamre.org/p/pt/pt1804.htm"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Isaiah 2:2",
+        "text": "And all nations shall flow unto it.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Isaiah.2.2",
+        "corpus_locator": "Isaiah 2:2"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Micah 4:1",
+        "text": "And peoples shall flow unto it.",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Micah.4.1",
+        "corpus_locator": "Micah 4:1"
       }
     ],
     "status": "not_testable",
@@ -1473,7 +1491,81 @@
       "owner_signoff": null
     },
     "category": "natural",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "JUD-034",
+        "tradition": "JUD",
+        "title": "The mountain of the LORD’s house is exalted above the hills",
+        "summary": "Isaiah and Micah use parallel language about the mountain in the end of days and describe peoples coming to it. Neither passage specifies a change in elevation; neither describes the construction of the Temple in JUD-003.",
+        "quotes": [
+          {
+            "source_id": "web-jud",
+            "work": "Isaiah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+            "locator": "Isaiah 2:2",
+            "text": "in the end of days, that the mountain of the LORD'S house shall be established as the top of the mountains, and shall be exalted above the hills;",
+            "verification": "matched",
+            "url": "https://mechon-mamre.org/p/pt/pt1002.htm",
+            "corpus_locator": "https://mechon-mamre.org/p/pt/pt1002.htm"
+          },
+          {
+            "source_id": "web-jud",
+            "work": "Micah, JPS 1917, Mechon-Mamre Hebrew–English Bible",
+            "locator": "Micah 4:1",
+            "text": "But in the end of days it shall come to pass, that the mountain of the LORD'S house shall be established as the top of the mountains, and it shall be exalted above the hills;",
+            "verification": "matched",
+            "url": "https://mechon-mamre.org/p/pt/pt1804.htm",
+            "corpus_locator": "https://mechon-mamre.org/p/pt/pt1804.htm"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The passages do not distinguish physical elevation from preeminence as the mountain to which peoples come.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_068483c7fd009a91006b1df61d2b0087d1bd12bac00be35d88",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
+      {
+        "id": "JUD-051",
+        "tradition": "JUD",
+        "title": "The nations stream to the mountain of the LORD's house",
+        "summary": "Isaiah and Micah describe peoples moving toward the mountain in their end-of-days oracles. This is a movement of nations, distinct from the mountain's exaltation and from the return of Israel's dispersed population.",
+        "quotes": [
+          {
+            "source_id": "tanakh-jps1917",
+            "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+            "locator": "Isaiah 2:2",
+            "text": "And all nations shall flow unto it.",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Isaiah.2.2",
+            "corpus_locator": "Isaiah 2:2"
+          },
+          {
+            "source_id": "tanakh-jps1917",
+            "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+            "locator": "Micah 4:1",
+            "text": "And peoples shall flow unto it.",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Micah.4.1",
+            "corpus_locator": "Micah 4:1"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence does not document the movement of all nations to the mountain specified by Isaiah.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "JUD-035",
@@ -1880,8 +1972,17 @@
       {
         "source_id": "tanakh-jps1917",
         "work": "Tanakh (JPS 1917 translation, via Sefaria)",
-        "locator": "Zechariah 14:21 · “Yea, every pot in Jerusalem and in Judah shall be holy unto the LORD of hosts; and all they that sacrifice shall come and take of them, and seethe therein;”",
+        "locator": "Zechariah 14:21",
         "text": "Yea, every pot in Jerusalem and in Judah shall be holy unto the LORD of hosts; and all they that sacrifice shall come and take of them, and seethe therein;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Zechariah.14.21",
+        "corpus_locator": "Zechariah 14:21"
+      },
+      {
+        "source_id": "tanakh-jps1917",
+        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+        "locator": "Zechariah 14:21",
+        "text": "and in that day there shall be no more a trafficker in the house of the LORD of hosts.",
         "verification": "matched",
         "url": "https://www.sefaria.org/Zechariah.14.21",
         "corpus_locator": "Zechariah 14:21"
@@ -1896,70 +1997,72 @@
       "owner_signoff": null
     },
     "category": "religious",
-    "verification": "matched"
-  },
-  {
-    "id": "JUD-050",
-    "tradition": "JUD",
-    "title": "Traders are no longer present in the LORD's house",
-    "summary": "In the JPS 1917 wording, Zechariah says that a “trafficker” will no longer be in the LORD's house. This clause concerns who is present at the sanctuary, not the status of the vessels used there.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "tanakh-jps1917",
-        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
-        "locator": "Zechariah 14:21 · “and in that day there shall be no more a trafficker in the house of the LORD of hosts.”",
-        "text": "and in that day there shall be no more a trafficker in the house of the LORD of hosts.",
-        "verification": "matched",
-        "url": "https://www.sefaria.org/Zechariah.14.21",
-        "corpus_locator": "Zechariah 14:21"
-      }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied material does not document an end to the presence of traders in a functioning sanctuary as described by this translation.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
-    "verification": "matched"
-  },
-  {
-    "id": "JUD-051",
-    "tradition": "JUD",
-    "title": "The nations stream to the mountain of the LORD's house",
-    "summary": "Isaiah and Micah describe peoples moving toward the mountain in their end-of-days oracles. This is a movement of nations, distinct from the mountain's exaltation and from the return of Israel's dispersed population.",
-    "quotes": [
-      {
-        "source_id": "tanakh-jps1917",
-        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
-        "locator": "Isaiah 2:2",
-        "text": "And all nations shall flow unto it.",
-        "verification": "matched",
-        "url": "https://www.sefaria.org/Isaiah.2.2",
-        "corpus_locator": "Isaiah 2:2"
+        "id": "JUD-049",
+        "tradition": "JUD",
+        "title": "Horse bells bear a holy inscription and ordinary pots serve for sacrifice",
+        "summary": "Zechariah depicts holiness extending to everyday objects: horse bells carry a dedication to the LORD, and those offering sacrifices may cook in the pots of Jerusalem and Judah.",
+        "quotes": [
+          {
+            "source_id": "tanakh-jps1917",
+            "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+            "locator": "Zechariah 14:20",
+            "text": "In that day shall there be upon the bells of the horses: HOLY UNTO THE LORD;",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Zechariah.14.20",
+            "corpus_locator": "Zechariah 14:20"
+          },
+          {
+            "source_id": "tanakh-jps1917",
+            "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+            "locator": "Zechariah 14:21",
+            "text": "Yea, every pot in Jerusalem and in Judah shall be holy unto the LORD of hosts; and all they that sacrifice shall come and take of them, and seethe therein;",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Zechariah.14.21",
+            "corpus_locator": "Zechariah 14:21"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied material documents neither the specified dedication on horse bells nor the general availability of the region's pots for sacrificial cooking.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
       },
       {
-        "source_id": "tanakh-jps1917",
-        "work": "Tanakh (JPS 1917 translation, via Sefaria)",
-        "locator": "Micah 4:1",
-        "text": "And peoples shall flow unto it.",
-        "verification": "matched",
-        "url": "https://www.sefaria.org/Micah.4.1",
-        "corpus_locator": "Micah 4:1"
+        "id": "JUD-050",
+        "tradition": "JUD",
+        "title": "Traders are no longer present in the LORD's house",
+        "summary": "In the JPS 1917 wording, Zechariah says that a “trafficker” will no longer be in the LORD's house. This clause concerns who is present at the sanctuary, not the status of the vessels used there.",
+        "quotes": [
+          {
+            "source_id": "tanakh-jps1917",
+            "work": "Tanakh (JPS 1917 translation, via Sefaria)",
+            "locator": "Zechariah 14:21",
+            "text": "and in that day there shall be no more a trafficker in the house of the LORD of hosts.",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Zechariah.14.21",
+            "corpus_locator": "Zechariah 14:21"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied material does not document an end to the presence of traders in a functioning sanctuary as described by this translation.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
       }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence does not document the movement of all nations to the mountain specified by Isaiah.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_06e5e57f5493feec006b1dfd57be4887d1a0ec95f099f19ae8",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
-    "verification": "matched"
+    ]
   },
   {
     "id": "JUD-052",
@@ -2510,8 +2613,35 @@
       {
         "source_id": "mishnah-sotah-kulp",
         "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
-        "locator": "Mishnah Sotah 9:15 · “the cost of living will go up greatly; the vine will yield its fruit, but wine will be expensive;”",
+        "locator": "Mishnah Sotah 9:15",
         "text": "the cost of living will go up greatly; the vine will yield its fruit, but wine will be expensive;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+        "corpus_locator": "Mishnah Sotah 9:15"
+      },
+      {
+        "source_id": "mishnah-sotah-kulp",
+        "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+        "locator": "Mishnah Sotah 9:15",
+        "text": "the government will turn to heresy, and there will be no one to rebuke;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+        "corpus_locator": "Mishnah Sotah 9:15"
+      },
+      {
+        "source_id": "mishnah-sotah-kulp",
+        "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+        "locator": "Mishnah Sotah 9:15",
+        "text": "the meeting-place [of scholars] will be used for licentiousness;",
+        "verification": "matched",
+        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+        "corpus_locator": "Mishnah Sotah 9:15"
+      },
+      {
+        "source_id": "mishnah-sotah-kulp",
+        "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+        "locator": "Mishnah Sotah 9:15",
+        "text": "the dwellers on the frontier will go about [begging] from place to place without anyone to take pity on them;",
         "verification": "matched",
         "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
         "corpus_locator": "Mishnah Sotah 9:15"
@@ -2526,88 +2656,117 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "JUD-072",
-    "tradition": "JUD",
-    "title": "The government turns to what the Mishnah calls heresy, without rebuke",
-    "summary": "In its description of the approach of the Messiah, Mishnah Sotah pairs a change in the government's commitments with a failure of public correction: no one speaks in rebuke.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "mishnah-sotah-kulp",
-        "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
-        "locator": "Mishnah Sotah 9:15 · “the government will turn to heresy, and there will be no one to rebuke;”",
-        "text": "the government will turn to heresy, and there will be no one to rebuke;",
-        "verification": "matched",
-        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
-        "corpus_locator": "Mishnah Sotah 9:15"
-      }
-    ],
-    "status": "not_testable",
-    "status_reason": "The clause gives no independent criterion for identifying a government's change as “heresy” or deciding what response would count as rebuke.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "JUD-073",
-    "tradition": "JUD",
-    "title": "A scholars’ meeting place is used for licentiousness",
-    "summary": "Mishnah Sotah describes a change in how a communal space is used as the Messiah approaches. The claim concerns conduct at a meeting place, not disrespect between generations.",
-    "quotes": [
+        "id": "JUD-071",
+        "tradition": "JUD",
+        "title": "Living costs rise, and wine is expensive despite a grape harvest",
+        "summary": "Among the conditions it places “in the footsteps of the messiah,” Mishnah Sotah describes a rise in living costs. It contrasts the price of wine with a vine that still bears fruit; it does not describe a failed harvest.",
+        "quotes": [
+          {
+            "source_id": "mishnah-sotah-kulp",
+            "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+            "locator": "Mishnah Sotah 9:15",
+            "text": "the cost of living will go up greatly; the vine will yield its fruit, but wine will be expensive;",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+            "corpus_locator": "Mishnah Sotah 9:15"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence does not document living costs, grape production, and wine prices together for a proposed place and period.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
       {
-        "source_id": "mishnah-sotah-kulp",
-        "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
-        "locator": "Mishnah Sotah 9:15 · “the meeting-place [of scholars] will be used for licentiousness;”",
-        "text": "the meeting-place [of scholars] will be used for licentiousness;",
-        "verification": "matched",
-        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
-        "corpus_locator": "Mishnah Sotah 9:15"
-      }
-    ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source identifies a scholars’ meeting place and documents the use described by the Mishnah.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "JUD-074",
-    "tradition": "JUD",
-    "title": "Frontier residents beg from place to place and meet with no pity",
-    "summary": "Mishnah Sotah describes frontier residents going from one place to another in need and receiving no compassion. The response they encounter is part of the sign, not merely a consequence inferred from regional devastation.",
-    "quotes": [
+        "id": "JUD-072",
+        "tradition": "JUD",
+        "title": "The government turns to what the Mishnah calls heresy, without rebuke",
+        "summary": "In its description of the approach of the Messiah, Mishnah Sotah pairs a change in the government's commitments with a failure of public correction: no one speaks in rebuke.",
+        "quotes": [
+          {
+            "source_id": "mishnah-sotah-kulp",
+            "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+            "locator": "Mishnah Sotah 9:15",
+            "text": "the government will turn to heresy, and there will be no one to rebuke;",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+            "corpus_locator": "Mishnah Sotah 9:15"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The clause gives no independent criterion for identifying a government's change as “heresy” or deciding what response would count as rebuke.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "moral",
+        "verification": "matched"
+      },
       {
-        "source_id": "mishnah-sotah-kulp",
-        "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
-        "locator": "Mishnah Sotah 9:15 · “the dwellers on the frontier will go about [begging] from place to place without anyone to take pity on them;”",
-        "text": "the dwellers on the frontier will go about [begging] from place to place without anyone to take pity on them;",
-        "verification": "matched",
-        "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
-        "corpus_locator": "Mishnah Sotah 9:15"
+        "id": "JUD-073",
+        "tradition": "JUD",
+        "title": "A scholars’ meeting place is used for licentiousness",
+        "summary": "Mishnah Sotah describes a change in how a communal space is used as the Messiah approaches. The claim concerns conduct at a meeting place, not disrespect between generations.",
+        "quotes": [
+          {
+            "source_id": "mishnah-sotah-kulp",
+            "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+            "locator": "Mishnah Sotah 9:15",
+            "text": "the meeting-place [of scholars] will be used for licentiousness;",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+            "corpus_locator": "Mishnah Sotah 9:15"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No supplied independent source identifies a scholars’ meeting place and documents the use described by the Mishnah.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "moral",
+        "verification": "matched"
+      },
+      {
+        "id": "JUD-074",
+        "tradition": "JUD",
+        "title": "Frontier residents beg from place to place and meet with no pity",
+        "summary": "Mishnah Sotah describes frontier residents going from one place to another in need and receiving no compassion. The response they encounter is part of the sign, not merely a consequence inferred from regional devastation.",
+        "quotes": [
+          {
+            "source_id": "mishnah-sotah-kulp",
+            "work": "Mishnah Sotah, Mishnah Yomit translation by Dr. Joshua Kulp, via Sefaria",
+            "locator": "Mishnah Sotah 9:15",
+            "text": "the dwellers on the frontier will go about [begging] from place to place without anyone to take pity on them;",
+            "verification": "matched",
+            "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+            "corpus_locator": "Mishnah Sotah 9:15"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence does not document both itinerant begging by frontier residents and the reception the passage describes.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
       }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence does not document both itinerant begging by frontier residents and the reception the passage describes.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0e3749a70c98347b006b1e06ddf2e887d195ed7dc6c2c94941",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "social",
-    "verification": "matched"
+    ]
   },
   {
     "id": "JUD-075",

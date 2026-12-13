@@ -962,8 +962,17 @@
       {
         "source_id": "dn26-sujato",
         "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
-        "locator": "dn26:14.1 · “from not providing money to the penniless, poverty became widespread. When poverty was widespread, theft became widespread.”",
+        "locator": "dn26:14.1",
         "text": "from not providing money to the penniless, poverty became widespread. When poverty was widespread, theft became widespread.",
+        "verification": "matched",
+        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+        "corpus_locator": "dn26:14.1"
+      },
+      {
+        "source_id": "dn26-sujato",
+        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+        "locator": "dn26:14.1",
+        "text": "When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread.",
         "verification": "matched",
         "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
         "corpus_locator": "dn26:14.1"
@@ -978,34 +987,63 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "BUD-021",
-    "tradition": "BUD",
-    "title": "Swords spread after theft, and killing becomes common",
-    "summary": "DN 26 describes a stage of decline in which swords become common among people already experiencing widespread theft. The text distinguishes the spread of swords from the killing of living creatures that follows.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "dn26-sujato",
-        "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
-        "locator": "dn26:14.1 · “When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread.”",
-        "text": "When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread.",
-        "verification": "matched",
-        "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
-        "corpus_locator": "dn26:14.1"
+        "id": "BUD-020",
+        "tradition": "BUD",
+        "title": "Poverty and theft spread when the king fails to aid the poor",
+        "summary": "In the Theravāda Pāli account, the king fails to give money to people who have none. The discourse describes poverty spreading first and theft becoming common in turn.",
+        "quotes": [
+          {
+            "source_id": "dn26-sujato",
+            "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+            "locator": "dn26:14.1",
+            "text": "from not providing money to the penniless, poverty became widespread. When poverty was widespread, theft became widespread.",
+            "verification": "matched",
+            "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+            "corpus_locator": "dn26:14.1"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The discourse places widespread theft after the poverty it attributes to the failure to provide aid.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
+      {
+        "id": "BUD-021",
+        "tradition": "BUD",
+        "title": "Swords spread after theft, and killing becomes common",
+        "summary": "DN 26 describes a stage of decline in which swords become common among people already experiencing widespread theft. The text distinguishes the spread of swords from the killing of living creatures that follows.",
+        "quotes": [
+          {
+            "source_id": "dn26-sujato",
+            "work": "Cakkavatti Sutta (DN 26), translated by Bhikkhu Sujato",
+            "locator": "dn26:14.1",
+            "text": "When theft was widespread, swords became widespread. When swords were widespread, killing living creatures became widespread.",
+            "verification": "matched",
+            "url": "https://github.com/suttacentral/bilara-data/blob/7c7e20eaccc418d431568ac9e27fbcdd1562f5bf/translation/en/sujato/sutta/dn/dn26_translation-en-sujato.json",
+            "corpus_locator": "dn26:14.1"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The text places the spread of swords and killing after widespread theft, before the separate seven-day episode recorded in BUD-005.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
       }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The text places the spread of swords and killing after widespread theft, before the separate seven-day episode recorded in BUD-005.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_09e4d35bd5b7534e006b1df6d2e0c087d1974de4aea669dc82",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "social",
-    "verification": "matched"
+    ]
   },
   {
     "id": "BUD-022",
@@ -1268,8 +1306,17 @@
       {
         "source_id": "web-bud",
         "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
-        "locator": "Toh 199 §1.22 · “The light will cause the thirty-two major marks to manifest in the colors of hundreds of jewels. Within each major mark will be the minor marks, which in turn will manifest in the colors of five billion jewels.”",
+        "locator": "Toh 199 §1.22",
         "text": "The light will cause the thirty-two major marks to manifest in the colors of hundreds of jewels. Within each major mark will be the minor marks, which in turn will manifest in the colors of five billion jewels.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.22",
+        "text": "he will continuously establish all gods in the Dharma wheel of the nonregressing level",
         "verification": "matched",
         "url": "https://84000.co/translation/toh199",
         "corpus_locator": "https://84000.co/translation/toh199"
@@ -1284,34 +1331,63 @@
       "owner_signoff": null
     },
     "category": "figure",
-    "verification": "matched"
-  },
-  {
-    "id": "BUD-032",
-    "tradition": "BUD",
-    "title": "Maitreya establishes the gods of Tuṣita on a path from which they will not turn back",
-    "summary": "The Tibetan Kangyur sūtra describes the bodhisattva’s work during his heavenly life: day and night he establishes the gods in nonregression from awakening. The recipients are the gods in Tuṣita, not the assemblies that the future Buddha gathers on earth.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-bud",
-        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
-        "locator": "Toh 199 §1.22 · “he will continuously establish all gods in the Dharma wheel of the nonregressing level”",
-        "text": "he will continuously establish all gods in the Dharma wheel of the nonregressing level",
-        "verification": "matched",
-        "url": "https://84000.co/translation/toh199",
-        "corpus_locator": "https://84000.co/translation/toh199"
+        "id": "BUD-031",
+        "tradition": "BUD",
+        "title": "Light reveals Maitreya’s thirty-two major marks in jewel colors",
+        "summary": "In its account of Maitreya in Tuṣita, the Tibetan Kangyur sūtra says that white rays from between his eyebrows reveal his bodily marks. The minor marks appear within the major ones.",
+        "quotes": [
+          {
+            "source_id": "web-bud",
+            "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+            "locator": "Toh 199 §1.22",
+            "text": "The light will cause the thirty-two major marks to manifest in the colors of hundreds of jewels. Within each major mark will be the minor marks, which in turn will manifest in the colors of five billion jewels.",
+            "verification": "matched",
+            "url": "https://84000.co/translation/toh199",
+            "corpus_locator": "https://84000.co/translation/toh199"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The sūtra locates the manifestation on Maitreya’s body in a heavenly realm rather than at an independently observable human location.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "figure",
+        "verification": "matched"
+      },
+      {
+        "id": "BUD-032",
+        "tradition": "BUD",
+        "title": "Maitreya establishes the gods of Tuṣita on a path from which they will not turn back",
+        "summary": "The Tibetan Kangyur sūtra describes the bodhisattva’s work during his heavenly life: day and night he establishes the gods in nonregression from awakening. The recipients are the gods in Tuṣita, not the assemblies that the future Buddha gathers on earth.",
+        "quotes": [
+          {
+            "source_id": "web-bud",
+            "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+            "locator": "Toh 199 §1.22",
+            "text": "he will continuously establish all gods in the Dharma wheel of the nonregressing level",
+            "verification": "matched",
+            "url": "https://84000.co/translation/toh199",
+            "corpus_locator": "https://84000.co/translation/toh199"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The predicted result is an irreversible spiritual attainment of heavenly beings, for which the passage gives no independent test.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
       }
-    ],
-    "status": "not_testable",
-    "status_reason": "The predicted result is an irreversible spiritual attainment of heavenly beings, for which the passage gives no independent test.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_09cef0b6f1d2303b006b1dfe4288fc87d19e07bec45a32c4d4",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
-    "verification": "matched"
+    ]
   },
   {
     "id": "BUD-033",
@@ -1808,8 +1884,17 @@
       {
         "source_id": "web-bud",
         "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
-        "locator": "Toh 199 §1.16 · “The incense forms a cloud with hundreds of colors, which circles the palace seven times.”",
+        "locator": "Toh 199 §1.16",
         "text": "The incense forms a cloud with hundreds of colors, which circles the palace seven times.",
+        "verification": "matched",
+        "url": "https://84000.co/translation/toh199",
+        "corpus_locator": "https://84000.co/translation/toh199"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+        "locator": "Toh 199 §1.16",
+        "text": "A rain of wish-fulfilling jewels is released from his body. Each jewel naturally finds its place atop the flags and streamers, where it resounds with teachings on seeking refuge in the Buddha, Dharma, and Saṅgha",
         "verification": "matched",
         "url": "https://84000.co/translation/toh199",
         "corpus_locator": "https://84000.co/translation/toh199"
@@ -1824,33 +1909,62 @@
       "owner_signoff": null
     },
     "category": "cosmic",
-    "verification": "matched"
-  },
-  {
-    "id": "BUD-050",
-    "tradition": "BUD",
-    "title": "A shower of jewels gives voice to teachings",
-    "summary": "In the same Tibetan Kangyur passage, a different king, Joyous Bliss, releases wish-fulfilling jewels. Unlike the incense cloud, the jewels settle on flags and streamers and sound out teachings, including refuge in the Three Jewels and aids to Maitreya’s awakening.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-bud",
-        "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
-        "locator": "Toh 199 §1.16 · “A rain of wish-fulfilling jewels is released from his body. Each jewel naturally finds its place atop the flags and streamers, where it resounds with teachings on seeking refuge in the Buddha, Dharma, and Saṅgha”",
-        "text": "A rain of wish-fulfilling jewels is released from his body. Each jewel naturally finds its place atop the flags and streamers, where it resounds with teachings on seeking refuge in the Buddha, Dharma, and Saṅgha",
-        "verification": "matched",
-        "url": "https://84000.co/translation/toh199",
-        "corpus_locator": "https://84000.co/translation/toh199"
+        "id": "BUD-049",
+        "tradition": "BUD",
+        "title": "A many-colored incense cloud circles the palace seven times",
+        "summary": "In the Tibetan Kangyur description of Maitreya’s palace, the king called Incense Voice releases sandalwood incense from his body. The incense takes the form of a cloud that makes seven circuits of the palace.",
+        "quotes": [
+          {
+            "source_id": "web-bud",
+            "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+            "locator": "Toh 199 §1.16",
+            "text": "The incense forms a cloud with hundreds of colors, which circles the palace seven times.",
+            "verification": "matched",
+            "url": "https://84000.co/translation/toh199",
+            "corpus_locator": "https://84000.co/translation/toh199"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The seven circuits take place around a palace in the Heaven of Joy, with no terrestrial counterpart specified.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
+      },
+      {
+        "id": "BUD-050",
+        "tradition": "BUD",
+        "title": "A shower of jewels gives voice to teachings",
+        "summary": "In the same Tibetan Kangyur passage, a different king, Joyous Bliss, releases wish-fulfilling jewels. Unlike the incense cloud, the jewels settle on flags and streamers and sound out teachings, including refuge in the Three Jewels and aids to Maitreya’s awakening.",
+        "quotes": [
+          {
+            "source_id": "web-bud",
+            "work": "The Sūtra on Maitreya’s Birth in the Heaven of Joy (Toh 199), Dharmachakra Translation Committee",
+            "locator": "Toh 199 §1.16",
+            "text": "A rain of wish-fulfilling jewels is released from his body. Each jewel naturally finds its place atop the flags and streamers, where it resounds with teachings on seeking refuge in the Buddha, Dharma, and Saṅgha",
+            "verification": "matched",
+            "url": "https://84000.co/translation/toh199",
+            "corpus_locator": "https://84000.co/translation/toh199"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The sūtra describes the jewels falling and teaching in a divine palace, not at a place where the event could be independently checked.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
       }
-    ],
-    "status": "not_testable",
-    "status_reason": "The sūtra describes the jewels falling and teaching in a divine palace, not at a place where the event could be independently checked.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_06b081e11ae6159f006b1e0772f80887d18d471e9f54e55466",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "cosmic",
-    "verification": "matched"
+    ]
   }
 ]

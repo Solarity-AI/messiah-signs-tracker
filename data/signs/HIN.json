@@ -159,7 +159,7 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.19-20 · “will mount His swift horse Devadatta and, sword in hand”",
+        "locator": "12.2.19-20",
         "text": "will mount His swift horse Devadatta and, sword in hand",
         "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
@@ -173,6 +173,24 @@
         "verification": "matched",
         "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42",
         "corpus_locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Bhagavata Purana",
+        "locator": "12.2.19-20",
+        "text": "He will kill by the millions those thieves who have dared dress as kings.",
+        "verification": "matched",
+        "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/19-20/"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Bhagavata Purana",
+        "locator": "12.2.21",
+        "text": "the breezes carrying the most sacred fragrance of the sandalwood paste",
+        "verification": "matched",
+        "url": "https://vedabase.io/en/library/sb/12/2/21/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/21/"
       }
     ],
     "status": "after_other_signs",
@@ -180,6 +198,20 @@
     "evidence": [
       {
         "claim": "A Kolkata painting dated 1880–1890 depicts Kalki on a white horse with a raised sword; the museum identifies the mount as Devadatta.",
+        "source": "Berndt Museum of Anthropology, University of Western Australia, Expressions of India",
+        "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+        "date": "2020",
+        "event_date": {
+          "start": "1880",
+          "end": "1890",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+          "stated_as": "Kalki the Tenth and Last Incarnation of Vishnu 1880-1890, Kolkata, India."
+        }
+      },
+      {
+        "claim": "The Berndt Museum interprets a nineteenth-century painting through the account of Kalki overcoming wicked rulers; the object is evidence of the narrative’s reception, not of a battle or its aftermath.",
         "source": "Berndt Museum of Anthropology, University of Western Australia, Expressions of India",
         "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
         "date": "2020",
@@ -199,7 +231,111 @@
       "owner_signoff": null
     },
     "category": "figure",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "HIN-004",
+        "tradition": "HIN",
+        "title": "Kalki rides Devadatta carrying a sword",
+        "summary": "The Bhagavata Purana names Kalki’s swift horse Devadatta and describes him riding across the earth with a sword and displaying eight supernatural powers. The Kalki Purana identifies Shiva as the giver of the horse.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.19-20",
+            "text": "will mount His swift horse Devadatta and, sword in hand",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/19-20/"
+          },
+          {
+            "source_id": "web-hin",
+            "work": "Kalki Purana",
+            "locator": "3.28",
+            "text": "riding on the back of the horse given by Lord Siva.",
+            "verification": "matched",
+            "url": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42",
+            "corpus_locator": "https://www.explorehinduheritage.in/public/pdf/Kalki%20Purana/Kalki-Purana-english.pdf#page=42"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The ride follows Kalki’s appearance; surviving paintings document how artists depicted the rider and horse, not a journey by an independently identified Kalki.",
+        "evidence": [
+          {
+            "claim": "A Kolkata painting dated 1880–1890 depicts Kalki on a white horse with a raised sword; the museum identifies the mount as Devadatta.",
+            "source": "Berndt Museum of Anthropology, University of Western Australia, Expressions of India",
+            "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+            "date": "2020",
+            "event_date": {
+              "start": "1880",
+              "end": "1890",
+              "precision": "year",
+              "circa": false,
+              "from": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+              "stated_as": "Kalki the Tenth and Last Incarnation of Vishnu 1880-1890, Kolkata, India."
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "figure",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-017",
+        "tradition": "HIN",
+        "title": "A fragrant wind follows the defeat of false kings",
+        "summary": "The Bhagavata Purana says Kalki kills thieves posing as kings. Only afterward does a wind bearing the fragrance of the deity’s sandalwood paste purify the minds of people in towns and cities.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.19-20",
+            "text": "He will kill by the millions those thieves who have dared dress as kings.",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/19-20/"
+          },
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.21",
+            "text": "the breezes carrying the most sacred fragrance of the sandalwood paste",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/21/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/21/"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The text places the wind after Kalki’s defeat of the impostors; neither that campaign nor the purification attributed to the wind is independently documented.",
+        "evidence": [
+          {
+            "claim": "The Berndt Museum interprets a nineteenth-century painting through the account of Kalki overcoming wicked rulers; the object is evidence of the narrative’s reception, not of a battle or its aftermath.",
+            "source": "Berndt Museum of Anthropology, University of Western Australia, Expressions of India",
+            "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+            "date": "2020",
+            "event_date": {
+              "start": "1880",
+              "end": "1890",
+              "precision": "year",
+              "circa": false,
+              "from": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
+              "stated_as": "Kalki the Tenth and Last Incarnation of Vishnu 1880-1890, Kolkata, India."
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "HIN-005",
@@ -261,7 +397,7 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.12-16 · “The path of the Vedas will be completely forgotten in human society”",
+        "locator": "12.2.12-16",
         "text": "The path of the Vedas will be completely forgotten in human society",
         "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
@@ -275,6 +411,15 @@
         "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Bhagavata Purana",
+        "locator": "12.2.12-16",
+        "text": "the bodies of all creatures will be greatly reduced in size",
+        "verification": "matched",
+        "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/12-16/"
       }
     ],
     "status": "partial",
@@ -292,6 +437,20 @@
             "https://ich.unesco.org/doc/src/00010-EN.pdf#page=24"
           ]
         }
+      },
+      {
+        "claim": "Across 5,025 ecological time series from 1960 to 2020, decreases in body size were driven mainly by fish; the other groups showed more varied changes.",
+        "source": "Inês S. Martins and colleagues, Science",
+        "url": "https://doi.org/10.1126/science.adg6006",
+        "date": "2023",
+        "event_date": {
+          "start": "1960",
+          "end": "2020",
+          "precision": "year",
+          "circa": false,
+          "from": "https://doi.org/10.1126/science.adg6006",
+          "stated_as": "across 5025 assemblage time series spanning 1960 to 2020"
+        }
       }
     ],
     "review": {
@@ -300,7 +459,101 @@
       "owner_signoff": null
     },
     "category": "religious",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "HIN-006",
+        "tradition": "HIN",
+        "title": "Vedic practice and recitation disappear",
+        "summary": "The Bhagavata Purana says the Vedic path will be forgotten by the end of Kali Yuga. The Vishnu Purana describes a recognizable consequence: people no longer hear Vedic recitation or the calls used in offerings.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.12-16",
+            "text": "The path of the Vedas will be completely forgotten in human society",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/12-16/"
+          },
+          {
+            "source_id": "web-hin",
+            "work": "Vishnu Purana",
+            "locator": "6.1.58",
+            "text": "When Vedic recitation ceases",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "UNESCO documents the loss of many branches of recitation, but the surviving branches are direct evidence that transmission had not ceased.",
+        "evidence": [
+          {
+            "claim": "UNESCO reported that 13 of more than 1,000 Vedic recitation branches survived and described how children continued to learn their chanting techniques.",
+            "source": "UNESCO, Masterpieces of the Oral and Intangible Heritage of Humanity",
+            "url": "https://ich.unesco.org/doc/src/00010-EN.pdf#page=24",
+            "date": "2006",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://ich.unesco.org/doc/src/00010-EN.pdf#page=24"
+              ]
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-018",
+        "tradition": "HIN",
+        "title": "The bodies of all creatures become smaller",
+        "summary": "The Bhagavata Purana describes a marked reduction in the size of all creatures by the end of Kali Yuga, not merely a decline in the abundance of wildlife.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.12-16",
+            "text": "the bodies of all creatures will be greatly reduced in size",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/12-16/"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "Long-term observations show shrinking body sizes in some populations, especially fish, but not a uniform decrease across all groups.",
+        "evidence": [
+          {
+            "claim": "Across 5,025 ecological time series from 1960 to 2020, decreases in body size were driven mainly by fish; the other groups showed more varied changes.",
+            "source": "Inês S. Martins and colleagues, Science",
+            "url": "https://doi.org/10.1126/science.adg6006",
+            "date": "2023",
+            "event_date": {
+              "start": "1960",
+              "end": "2020",
+              "precision": "year",
+              "circa": false,
+              "from": "https://doi.org/10.1126/science.adg6006",
+              "stated_as": "across 5025 assemblage time series spanning 1960 to 2020"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "HIN-007",
@@ -426,7 +679,7 @@
       {
         "source_id": "web-hin",
         "work": "Bhagavata Purana",
-        "locator": "12.2.2 · “wealth alone will be considered the sign of a man’s good birth”",
+        "locator": "12.2.2",
         "text": "wealth alone will be considered the sign of a man’s good birth",
         "verification": "matched",
         "url": "https://vedabase.io/en/library/sb/12/2/2/",
@@ -435,11 +688,56 @@
       {
         "source_id": "web-hin",
         "work": "Vishnu Purana",
-        "locator": "4.24.17 · “Riches alone will confer nobility.”",
+        "locator": "4.24.17",
         "text": "Riches alone will confer nobility.",
         "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Bhagavata Purana",
+        "locator": "12.2.3",
+        "text": "success in business will depend on deceit.",
+        "verification": "matched",
+        "url": "https://vedabase.io/en/library/sb/12/2/3/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Vishnu Purana",
+        "locator": "4.24.17",
+        "text": "Falsehood will be the basis of trade",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Bhagavata Purana",
+        "locator": "12.2.3",
+        "text": "a man will be known as a brāhmaṇa just by his wearing a thread.",
+        "verification": "matched",
+        "url": "https://vedabase.io/en/library/sb/12/2/3/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Vishnu Purana",
+        "locator": "4.24.17",
+        "text": "the Brahmanical thread will constitute a Brahman",
+        "verification": "matched",
+        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+        "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Bhagavata Purana",
+        "locator": "12.2.2",
+        "text": "justice will be applied only on the basis of one’s power.",
+        "verification": "matched",
+        "url": "https://vedabase.io/en/library/sb/12/2/2/",
+        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/2/"
       }
     ],
     "status": "partial",
@@ -457,44 +755,7 @@
             "https://pubmed.ncbi.nlm.nih.gov/31819209/"
           ]
         }
-      }
-    ],
-    "review": {
-      "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-010",
-    "tradition": "HIN",
-    "title": "Commercial success depends on deceit",
-    "summary": "The Bhagavata Purana says success in business will depend on deception. The Vishnu Purana similarly describes falsehood as the basis of trade.",
-    "quotes": [
-      {
-        "source_id": "web-hin",
-        "work": "Bhagavata Purana",
-        "locator": "12.2.3 · “success in business will depend on deceit.”",
-        "text": "success in business will depend on deceit.",
-        "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/3/",
-        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
       },
-      {
-        "source_id": "web-hin",
-        "work": "Vishnu Purana",
-        "locator": "4.24.17 · “Falsehood will be the basis of trade”",
-        "text": "Falsehood will be the basis of trade",
-        "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
-        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
-      }
-    ],
-    "status": "partial",
-    "status_reason": "The Satyam case records deception used to make a business appear successful; it does not show that businesses generally need deception to succeed.",
-    "evidence": [
       {
         "claim": "The SEC reported a settlement over allegations that Satyam overstated revenue, income and cash balances by more than $1 billion over five years.",
         "source": "United States Securities and Exchange Commission",
@@ -508,44 +769,7 @@
           "circa": false,
           "from": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud"
         }
-      }
-    ],
-    "review": {
-      "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-011",
-    "tradition": "HIN",
-    "title": "A sacred thread alone identifies a Brahmin",
-    "summary": "Both Puranas say that wearing the sacred thread will be enough for a man to be regarded as a Brahmin. The sign is not the existence of the thread, but its acceptance as the sole qualification.",
-    "quotes": [
-      {
-        "source_id": "web-hin",
-        "work": "Bhagavata Purana",
-        "locator": "12.2.3 · “a man will be known as a brāhmaṇa just by his wearing a thread.”",
-        "text": "a man will be known as a brāhmaṇa just by his wearing a thread.",
-        "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/3/",
-        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
       },
-      {
-        "source_id": "web-hin",
-        "work": "Vishnu Purana",
-        "locator": "4.24.17 · “the Brahmanical thread will constitute a Brahman”",
-        "text": "the Brahmanical thread will constitute a Brahman",
-        "verification": "matched",
-        "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
-        "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
-      }
-    ],
-    "status": "partial",
-    "status_reason": "The thread has marked claims to social standing, but documented wearers also claimed non-Brahmin identities, and putting it on did not automatically secure recognition.",
-    "evidence": [
       {
         "claim": "Records from early twentieth-century Bihar describe Yadavs adopting the sacred thread as part of a claim to Kshatriya status and encountering opposition.",
         "source": "William R. Pinch, Peasants and Monks in British India, University of California Press",
@@ -558,6 +782,20 @@
           "from": "note",
           "stated_as": "Records from early twentieth-century Bihar describe Yadavs adopting the sacred thread"
         }
+      },
+      {
+        "claim": "In cases involving India’s government from 1999 to 2014, the prospect of a prestigious government appointment after retirement affected judicial decisions in the government’s favor.",
+        "source": "Madhav S. Aney, Shubhankar Dam and Giovanni Ko, Journal of Law and Economics",
+        "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
+        "date": "2021",
+        "event_date": {
+          "start": "1999",
+          "end": "2014",
+          "precision": "year",
+          "circa": false,
+          "from": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
+          "stated_as": "We construct a data set of Supreme Court of India cases involving the government for 1999–2014."
+        }
       }
     ],
     "review": {
@@ -565,8 +803,203 @@
       "claude_audit": null,
       "owner_signoff": null
     },
-    "category": "religious",
-    "verification": "matched"
+    "category": "social",
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "HIN-009",
+        "tradition": "HIN",
+        "title": "Wealth becomes the sole measure of personal worth",
+        "summary": "The Bhagavata and Vishnu Puranas say people will take wealth alone as evidence of noble birth or good character.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.2",
+            "text": "wealth alone will be considered the sign of a man’s good birth",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/2/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/2/"
+          },
+          {
+            "source_id": "web-hin",
+            "work": "Vishnu Purana",
+            "locator": "4.24.17",
+            "text": "Riches alone will confer nobility.",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "Experiments show that signs of wealth can influence judgments of competence, not that wealth alone determines judgments of ancestry or moral character.",
+        "evidence": [
+          {
+            "claim": "Participants rated the same face as more competent when it appeared above clothing that looked more expensive, even when instructed to ignore the clothing.",
+            "source": "DongWon Oh, Eldar Shafir and Alexander Todorov, Nature Human Behaviour",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31819209/",
+            "date": "2019-12-09",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://pubmed.ncbi.nlm.nih.gov/31819209/"
+              ]
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-010",
+        "tradition": "HIN",
+        "title": "Commercial success depends on deceit",
+        "summary": "The Bhagavata Purana says success in business will depend on deception. The Vishnu Purana similarly describes falsehood as the basis of trade.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.3",
+            "text": "success in business will depend on deceit.",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/3/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
+          },
+          {
+            "source_id": "web-hin",
+            "work": "Vishnu Purana",
+            "locator": "4.24.17",
+            "text": "Falsehood will be the basis of trade",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book04.xhtml"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "The Satyam case records deception used to make a business appear successful; it does not show that businesses generally need deception to succeed.",
+        "evidence": [
+          {
+            "claim": "The SEC reported a settlement over allegations that Satyam overstated revenue, income and cash balances by more than $1 billion over five years.",
+            "source": "United States Securities and Exchange Commission",
+            "url": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud",
+            "date": "2011-04-05",
+            "event_date": {
+              "start": "2009-01",
+              "precision": "month",
+              "label": "the fraud came to light",
+              "stated_as": "shortly after the fraud came to light in January 2009",
+              "circa": false,
+              "from": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "moral",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-011",
+        "tradition": "HIN",
+        "title": "A sacred thread alone identifies a Brahmin",
+        "summary": "Both Puranas say that wearing the sacred thread will be enough for a man to be regarded as a Brahmin. The sign is not the existence of the thread, but its acceptance as the sole qualification.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.3",
+            "text": "a man will be known as a brāhmaṇa just by his wearing a thread.",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/3/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/3/"
+          },
+          {
+            "source_id": "web-hin",
+            "work": "Vishnu Purana",
+            "locator": "4.24.17",
+            "text": "the Brahmanical thread will constitute a Brahman",
+            "verification": "matched",
+            "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html",
+            "corpus_locator": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc116021.html"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "The thread has marked claims to social standing, but documented wearers also claimed non-Brahmin identities, and putting it on did not automatically secure recognition.",
+        "evidence": [
+          {
+            "claim": "Records from early twentieth-century Bihar describe Yadavs adopting the sacred thread as part of a claim to Kshatriya status and encountering opposition.",
+            "source": "William R. Pinch, Peasants and Monks in British India, University of California Press",
+            "url": "https://publishing.cdlib.org/ucpressebooks/public/book/peasants-and-monks-in-british-india.html",
+            "date": "1996",
+            "event_date": {
+              "start": "1910",
+              "precision": "century",
+              "circa": false,
+              "from": "note",
+              "stated_as": "Records from early twentieth-century Bihar describe Yadavs adopting the sacred thread"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-016",
+        "tradition": "HIN",
+        "title": "Power alone determines justice",
+        "summary": "The Bhagavata Purana says a person’s power, rather than an independent standard, will determine how the law is applied.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Bhagavata Purana",
+            "locator": "12.2.2",
+            "text": "justice will be applied only on the basis of one’s power.",
+            "verification": "matched",
+            "url": "https://vedabase.io/en/library/sb/12/2/2/",
+            "corpus_locator": "https://vedabase.io/en/library/sb/12/2/2/"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "A study of Indian Supreme Court cases found evidence of government influence on some decisions, not that power was the only determinant of justice.",
+        "evidence": [
+          {
+            "claim": "In cases involving India’s government from 1999 to 2014, the prospect of a prestigious government appointment after retirement affected judicial decisions in the government’s favor.",
+            "source": "Madhav S. Aney, Shubhankar Dam and Giovanni Ko, Journal of Law and Economics",
+            "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
+            "date": "2021",
+            "event_date": {
+              "start": "1999",
+              "end": "2014",
+              "precision": "year",
+              "circa": false,
+              "from": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
+              "stated_as": "We construct a data set of Supreme Court of India cases involving the government for 1999–2014."
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "HIN-012",
@@ -786,141 +1219,6 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-016",
-    "tradition": "HIN",
-    "title": "Power alone determines justice",
-    "summary": "The Bhagavata Purana says a person’s power, rather than an independent standard, will determine how the law is applied.",
-    "quotes": [
-      {
-        "source_id": "web-hin",
-        "work": "Bhagavata Purana",
-        "locator": "12.2.2 · “justice will be applied only on the basis of one’s power.”",
-        "text": "justice will be applied only on the basis of one’s power.",
-        "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/2/",
-        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/2/"
-      }
-    ],
-    "status": "partial",
-    "status_reason": "A study of Indian Supreme Court cases found evidence of government influence on some decisions, not that power was the only determinant of justice.",
-    "evidence": [
-      {
-        "claim": "In cases involving India’s government from 1999 to 2014, the prospect of a prestigious government appointment after retirement affected judicial decisions in the government’s favor.",
-        "source": "Madhav S. Aney, Shubhankar Dam and Giovanni Ko, Journal of Law and Economics",
-        "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
-        "date": "2021",
-        "event_date": {
-          "start": "1999",
-          "end": "2014",
-          "precision": "year",
-          "circa": false,
-          "from": "https://www.journals.uchicago.edu/doi/abs/10.1086/713728",
-          "stated_as": "We construct a data set of Supreme Court of India cases involving the government for 1999–2014."
-        }
-      }
-    ],
-    "review": {
-      "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-017",
-    "tradition": "HIN",
-    "title": "A fragrant wind follows the defeat of false kings",
-    "summary": "The Bhagavata Purana says Kalki kills thieves posing as kings. Only afterward does a wind bearing the fragrance of the deity’s sandalwood paste purify the minds of people in towns and cities.",
-    "quotes": [
-      {
-        "source_id": "web-hin",
-        "work": "Bhagavata Purana",
-        "locator": "12.2.19-20 · “He will kill by the millions those thieves who have dared dress as kings.”",
-        "text": "He will kill by the millions those thieves who have dared dress as kings.",
-        "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
-        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/19-20/"
-      },
-      {
-        "source_id": "web-hin",
-        "work": "Bhagavata Purana",
-        "locator": "12.2.21",
-        "text": "the breezes carrying the most sacred fragrance of the sandalwood paste",
-        "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/21/",
-        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/21/"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The text places the wind after Kalki’s defeat of the impostors; neither that campaign nor the purification attributed to the wind is independently documented.",
-    "evidence": [
-      {
-        "claim": "The Berndt Museum interprets a nineteenth-century painting through the account of Kalki overcoming wicked rulers; the object is evidence of the narrative’s reception, not of a battle or its aftermath.",
-        "source": "Berndt Museum of Anthropology, University of Western Australia, Expressions of India",
-        "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
-        "date": "2020",
-        "event_date": {
-          "start": "1880",
-          "end": "1890",
-          "precision": "year",
-          "circa": false,
-          "from": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf#page=48",
-          "stated_as": "Kalki the Tenth and Last Incarnation of Vishnu 1880-1890, Kolkata, India."
-        }
-      }
-    ],
-    "review": {
-      "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-018",
-    "tradition": "HIN",
-    "title": "The bodies of all creatures become smaller",
-    "summary": "The Bhagavata Purana describes a marked reduction in the size of all creatures by the end of Kali Yuga, not merely a decline in the abundance of wildlife.",
-    "quotes": [
-      {
-        "source_id": "web-hin",
-        "work": "Bhagavata Purana",
-        "locator": "12.2.12-16 · “the bodies of all creatures will be greatly reduced in size”",
-        "text": "the bodies of all creatures will be greatly reduced in size",
-        "verification": "matched",
-        "url": "https://vedabase.io/en/library/sb/12/2/12-16/",
-        "corpus_locator": "https://vedabase.io/en/library/sb/12/2/12-16/"
-      }
-    ],
-    "status": "partial",
-    "status_reason": "Long-term observations show shrinking body sizes in some populations, especially fish, but not a uniform decrease across all groups.",
-    "evidence": [
-      {
-        "claim": "Across 5,025 ecological time series from 1960 to 2020, decreases in body size were driven mainly by fish; the other groups showed more varied changes.",
-        "source": "Inês S. Martins and colleagues, Science",
-        "url": "https://doi.org/10.1126/science.adg6006",
-        "date": "2023",
-        "event_date": {
-          "start": "1960",
-          "end": "2020",
-          "precision": "year",
-          "circa": false,
-          "from": "https://doi.org/10.1126/science.adg6006",
-          "stated_as": "across 5025 assemblage time series spanning 1960 to 2020"
-        }
-      }
-    ],
-    "review": {
-      "research_run": "resp_0789532ecb34572a006b1de2c09df087d184792bee8e8ae8cc",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
     "verification": "matched"
   },
   {
@@ -1258,8 +1556,17 @@
       {
         "source_id": "web-hin",
         "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
-        "locator": "6.1.52 · “Most clothes will be made of flax”",
+        "locator": "6.1.52",
         "text": "Most clothes will be made of flax",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+        "locator": "6.1.52",
+        "text": "most trees will be śamīs",
         "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
@@ -1274,34 +1581,63 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-031",
-    "tradition": "HIN",
-    "title": "Most trees are śamīs",
-    "summary": "In a separate clause of its description of Kali, the Viṣṇu Purāṇa predicts that śamīs will account for most trees.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-hin",
-        "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
-        "locator": "6.1.52 · “most trees will be śamīs”",
-        "text": "most trees will be śamīs",
-        "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
-        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "id": "HIN-030",
+        "tradition": "HIN",
+        "title": "Most clothing is made of flax",
+        "summary": "The Viṣṇu Purāṇa predicts a specific feature of everyday life in Kali: flax will be the material used for most clothes.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+            "locator": "6.1.52",
+            "text": "Most clothes will be made of flax",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence contains no clothing inventory or production figures showing that most garments are made of flax.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-031",
+        "tradition": "HIN",
+        "title": "Most trees are śamīs",
+        "summary": "In a separate clause of its description of Kali, the Viṣṇu Purāṇa predicts that śamīs will account for most trees.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Viṣṇu Purāṇa, translated by McComas Taylor (ANU Press, 2021)",
+            "locator": "6.1.52",
+            "text": "most trees will be śamīs",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No tree census in the supplied evidence establishes the predominance described in the verse.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
       }
-    ],
-    "status": "not_observed",
-    "status_reason": "No tree census in the supplied evidence establishes the predominance described in the verse.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_070dc71acfe76db6006b1df75b986887d1826f46e1119cd8dd",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
+    ]
   },
   {
     "id": "HIN-032",
@@ -2094,8 +2430,17 @@
       {
         "source_id": "web-hin",
         "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
-        "locator": "6.1.33 · “Ascetics in the forests will take the food of villagers”",
+        "locator": "6.1.33",
         "text": "Ascetics in the forests will take the food of villagers",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      },
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.1.33",
+        "text": "mendicants will be bound by bonds of sentiment to family and friends.",
         "verification": "matched",
         "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
         "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
@@ -2110,34 +2455,63 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "HIN-058",
-    "tradition": "HIN",
-    "title": "Mendicants remain emotionally attached to family and friends",
-    "summary": "The Viṣṇu Purāṇa describes affection as a bond that still ties mendicants to relatives and friends in Kali; it does not say that they return to live with them.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-hin",
-        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
-        "locator": "6.1.33 · “mendicants will be bound by bonds of sentiment to family and friends.”",
-        "text": "mendicants will be bound by bonds of sentiment to family and friends.",
-        "verification": "matched",
-        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
-        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+        "id": "HIN-057",
+        "tradition": "HIN",
+        "title": "Forest ascetics take villagers’ food",
+        "summary": "In its description of Kali, the Viṣṇu Purāṇa identifies villagers as the source of food taken by forest ascetics. It does not say whether the villagers give the food willingly.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+            "locator": "6.1.33",
+            "text": "Ascetics in the forests will take the food of villagers",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No supplied independent source records forest ascetics taking villagers’ food.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
+      {
+        "id": "HIN-058",
+        "tradition": "HIN",
+        "title": "Mendicants remain emotionally attached to family and friends",
+        "summary": "The Viṣṇu Purāṇa describes affection as a bond that still ties mendicants to relatives and friends in Kali; it does not say that they return to live with them.",
+        "quotes": [
+          {
+            "source_id": "web-hin",
+            "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+            "locator": "6.1.33",
+            "text": "mendicants will be bound by bonds of sentiment to family and friends.",
+            "verification": "matched",
+            "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+            "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence contains no independent account of mendicants describing such attachments to family and friends.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
       }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence contains no independent account of mendicants describing such attachments to family and friends.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d65dbe6df1bcd0d006b1e07be276c87d190f6d2c46763a284",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "social",
-    "verification": "matched"
+    ]
   },
   {
     "id": "HIN-059",

@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-13T02:36:51Z",
-  "total": 329,
+  "checked_at": "2026-12-13T03:03:34Z",
+  "total": 432,
   "counts": {
-    "ok": 275,
+    "ok": 379,
     "redirected": 20,
     "blocked": 33,
-    "dead": 1
+    "dead": 0
   },
   "suspect": 0,
   "classes": {
@@ -21,7 +21,29 @@
         "passage"
       ],
       "used_by": [
-        "BUD-008 quotes[0]"
+        "BUD-008 quotes[0]",
+        "BUD-025 quotes[0]",
+        "BUD-029 quotes[0]",
+        "BUD-030 quotes[0]",
+        "BUD-031 quotes[0]",
+        "BUD-031 quotes[1]",
+        "BUD-032 quotes[0]",
+        "BUD-033 quotes[0]",
+        "BUD-034 quotes[0]",
+        "BUD-034 quotes[1]",
+        "BUD-036 quotes[0]",
+        "BUD-037 quotes[0]",
+        "BUD-038 quotes[0]",
+        "BUD-039 quotes[0]",
+        "BUD-045 quotes[0]",
+        "BUD-046 quotes[0]",
+        "BUD-046 quotes[1]",
+        "BUD-047 quotes[0]",
+        "BUD-048 quotes[0]",
+        "BUD-048 quotes[1]",
+        "BUD-049 quotes[0]",
+        "BUD-049 quotes[1]",
+        "BUD-050 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -45,7 +67,9 @@
         "evidence"
       ],
       "used_by": [
-        "HIN-005 evidence[0]"
+        "HIN-005 evidence[0]",
+        "HIN-045 evidence[0]",
+        "HIN-047 evidence[0]"
       ],
       "status": 403,
       "class": "blocked",
@@ -125,8 +149,50 @@
       ],
       "used_by": [
         "ISL-SHI-002 quotes[1]",
+        "ISL-SHI-002 quotes[3]",
+        "ISL-SHI-002 quotes[4]",
+        "ISL-SHI-021 quotes[0]",
+        "ISL-SHI-041 quotes[0]",
         "ISL-SHI-003 quotes[0]",
-        "ISL-SHI-004 quotes[0]"
+        "ISL-SHI-004 quotes[0]",
+        "ISL-SHI-019 quotes[0]",
+        "ISL-SHI-019 quotes[1]",
+        "ISL-SHI-019 quotes[2]",
+        "ISL-SHI-019 quotes[3]",
+        "ISL-SHI-019 quotes[4]",
+        "ISL-SHI-029 quotes[0]",
+        "ISL-SHI-048 quotes[0]",
+        "ISL-SHI-049 quotes[0]",
+        "ISL-SHI-020 quotes[0]",
+        "ISL-SHI-020 quotes[1]",
+        "ISL-SHI-022 quotes[0]",
+        "ISL-SHI-023 quotes[0]",
+        "ISL-SHI-023 quotes[1]",
+        "ISL-SHI-024 quotes[0]",
+        "ISL-SHI-030 quotes[0]",
+        "ISL-SHI-031 quotes[0]",
+        "ISL-SHI-032 quotes[0]",
+        "ISL-SHI-033 quotes[0]",
+        "ISL-SHI-034 quotes[0]",
+        "ISL-SHI-035 quotes[0]",
+        "ISL-SHI-035 quotes[1]",
+        "ISL-SHI-035 quotes[2]",
+        "ISL-SHI-035 quotes[3]",
+        "ISL-SHI-036 quotes[0]",
+        "ISL-SHI-037 quotes[0]",
+        "ISL-SHI-038 quotes[0]",
+        "ISL-SHI-039 quotes[0]",
+        "ISL-SHI-040 quotes[0]",
+        "ISL-SHI-042 quotes[0]",
+        "ISL-SHI-042 quotes[1]",
+        "ISL-SHI-043 quotes[0]",
+        "ISL-SHI-044 quotes[0]",
+        "ISL-SHI-044 quotes[1]",
+        "ISL-SHI-045 quotes[0]",
+        "ISL-SHI-046 quotes[0]",
+        "ISL-SHI-047 quotes[0]",
+        "ISL-SHI-055 quotes[0]",
+        "ISL-SHI-078 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -139,7 +205,15 @@
         "passage"
       ],
       "used_by": [
-        "ISL-SHI-001 quotes[1]"
+        "ISL-SHI-001 quotes[1]",
+        "ISL-SHI-025 quotes[0]",
+        "ISL-SHI-025 quotes[1]",
+        "ISL-SHI-025 quotes[2]",
+        "ISL-SHI-026 quotes[0]",
+        "ISL-SHI-027 quotes[0]",
+        "ISL-SHI-028 quotes[0]",
+        "ISL-SHI-050 quotes[0]",
+        "ISL-SHI-051 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -315,16 +389,107 @@
       ]
     },
     {
-      "url": "https://doi.org/10.1017/9783959940931.005",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_23.djvu?page=326",
       "kinds": [
-        "evidence"
+        "passage"
       ],
       "used_by": [
-        "ISL-SUN-019 evidence[0]"
+        "ZOR-022 quotes[0]"
       ],
-      "status": 404,
-      "class": "dead",
-      "dead": true
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=201",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-020 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=203",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-012 quotes[1]",
+        "ZOR-024 quotes[0]",
+        "ZOR-020 quotes[1]",
+        "ZOR-023 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=204",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-012 quotes[2]",
+        "ZOR-012 quotes[3]",
+        "ZOR-024 quotes[1]",
+        "ZOR-024 quotes[2]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=205",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-021 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=206",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-025 quotes[0]",
+        "ZOR-026 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=207",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-027 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Books_of_the_East_-_Volume_5.djvu?page=209",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ZOR-028 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
     },
     {
       "url": "https://doi.org/10.1017/CHOL9780521772488.042",
@@ -559,6 +724,7 @@
         "evidence"
       ],
       "used_by": [
+        "HIN-006 evidence[1]",
         "HIN-018 evidence[0]"
       ],
       "status": 403,
@@ -620,6 +786,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SUN-010 evidence[1]",
         "ISL-SUN-011 evidence[0]"
       ],
       "status": 202,
@@ -677,7 +844,8 @@
         "evidence"
       ],
       "used_by": [
-        "HIN-008 evidence[0]"
+        "HIN-008 evidence[0]",
+        "HIN-060 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -721,13 +889,97 @@
       "dead": false
     },
     {
+      "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/abudawud.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-045 quotes[0]",
+        "ISL-SUN-059 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/bukhari.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-053 quotes[0]",
+        "ISL-SUN-056 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/ibnmajah.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-040 quotes[0]",
+        "ISL-SUN-040 quotes[1]",
+        "ISL-SUN-040 quotes[2]",
+        "ISL-SUN-041 quotes[0]",
+        "ISL-SUN-042 quotes[0]",
+        "ISL-SUN-047 quotes[0]",
+        "ISL-SUN-049 quotes[0]",
+        "ISL-SUN-057 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/muslim.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-039 quotes[0]",
+        "ISL-SUN-043 quotes[0]",
+        "ISL-SUN-044 quotes[0]",
+        "ISL-SUN-046 quotes[0]",
+        "ISL-SUN-051 quotes[1]",
+        "ISL-SUN-052 quotes[0]",
+        "ISL-SUN-053 quotes[1]",
+        "ISL-SUN-058 quotes[0]",
+        "ISL-SUN-060 quotes[0]",
+        "ISL-SUN-061 quotes[0]",
+        "ISL-SUN-062 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/nasai.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-054 quotes[0]",
+        "ISL-SUN-054 quotes[1]",
+        "ISL-SUN-055 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://github.com/AhmedBaset/hadith-json/blob/70b83d6d21995bb32f8d7271cd75501be5a922a7/db/by_book/the_9_books/tirmidhi.json",
       "kinds": [
         "passage"
       ],
       "used_by": [
         "ISL-SUN-031 quotes[0]",
-        "ISL-SUN-032 quotes[0]"
+        "ISL-SUN-031 quotes[1]",
+        "ISL-SUN-032 quotes[0]",
+        "ISL-SUN-048 quotes[0]",
+        "ISL-SUN-050 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -748,11 +1000,27 @@
       "dead": false
     },
     {
+      "url": "https://github.com/risan/quran-json/blob/6523a9ad3b73bb7e8cb3a9cdf0ea774b8bab3123/data/quranenc/english_saheeh.json",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SUN-051 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
       "kinds": [
         "passage"
       ],
       "used_by": [
+        "CHR-012 quotes[2]",
+        "CHR-012 quotes[3]",
+        "CHR-041 quotes[0]",
+        "CHR-041 quotes[1]",
         "CHR-029 quotes[0]",
         "CHR-030 quotes[0]",
         "CHR-030 quotes[1]",
@@ -761,7 +1029,32 @@
         "CHR-033 quotes[0]",
         "CHR-033 quotes[1]",
         "CHR-034 quotes[0]",
-        "CHR-034 quotes[1]"
+        "CHR-034 quotes[1]",
+        "CHR-035 quotes[0]",
+        "CHR-036 quotes[0]",
+        "CHR-037 quotes[0]",
+        "CHR-038 quotes[0]",
+        "CHR-038 quotes[1]",
+        "CHR-039 quotes[0]",
+        "CHR-040 quotes[0]",
+        "CHR-042 quotes[0]",
+        "CHR-042 quotes[1]",
+        "CHR-043 quotes[0]",
+        "CHR-044 quotes[0]",
+        "CHR-045 quotes[0]",
+        "CHR-046 quotes[0]",
+        "CHR-047 quotes[0]",
+        "CHR-048 quotes[0]",
+        "CHR-049 quotes[0]",
+        "CHR-050 quotes[0]",
+        "CHR-051 quotes[0]",
+        "CHR-051 quotes[1]",
+        "CHR-052 quotes[0]",
+        "CHR-052 quotes[1]",
+        "CHR-053 quotes[0]",
+        "CHR-054 quotes[0]",
+        "CHR-055 quotes[0]",
+        "CHR-056 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -774,6 +1067,7 @@
       ],
       "used_by": [
         "BUD-020 quotes[0]",
+        "BUD-020 quotes[1]",
         "BUD-021 quotes[0]",
         "BUD-022 quotes[0]",
         "BUD-023 quotes[0]",
@@ -899,6 +1193,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SUN-021 evidence[1]",
         "ISL-SUN-022 evidence[0]"
       ],
       "status": 200,
@@ -911,6 +1206,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SUN-003 evidence[2]",
         "ISL-SUN-006 evidence[1]"
       ],
       "status": 200,
@@ -964,6 +1260,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SHI-001 evidence[3]",
         "ISL-SHI-005 evidence[2]"
       ],
       "status": 200,
@@ -988,7 +1285,9 @@
         "passage"
       ],
       "used_by": [
-        "JUD-004 quotes[0]"
+        "JUD-004 quotes[0]",
+        "JUD-034 quotes[0]",
+        "JUD-041 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1001,7 +1300,8 @@
       ],
       "used_by": [
         "JUD-005 quotes[0]",
-        "JUD-013 quotes[0]"
+        "JUD-013 quotes[0]",
+        "JUD-033 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1037,7 +1337,8 @@
         "passage"
       ],
       "used_by": [
-        "JUD-003 quotes[0]"
+        "JUD-003 quotes[0]",
+        "JUD-056 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1049,7 +1350,11 @@
         "passage"
       ],
       "used_by": [
-        "JUD-010 quotes[0]"
+        "JUD-010 quotes[0]",
+        "JUD-028 quotes[0]",
+        "JUD-028 quotes[1]",
+        "JUD-028 quotes[2]",
+        "JUD-029 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1061,7 +1366,8 @@
         "passage"
       ],
       "used_by": [
-        "JUD-010 quotes[1]"
+        "JUD-010 quotes[1]",
+        "JUD-065 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1073,7 +1379,8 @@
         "passage"
       ],
       "used_by": [
-        "JUD-017 quotes[0]"
+        "JUD-017 quotes[0]",
+        "JUD-024 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1085,7 +1392,11 @@
         "passage"
       ],
       "used_by": [
-        "JUD-012 quotes[0]"
+        "JUD-012 quotes[0]",
+        "JUD-025 quotes[0]",
+        "JUD-025 quotes[1]",
+        "JUD-026 quotes[0]",
+        "JUD-027 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1097,7 +1408,8 @@
         "passage"
       ],
       "used_by": [
-        "JUD-004 quotes[1]"
+        "JUD-004 quotes[1]",
+        "JUD-034 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -1109,7 +1421,13 @@
         "passage"
       ],
       "used_by": [
-        "JUD-018 quotes[0]"
+        "JUD-018 quotes[0]",
+        "JUD-030 quotes[0]",
+        "JUD-031 quotes[0]",
+        "JUD-032 quotes[0]",
+        "JUD-044 quotes[0]",
+        "JUD-045 quotes[0]",
+        "JUD-067 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1134,7 +1452,8 @@
       ],
       "used_by": [
         "JUD-011 quotes[0]",
-        "JUD-020 quotes[1]"
+        "JUD-020 quotes[1]",
+        "JUD-062 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1146,6 +1465,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SHI-001 evidence[2]",
         "ISL-SHI-005 evidence[1]"
       ],
       "status": 200,
@@ -1208,7 +1528,8 @@
       ],
       "used_by": [
         "CHR-024 evidence[0]",
-        "CHR-026 evidence[0]"
+        "CHR-026 evidence[0]",
+        "CHR-043 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1307,8 +1628,18 @@
       "used_by": [
         "HIN-008 quotes[1]",
         "HIN-009 quotes[1]",
+        "HIN-009 quotes[3]",
         "HIN-010 quotes[1]",
-        "HIN-013 quotes[1]"
+        "HIN-013 quotes[1]",
+        "HIN-021 quotes[0]",
+        "HIN-022 quotes[0]",
+        "HIN-023 quotes[0]",
+        "HIN-024 quotes[0]",
+        "HIN-033 quotes[0]",
+        "HIN-034 quotes[0]",
+        "HIN-035 quotes[0]",
+        "HIN-046 quotes[0]",
+        "HIN-054 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1324,7 +1655,49 @@
         "HIN-006 quotes[1]",
         "HIN-007 quotes[1]",
         "HIN-012 quotes[1]",
-        "HIN-020 quotes[0]"
+        "HIN-020 quotes[0]",
+        "HIN-025 quotes[0]",
+        "HIN-026 quotes[0]",
+        "HIN-027 quotes[0]",
+        "HIN-028 quotes[0]",
+        "HIN-029 quotes[0]",
+        "HIN-030 quotes[0]",
+        "HIN-030 quotes[1]",
+        "HIN-031 quotes[0]",
+        "HIN-032 quotes[0]",
+        "HIN-036 quotes[0]",
+        "HIN-037 quotes[0]",
+        "HIN-038 quotes[0]",
+        "HIN-039 quotes[0]",
+        "HIN-040 quotes[0]",
+        "HIN-041 quotes[0]",
+        "HIN-042 quotes[0]",
+        "HIN-043 quotes[0]",
+        "HIN-044 quotes[0]",
+        "HIN-045 quotes[0]",
+        "HIN-047 quotes[0]",
+        "HIN-047 quotes[1]",
+        "HIN-048 quotes[0]",
+        "HIN-048 quotes[1]",
+        "HIN-048 quotes[2]",
+        "HIN-049 quotes[0]",
+        "HIN-049 quotes[1]",
+        "HIN-050 quotes[0]",
+        "HIN-050 quotes[1]",
+        "HIN-050 quotes[2]",
+        "HIN-051 quotes[0]",
+        "HIN-051 quotes[1]",
+        "HIN-052 quotes[0]",
+        "HIN-052 quotes[1]",
+        "HIN-052 quotes[2]",
+        "HIN-053 quotes[0]",
+        "HIN-055 quotes[0]",
+        "HIN-056 quotes[0]",
+        "HIN-057 quotes[0]",
+        "HIN-057 quotes[1]",
+        "HIN-058 quotes[0]",
+        "HIN-059 quotes[0]",
+        "HIN-060 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1360,6 +1733,7 @@
         "evidence"
       ],
       "used_by": [
+        "HIN-009 evidence[2]",
         "HIN-011 evidence[0]"
       ],
       "status": 200,
@@ -1522,7 +1896,8 @@
       ],
       "used_by": [
         "BUD-019 quotes[0]",
-        "BUD-019 quotes[1]"
+        "BUD-019 quotes[1]",
+        "BUD-043 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -1635,6 +2010,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SUN-018 evidence[2]",
         "ISL-SUN-020 evidence[0]"
       ],
       "status": 200,
@@ -1648,6 +2024,8 @@
       ],
       "used_by": [
         "ISL-SUN-033 quotes[0]",
+        "ISL-SUN-033 quotes[1]",
+        "ISL-SUN-033 quotes[2]",
         "ISL-SUN-034 quotes[0]",
         "ISL-SUN-035 quotes[0]"
       ],
@@ -1714,6 +2092,8 @@
         "passage"
       ],
       "used_by": [
+        "ISL-SUN-003 quotes[5]",
+        "ISL-SUN-003 quotes[7]",
         "ISL-SUN-014 quotes[1]",
         "ISL-SUN-015 quotes[1]"
       ],
@@ -1729,6 +2109,7 @@
       ],
       "used_by": [
         "ISL-SUN-029 quotes[0]",
+        "ISL-SUN-029 quotes[1]",
         "ISL-SUN-030 quotes[0]"
       ],
       "status": 200,
@@ -1769,6 +2150,8 @@
       ],
       "used_by": [
         "ISL-SUN-018 quotes[0]",
+        "ISL-SUN-018 quotes[1]",
+        "ISL-SUN-018 quotes[2]",
         "ISL-SUN-019 quotes[0]",
         "ISL-SUN-020 quotes[0]"
       ],
@@ -1836,6 +2219,7 @@
       ],
       "used_by": [
         "ISL-SUN-010 quotes[0]",
+        "ISL-SUN-010 quotes[2]",
         "ISL-SUN-011 quotes[0]"
       ],
       "status": 200,
@@ -1876,6 +2260,7 @@
       ],
       "used_by": [
         "ISL-SUN-007 quotes[0]",
+        "ISL-SUN-007 quotes[2]",
         "ISL-SUN-023 quotes[0]"
       ],
       "status": 200,
@@ -1889,6 +2274,7 @@
         "passage"
       ],
       "used_by": [
+        "ISL-SUN-003 quotes[2]",
         "ISL-SUN-006 quotes[0]"
       ],
       "status": 200,
@@ -1903,6 +2289,7 @@
       ],
       "used_by": [
         "ISL-SUN-021 quotes[0]",
+        "ISL-SUN-021 quotes[1]",
         "ISL-SUN-022 quotes[0]"
       ],
       "status": 200,
@@ -1917,6 +2304,7 @@
       ],
       "used_by": [
         "ISL-SUN-027 quotes[0]",
+        "ISL-SUN-027 quotes[1]",
         "ISL-SUN-028 quotes[0]"
       ],
       "status": 200,
@@ -1982,6 +2370,8 @@
         "passage"
       ],
       "used_by": [
+        "ISL-SUN-003 quotes[3]",
+        "ISL-SUN-003 quotes[6]",
         "ISL-SUN-006 quotes[1]",
         "ISL-SUN-015 quotes[0]"
       ],
@@ -1997,6 +2387,7 @@
       ],
       "used_by": [
         "ISL-SUN-003 quotes[1]",
+        "ISL-SUN-003 quotes[4]",
         "ISL-SUN-014 quotes[0]"
       ],
       "status": 200,
@@ -2037,6 +2428,7 @@
       ],
       "used_by": [
         "ISL-SUN-002 quotes[1]",
+        "ISL-SUN-002 quotes[2]",
         "ISL-SUN-009 quotes[0]"
       ],
       "status": 200,
@@ -2064,6 +2456,7 @@
       ],
       "used_by": [
         "ISL-SUN-010 quotes[1]",
+        "ISL-SUN-010 quotes[3]",
         "ISL-SUN-011 quotes[1]"
       ],
       "status": 200,
@@ -2090,12 +2483,61 @@
         "passage"
       ],
       "used_by": [
+        "ISL-SUN-002 quotes[3]",
         "ISL-SUN-009 quotes[1]"
       ],
       "status": 200,
       "class": "ok",
       "dead": false,
       "note": "checked with curl; Python's client got HTTP 403"
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#12.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-042 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#13.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-042 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#17.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-027 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#17.13",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-028 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
     },
     {
       "url": "https://suttacentral.net/dn26/en/sujato#19.3",
@@ -2146,11 +2588,108 @@
       "dead": false
     },
     {
+      "url": "https://suttacentral.net/dn26/en/sujato#26.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-035 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#3.14",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-044 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#3.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-041 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#3.5",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-044 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#3.9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-041 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#5.14",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-040 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#9.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-026 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://suttacentral.net/dn26/en/sujato#9.8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "BUD-026 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://svs.gsfc.nasa.gov/4710/",
       "kinds": [
         "evidence"
       ],
       "used_by": [
+        "ISL-SUN-003 evidence[3]",
         "ISL-SUN-014 evidence[0]"
       ],
       "status": 200,
@@ -2208,6 +2747,18 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/1/4/37/3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-058 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://thaqalayn.com/hadith/1/4/80/19",
       "kinds": [
         "passage"
@@ -2232,11 +2783,180 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/1/4/83/2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-070 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/1/4/83/3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-070 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/10/46",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-075 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/12/19",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-080 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/13/21",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-077 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/13/25",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-081 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/14/5",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-073 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/14/62",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-065 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/14/7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-054 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/22/2/17/4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-079 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/28/9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-057 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/35/8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-052 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/46/6",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-069 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/11",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-071 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://thaqalayn.com/hadith/27/1/51/18",
       "kinds": [
         "passage"
       ],
       "used_by": [
+        "ISL-SHI-001 quotes[3]",
         "ISL-SHI-005 quotes[1]"
       ],
       "status": 200,
@@ -2256,12 +2976,144 @@
       "dead": false
     },
     {
+      "url": "https://thaqalayn.com/hadith/27/1/51/28",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-053 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/31",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-076 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-061 quotes[0]",
+        "ISL-SHI-061 quotes[1]",
+        "ISL-SHI-061 quotes[2]",
+        "ISL-SHI-061 quotes[3]",
+        "ISL-SHI-062 quotes[0]",
+        "ISL-SHI-063 quotes[0]",
+        "ISL-SHI-064 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/51/42",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-082 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/52/14",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-059 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/27/1/52/2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-056 quotes[0]",
+        "ISL-SHI-056 quotes[2]",
+        "ISL-SHI-060 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/31/16",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-066 quotes[0]",
+        "ISL-SHI-066 quotes[1]",
+        "ISL-SHI-066 quotes[2]",
+        "ISL-SHI-067 quotes[0]",
+        "ISL-SHI-068 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/31/31",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-056 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/39/2/54/3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-073 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://thaqalayn.com/hadith/39/2/54/8",
       "kinds": [
         "passage"
       ],
       "used_by": [
         "ISL-SHI-003 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/8/1/254/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-072 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -2286,7 +3138,20 @@
       ],
       "used_by": [
         "ISL-SHI-002 quotes[0]",
+        "ISL-SHI-002 quotes[2]",
         "ISL-SHI-008 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://thaqalayn.com/hadith/8/1/379/1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "ISL-SHI-074 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -2299,6 +3164,7 @@
       ],
       "used_by": [
         "ISL-SHI-001 quotes[0]",
+        "ISL-SHI-001 quotes[2]",
         "ISL-SHI-005 quotes[0]"
       ],
       "status": 200,
@@ -2409,6 +3275,7 @@
       ],
       "used_by": [
         "HIN-006 quotes[0]",
+        "HIN-006 quotes[2]",
         "HIN-018 quotes[0]"
       ],
       "status": 200,
@@ -2434,6 +3301,7 @@
       ],
       "used_by": [
         "HIN-004 quotes[0]",
+        "HIN-004 quotes[2]",
         "HIN-017 quotes[0]"
       ],
       "status": 200,
@@ -2447,6 +3315,7 @@
       ],
       "used_by": [
         "HIN-009 quotes[0]",
+        "HIN-009 quotes[6]",
         "HIN-016 quotes[0]"
       ],
       "status": 200,
@@ -2459,6 +3328,7 @@
         "passage"
       ],
       "used_by": [
+        "HIN-004 quotes[3]",
         "HIN-017 quotes[1]"
       ],
       "status": 200,
@@ -2495,6 +3365,8 @@
         "passage"
       ],
       "used_by": [
+        "HIN-009 quotes[2]",
+        "HIN-009 quotes[4]",
         "HIN-010 quotes[0]",
         "HIN-011 quotes[0]"
       ],
@@ -2742,6 +3614,7 @@
       "used_by": [
         "CHR-001 quotes[1]",
         "CHR-002 quotes[1]",
+        "CHR-002 quotes[3]",
         "CHR-003 quotes[1]"
       ],
       "status": 200,
@@ -2861,6 +3734,19 @@
       "dead": false
     },
     {
+      "url": "https://www.cambridge.org/core/books/abs/christian-communities-of-palestine-from-byzantine-to-islamic-rule/islamic-conquest-the-mid630s-to-640/75A757E519D6EF48BD198F3BDBAFADC3",
+      "kinds": [
+        "evidence"
+      ],
+      "used_by": [
+        "ISL-SUN-018 evidence[1]",
+        "ISL-SUN-019 evidence[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://www.cdamm.org/articles/1-thessalonians",
       "kinds": [
         "evidence"
@@ -2905,7 +3791,8 @@
         "evidence"
       ],
       "used_by": [
-        "CHR-008 evidence[0]"
+        "CHR-008 evidence[0]",
+        "CHR-040 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3057,9 +3944,11 @@
         "evidence"
       ],
       "used_by": [
-        "ISL-SUN-008 evidence[0]",
+        "ISL-SUN-002 evidence[1]",
         "ISL-SUN-009 evidence[0]",
+        "ISL-SUN-003 evidence[4]",
         "ISL-SUN-015 evidence[0]",
+        "ISL-SUN-008 evidence[0]",
         "ISL-SUN-017 evidence[0]",
         "ISL-SUN-021 evidence[0]"
       ],
@@ -3109,7 +3998,8 @@
         "evidence"
       ],
       "used_by": [
-        "ISL-SHI-010 evidence[0]"
+        "ISL-SHI-010 evidence[0]",
+        "ISL-SHI-042 evidence[0]"
       ],
       "status": 403,
       "class": "blocked",
@@ -3147,9 +4037,12 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SHI-002 evidence[3]",
+        "ISL-SHI-021 evidence[0]",
         "ISL-SHI-003 evidence[0]",
         "ISL-SHI-009 evidence[0]",
-        "ISL-SHI-011 evidence[1]"
+        "ISL-SHI-011 evidence[1]",
+        "ISL-SHI-080 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3176,8 +4069,10 @@
       ],
       "used_by": [
         "ISL-SHI-016 evidence[0]",
+        "ISL-SUN-003 evidence[1]",
         "ISL-SUN-006 evidence[0]",
-        "ISL-SUN-037 evidence[0]"
+        "ISL-SUN-037 evidence[0]",
+        "ISL-SUN-044 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3193,7 +4088,9 @@
         "ZOR-002 evidence[0]",
         "ZOR-004 evidence[0]",
         "ZOR-005 evidence[0]",
-        "ZOR-012 evidence[0]"
+        "ZOR-012 evidence[0]",
+        "ZOR-012 evidence[1]",
+        "ZOR-024 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3207,7 +4104,8 @@
       ],
       "used_by": [
         "ISL-SHI-007 evidence[0]",
-        "ISL-SHI-014 evidence[0]"
+        "ISL-SHI-014 evidence[0]",
+        "ISL-SHI-070 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3237,9 +4135,11 @@
         "evidence"
       ],
       "used_by": [
-        "ISL-SHI-004 evidence[0]",
+        "ISL-SHI-001 evidence[1]",
         "ISL-SHI-005 evidence[0]",
-        "ISL-SHI-006 evidence[0]"
+        "ISL-SHI-004 evidence[0]",
+        "ISL-SHI-006 evidence[0]",
+        "ISL-SHI-069 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3252,7 +4152,9 @@
         "evidence"
       ],
       "used_by": [
-        "ISL-SHI-008 evidence[0]"
+        "ISL-SHI-002 evidence[2]",
+        "ISL-SHI-008 evidence[0]",
+        "ISL-SHI-042 evidence[1]"
       ],
       "status": 200,
       "class": "ok",
@@ -3265,7 +4167,8 @@
         "evidence"
       ],
       "used_by": [
-        "ISL-SHI-015 evidence[0]"
+        "ISL-SHI-015 evidence[0]",
+        "ISL-SHI-019 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3279,7 +4182,8 @@
       ],
       "used_by": [
         "ZOR-001 evidence[0]",
-        "ZOR-006 evidence[0]"
+        "ZOR-006 evidence[0]",
+        "ZOR-022 evidence[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -3304,6 +4208,7 @@
         "evidence"
       ],
       "used_by": [
+        "HIN-009 evidence[3]",
         "HIN-016 evidence[0]"
       ],
       "status": 403,
@@ -3512,6 +4417,7 @@
       ],
       "used_by": [
         "CHR-002 quotes[0]",
+        "CHR-002 quotes[4]",
         "CHR-004 quotes[0]"
       ],
       "status": 200,
@@ -3694,6 +4600,7 @@
         "passage"
       ],
       "used_by": [
+        "CHR-002 quotes[2]",
         "CHR-003 quotes[0]"
       ],
       "status": 200,
@@ -3901,7 +4808,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=87480baf-e39c-432a-a1a5-c54d5a93fabb",
+      "final_url": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=02c5a7f2-b67a-4048-8d33-fd0a4d2d3a37",
       "redirects": [
         {
           "status": 303,
@@ -3909,11 +4816,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=87480baf-e39c-432a-a1a5-c54d5a93fabb"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-021-03863-y&code=02c5a7f2-b67a-4048-8d33-fd0a4d2d3a37"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=87480baf-e39c-432a-a1a5-c54d5a93fabb"
+          "to": "https://www.nature.com/articles/s41586-021-03863-y?error=cookies_not_supported&code=02c5a7f2-b67a-4048-8d33-fd0a4d2d3a37"
         }
       ]
     },
@@ -3930,7 +4837,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=27feda75-e3ea-4706-8537-716a279a5078",
+      "final_url": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=50fb410e-7ded-475a-825c-8f87c55f1dc3",
       "redirects": [
         {
           "status": 303,
@@ -3938,11 +4845,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=27feda75-e3ea-4706-8537-716a279a5078"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-023-06137-x&code=50fb410e-7ded-475a-825c-8f87c55f1dc3"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=27feda75-e3ea-4706-8537-716a279a5078"
+          "to": "https://www.nature.com/articles/s41586-023-06137-x?error=cookies_not_supported&code=50fb410e-7ded-475a-825c-8f87c55f1dc3"
         }
       ]
     },
@@ -3957,7 +4864,7 @@
       "status": 200,
       "class": "redirected",
       "dead": false,
-      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0ad90d58-996c-43d3-ad76-176ae06c5dc6",
+      "final_url": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=9d243234-8a20-4947-81b9-e6627462977d",
       "redirects": [
         {
           "status": 303,
@@ -3965,11 +4872,11 @@
         },
         {
           "status": 302,
-          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=0ad90d58-996c-43d3-ad76-176ae06c5dc6"
+          "to": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs43247-025-02224-1&code=9d243234-8a20-4947-81b9-e6627462977d"
         },
         {
           "status": 302,
-          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=0ad90d58-996c-43d3-ad76-176ae06c5dc6"
+          "to": "https://www.nature.com/articles/s43247-025-02224-1?error=cookies_not_supported&code=9d243234-8a20-4947-81b9-e6627462977d"
         }
       ]
     },
@@ -4087,6 +4994,7 @@
         "evidence"
       ],
       "used_by": [
+        "HIN-009 evidence[1]",
         "HIN-010 evidence[0]"
       ],
       "status": 403,
@@ -4106,12 +5014,156 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Daniel.7.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-060 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Daniel.7.22",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-061 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Daniel.7.24",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-059 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Daniel.7.27",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-061 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://www.sefaria.org/Deuteronomy.30.1-3?lang=en",
       "kinds": [
         "passage"
       ],
       "used_by": [
         "JUD-002 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.36.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-078 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.36.38",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-078 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.37.22",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-056 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.39.11",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-046 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.39.15",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-046 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.39.6",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-064 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Ezekiel.47.22",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-077 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.11.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-036 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -4130,6 +5182,247 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Isaiah.11.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-055 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.2.11",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-081 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.2.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-034 quotes[2]",
+        "JUD-051 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.2.20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-042 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.27.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-063 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.27.13",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-035 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.49.7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-082 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.60.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-068 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.60.11",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-069 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Isaiah.66.23",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-052 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Jeremiah.3.16",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-048 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Jeremiah.31.29",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-080 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.3.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-037 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.4.6",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-083 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.4.7",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-083 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Joel.4.8",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-083 quotes[2]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-038 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.17",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-085 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.18",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-085 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-070 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://www.sefaria.org/Malachi.3.23-24?with=Abarbanel",
       "kinds": [
         "passage"
@@ -4142,12 +5435,139 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Malachi.3.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-075 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Malachi.3.5",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-084 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Micah.4.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-034 quotes[3]",
+        "JUD-051 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Micah.4.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-058 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Micah.4.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-079 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Micah.5.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-053 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Micah.5.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-039 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Mishnah_Sotah.9.15",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-071 quotes[0]",
+        "JUD-071 quotes[1]",
+        "JUD-071 quotes[2]",
+        "JUD-071 quotes[3]",
+        "JUD-072 quotes[0]",
+        "JUD-073 quotes[0]",
+        "JUD-074 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://www.sefaria.org/Mishnah_Sotah.9.15?lang=en&ven=english%7CMishnah_Yomit_by_Dr._Joshua_Kulp&with=manuscripts",
       "kinds": [
         "passage"
       ],
       "used_by": [
         "JUD-015 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.3",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-075 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.12.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-076 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -4202,12 +5622,122 @@
       "dead": false
     },
     {
+      "url": "https://www.sefaria.org/Zechariah.12.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-043 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.13.1",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-047 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.13.2",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-066 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.13.4",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-066 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
       "url": "https://www.sefaria.org/Zechariah.14.16?lang2=en&with=all",
       "kinds": [
         "passage"
       ],
       "used_by": [
         "JUD-018 quotes[1]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.14.20",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-049 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.14.21",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-049 quotes[1]",
+        "JUD-049 quotes[2]",
+        "JUD-050 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.14.9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-057 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zechariah.9.9",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-054 quotes[0]"
+      ],
+      "status": 200,
+      "class": "ok",
+      "dead": false
+    },
+    {
+      "url": "https://www.sefaria.org/Zephaniah.1.10",
+      "kinds": [
+        "passage"
+      ],
+      "used_by": [
+        "JUD-040 quotes[0]"
       ],
       "status": 200,
       "class": "ok",
@@ -4304,6 +5834,7 @@
         "evidence"
       ],
       "used_by": [
+        "ISL-SUN-007 evidence[1]",
         "ISL-SUN-023 evidence[0]"
       ],
       "status": 200,
@@ -4353,6 +5884,7 @@
       ],
       "used_by": [
         "HIN-004 evidence[0]",
+        "HIN-004 evidence[1]",
         "HIN-017 evidence[0]"
       ],
       "status": 200,
@@ -4365,6 +5897,7 @@
         "evidence"
       ],
       "used_by": [
+        "CHR-002 evidence[1]",
         "CHR-003 evidence[0]"
       ],
       "status": 200,
@@ -4391,6 +5924,7 @@
       "used_by": [
         "HIN-002 quotes[1]",
         "HIN-005 quotes[1]",
+        "HIN-009 quotes[5]",
         "HIN-011 quotes[1]"
       ],
       "status": 200,
@@ -4415,6 +5949,7 @@
         "evidence"
       ],
       "used_by": [
+        "CHR-002 evidence[2]",
         "CHR-004 evidence[0]"
       ],
       "status": 200,

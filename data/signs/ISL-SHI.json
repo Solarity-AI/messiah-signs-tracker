@@ -8,7 +8,7 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483) · “The scream, and the Sufyani, and the sinking (of the earth)”",
+        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483)",
         "text": "The scream, and the Sufyani, and the sinking (of the earth)",
         "verification": "matched",
         "grading": "Hasan ka-l-sahih (good, comparable to sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
@@ -24,6 +24,26 @@
         "grading": "Muwaththaq (reliably transmitted), Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 181–182.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Kafi, al-Kulayni",
+        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483)",
+        "text": "the killing of the pure soul (Al-Nafs Al-Zakkiyya)",
+        "verification": "matched",
+        "grading": "Hasan ka-l-sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
+        "url": "https://thaqalayn.com/hadith/8/1/483/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/483/1"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba, al-Tusi",
+        "locator": "Book 1, ch. 51, hadith 18 (H 440)",
+        "text": "ليس بين قيام القائم وبين قتل النفس الزكية إلا خمس عشره ليلة",
+        "verification": "matched",
+        "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 184. Muhammad al-Sadr cautions that the several versions trace back to one line of transmission.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/18",
+        "corpus_locator": "https://thaqalayn.com/hadith/27/1/51/18"
       }
     ],
     "status": "partial",
@@ -46,6 +66,45 @@
           "stated_as": "the counterrevolutionary revolt of Abū Muḥammad al-Sufyānī in 132 ah",
           "circa": false
         }
+      },
+      {
+        "claim": "The historian distinguishes the Hasanid rebel Muhammad ibn Abd Allah, known as the Pure Soul and killed in 762, from the figure described in the end-times narrative.",
+        "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+        "date": "2007",
+        "event_date": {
+          "start": "762",
+          "precision": "year",
+          "stated_as": "echoing the messianic rebellion and death in 762 of the Hasanid Moḥammad b. ʿAbd-Allāh, surnamed al-Nafs al-Zakiya",
+          "circa": false,
+          "from": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+        }
+      },
+      {
+        "claim": "Al-Sadr considers the historical identification possible and explains why he does not regard the fifteen-night report as decisive against it.",
+        "source": "Muhammad al-Sadr, discussion of al-Nafs al-Zakiyya, p. 510 (composition date)",
+        "url": "https://najafdesertlibrary.com/book/تاريخ-الغيبة-الصغرى/v/2/p/510",
+        "date": "1970",
+        "event_date": {
+          "start": "762",
+          "precision": "year",
+          "from": "note",
+          "stated_as": "Muhammad al-Sadr considers the rebel killed in 762 a possible referent",
+          "circa": false
+        }
+      },
+      {
+        "claim": "Al-Hakim accepts the interval report but distinguishes it from reports naming a location; he notes variants involving Mecca, Medina and the vicinity of Kufa.",
+        "source": "Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 184–185",
+        "url": "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185",
+        "date": "2018",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185"
+          ]
+        }
       }
     ],
     "review": {
@@ -54,7 +113,144 @@
       "owner_signoff": null
     },
     "category": "figure",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "ISL-SHI-001",
+        "tradition": "ISL-SHI",
+        "title": "The Sufyani rises against the Imam’s followers",
+        "summary": "Al-Kafi names the Sufyani among five signs before the rising of the Qa'im, the title these reports use for the Mahdi. Al-Nu'mani describes him as a military adversary whose army attacks Medina.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Kafi, al-Kulayni",
+            "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483)",
+            "text": "The scream, and the Sufyani, and the sinking (of the earth)",
+            "verification": "matched",
+            "grading": "Hasan ka-l-sahih (good, comparable to sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
+            "url": "https://thaqalayn.com/hadith/8/1/483/1",
+            "corpus_locator": "https://thaqalayn.com/hadith/8/1/483/1"
+          },
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba, al-Nu'mani",
+            "locator": "Ch. 18, hadith 3",
+            "text": "His army will attack Medina.",
+            "verification": "matched",
+            "grading": "Muwaththaq (reliably transmitted), Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 181–182.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "A Syrian rebel known as al-Sufyani led an uprising in 132 AH, but the historical account does not identify his revolt with the described campaign against the Imam’s followers.",
+        "evidence": [
+          {
+            "claim": "The study identifies Abu Muhammad Ziyad as an early Sufyani claimant and distinguishes his anti-Abbasid revolt from later accounts of the end-times figure.",
+            "source": "Mehdy Shaddel, Journal of the Royal Asiatic Society",
+            "url": "https://doi.org/10.1017/S1356186317000141",
+            "date": "2017",
+            "event_date": {
+              "precision": "year",
+              "other_calendars": [
+                {
+                  "calendar": "AH",
+                  "text": "132"
+                }
+              ],
+              "from": "https://doi.org/10.1017/S1356186317000141",
+              "stated_as": "the counterrevolutionary revolt of Abū Muḥammad al-Sufyānī in 132 ah",
+              "circa": false
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "figure",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-005",
+        "tradition": "ISL-SHI",
+        "title": "A person called the Pure Soul is killed",
+        "summary": "Al-Kafi lists the killing of al-Nafs al-Zakiyya, the Pure Soul. A separate report in al-Tusi puts fifteen nights between the killing and the Qa'im’s rising; neither quoted report names the victim or specifies a city.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Kafi, al-Kulayni",
+            "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483)",
+            "text": "the killing of the pure soul (Al-Nafs Al-Zakkiyya)",
+            "verification": "matched",
+            "grading": "Hasan ka-l-sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
+            "url": "https://thaqalayn.com/hadith/8/1/483/1",
+            "corpus_locator": "https://thaqalayn.com/hadith/8/1/483/1"
+          },
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba, al-Tusi",
+            "locator": "Book 1, ch. 51, hadith 18 (H 440)",
+            "text": "ليس بين قيام القائم وبين قتل النفس الزكية إلا خمس عشره ليلة",
+            "verification": "matched",
+            "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 184. Muhammad al-Sadr cautions that the several versions trace back to one line of transmission.",
+            "url": "https://thaqalayn.com/hadith/27/1/51/18",
+            "corpus_locator": "https://thaqalayn.com/hadith/27/1/51/18"
+          }
+        ],
+        "status": "disputed",
+        "status_reason": "Muhammad al-Sadr considers the rebel killed in 762 a possible referent; Riyad al-Hakim judges that reliable reports do not identify the victim, and the historical record does not establish the fifteen-night sequence.",
+        "evidence": [
+          {
+            "claim": "The historian distinguishes the Hasanid rebel Muhammad ibn Abd Allah, known as the Pure Soul and killed in 762, from the figure described in the end-times narrative.",
+            "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica",
+            "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
+            "date": "2007",
+            "event_date": {
+              "start": "762",
+              "precision": "year",
+              "stated_as": "echoing the messianic rebellion and death in 762 of the Hasanid Moḥammad b. ʿAbd-Allāh, surnamed al-Nafs al-Zakiya",
+              "circa": false,
+              "from": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+            }
+          },
+          {
+            "claim": "Al-Sadr considers the historical identification possible and explains why he does not regard the fifteen-night report as decisive against it.",
+            "source": "Muhammad al-Sadr, discussion of al-Nafs al-Zakiyya, p. 510 (composition date)",
+            "url": "https://najafdesertlibrary.com/book/تاريخ-الغيبة-الصغرى/v/2/p/510",
+            "date": "1970",
+            "event_date": {
+              "start": "762",
+              "precision": "year",
+              "from": "note",
+              "stated_as": "Muhammad al-Sadr considers the rebel killed in 762 a possible referent",
+              "circa": false
+            }
+          },
+          {
+            "claim": "Al-Hakim accepts the interval report but distinguishes it from reports naming a location; he notes variants involving Mecca, Medina and the vicinity of Kufa.",
+            "source": "Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 184–185",
+            "url": "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185",
+            "date": "2018",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185"
+              ]
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "figure",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "ISL-SHI-002",
@@ -65,7 +261,7 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285) · “Al-Yamany (The Yemenite) comes forward”",
+        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285)",
         "text": "Al-Yamany (The Yemenite) comes forward",
         "verification": "matched",
         "grading": "Sahih (sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
@@ -79,6 +275,36 @@
         "text": "هي راية هدى لأنه يدعو إلى صاحبكم",
         "verification": "matched",
         "grading": "Riyad al-Hakim finds the individual chains in this group insufficient by his criteria, but regards their agreement on the Yamani as strong support; al-Thaqafa al-Mahdawiyya, pp. 182–183.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Kafi, al-Kulayni",
+        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285)",
+        "text": "When the children of Al-Abbas differ regarding their authority",
+        "verification": "matched",
+        "grading": "Sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
+        "url": "https://thaqalayn.com/hadith/8/1/285/1",
+        "corpus_locator": "https://thaqalayn.com/hadith/8/1/285/1"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 13",
+        "text": "The other will be from the earth and it will be the call of Iblis calling out the name of someone claiming that he has been killed unjustly just to create sedition among people. Obey the first call and beware of being deceived by the second one!",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 13",
+        "text": "When al-Yamani rises, he will forbid selling weapons for all of the people and for the Muslims as well.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
@@ -112,6 +338,36 @@
           ],
           "unreadable": "page file missing (fetch timed out, 0 chars)"
         }
+      },
+      {
+        "claim": "Bosworth dates the outbreak of civil war between the brothers to 811 and al-Ma'mun’s accession to 813.",
+        "source": "Clifford Edmund Bosworth, Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+        "date": "2009",
+        "event_date": {
+          "start": "811",
+          "end": "813",
+          "precision": "year",
+          "stated_as": [
+            "The stage was now set for a fierce civil war between the two brothers, which erupted in 811.",
+            "Baghdad fell, and Amin surrendered but was murdered on Ṭāher’s orders on the night of 24-25 September 813."
+          ],
+          "circa": false,
+          "from": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/"
+        }
+      },
+      {
+        "claim": "The survey of Imami apocalyptic traditions distinguishes the heavenly proclamation from a rival call; it does not document either as a historical occurrence.",
+        "source": "Encyclopaedia Iranica, “Apocalyptic ii. In Muslim Iran”",
+        "url": "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/",
+        "date": "1986",
+        "event_date": {
+          "not_stated": true,
+          "checked": [
+            "note",
+            "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
+          ]
+        }
       }
     ],
     "review": {
@@ -120,7 +376,191 @@
       "owner_signoff": null
     },
     "category": "figure",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "ISL-SHI-002",
+        "tradition": "ISL-SHI",
+        "title": "The Yamani calls people to support the Imam",
+        "summary": "Al-Kafi names a Yemenite figure, the Yamani. Al-Nu'mani distinguishes him from the other leaders by saying that he calls people to the Qa'im’s cause.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Kafi, al-Kulayni",
+            "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285)",
+            "text": "Al-Yamany (The Yemenite) comes forward",
+            "verification": "matched",
+            "grading": "Sahih (sound), Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
+            "url": "https://thaqalayn.com/hadith/8/1/285/1",
+            "corpus_locator": "https://thaqalayn.com/hadith/8/1/285/1"
+          },
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba, al-Nu'mani",
+            "locator": "Ch. 14, hadith 13, passage on the three banners",
+            "text": "هي راية هدى لأنه يدعو إلى صاحبكم",
+            "verification": "matched",
+            "grading": "Riyad al-Hakim finds the individual chains in this group insufficient by his criteria, but regards their agreement on the Yamani as strong support; al-Thaqafa al-Mahdawiyya, pp. 182–183.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "disputed",
+        "status_reason": "Followers of Ahmad al-Hassan al-Yamani claim that he is the Yamani; scholars have challenged that identification, and a following establishes the claim, not the role.",
+        "evidence": [
+          {
+            "claim": "Pargoo documents followers in Iraq and Iran who claim that Ahmad al-Hassan al-Yamani, the movement’s leader, is the Yamani of these traditions.",
+            "source": "Mahmoud Pargoo, ABC Religion & Ethics",
+            "url": "https://www.abc.net.au/religion/meet-shia-islams-latest-claimant-of-messiah/10959614",
+            "date": "2019-04-01",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://www.abc.net.au/religion/meet-shia-islams-latest-claimant-of-messiah/10959614"
+              ]
+            }
+          },
+          {
+            "claim": "The authors distinguish the Yamani from other figures in the movement’s interpretation and conclude that the identification lacks evidence.",
+            "source": "Hussein Hashem Al Shanani and colleagues, Journal of Misan Researches",
+            "url": "https://iasj.rdd.edu.iq/journals/uploads/2025/02/01/54ace04bf7f89b93d3845b066028d725.pdf#page=2",
+            "date": "2023",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://iasj.rdd.edu.iq/journals/uploads/2025/02/01/54ace04bf7f89b93d3845b066028d725.pdf#page=2"
+              ],
+              "unreadable": "page file missing (fetch timed out, 0 chars)"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "figure",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-008",
+        "tradition": "ISL-SHI",
+        "title": "The Abbasids dispute control of their dynasty",
+        "summary": "Al-Kafi places a struggle for power among the descendants of al-Abbas alongside the appearances of the Syrian, the Yamani and the Imam. The report does not name the rival members of the dynasty.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Kafi, al-Kulayni",
+            "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285)",
+            "text": "When the children of Al-Abbas differ regarding their authority",
+            "verification": "matched",
+            "grading": "Sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
+            "url": "https://thaqalayn.com/hadith/8/1/285/1",
+            "corpus_locator": "https://thaqalayn.com/hadith/8/1/285/1"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "The Abbasid brothers al-Amin and al-Ma'mun fought for control in 811–813, but the historical account does not connect that civil war to the figures appearing alongside it in the report.",
+        "evidence": [
+          {
+            "claim": "Bosworth dates the outbreak of civil war between the brothers to 811 and al-Ma'mun’s accession to 813.",
+            "source": "Clifford Edmund Bosworth, Encyclopaedia Iranica",
+            "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+            "date": "2009",
+            "event_date": {
+              "start": "811",
+              "end": "813",
+              "precision": "year",
+              "stated_as": [
+                "The stage was now set for a fierce civil war between the two brothers, which erupted in 811.",
+                "Baghdad fell, and Amin surrendered but was murdered on Ṭāher’s orders on the night of 24-25 September 813."
+              ],
+              "circa": false,
+              "from": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-021",
+        "tradition": "ISL-SHI",
+        "title": "A second call from the earth names someone said to have been killed unjustly",
+        "summary": "The Twelver report distinguishes two speakers and two messages: the heavenly call identifies al-Qa'im, whereas the earthly call, attributed to Iblis, names someone else and seeks to provoke strife.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 13",
+            "text": "The other will be from the earth and it will be the call of Iblis calling out the name of someone claiming that he has been killed unjustly just to create sedition among people. Obey the first call and beware of being deceived by the second one!",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report calls the earthly message the second call and places both calls before al-Qa'im's appearance.",
+        "evidence": [
+          {
+            "claim": "The survey of Imami apocalyptic traditions distinguishes the heavenly proclamation from a rival call; it does not document either as a historical occurrence.",
+            "source": "Encyclopaedia Iranica, “Apocalyptic ii. In Muslim Iran”",
+            "url": "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/",
+            "date": "1986",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
+              ]
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-041",
+        "tradition": "ISL-SHI",
+        "title": "Al-Yamani prohibits the sale of weapons",
+        "summary": "In addition to describing al-Yamani’s call to support al-Qa’im, the Twelver report attributes a public act to him: at his rising he prohibits people from selling weapons.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 13",
+            "text": "When al-Yamani rises, he will forbid selling weapons for all of the people and for the Muslims as well.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence about claims to the title of Yamani does not document the general prohibition on weapons sales described here.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "ISL-SHI-003",
@@ -236,84 +676,6 @@
     "verification": "matched"
   },
   {
-    "id": "ISL-SHI-005",
-    "tradition": "ISL-SHI",
-    "title": "A person called the Pure Soul is killed",
-    "summary": "Al-Kafi lists the killing of al-Nafs al-Zakiyya, the Pure Soul. A separate report in al-Tusi puts fifteen nights between the killing and the Qa'im’s rising; neither quoted report names the victim or specifies a city.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 483, hadith 1 (al-Rawda 483) · “the killing of the pure soul (Al-Nafs Al-Zakkiyya)”",
-        "text": "the killing of the pure soul (Al-Nafs Al-Zakkiyya)",
-        "verification": "matched",
-        "grading": "Hasan ka-l-sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:406; sahih, Muhammad Baqir al-Behbudi, Sahih al-Kafi 3:404.",
-        "url": "https://thaqalayn.com/hadith/8/1/483/1",
-        "corpus_locator": "https://thaqalayn.com/hadith/8/1/483/1"
-      },
-      {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba, al-Tusi",
-        "locator": "Book 1, ch. 51, hadith 18 (H 440)",
-        "text": "ليس بين قيام القائم وبين قتل النفس الزكية إلا خمس عشره ليلة",
-        "verification": "matched",
-        "grading": "Sahih, Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, p. 184. Muhammad al-Sadr cautions that the several versions trace back to one line of transmission.",
-        "url": "https://thaqalayn.com/hadith/27/1/51/18",
-        "corpus_locator": "https://thaqalayn.com/hadith/27/1/51/18"
-      }
-    ],
-    "status": "disputed",
-    "status_reason": "Muhammad al-Sadr considers the rebel killed in 762 a possible referent; Riyad al-Hakim judges that reliable reports do not identify the victim, and the historical record does not establish the fifteen-night sequence.",
-    "evidence": [
-      {
-        "claim": "The historian distinguishes the Hasanid rebel Muhammad ibn Abd Allah, known as the Pure Soul and killed in 762, from the figure described in the end-times narrative.",
-        "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica",
-        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/",
-        "date": "2007",
-        "event_date": {
-          "start": "762",
-          "precision": "year",
-          "stated_as": "echoing the messianic rebellion and death in 762 of the Hasanid Moḥammad b. ʿAbd-Allāh, surnamed al-Nafs al-Zakiya",
-          "circa": false,
-          "from": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
-        }
-      },
-      {
-        "claim": "Al-Sadr considers the historical identification possible and explains why he does not regard the fifteen-night report as decisive against it.",
-        "source": "Muhammad al-Sadr, discussion of al-Nafs al-Zakiyya, p. 510 (composition date)",
-        "url": "https://najafdesertlibrary.com/book/تاريخ-الغيبة-الصغرى/v/2/p/510",
-        "date": "1970",
-        "event_date": {
-          "start": "762",
-          "precision": "year",
-          "from": "note",
-          "stated_as": "Muhammad al-Sadr considers the rebel killed in 762 a possible referent",
-          "circa": false
-        }
-      },
-      {
-        "claim": "Al-Hakim accepts the interval report but distinguishes it from reports naming a location; he notes variants involving Mecca, Medina and the vicinity of Kufa.",
-        "source": "Riyad al-Hakim, al-Thaqafa al-Mahdawiyya, pp. 184–185",
-        "url": "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185",
-        "date": "2018",
-        "event_date": {
-          "not_stated": true,
-          "checked": [
-            "note",
-            "https://m-mahdi.net/storage/pdfs/ar/435.pdf#page=185"
-          ]
-        }
-      }
-    ],
-    "review": {
-      "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "figure",
-    "verification": "matched"
-  },
-  {
     "id": "ISL-SHI-006",
     "tradition": "ISL-SHI",
     "title": "A short concealment is followed by a longer one",
@@ -402,52 +764,6 @@
       "owner_signoff": null
     },
     "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-008",
-    "tradition": "ISL-SHI",
-    "title": "The Abbasids dispute control of their dynasty",
-    "summary": "Al-Kafi places a struggle for power among the descendants of al-Abbas alongside the appearances of the Syrian, the Yamani and the Imam. The report does not name the rival members of the dynasty.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Al-Kafi, al-Kulayni",
-        "locator": "Vol. 8, book 1, ch. 285, hadith 1 (al-Rawda 285) · “When the children of Al-Abbas differ regarding their authority”",
-        "text": "When the children of Al-Abbas differ regarding their authority",
-        "verification": "matched",
-        "grading": "Sahih, Muhammad Baqir al-Majlisi, Mir'at al-'uqul 16:155.",
-        "url": "https://thaqalayn.com/hadith/8/1/285/1",
-        "corpus_locator": "https://thaqalayn.com/hadith/8/1/285/1"
-      }
-    ],
-    "status": "partial",
-    "status_reason": "The Abbasid brothers al-Amin and al-Ma'mun fought for control in 811–813, but the historical account does not connect that civil war to the figures appearing alongside it in the report.",
-    "evidence": [
-      {
-        "claim": "Bosworth dates the outbreak of civil war between the brothers to 811 and al-Ma'mun’s accession to 813.",
-        "source": "Clifford Edmund Bosworth, Encyclopaedia Iranica",
-        "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
-        "date": "2009",
-        "event_date": {
-          "start": "811",
-          "end": "813",
-          "precision": "year",
-          "stated_as": [
-            "The stage was now set for a fierce civil war between the two brothers, which erupted in 811.",
-            "Baghdad fell, and Amin surrendered but was murdered on Ṭāher’s orders on the night of 24-25 September 813."
-          ],
-          "circa": false,
-          "from": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/"
-        }
-      }
-    ],
-    "review": {
-      "research_run": "resp_04e4a1a609beda8c006b1de274b92487d1ace3c63327ce07d3",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
     "verification": "matched"
   },
   {
@@ -930,7 +1246,7 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 42 · “then al-Qa'im will appear in Medina and move towards Mecca with the heritage of the Prophet (S).”",
+        "locator": "Chapter 14, hadith 42",
         "text": "then al-Qa'im will appear in Medina and move towards Mecca with the heritage of the Prophet (S).",
         "verification": "matched",
         "grading": "No grade or grader supplied in the excerpt.",
@@ -940,10 +1256,40 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 67 · “As-Sufyani will send a troop to Medina. Al-Mahdi will flee from Medina to Mecca.”",
+        "locator": "Chapter 14, hadith 67",
         "text": "As-Sufyani will send a troop to Medina. Al-Mahdi will flee from Medina to Mecca.",
         "verification": "matched",
         "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 42",
+        "text": "al-Yamani will come with his army, al-Hasani will move with his troops and then al-Qa'im will appear in Medina",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 67",
+        "text": "The first country that will be ruined is Sham. Then people will disagree and divide into three armies; the army of the reddish one, the army of the spotted one and the army of as-Sufyani.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 67",
+        "text": "The desert will sink with the army and none of them will escape death except three persons, whom Allah will turn their faces towards their backs.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
         "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
       }
@@ -971,7 +1317,145 @@
       "owner_signoff": null
     },
     "category": "figure",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "ISL-SHI-019",
+        "tradition": "ISL-SHI",
+        "title": "Al-Qa'im goes from Medina to Mecca",
+        "summary": "Al-Nu'mani preserves two Twelver accounts of the journey. One says al-Qa'im leaves Medina carrying what it calls the Prophet's heritage; the other describes the journey as a flight when the Sufyani sends troops to Medina.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 42",
+            "text": "then al-Qa'im will appear in Medina and move towards Mecca with the heritage of the Prophet (S).",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          },
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 67",
+            "text": "As-Sufyani will send a troop to Medina. Al-Mahdi will flee from Medina to Mecca.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "Hadith 42 places the journey after al-Hasani moves with his troops, while hadith 67 places the flight after the Sufyani dispatches a force to Medina.",
+        "evidence": [
+          {
+            "claim": "Amir-Moezzi identifies Muhammad ibn Hasan al-Askari as the figure Twelvers revere as the Twelfth Imam, Mahdi and Qa'im; this establishes whose return the tradition describes, not a historical occurrence of the journey.",
+            "source": "Mohammad Ali Amir-Moezzi, Encyclopaedia Iranica, “Rajʿa”",
+            "url": "https://www.iranicaonline.org/articles/raja/",
+            "date": "2005",
+            "event_date": {
+              "not_stated": true,
+              "checked": [
+                "note",
+                "https://www.iranicaonline.org/articles/raja/"
+              ]
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "figure",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-029",
+        "tradition": "ISL-SHI",
+        "title": "Al-Hasani moves with his troops",
+        "summary": "Al-Nu'mani's report distinguishes al-Hasani's troop movement from al-Yamani's arrival with his army and places both before al-Qa'im appears in Medina.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 42",
+            "text": "al-Yamani will come with his army, al-Hasani will move with his troops and then al-Qa'im will appear in Medina",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied evidence does not independently identify a troop movement by al-Hasani in the circumstances the report describes.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-048",
+        "tradition": "ISL-SHI",
+        "title": "Three rival armies form in Sham",
+        "summary": "Al-Nuʿmānī’s report describes a division into armies led by the reddish one, the spotted one and as-Sufyani. This is a conflict over Sham, not the list of banners associated with al-Yamani, al-Khurasani and as-Sufyani.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 67",
+            "text": "The first country that will be ruined is Sham. Then people will disagree and divide into three armies; the army of the reddish one, the army of the spotted one and the army of as-Sufyani.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report places the division into the three named armies after the ruin of Sham.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-049",
+        "tradition": "ISL-SHI",
+        "title": "The faces of three survivors of the desert sinking are turned backward",
+        "summary": "The Twelver report distinguishes the fate of three survivors from that of the army swallowed by the desert: it says that Allah turns the survivors’ faces toward their backs.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 67",
+            "text": "The desert will sink with the army and none of them will escape death except three persons, whom Allah will turn their faces towards their backs.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The transformation concerns the three people who have escaped death in the sinking, not the disappearance of the army itself.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "ISL-SHI-020",
@@ -1012,48 +1496,6 @@
     "verification": "matched"
   },
   {
-    "id": "ISL-SHI-021",
-    "tradition": "ISL-SHI",
-    "title": "A second call from the earth names someone said to have been killed unjustly",
-    "summary": "The Twelver report distinguishes two speakers and two messages: the heavenly call identifies al-Qa'im, whereas the earthly call, attributed to Iblis, names someone else and seeks to provoke strife.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 13 · “The other will be from the earth and it will be the call of Iblis calling out the name of someone claiming that he has been killed unjustly just to create sedition among people. Obey the first call and beware of being deceived by the second one!”",
-        "text": "The other will be from the earth and it will be the call of Iblis calling out the name of someone claiming that he has been killed unjustly just to create sedition among people. Obey the first call and beware of being deceived by the second one!",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The report calls the earthly message the second call and places both calls before al-Qa'im's appearance.",
-    "evidence": [
-      {
-        "claim": "The survey of Imami apocalyptic traditions distinguishes the heavenly proclamation from a rival call; it does not document either as a historical occurrence.",
-        "source": "Encyclopaedia Iranica, “Apocalyptic ii. In Muslim Iran”",
-        "url": "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/",
-        "date": "1986",
-        "event_date": {
-          "not_stated": true,
-          "checked": [
-            "note",
-            "https://www.iranicaonline.org/articles/apocalyptic/apocalyptic-ii-in-muslim-iran/"
-          ]
-        }
-      }
-    ],
-    "review": {
-      "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
-    "verification": "matched"
-  },
-  {
     "id": "ISL-SHI-022",
     "tradition": "ISL-SHI",
     "title": "A hand appears in the sky",
@@ -1090,8 +1532,18 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 37 · “When you see a sign in the sky; a great fire burning for some nights in the east, then deliverance will come. It will occur a little before the appearance of al-Qa'im (as).”",
+        "locator": "Chapter 14, hadith 37",
         "text": "When you see a sign in the sky; a great fire burning for some nights in the east, then deliverance will come. It will occur a little before the appearance of al-Qa'im (as).",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 37",
+        "text": "a rider on a quick she-camel will come to inform them of the death of a caliph, after whose death the deliverance of Muhammad’s progeny and the deliverance of all the people will come.",
         "verification": "matched",
         "grading": "No grade or grader supplied in the excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
@@ -1107,35 +1559,65 @@
       "owner_signoff": null
     },
     "category": "cosmic",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-024",
-    "tradition": "ISL-SHI",
-    "title": "A rider brings news of a caliph's death to Arafat",
-    "summary": "The report describes a messenger reaching people standing at Arafat. The sign is the announcement there, not merely the death of a ruler or a subsequent dispute over succession.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-isl-shi",
-        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 37 · “a rider on a quick she-camel will come to inform them of the death of a caliph, after whose death the deliverance of Muhammad’s progeny and the deliverance of all the people will come.”",
-        "text": "a rider on a quick she-camel will come to inform them of the death of a caliph, after whose death the deliverance of Muhammad’s progeny and the deliverance of all the people will come.",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "id": "ISL-SHI-023",
+        "tradition": "ISL-SHI",
+        "title": "A fire burns in the eastern sky for several nights",
+        "summary": "Al-Nu'mani's report identifies the direction, nighttime duration and proximity to al-Qa'im's appearance, without naming a physical cause.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 37",
+            "text": "When you see a sign in the sky; a great fire burning for some nights in the east, then deliverance will come. It will occur a little before the appearance of al-Qa'im (as).",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No independent source supplied records an eastern sky fire lasting several nights in the stated relation to the appearance.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-024",
+        "tradition": "ISL-SHI",
+        "title": "A rider brings news of a caliph's death to Arafat",
+        "summary": "The report describes a messenger reaching people standing at Arafat. The sign is the announcement there, not merely the death of a ruler or a subsequent dispute over succession.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 37",
+            "text": "a rider on a quick she-camel will come to inform them of the death of a caliph, after whose death the deliverance of Muhammad’s progeny and the deliverance of all the people will come.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "The supplied historical material on Abbasid succession does not record a rider delivering this announcement to people at Arafat.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
       }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied historical material on Abbasid succession does not record a rider delivering this announcement to people at Arafat.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-025",
@@ -1146,8 +1628,28 @@
       {
         "source_id": "web-isl-shi",
         "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 18, hadith 16 · “It is an earthquake in Sham, by which more than one hundred thousands of people will perish.”",
+        "locator": "Chapter 18, hadith 16",
         "text": "It is an earthquake in Sham, by which more than one hundred thousands of people will perish.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+        "locator": "Chapter 18, hadith 16",
+        "text": "When that occurs, you will see the riders of the gray horses with the yellow banners coming from the west until they stop at Sham.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+        "locator": "Chapter 18, hadith 16",
+        "text": "There will be great terror and red death. Then you will see a sinking of one of the villages of Damascus called Harasta.",
         "verification": "matched",
         "grading": "No grade or grader supplied in the excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
@@ -1163,63 +1665,93 @@
       "owner_signoff": null
     },
     "category": "natural",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-026",
-    "tradition": "ISL-SHI",
-    "title": "Riders with yellow banners come from the west and stop in Sham",
-    "summary": "In al-Nu'mani's account, riders arrive in Sham from the west after the earthquake. Their route and destination distinguish this movement from the catalogued advance from Khurasan.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-isl-shi",
-        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 18, hadith 16 · “When that occurs, you will see the riders of the gray horses with the yellow banners coming from the west until they stop at Sham.”",
-        "text": "When that occurs, you will see the riders of the gray horses with the yellow banners coming from the west until they stop at Sham.",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "“When that occurs” refers to the preceding earthquake in Sham, placing the riders' arrival after it.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-027",
-    "tradition": "ISL-SHI",
-    "title": "The village of Harasta sinks",
-    "summary": "The report names a settlement near Damascus as the thing that sinks. It does not describe the army swallowed at al-Bayda.",
-    "quotes": [
+        "id": "ISL-SHI-025",
+        "tradition": "ISL-SHI",
+        "title": "An earthquake in Sham kills more than one hundred thousand people",
+        "summary": "Al-Nu'mani's report gives a region and a death toll for an earthquake at the start of a sequence leading to the expected appearance of al-Mahdi.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 18, hadith 16",
+            "text": "It is an earthquake in Sham, by which more than one hundred thousands of people will perish.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No independent source supplied documents an earthquake in Sham with the stated death toll and the subsequent events specified in the report.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
       {
-        "source_id": "web-isl-shi",
-        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 18, hadith 16 · “There will be great terror and red death. Then you will see a sinking of one of the villages of Damascus called Harasta.”",
-        "text": "There will be great terror and red death. Then you will see a sinking of one of the villages of Damascus called Harasta.",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+        "id": "ISL-SHI-026",
+        "tradition": "ISL-SHI",
+        "title": "Riders with yellow banners come from the west and stop in Sham",
+        "summary": "In al-Nu'mani's account, riders arrive in Sham from the west after the earthquake. Their route and destination distinguish this movement from the catalogued advance from Khurasan.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 18, hadith 16",
+            "text": "When that occurs, you will see the riders of the gray horses with the yellow banners coming from the west until they stop at Sham.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "“When that occurs” refers to the preceding earthquake in Sham, placing the riders' arrival after it.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-027",
+        "tradition": "ISL-SHI",
+        "title": "The village of Harasta sinks",
+        "summary": "The report names a settlement near Damascus as the thing that sinks. It does not describe the army swallowed at al-Bayda.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
+            "locator": "Chapter 18, hadith 16",
+            "text": "There will be great terror and red death. Then you will see a sinking of one of the villages of Damascus called Harasta.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-18-rising-sufyani"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report explicitly places the sinking of Harasta after the terror and what it calls red death.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
       }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The report explicitly places the sinking of Harasta after the terror and what it calls red death.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-028",
@@ -1247,34 +1779,6 @@
       "owner_signoff": null
     },
     "category": "figure",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-029",
-    "tradition": "ISL-SHI",
-    "title": "Al-Hasani moves with his troops",
-    "summary": "Al-Nu'mani's report distinguishes al-Hasani's troop movement from al-Yamani's arrival with his army and places both before al-Qa'im appears in Medina.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Al-Nu'mani, Kitab al-Ghayba, Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 42 · “al-Yamani will come with his army, al-Hasani will move with his troops and then al-Qa'im will appear in Medina”",
-        "text": "al-Yamani will come with his army, al-Hasani will move with his troops and then al-Qa'im will appear in Medina",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence does not independently identify a troop movement by al-Hasani in the circumstances the report describes.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_00f4ae4ad40f08c1006b1df837251487d196452ea050eb04e1",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
     "verification": "matched"
   },
   {
@@ -1426,8 +1930,38 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 3 · “Then the merchants increase but the profits decrease.”",
+        "locator": "Chapter 14, hadith 3",
         "text": "Then the merchants increase but the profits decrease.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 3",
+        "text": "Usury spreads",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 3",
+        "text": "relatives deny each other",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 3",
+        "text": "the crescent is regarded as greater than it is",
         "verification": "matched",
         "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
@@ -1443,91 +1977,121 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-036",
-    "tradition": "ISL-SHI",
-    "title": "Usury spreads",
-    "summary": "Al-Nuʿmānī’s report lists the spread of what the translation calls usury separately from the decline in merchants’ profits.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 3 · “Usury spreads”",
-        "text": "Usury spreads",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "not_testable",
-    "status_reason": "The report specifies neither the lending practices to count nor the population and period over which to measure their spread.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-037",
-    "tradition": "ISL-SHI",
-    "title": "Relatives deny one another",
-    "summary": "The Twelver report includes the repudiation of kin among the changes preceding the appearance.",
-    "quotes": [
+        "id": "ISL-SHI-035",
+        "tradition": "ISL-SHI",
+        "title": "Merchants become more numerous while profits fall",
+        "summary": "Al-Nuʿmānī’s Twelver report pairs two changes in trade: the number of merchants rises, but their profits decline.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 3",
+            "text": "Then the merchants increase but the profits decrease.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report places this change in trade after rulers, treasurers and officials whom it condemns have taken control.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
       {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 3 · “relatives deny each other”",
-        "text": "relatives deny each other",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "not_testable",
-    "status_reason": "The clause gives no criterion for distinguishing an individual family rupture from the condition described as a sign.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-038",
-    "tradition": "ISL-SHI",
-    "title": "People regard the crescent as larger than it is",
-    "summary": "Al-Nuʿmānī’s report describes a judgment people make about the crescent, not an eclipse or a physical change in the moon.",
-    "quotes": [
+        "id": "ISL-SHI-036",
+        "tradition": "ISL-SHI",
+        "title": "Usury spreads",
+        "summary": "Al-Nuʿmānī’s report lists the spread of what the translation calls usury separately from the decline in merchants’ profits.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 3",
+            "text": "Usury spreads",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The report specifies neither the lending practices to count nor the population and period over which to measure their spread.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "moral",
+        "verification": "matched"
+      },
       {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 3 · “the crescent is regarded as greater than it is”",
-        "text": "the crescent is regarded as greater than it is",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "id": "ISL-SHI-037",
+        "tradition": "ISL-SHI",
+        "title": "Relatives deny one another",
+        "summary": "The Twelver report includes the repudiation of kin among the changes preceding the appearance.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 3",
+            "text": "relatives deny each other",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The clause gives no criterion for distinguishing an individual family rupture from the condition described as a sign.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-038",
+        "tradition": "ISL-SHI",
+        "title": "People regard the crescent as larger than it is",
+        "summary": "Al-Nuʿmānī’s report describes a judgment people make about the crescent, not an eclipse or a physical change in the moon.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 3",
+            "text": "the crescent is regarded as greater than it is",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The wording identifies neither a particular observation nor a standard for assessing what observers regarded as greater.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
       }
-    ],
-    "status": "not_testable",
-    "status_reason": "The wording identifies neither a particular observation nor a standard for assessing what observers regarded as greater.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "cosmic",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-039",
@@ -1586,34 +2150,6 @@
     "verification": "matched"
   },
   {
-    "id": "ISL-SHI-041",
-    "tradition": "ISL-SHI",
-    "title": "Al-Yamani prohibits the sale of weapons",
-    "summary": "In addition to describing al-Yamani’s call to support al-Qa’im, the Twelver report attributes a public act to him: at his rising he prohibits people from selling weapons.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 13 · “When al-Yamani rises, he will forbid selling weapons for all of the people and for the Muslims as well.”",
-        "text": "When al-Yamani rises, he will forbid selling weapons for all of the people and for the Muslims as well.",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "not_observed",
-    "status_reason": "The supplied evidence about claims to the title of Yamani does not document the general prohibition on weapons sales described here.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
-  },
-  {
     "id": "ISL-SHI-042",
     "tradition": "ISL-SHI",
     "title": "Umayyad internal conflict precedes the transfer of rule to the Abbasids",
@@ -1622,8 +2158,18 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 22 · “When the Umayyads rule and disagree among themselves, their state will decline and then the Abbasids will rule.”",
+        "locator": "Chapter 14, hadith 22",
         "text": "When the Umayyads rule and disagree among themselves, their state will decline and then the Abbasids will rule.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 22",
+        "text": "Their state remains strong and they live at ease and wealth until they disagree among themselves. Then their state will decline and the people of the east and of the west will disagree.",
         "verification": "matched",
         "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
@@ -1678,35 +2224,104 @@
       "owner_signoff": null
     },
     "category": "political",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-043",
-    "tradition": "ISL-SHI",
-    "title": "People of the east and west disagree after Abbasid power declines",
-    "summary": "The Twelver report first describes disagreement within the Abbasid ruling house and then extends the conflict beyond it: after the state declines, the people of the east and west disagree.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 22 · “Their state remains strong and they live at ease and wealth until they disagree among themselves. Then their state will decline and the people of the east and of the west will disagree.”",
-        "text": "Their state remains strong and they live at ease and wealth until they disagree among themselves. Then their state will decline and the people of the east and of the west will disagree.",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "id": "ISL-SHI-042",
+        "tradition": "ISL-SHI",
+        "title": "Umayyad internal conflict precedes the transfer of rule to the Abbasids",
+        "summary": "Al-Nuʿmānī’s report distinguishes two dynastic conflicts. In the first, the Umayyads disagree and their state declines; the Abbasids then take power. This is not the subsequent dispute within the Abbasid dynasty.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 22",
+            "text": "When the Umayyads rule and disagree among themselves, their state will decline and then the Abbasids will rule.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "partial",
+        "status_reason": "The supplied scholarship supports the Abbasids’ rise and subsequent rule, but does not independently trace the entire sequence beginning with internal Umayyad disagreement.",
+        "evidence": [
+          {
+            "claim": "Jiwa traces the account of the Abbasid movement from the raising of its banners outside Merv to the capture of Kufa, distinguishing the campaign from its literary presentation.",
+            "source": "Shainool Jiwa, “Penning the Foundations,” Institute of Ismaili Studies",
+            "url": "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8",
+            "date": "2022",
+            "event_date": {
+              "start": "747-06-15",
+              "end": "749",
+              "precision": "day",
+              "end_precision": "year",
+              "other_calendars": [
+                {
+                  "calendar": "AH",
+                  "text": "1 Shawwal 129 – 132"
+                }
+              ],
+              "stated_as": [
+                "in villages outside Marw on 1 Shawwal 129/15 June 747",
+                "culminating with that of Kufa in 132/749"
+              ],
+              "circa": false,
+              "from": "https://www.iis.ac.uk/wp-content/uploads/2024/12/jiwa-penning-the-foundations.pdf#page=8"
+            }
+          },
+          {
+            "claim": "Bosworth documents the exercise of Abbasid caliphal power under al-Ma’mun; this establishes Abbasid rule, not the cause of the earlier Umayyad decline.",
+            "source": "Clifford Edmund Bosworth, Encyclopaedia Iranica",
+            "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+            "date": "2009",
+            "event_date": {
+              "start": "813",
+              "end": "833",
+              "precision": "year",
+              "circa": false,
+              "from": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+              "stated_as": "d. near Tarsus in July-August 833), the seventh Abbasid caliph (r. 813-33"
+            }
+          }
+        ],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-043",
+        "tradition": "ISL-SHI",
+        "title": "People of the east and west disagree after Abbasid power declines",
+        "summary": "The Twelver report first describes disagreement within the Abbasid ruling house and then extends the conflict beyond it: after the state declines, the people of the east and west disagree.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 22",
+            "text": "Their state remains strong and they live at ease and wealth until they disagree among themselves. Then their state will decline and the people of the east and of the west will disagree.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report places the wider disagreement after the Abbasids’ internal dispute and the decline of their state.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
       }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The report places the wider disagreement after the Abbasids’ internal dispute and the decline of their state.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-044",
@@ -1717,8 +2332,18 @@
       {
         "source_id": "web-isl-shi",
         "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 43 · “He will take the sword out of its sheath, put on the armor, spread the banner and the garment, put on the turban, hold the stick with his hand and will ask Allah permission to appear.”",
+        "locator": "Chapter 14, hadith 43",
         "text": "He will take the sword out of its sheath, put on the armor, spread the banner and the garment, put on the turban, hold the stick with his hand and will ask Allah permission to appear.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+      },
+      {
+        "source_id": "web-isl-shi",
+        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+        "locator": "Chapter 14, hadith 43",
+        "text": "Immediately al-Hasani will rise but the people of Mecca will kill him and send his head to Sham. Then al-Qa'im will appear.",
         "verification": "matched",
         "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
@@ -1734,35 +2359,65 @@
       "owner_signoff": null
     },
     "category": "religious",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-045",
-    "tradition": "ISL-SHI",
-    "title": "People of Mecca kill al-Hasani and send his head to Sham",
-    "summary": "In this Twelver account, people of Mecca kill the figure the text calls al-Hasani and send his head to Sham. The event is his death, not his previously catalogued movement with troops.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 43 · “Immediately al-Hasani will rise but the people of Mecca will kill him and send his head to Sham. Then al-Qa'im will appear.”",
-        "text": "Immediately al-Hasani will rise but the people of Mecca will kill him and send his head to Sham. Then al-Qa'im will appear.",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+        "id": "ISL-SHI-044",
+        "tradition": "ISL-SHI",
+        "title": "Al-Qa'im prepares outside Mecca and asks permission to appear",
+        "summary": "Al-Nuʿmānī’s account places a private act of preparation between al-Qa’im’s arrival on the outskirts of Mecca and his public appearance: he takes up the objects described in the report and asks Allah for permission to appear.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 43",
+            "text": "He will take the sword out of its sheath, put on the armor, spread the banner and the garment, put on the turban, hold the stick with his hand and will ask Allah permission to appear.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report places the petition after al-Qa’im stops outside Mecca and before people pay homage to him.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "religious",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-045",
+        "tradition": "ISL-SHI",
+        "title": "People of Mecca kill al-Hasani and send his head to Sham",
+        "summary": "In this Twelver account, people of Mecca kill the figure the text calls al-Hasani and send his head to Sham. The event is his death, not his previously catalogued movement with troops.",
+        "quotes": [
+          {
+            "source_id": "web-isl-shi",
+            "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
+            "locator": "Chapter 14, hadith 43",
+            "text": "Immediately al-Hasani will rise but the people of Mecca will kill him and send his head to Sham. Then al-Qa'im will appear.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
+            "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The report places the killing after al-Hasani rises and before al-Qa’im appears publicly.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "political",
+        "verification": "matched"
       }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The report places the killing after al-Hasani rises and before al-Qa’im appears publicly.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-046",
@@ -1818,62 +2473,6 @@
       "owner_signoff": null
     },
     "category": "social",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-048",
-    "tradition": "ISL-SHI",
-    "title": "Three rival armies form in Sham",
-    "summary": "Al-Nuʿmānī’s report describes a division into armies led by the reddish one, the spotted one and as-Sufyani. This is a conflict over Sham, not the list of banners associated with al-Yamani, al-Khurasani and as-Sufyani.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 67 · “The first country that will be ruined is Sham. Then people will disagree and divide into three armies; the army of the reddish one, the army of the spotted one and the army of as-Sufyani.”",
-        "text": "The first country that will be ruined is Sham. Then people will disagree and divide into three armies; the army of the reddish one, the army of the spotted one and the army of as-Sufyani.",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The report places the division into the three named armies after the ruin of Sham.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "political",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-049",
-    "tradition": "ISL-SHI",
-    "title": "The faces of three survivors of the desert sinking are turned backward",
-    "summary": "The Twelver report distinguishes the fate of three survivors from that of the army swallowed by the desert: it says that Allah turns the survivors’ faces toward their backs.",
-    "quotes": [
-      {
-        "source_id": "web-isl-shi",
-        "work": "Kitab al-Ghayba (al-Nuʿmānī), Al-Islam.org English edition",
-        "locator": "Chapter 14, hadith 67 · “The desert will sink with the army and none of them will escape death except three persons, whom Allah will turn their faces towards their backs.”",
-        "text": "The desert will sink with the army and none of them will escape death except three persons, whom Allah will turn their faces towards their backs.",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance",
-        "corpus_locator": "https://al-islam.org/kitab-al-ghayba-book-occultation-sheikh-an-numani/chapter-14-signs-preceding-appearance"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The transformation concerns the three people who have escaped death in the sinking, not the disappearance of the army itself.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_0d288d375d04b165006b1e00573e8887d19bbde27ef7a3e450",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "religious",
     "verification": "matched"
   },
   {
@@ -2053,7 +2652,7 @@
       {
         "source_id": "thaqalayn-ghayba-tusi",
         "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "27/1/52/2 · “When the Qaim (a.s) arises, the earth would light up with the luminescence of its Lord and the people would become needless of sunlight.”",
+        "locator": "27/1/52/2",
         "text": "When the Qaim (a.s) arises, the earth would light up with the luminescence of its Lord and the people would become needless of sunlight.",
         "verification": "matched",
         "grading": "No grade or grader given in the supplied excerpt.",
@@ -2069,6 +2668,16 @@
         "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://thaqalayn.com/hadith/39/2/31/31",
         "corpus_locator": "39/2/31/31"
+      },
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/52/2",
+        "text": "In his rule, all will have such long lifespans that each person will beget a thousand sons. Daughters will not be born to them.",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/52/2",
+        "corpus_locator": "27/1/52/2"
       }
     ],
     "status": "not_observed",
@@ -2080,7 +2689,75 @@
       "owner_signoff": null
     },
     "category": "cosmic",
-    "verification": "matched"
+    "verification": "matched",
+    "related_signs": [
+      {
+        "id": "ISL-SHI-056",
+        "tradition": "ISL-SHI",
+        "title": "The earth is lit without people needing sunlight",
+        "summary": "Al-Tusi attributes to Ja‘far al-Sadiq a report that the earth will be lit by the light of its Lord when al-Qa’im rises, leaving people without need of sunlight. Al-Saduq also transmits the illumination motif but does not mention the loss of need for sunlight in the quoted passage.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-ghayba-tusi",
+            "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "27/1/52/2",
+            "text": "When the Qaim (a.s) arises, the earth would light up with the luminescence of its Lord and the people would become needless of sunlight.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/27/1/52/2",
+            "corpus_locator": "27/1/52/2"
+          },
+          {
+            "source_id": "thaqalayn-kamal-al-din",
+            "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "39/2/31/31",
+            "text": "And the earth will be illuminated with the effulgence of its Lord",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/39/2/31/31",
+            "corpus_locator": "39/2/31/31"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No supplied independent source records an illumination at al-Qa’im’s rising that removes people’s need for sunlight.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "cosmic",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-060",
+        "tradition": "ISL-SHI",
+        "title": "Lifespans extend long enough for each person to father a thousand sons",
+        "summary": "Al-Tusi attributes to Ja‘far al-Sadiq a description of human life during al-Qa’im’s rule: people live long enough to have a thousand sons each, and no daughters are born to them. The report presents longevity and births together.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-ghayba-tusi",
+            "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "27/1/52/2",
+            "text": "In his rule, all will have such long lifespans that each person will beget a thousand sons. Daughters will not be born to them.",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/27/1/52/2",
+            "corpus_locator": "27/1/52/2"
+          }
+        ],
+        "status": "after_other_signs",
+        "status_reason": "The words “In his rule” place this pattern of lifespan and births after al-Qa’im’s rise.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      }
+    ]
   },
   {
     "id": "ISL-SHI-057",
@@ -2167,34 +2844,6 @@
     "verification": "matched"
   },
   {
-    "id": "ISL-SHI-060",
-    "tradition": "ISL-SHI",
-    "title": "Lifespans extend long enough for each person to father a thousand sons",
-    "summary": "Al-Tusi attributes to Ja‘far al-Sadiq a description of human life during al-Qa’im’s rule: people live long enough to have a thousand sons each, and no daughters are born to them. The report presents longevity and births together.",
-    "quotes": [
-      {
-        "source_id": "thaqalayn-ghayba-tusi",
-        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "27/1/52/2 · “In his rule, all will have such long lifespans that each person will beget a thousand sons. Daughters will not be born to them.”",
-        "text": "In his rule, all will have such long lifespans that each person will beget a thousand sons. Daughters will not be born to them.",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://thaqalayn.com/hadith/27/1/52/2",
-        "corpus_locator": "27/1/52/2"
-      }
-    ],
-    "status": "after_other_signs",
-    "status_reason": "The words “In his rule” place this pattern of lifespan and births after al-Qa’im’s rise.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
-  },
-  {
     "id": "ISL-SHI-061",
     "tradition": "ISL-SHI",
     "title": "Smoke appears before Judgment Day",
@@ -2203,8 +2852,38 @@
       {
         "source_id": "thaqalayn-ghayba-tusi",
         "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "27/1/51/4 · “Ten things are inevitable before Judgment Day: Sufyani, Dajjal, Smoke”",
+        "locator": "27/1/51/4",
         "text": "Ten things are inevitable before Judgment Day: Sufyani, Dajjal, Smoke",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/4",
+        "corpus_locator": "27/1/51/4"
+      },
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/4",
+        "text": "splitting of the earth in the east",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/4",
+        "corpus_locator": "27/1/51/4"
+      },
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/4",
+        "text": "splitting of the earth in the Arabian Gulf",
+        "verification": "matched",
+        "grading": "No grade or grader given in the supplied excerpt.",
+        "url": "https://thaqalayn.com/hadith/27/1/51/4",
+        "corpus_locator": "27/1/51/4"
+      },
+      {
+        "source_id": "thaqalayn-ghayba-tusi",
+        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "27/1/51/4",
+        "text": "rising of a fire from the sea of Adn, which will herd the people towards the field of gathering (Mahshar).",
         "verification": "matched",
         "grading": "No grade or grader given in the supplied excerpt.",
         "url": "https://thaqalayn.com/hadith/27/1/51/4",
@@ -2220,91 +2899,121 @@
       "owner_signoff": null
     },
     "category": "natural",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-062",
-    "tradition": "ISL-SHI",
-    "title": "The earth splits in the east before Judgment Day",
-    "summary": "Al-Tusi’s report of ten events before Judgment Day lists a splitting of the earth in the east. It names no army, village or more precise location.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "thaqalayn-ghayba-tusi",
-        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "27/1/51/4 · “splitting of the earth in the east”",
-        "text": "splitting of the earth in the east",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://thaqalayn.com/hadith/27/1/51/4",
-        "corpus_locator": "27/1/51/4"
-      }
-    ],
-    "status": "not_testable",
-    "status_reason": "The direction “in the east” has no stated reference point, and the report gives no further feature by which to identify this rupture.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-063",
-    "tradition": "ISL-SHI",
-    "title": "The earth splits in the Arabian Gulf before Judgment Day",
-    "summary": "The same report in al-Tusi lists a splitting in the Arabian Gulf separately from the splitting in the east, with the descent of Jesus intervening in the enumeration. It does not describe an army being swallowed at al-Bayda.",
-    "quotes": [
+        "id": "ISL-SHI-061",
+        "tradition": "ISL-SHI",
+        "title": "Smoke appears before Judgment Day",
+        "summary": "Al-Tusi transmits through Ali a saying attributed to Muhammad that names Smoke among ten events before Judgment Day. It lists al-Qa’im’s advent separately and does not say that the Smoke precedes his advent.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-ghayba-tusi",
+            "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "27/1/51/4",
+            "text": "Ten things are inevitable before Judgment Day: Sufyani, Dajjal, Smoke",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/27/1/51/4",
+            "corpus_locator": "27/1/51/4"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The list names Smoke without specifying its origin, extent, duration or effects, so it gives no way to distinguish a particular occurrence.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
       {
-        "source_id": "thaqalayn-ghayba-tusi",
-        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "27/1/51/4 · “splitting of the earth in the Arabian Gulf”",
-        "text": "splitting of the earth in the Arabian Gulf",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://thaqalayn.com/hadith/27/1/51/4",
-        "corpus_locator": "27/1/51/4"
-      }
-    ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source identifies a rupture in the Arabian Gulf corresponding to this event.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-064",
-    "tradition": "ISL-SHI",
-    "title": "A fire from the sea of Adn drives people toward the gathering",
-    "summary": "Al-Tusi’s report describes a fire rising from the sea of Adn and directing people toward the place of gathering before Judgment Day. Both its origin and its effect distinguish it from the cataloged fires in the eastern sky and at ath-Thawiyya.",
-    "quotes": [
+        "id": "ISL-SHI-062",
+        "tradition": "ISL-SHI",
+        "title": "The earth splits in the east before Judgment Day",
+        "summary": "Al-Tusi’s report of ten events before Judgment Day lists a splitting of the earth in the east. It names no army, village or more precise location.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-ghayba-tusi",
+            "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "27/1/51/4",
+            "text": "splitting of the earth in the east",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/27/1/51/4",
+            "corpus_locator": "27/1/51/4"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The direction “in the east” has no stated reference point, and the report gives no further feature by which to identify this rupture.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
       {
-        "source_id": "thaqalayn-ghayba-tusi",
-        "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "27/1/51/4 · “rising of a fire from the sea of Adn, which will herd the people towards the field of gathering (Mahshar).”",
-        "text": "rising of a fire from the sea of Adn, which will herd the people towards the field of gathering (Mahshar).",
-        "verification": "matched",
-        "grading": "No grade or grader given in the supplied excerpt.",
-        "url": "https://thaqalayn.com/hadith/27/1/51/4",
-        "corpus_locator": "27/1/51/4"
+        "id": "ISL-SHI-063",
+        "tradition": "ISL-SHI",
+        "title": "The earth splits in the Arabian Gulf before Judgment Day",
+        "summary": "The same report in al-Tusi lists a splitting in the Arabian Gulf separately from the splitting in the east, with the descent of Jesus intervening in the enumeration. It does not describe an army being swallowed at al-Bayda.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-ghayba-tusi",
+            "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "27/1/51/4",
+            "text": "splitting of the earth in the Arabian Gulf",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/27/1/51/4",
+            "corpus_locator": "27/1/51/4"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No supplied independent source identifies a rupture in the Arabian Gulf corresponding to this event.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-064",
+        "tradition": "ISL-SHI",
+        "title": "A fire from the sea of Adn drives people toward the gathering",
+        "summary": "Al-Tusi’s report describes a fire rising from the sea of Adn and directing people toward the place of gathering before Judgment Day. Both its origin and its effect distinguish it from the cataloged fires in the eastern sky and at ath-Thawiyya.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-ghayba-tusi",
+            "work": "Kitab al-Ghayba (al-Tusi), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "27/1/51/4",
+            "text": "rising of a fire from the sea of Adn, which will herd the people towards the field of gathering (Mahshar).",
+            "verification": "matched",
+            "grading": "No grade or grader given in the supplied excerpt.",
+            "url": "https://thaqalayn.com/hadith/27/1/51/4",
+            "corpus_locator": "27/1/51/4"
+          }
+        ],
+        "status": "not_observed",
+        "status_reason": "No supplied independent source records both a fire rising from the named sea and its directing people toward the gathering.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "natural",
+        "verification": "matched"
       }
-    ],
-    "status": "not_observed",
-    "status_reason": "No supplied independent source records both a fire rising from the named sea and its directing people toward the gathering.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_091640421e88271a006b1e0542142887d1a1748770a8ef34e0",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "natural",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-065",
@@ -2343,8 +3052,28 @@
       {
         "source_id": "thaqalayn-kamal-al-din",
         "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "39/2/31/16 · “murder becomes a trivial matter.”",
+        "locator": "39/2/31/16",
         "text": "murder becomes a trivial matter.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/31/16",
+        "corpus_locator": "39/2/31/16"
+      },
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/31/16",
+        "text": "When adultery and usury become widespread.",
+        "verification": "matched",
+        "grading": "No grade or grader supplied in the excerpt.",
+        "url": "https://thaqalayn.com/hadith/39/2/31/16",
+        "corpus_locator": "39/2/31/16"
+      },
+      {
+        "source_id": "thaqalayn-kamal-al-din",
+        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+        "locator": "39/2/31/16",
+        "text": "When people begin to fear the speech of the wicked.",
         "verification": "matched",
         "grading": "No grade or grader supplied in the excerpt.",
         "url": "https://thaqalayn.com/hadith/39/2/31/16",
@@ -2360,63 +3089,93 @@
       "owner_signoff": null
     },
     "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-067",
-    "tradition": "ISL-SHI",
-    "title": "Adultery becomes widespread",
-    "summary": "A report in al-Saduq names widespread adultery among the conditions preceding al-Qa'im’s rising. It names usury in the same sentence, but that is already cataloged separately.",
-    "quotes": [
+    "verification": "matched",
+    "related_signs": [
       {
-        "source_id": "thaqalayn-kamal-al-din",
-        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "39/2/31/16 · “When adultery and usury become widespread.”",
-        "text": "When adultery and usury become widespread.",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://thaqalayn.com/hadith/39/2/31/16",
-        "corpus_locator": "39/2/31/16"
-      }
-    ],
-    "status": "not_testable",
-    "status_reason": "The report gives no population, period, or prevalence threshold for what it calls widespread adultery.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "moral",
-    "verification": "matched"
-  },
-  {
-    "id": "ISL-SHI-068",
-    "tradition": "ISL-SHI",
-    "title": "People begin to fear the speech of those called wicked",
-    "summary": "Al-Saduq’s report describes fear of what certain people say as a condition preceding al-Qa'im’s rising; it does not identify particular speakers or say what they threaten.",
-    "quotes": [
+        "id": "ISL-SHI-066",
+        "tradition": "ISL-SHI",
+        "title": "People come to regard murder as trivial",
+        "summary": "Al-Saduq lists a change in how people regard murder before al-Qa'im rises. The sign concerns their judgment of the act, not the number of killings.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-kamal-al-din",
+            "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "39/2/31/16",
+            "text": "murder becomes a trivial matter.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://thaqalayn.com/hadith/39/2/31/16",
+            "corpus_locator": "39/2/31/16"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "A homicide count would not establish that people regard murder as trivial, and the report supplies no measure of that attitude.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "moral",
+        "verification": "matched"
+      },
       {
-        "source_id": "thaqalayn-kamal-al-din",
-        "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
-        "locator": "39/2/31/16 · “When people begin to fear the speech of the wicked.”",
-        "text": "When people begin to fear the speech of the wicked.",
-        "verification": "matched",
-        "grading": "No grade or grader supplied in the excerpt.",
-        "url": "https://thaqalayn.com/hadith/39/2/31/16",
-        "corpus_locator": "39/2/31/16"
+        "id": "ISL-SHI-067",
+        "tradition": "ISL-SHI",
+        "title": "Adultery becomes widespread",
+        "summary": "A report in al-Saduq names widespread adultery among the conditions preceding al-Qa'im’s rising. It names usury in the same sentence, but that is already cataloged separately.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-kamal-al-din",
+            "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "39/2/31/16",
+            "text": "When adultery and usury become widespread.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://thaqalayn.com/hadith/39/2/31/16",
+            "corpus_locator": "39/2/31/16"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The report gives no population, period, or prevalence threshold for what it calls widespread adultery.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "moral",
+        "verification": "matched"
+      },
+      {
+        "id": "ISL-SHI-068",
+        "tradition": "ISL-SHI",
+        "title": "People begin to fear the speech of those called wicked",
+        "summary": "Al-Saduq’s report describes fear of what certain people say as a condition preceding al-Qa'im’s rising; it does not identify particular speakers or say what they threaten.",
+        "quotes": [
+          {
+            "source_id": "thaqalayn-kamal-al-din",
+            "work": "Kamal al-Din wa Tamam al-Ni'ma (al-Saduq), translated by Sayyid Athar Husain S. H. Rizvi, via Thaqalayn",
+            "locator": "39/2/31/16",
+            "text": "When people begin to fear the speech of the wicked.",
+            "verification": "matched",
+            "grading": "No grade or grader supplied in the excerpt.",
+            "url": "https://thaqalayn.com/hadith/39/2/31/16",
+            "corpus_locator": "39/2/31/16"
+          }
+        ],
+        "status": "not_testable",
+        "status_reason": "The text gives no independent criterion for identifying the speakers it calls wicked or the extent of the fear.",
+        "evidence": [],
+        "review": {
+          "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
+          "claude_audit": null,
+          "owner_signoff": null
+        },
+        "category": "social",
+        "verification": "matched"
       }
-    ],
-    "status": "not_testable",
-    "status_reason": "The text gives no independent criterion for identifying the speakers it calls wicked or the extent of the fear.",
-    "evidence": [],
-    "review": {
-      "research_run": "resp_031a0d25b20690bf006b1e083aa2b487d1b11b753bb504774d",
-      "claude_audit": null,
-      "owner_signoff": null
-    },
-    "category": "social",
-    "verification": "matched"
+    ]
   },
   {
     "id": "ISL-SHI-069",
