@@ -214,7 +214,7 @@ traditions:
         format: sacred-texts-sbe
         license: "Public domain (1880; translator died 1894). sacred-texts.com transcription: non-commercial use with its notice intact"
       - id: avesta-sbe04-vendidad-1895
-        work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, 1895), via Wikisource"
+        work: "Avesta: Vendidad, Fargards I-III, translated by James Darmesteter, Sacred Books of the East vol. 4 (2nd edition, Clarendon Press 1895, per the Wikisource scan index), via Wikisource, dated copy"
         repo: en.wikisource.org
         commit: snapshot-2026-12-12
         path: "Sacred Books of the East/Volume 4/Fargard I@11272604,Sacred Books of the East/Volume 4/Fargard II@11371881,Sacred Books of the East/Volume 4/Fargard III@14726805"
@@ -222,9 +222,9 @@ traditions:
         license: "Public domain (1895; translator died 1894). Wikisource text: CC BY-SA 4.0 for any added formatting"
       - <<: *sbe
         id: avesta-sbe23-yashts
-        work: "Avesta: Sirozahs, Yashts and Nyayis, translated by James Darmesteter, Sacred Books of the East vol. 23 (1883; sacred-texts dates it 1882)"
+        work: "Avesta: Yashts and Nyayis, translated by James Darmesteter, Sacred Books of the East vol. 23 (dated 1882 by sacred-texts)"
         path: zor/sbe23
-        license: "Public domain (1883; translator died 1894). sacred-texts.com transcription: non-commercial use with its notice intact"
+        license: "Public domain (1882; translator died 1894). sacred-texts.com transcription: non-commercial use with its notice intact"
       - <<: *sbe
         id: avesta-sbe31-yasna
         work: "Avesta: Yasna (with the Gathas), Visparad, Afrinagan and Gahs, translated by L. H. Mills, Sacred Books of the East vol. 31 (1887)"
