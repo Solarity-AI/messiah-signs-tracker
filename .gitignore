@@ -4,3 +4,5 @@ node_modules/
 site/dist/
 .env*
 research-autopublish.log
+research/.ledger.lock
+research/ledger.csv.*.tmp
