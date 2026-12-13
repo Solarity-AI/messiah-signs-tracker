@@ -1,9 +1,9 @@
 submitted_at,run,response_id,window,status,input_tokens,cached_tokens,output_tokens,search_calls,cost_usd,finished_at
 2026-12-12T23:44:46.166Z,ISL-SUN-stage-1,resp_0ead5d515a382631006b1ddc6ddfd087d1b8b8b604188f461b,8h,cancelled,0,0,0,0,0.0000,2026-12-12T23:59:42.890Z
-2026-12-12T23:59:43.907Z,ISL-SUN-stage-full,resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950,soonest,in_progress,,,,,,
+2026-12-12T23:59:43.907Z,ISL-SUN-stage-full,resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950,soonest,completed,213730,0,16124,29,2.6448,2026-12-13T00:07:15.194Z
 2026-12-12T23:59:44.894Z,CHR-stage-full,resp_04c4156f31db9af2006b1ddff137cc87d1abcf9ca516f5a26c,soonest,completed,177109,4435,16462,22,2.2616,2026-12-13T00:06:10.095Z
-2026-12-12T23:59:45.856Z,JUD-stage-full,resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85,soonest,in_progress,,,,,,
+2026-12-12T23:59:45.856Z,JUD-stage-full,resp_08eb90407325ec5f006b1ddff2251487d184854ffc672d3c85,soonest,completed,230822,4435,15945,30,2.7507,2026-12-13T00:07:16.795Z
 2026-12-12T23:59:46.865Z,ISL-SHI-stage-full,resp_09a9e0b3e17c7fab006b1ddff32cac87d1a582d37cb98d609e,soonest,in_progress,,,,,,
-2026-12-12T23:59:47.931Z,HIN-stage-full,resp_0db30c3cd2491cef006b1ddff43af087d1a08d35ca6acc0405,soonest,in_progress,,,,,,
-2026-12-12T23:59:49.017Z,BUD-stage-full,resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff,soonest,in_progress,,,,,,
-2026-12-12T23:59:50.035Z,ZOR-stage-full,resp_0071830af62fa25e006b1ddff64a3487d18030124cefda2d5b,soonest,in_progress,,,,,,
+2026-12-12T23:59:47.931Z,HIN-stage-full,resp_0db30c3cd2491cef006b1ddff43af087d1a08d35ca6acc0405,soonest,failed,0,0,0,33,0.3300,2026-12-13T00:07:17.764Z
+2026-12-12T23:59:49.017Z,BUD-stage-full,resp_0af135b29e733894006b1ddff546e887d18f1d860ab42dddff,soonest,completed,217037,4435,17297,28,2.6745,2026-12-13T00:07:18.480Z
+2026-12-12T23:59:50.035Z,ZOR-stage-full,resp_0071830af62fa25e006b1ddff64a3487d18030124cefda2d5b,soonest,failed,0,0,0,29,0.2900,2026-12-13T00:07:19.115Z
