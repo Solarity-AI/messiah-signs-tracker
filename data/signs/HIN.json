@@ -2717,5 +2717,32 @@
     },
     "category": "religious",
     "verification": "matched"
+  },
+  {
+    "id": "HIN-064",
+    "tradition": "HIN",
+    "title": "The Viṣṇu Purāṇa describes lightning and thunder as the Saṃvartaka clouds rise",
+    "summary": "In its account of cosmic dissolution, the Viṣṇu Purāṇa describes the appearance of named clouds before the quenching rain. It likens the rising clouds to herds of elephants and describes their lightning and thunder.",
+    "quotes": [
+      {
+        "source_id": "web-hin",
+        "work": "Viṣṇu Purāṇa, McComas Taylor translation (ANU Press, 2021)",
+        "locator": "6.3.31",
+        "text": "These terrifying clouds, called Saṃvartakas, resembling herds of elephants, shedding bolts of lightning and roaring thunderously, arise above.",
+        "verification": "matched",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml",
+        "corpus_locator": "https://press-files.anu.edu.au/downloads/press/n8264/html/book06.xhtml"
+      }
+    ],
+    "status": "not_observed",
+    "status_reason": "The catalog has no independent record of lightning and thunder marking the emergence of the Saṃvartaka clouds in the cosmic dissolution described in the text.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07e20a1e88cba812006b1e24704b0087d18b31b6009bff86dd",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]

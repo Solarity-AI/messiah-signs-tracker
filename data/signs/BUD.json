@@ -2172,5 +2172,41 @@
     },
     "category": "moral",
     "verification": "matched"
+  },
+  {
+    "id": "BUD-056",
+    "tradition": "BUD",
+    "title": "The Seven Suns discourse describes the earth and Sineru giving off smoke before the blaze",
+    "summary": "In the Theravāda Seven Suns discourse, the earth and Mount Sineru first smoke and smolder after the waters have dried. The final blaze that breaks up the mountain comes later. The discourse presents this sequence as a teaching on impermanence.",
+    "quotes": [
+      {
+        "source_id": "web-bud",
+        "work": "Sattasūriyasutta, AN 7.66 (Bhikkhu Sujato)",
+        "locator": "an7.66:8.2",
+        "text": "When this happens, this great earth and Sineru the king of mountains smoke and smolder and give off fumes.",
+        "verification": "matched",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
+      },
+      {
+        "source_id": "web-bud",
+        "work": "Sattasūriyasutta, AN 7.66 (Bhikkhu Sujato)",
+        "locator": "an7.66:9.4",
+        "text": "Sineru the king of mountains blazes and burns, crumbling as it’s overcome by the great fire.",
+        "verification": "matched",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json",
+        "corpus_locator": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an7/an7.66_translation-en-sujato.json"
+      }
+    ],
+    "status": "after_other_signs",
+    "status_reason": "In the discourse’s sequence, the smoking follows the drying of the waters but precedes the mountain’s destruction by fire.",
+    "evidence": [],
+    "review": {
+      "research_run": "resp_07bfe37619972e6d006b1e22b2606087d1b4d7a13831e8695d",
+      "claude_audit": null,
+      "owner_signoff": null
+    },
+    "category": "cosmic",
+    "verification": "matched"
   }
 ]
