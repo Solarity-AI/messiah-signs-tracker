@@ -3,7 +3,7 @@
 # Messiah Signs Tracker
 
 <!-- solarity-loc:start -->
-![~3,400 lines of code](.github/badges/lines-of-code.svg)
+![~4,000 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
 
 Compare the end-times signs described by 7 religious traditions. Each record identifies its primary passages, displays its quotation checks and explains the evidence status of the event. Beliefs and claimed identifications are attributed to their sources.
