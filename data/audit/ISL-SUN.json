@@ -165,8 +165,7 @@
   {
     "id": "ISL-SUN-033",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Al Makin documents accounts of Musaylima claiming prophethood, while that example alone cannot establish the community membership or total of thirty specified by Abu Dawud (https://www.nli.org.il/en/books/NNL_ALEPH990047648790205171/NLI)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match with thirty claimants."
   },
   {
     "id": "ISL-SUN-034",
@@ -196,8 +195,7 @@
   {
     "id": "ISL-SUN-039",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "OpenStax documents early Muslim campaigns in Arabia, Persia and Byzantine territories, while the historical evidence does not establish the full sequence or the encounter with the Dajjal (https://openstax.org/books/world-history-volume-1/pages/11-2-the-arab-islamic-conquests-and-the-first-islamic-states)."
+    "reason": "Audit proposed partial; kept after_other_signs because the record has no linked evidence items supporting partial, and the text orders the sequence before the Dajjal."
   },
   {
     "id": "ISL-SUN-040",

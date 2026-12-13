@@ -124,8 +124,7 @@
   {
     "id": "ISL-SHI-025",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Jonas Borsch documents the earthquake at Antioch in the northern Levant in 526 and examines uncertainty about its mortality, while the evidence does not establish al-Nuʿmani’s full death toll and sequence (https://doi.org/10.1525/sla.2023.7.2.201)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match for an earthquake in Sham."
   },
   {
     "id": "ISL-SHI-026",
@@ -166,8 +165,7 @@
   {
     "id": "ISL-SHI-033",
     "audit_date": "2026-12-12",
-    "new_status": "partial",
-    "reason": "Hugh Kennedy documents Qays participation in the battle of Marj Rahit in 684, while al-Nuʿmani’s report gives no opponent or site that would identify that battle with the one it describes (The Origins of the Qays-Yaman Dispute in Bilad al-Sham)."
+    "reason": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match for a war of Qays."
   },
   {
     "id": "ISL-SHI-034",
@@ -213,8 +211,7 @@
   {
     "id": "ISL-SHI-042",
     "audit_date": "2026-12-12",
-    "new_status": "documented",
-    "reason": "Histories of the Third Fitna document the Umayyad succession struggle, weakening of the dynasty and Abbasid takeover in the order described in this clause (A Generational Explanation of the Third Fitna, in Between Rebels and Rulers in the Early Islamicate World, https://doi.org/10.3366/jj.17381659)."
+    "reason": "Audit proposed documented; kept partial because the record’s linked evidence documents Abbasid rule and campaigns rather than internal Umayyad disagreement."
   },
   {
     "id": "ISL-SHI-043",

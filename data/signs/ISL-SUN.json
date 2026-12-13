@@ -2237,8 +2237,8 @@
         "corpus_locator": "4253"
       }
     ],
-    "status": "partial",
-    "status_reason": "Al Makin documents accounts of Musaylima claiming prophethood, while that example alone cannot establish the community membership or total of thirty specified by Abu Dawud (https://www.nli.org.il/en/books/NNL_ALEPH990047648790205171/NLI).",
+    "status": "not_observed",
+    "status_reason": "No supplied independent source documents thirty distinct individuals in the community and a claim to prophethood by each.",
     "evidence": [],
     "review": {
       "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
@@ -2265,13 +2265,14 @@
             "corpus_locator": "4253"
           }
         ],
-        "status": "partial",
-        "status_reason": "Al Makin documents accounts of Musaylima claiming prophethood, while that example alone cannot establish the community membership or total of thirty specified by Abu Dawud (https://www.nli.org.il/en/books/NNL_ALEPH990047648790205171/NLI).",
+        "status": "not_observed",
+        "status_reason": "No supplied independent source documents thirty distinct individuals in the community and a claim to prophethood by each.",
         "evidence": [],
         "review": {
           "research_run": "resp_0f9a3983aaa88a05006b1df53845b487d1b9c9b1fcbb138323",
           "claude_audit": "2026-12-12",
-          "owner_signoff": null
+          "owner_signoff": null,
+          "audit_note": "Audit proposed partial; kept not_observed because the record has no linked evidence items supporting a match with thirty claimants."
         },
         "category": "religious",
         "verification": "matched"
@@ -2453,13 +2454,14 @@
         "corpus_locator": "7105"
       }
     ],
-    "status": "partial",
-    "status_reason": "OpenStax documents early Muslim campaigns in Arabia, Persia and Byzantine territories, while the historical evidence does not establish the full sequence or the encounter with the Dajjal (https://openstax.org/books/world-history-volume-1/pages/11-2-the-arab-islamic-conquests-and-the-first-islamic-states).",
+    "status": "after_other_signs",
+    "status_reason": "The report explicitly places the conquest of Rome after those of Arabia and Persia and before the encounter with the Dajjal.",
     "evidence": [],
     "review": {
       "research_run": "resp_0cb9b65d36dccbc9006b1dfb009be887d1821e150fd234b86e",
       "claude_audit": "2026-12-12",
-      "owner_signoff": null
+      "owner_signoff": null,
+      "audit_note": "Audit proposed partial; kept after_other_signs because the record has no linked evidence items supporting partial, and the text orders the sequence before the Dajjal."
     },
     "category": "political",
     "verification": "matched"
@@ -3152,7 +3154,7 @@
       }
     ],
     "status": "not_observed",
-    "status_reason": "The supplied historical evidence concerns Jerusalem’s surrender, not a period when Jerusalem flourished while Yathrib lay in ruins.",
+    "status_reason": "No linked independent source documents a period when Jerusalem flourished while Yathrib lay in ruins.",
     "evidence": [],
     "review": {
       "research_run": "resp_03906153b6a5e36a006b1e068d7ee487d1854e587eec9521ae",
