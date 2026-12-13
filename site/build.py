@@ -13,6 +13,7 @@ import re
 import shutil
 import unicodedata
 from pathlib import Path
+from xml.etree import ElementTree as ET
 
 import sys
 
@@ -23,6 +24,8 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from event_dates import NOT_STATED, format_event_date, quotes_of  # noqa: E402
 DIST = ROOT / "site" / "dist"
 DOMAIN = "messiah-signs.solarityai.com"
+BASE_URL = f"https://{DOMAIN}/"
+PREVIEW = "messiah-signs-preview.png"
 
 STATUSES = [
     ("documented", "Documented match", "✓", "Independent sources record an event matching every element of the wording"),
@@ -151,6 +154,11 @@ def sign_href(s: dict, root: str = "") -> str:
     return f'{root}sign/{s["id"]}.html'
 
 
+def status_chip(sign: dict) -> str:
+    prefix = '<span class="primary-label">Primary event</span> ' if sign.get("related_signs") else ""
+    return prefix + chip(sign["status"])
+
+
 def fold(text: str) -> str:
     """Lowercase text without accents, so a search for "sankha" finds "Saṅkha"."""
     norm = unicodedata.normalize("NFKD", text.lower())
@@ -158,6 +166,15 @@ def fold(text: str) -> str:
 
 
 def sign_card(s: dict) -> str:
+    if s.get("related_signs"):
+        events = "".join(
+            f'<li><a href="{sign_href(s)}#event-{e(event["id"])}">{e(event["title"])}</a></li>'
+            for event in s["related_signs"]
+        )
+        return (f'<details class="sign"><summary><span class="sign-title">{e(s["title"])}</span>'
+                f'{status_chip(s)}</summary><div class="sign-body"><p>Events in this record</p>'
+                f'<ul>{events}</ul><p class="open-page"><a href="{sign_href(s)}">'
+                'Read the sources and assessments →</a></p></div></details>')
     quotes = "".join(
         f'<blockquote><p>{e(q["text"])}</p><cite>{e(q.get("work") or q["source_id"] or "")} · {e(q["locator"])}'
         f'{" · " + e(q["grading"]) if q.get("grading") else ""}'
@@ -208,10 +225,25 @@ def tradition_card(t: dict, signs: list[dict]) -> str:
 </details>"""
 
 
-def page(title: str, main: str, desc: str, root: str = "", script: str = "") -> str:
+def page(title: str, main: str, desc: str, path: str, root: str = "", script: str = "",
+         redirect: str = "") -> str:
+    canonical = e(BASE_URL + path)
+    image = e(BASE_URL + PREVIEW)
+    redirect_tags = (f'<meta name="robots" content="noindex,follow"><meta http-equiv="refresh" '
+                     f'content="0; url={e(redirect)}">' if redirect else "")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{canonical}">{redirect_tags}
+<meta property="og:type" content="{'article' if path.startswith('sign/') else 'website'}">
+<meta property="og:site_name" content="Messiah Signs Tracker"><meta property="og:url" content="{canonical}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{image}"><meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Messiah Signs Tracker by Solarity AI">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}">
+<meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{image}">
+<meta name="twitter:image:alt" content="Messiah Signs Tracker by Solarity AI">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}style.css"><link rel="icon" href="{root}logo.png"></head>
@@ -231,7 +263,7 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
     worlds = "".join(tradition_card(t, signs.get(t["code"], [])) for t in trads)
     main = f"""
 <section class="hero">
-  <p class="eyebrow">7 traditions · 1 method · every quote checked</p>
+  <p class="eyebrow">7 traditions · 1 method</p>
   <h1>What do the world's religions say comes before the end?</h1>
   <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes every sign word for word from its source, and rates each one against the historical record.</p>
   <p class="cta"><a class="button" href="signs.html">Search all {total} signs →</a></p>
@@ -240,8 +272,8 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
 <section><h2>The 7 traditions</h2><p class="hint">Open a tradition to see its signs and source texts.</p><div class="worlds">{worlds}</div></section>
 <section><h2>How each sign is rated</h2><ul class="legend">{legend}</ul>
 <p class="hint">"Matches the wording" means an event fits the words of the text, nothing more. <a href="method.html">Read the full method →</a></p></section>"""
-    return page("Messiah Signs Tracker: end-times signs of 7 religions, source-checked", main,
-                "A neutral, source-checked comparison of the end-times signs of 7 religious traditions.")
+    return page("Messiah Signs Tracker · End-times signs across 7 traditions", main,
+                "Explore primary texts, source quotations and historical evidence behind end-times signs across 7 religious traditions.", "")
 
 
 def option_list(pairs, counts: dict[str, int], all_label: str) -> str:
@@ -255,6 +287,8 @@ def sign_row(s: dict, t: dict, n: int) -> str:
     cat = s.get("category") or ""
     check = s.get("verification") or "not_checked"
     words = [s["id"], s["title"], s.get("summary", ""), t["name"], t["figure"], STATUS[s["status"]][1], CATEGORY.get(cat, "")]
+    for event in s.get("related_signs", []):
+        words.extend((event["id"], event["title"], event.get("summary", "")))
     for q in s["quotes"]:
         words += [q.get("work") or "", q["locator"], q["text"]]
     nq, nev = len(s["quotes"]), len(s["evidence"])
@@ -265,7 +299,7 @@ def sign_row(s: dict, t: dict, n: int) -> str:
         f'<a class="row-link" href="{sign_href(s)}"><span class="row-title">{e(s["title"])}</span>'
         f'<span class="row-meta"><span class="dot" aria-hidden="true"></span>{e(t["name"])} · {e(s["id"])}'
         f'{" · " + e(CATEGORY[cat]) if cat in CATEGORY else ""}</span></a>'
-        f'<span class="row-chips">{chip(s["status"])}{vchip(check)}'
+        f'<span class="row-chips">{status_chip(s)}{vchip(check)}'
         f'<span class="row-nums"><b>{nq}</b> {"quote" if nq == 1 else "quotes"} · <b>{nev}</b> {"source" if nev == 1 else "sources"}</span></span></li>'
     )
 
@@ -295,13 +329,13 @@ def explorer(trads: list[dict], signs: dict[str, list[dict]]) -> str:
 <p class="none" hidden>No sign matches these filters. <a href="signs.html">Clear filters</a></p>
 </section>"""
     return page(f"All {total} signs · Messiah Signs Tracker", main,
-                "Search and filter every end-times sign of 7 religious traditions by status, category and quote check.", script="app.js")
+                "Search and filter end-times signs from 7 religious traditions by status, category, primary text and quote check.",
+                "signs.html", script="app.js")
 
 
-def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
-    deep, mid, accent = WORLDS[s["tradition"]]
-    code, label, _, desc = STATUS[s["status"]]
-    cat = s.get("category") or ""
+def assessment(s: dict, accent: str, grouped: bool = False, primary: bool = False) -> str:
+    _, label, _, desc = STATUS[s["status"]]
+    heading = "h3" if grouped else "h2"
     check = s.get("verification") or "not_checked"
     quotes = "".join(
         f'<blockquote><p>{e(q["text"])}</p><cite>{e(q.get("work") or q["source_id"] or "")} · {e(q["locator"])}'
@@ -322,6 +356,33 @@ def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
         f'<tr><td>Claude audit</td><td>{e(str(rv["claude_audit"])) if rv.get("claude_audit") else "⏳ Not yet audited"}</td></tr>'
         f'<tr><td>Owner sign-off</td><td>{e(str(rv["owner_signoff"])) if rv.get("owner_signoff") else "⏳ Not yet signed off"}</td></tr>'
     )
+    if rv.get("audit_note"):
+        review += f'<tr><td>Audit note</td><td>{e(rv["audit_note"])}</td></tr>'
+    return f"""
+<div class="card"><{heading}>{'Primary event status' if primary else 'Status'} · {e(label)}</{heading}><p class="hint">{e(desc)}.</p><p class="reason">{e(s['status_reason'])}</p></div>
+<div class="card" style="--accent:{accent}"><{heading}>What the texts say</{heading}>{quotes}</div>
+<div class="card"><{heading}>Evidence</{heading}>{f'<table class="evtable"><thead><tr><th>When it happened</th><th>Source</th><th>What it records</th></tr></thead><tbody>{ev}</tbody></table>' if ev else '<p class="hint">No evidence source is listed for this sign yet.</p>'}</div>
+<div class="card"><{heading}>Review</{heading}><table><tbody>{review}</tbody></table></div>"""
+
+
+def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
+    deep, mid, accent = WORLDS[s["tradition"]]
+    cat = s.get("category") or ""
+    events = s.get("related_signs") or []
+    if events:
+        links = "".join(f'<li><a href="#event-{e(event["id"])}">{e(event["title"])}</a></li>' for event in events)
+        body = f'<nav class="card" aria-label="Events in this record"><h2>Events in this record</h2><ul>{links}</ul></nav>'
+        for event in events:
+            primary = event["id"] == s["id"]
+            role = "Primary event" if primary else "Related event"
+            body += (f'<section class="event-record prose" id="event-{e(event["id"])}">'
+                     f'<div><p class="eyebrow">{role} · {e(event["id"])}</p><h2>{e(event["title"])}</h2>'
+                     f'<p>{e(event.get("summary", ""))}</p>{when_line(event)}</div>'
+                     f'{assessment(event, accent, grouped=True, primary=primary)}</section>')
+        intro = f'<p class="lede">This record brings together {len(events)} events. Each has its own sources and assessment.</p>'
+    else:
+        body = assessment(s, accent)
+        intro = when_line(s) + (f'<p class="lede">{e(s["summary"])}</p>' if s.get("summary") else "")
     trail = "".join(
         f'<a class="pn {cls}" href="{x["id"]}.html"><small>{word}</small>{e(x["title"])}</a>' if x else '<span></span>'
         for x, cls, word in ((prev, "prev", "← Previous"), (nxt, "next", "Next →"))
@@ -331,19 +392,24 @@ def sign_page(s: dict, t: dict, prev: dict | None, nxt: dict | None) -> str:
 <section class="hero small sign-hero" style="--deep:{deep};--mid:{mid};--accent:{accent}">
   <p class="eyebrow">{e(t['name'])}{" · " + e(CATEGORY[cat]) if cat in CATEGORY else ""} · {e(s['id'])}</p>
   <h1>{e(s['title'])}</h1>
-  <p class="chips">{chip(code)}{vchip(check)}</p>
-  {when_line(s)}
-  {f'<p class="lede">{e(s["summary"])}</p>' if s.get("summary") else ""}
+  <p class="chips">{status_chip(s)}{vchip(s.get("verification") or "not_checked")}</p>
+  {intro}
 </section>
 <section class="prose">
-<div class="card"><h2>Status: {e(label)}</h2><p class="hint">{e(desc)}.</p><p class="reason">{e(s['status_reason'])}</p></div>
-<div class="card" style="--accent:{accent}"><h2>What the texts say</h2>{quotes}</div>
-<div class="card"><h2>Evidence</h2>{f'<table class="evtable"><thead><tr><th>When it happened</th><th>Source</th><th>What it records</th></tr></thead><tbody>{ev}</tbody></table>' if ev else '<p class="hint">No evidence source is listed for this sign yet.</p>'}</div>
-<div class="card"><h2>Review</h2><table><tbody>{review}</tbody></table></div>
+{body}
 </section>
 <nav class="pager" aria-label="Other signs of {e(t['name'])}">{trail}</nav>"""
     return page(f"{s['title']} · {t['name']} · Messiah Signs Tracker", main,
-                (s.get("summary") or s["status_reason"])[:300], root="../")
+                (s.get("summary") or s["status_reason"])[:300], sign_href(s), root="../")
+
+
+def alias_page(event: dict, group: dict) -> str:
+    target = f'{group["id"]}.html#event-{event["id"]}'
+    title = f'{event["title"]} · Messiah Signs Tracker'
+    desc = f'Read this event and its sources in the shared record for {group["title"]}.'
+    body = (f'<section class="hero small"><h1>{e(event["title"])}</h1><p>{e(desc)}</p>'
+            f'<p><a href="{e(target)}">Open this event and its assessment →</a></p></section>')
+    return page(title, body, desc, sign_href(group), root="../", redirect=target)
 
 
 # Shared themes for the comparison page. A sign joins a theme when its category is listed or its title (or, for
@@ -406,10 +472,11 @@ for _t in THEMES:
 
 def themes_of(s: dict) -> list[str]:
     out = []
+    events = s.get("related_signs") or [s]
     for t in THEMES:
-        if (s.get("category") in t["categories"]
-                or (t["title_rx"] and t["title_rx"].search(s["title"]))
-                or (t["summary_rx"] and t["summary_rx"].search(s.get("summary", "")))):
+        if any(event.get("category") in t["categories"]
+               or (t["title_rx"] and t["title_rx"].search(event["title"]))
+               or (t["summary_rx"] and t["summary_rx"].search(event.get("summary", ""))) for event in events):
             out.append(t["id"])
     return out
 
@@ -424,7 +491,7 @@ def theme_card(th: dict, trads: list[dict], signs: dict[str, list[dict]]) -> str
         lst = hits[t["code"]]
         style = f"--deep:{deep};--mid:{mid};--accent:{accent}"
         tiles.append(f'<span class="ttile{" zero" if not lst else ""}" style="{style}"><b>{len(lst)}</b><small>{e(t["name"])}</small></span>')
-        items = "".join(f'<li><a href="{sign_href(s)}">{e(s["title"])}</a> {chip(s["status"])}</li>' for s in lst)
+        items = "".join(f'<li><a href="{sign_href(s)}">{e(s["title"])}</a> {status_chip(s)}</li>' for s in lst)
         cols.append(
             f'<div class="tcol" style="{style}"><h4><span class="dot" aria-hidden="true"></span>{e(t["name"])} <small>{len(lst)}</small></h4>'
             + (f"<ul>{items}</ul>" if lst else '<p class="hint">No sign in the current data matches this theme\'s rule.</p>')
@@ -462,10 +529,11 @@ def compare(trads: list[dict], signs: dict[str, list[dict]]) -> str:
 <div class="stats"><div><b>{len(THEMES)}</b><small>shared themes</small></div><div><b>{themed}</b><small>of {total} signs fit 1 or more</small></div></div></section>
 <section class="compare">
 <div class="themes">{cards}</div>
-<p class="hint">Themes are matched by fixed word rules, shown under each theme, so some signs that fit a theme in meaning may not be listed. Open a theme to see its signs.</p>
+<p class="hint">Each theme uses the word rules shown on its card. A record with multiple events counts once when any of its events meets the rule.</p>
 </section>"""
     return page("Compare shared themes · Messiah Signs Tracker", main,
-                "Shared end-times themes across 7 religious traditions: moral decline, wars, false messiahs and cosmic signs, with counts and links.")
+                "Compare shared themes across 7 religious traditions, including moral decline, wars, false messiahs and signs in the sky.",
+                "compare.html")
 
 
 def method() -> str:
@@ -486,7 +554,8 @@ def method() -> str:
 </tbody></table></details>
 <details class="card"><summary>Full rules and data</summary><p>The complete rule book is <a href="https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/docs/METHOD.md">METHOD.md</a>; every record, source text and check script is in the <a href="https://github.com/Solarity-AI/messiah-signs-tracker">public repository</a>.</p></details>
 </section>"""
-    return page("Method · Messiah Signs Tracker", main, "How each end-times sign is quoted, checked and rated.")
+    return page("How signs and sources are assessed · Messiah Signs Tracker", main,
+                "Read the definitions of the 7 evidence statuses, how source quotations are checked and how reviews are recorded.", "method.html")
 
 
 def main() -> None:
@@ -494,24 +563,46 @@ def main() -> None:
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True)
-    (DIST / "index.html").write_text(index(trads, signs), encoding="utf-8")
-    (DIST / "method.html").write_text(method(), encoding="utf-8")
-    (DIST / "signs.html").write_text(explorer(trads, signs), encoding="utf-8")
-    (DIST / "compare.html").write_text(compare(trads, signs), encoding="utf-8")
+    canonical_paths = {
+        "": index(trads, signs),
+        "method.html": method(),
+        "signs.html": explorer(trads, signs),
+        "compare.html": compare(trads, signs),
+    }
+    aliases = {}
     (DIST / "sign").mkdir()
     by_code = {t["code"]: t for t in trads}
     for code, recs in signs.items():
         for i, s in enumerate(recs):
             prev = recs[i - 1] if i > 0 else None
             nxt = recs[i + 1] if i + 1 < len(recs) else None
-            (DIST / "sign" / f'{s["id"]}.html').write_text(sign_page(s, by_code[code], prev, nxt), encoding="utf-8")
+            path = sign_href(s)
+            if path in canonical_paths:
+                raise ValueError(f"Duplicate sign page {path}")
+            canonical_paths[path] = sign_page(s, by_code[code], prev, nxt)
+            for event in s.get("related_signs", []):
+                if event["id"] != s["id"]:
+                    old_path = sign_href(event)
+                    if old_path in aliases:
+                        raise ValueError(f"Alias has multiple destinations: {old_path}")
+                    aliases[old_path] = alias_page(event, s)
+    if aliases.keys() & canonical_paths.keys():
+        raise ValueError("An alias would overwrite a current sign page")
+    for path, markup in (canonical_paths | aliases).items():
+        (DIST / (path or "index.html")).write_text(markup, encoding="utf-8")
+    sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    for path in sorted(canonical_paths):
+        ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = BASE_URL + path
+    ET.ElementTree(sitemap).write(DIST / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n", encoding="utf-8")
     shutil.copy(ROOT / "site" / "style.css", DIST / "style.css")
     shutil.copy(ROOT / "site" / "app.js", DIST / "app.js")
     shutil.copy(ROOT / "docs" / "assets" / "solarity-ai-logo.png", DIST / "logo.png")
+    shutil.copy(ROOT / "docs" / "assets" / PREVIEW, DIST / PREVIEW)
     (DIST / "CNAME").write_text(DOMAIN + "\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     n = sum(len(v) for v in signs.values())
-    print(f"✅ site built: {len(trads)} traditions, {n} signs, {n} sign pages → site/dist")
+    print(f"✅ site built: {len(trads)} traditions, {n} signs, {len(aliases)} former sign links, {len(canonical_paths)} sitemap URLs → site/dist")
 
 
 if __name__ == "__main__":

@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from event_dates import check_event_date  # noqa: E402
 from validate import load_schema, normalize, quote_matches  # noqa: E402
 from research_sources import page_passages, page_work_names  # noqa: E402
+from sign_groups import consolidate, events  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STATUSES = {"documented", "partial", "trend", "disputed", "not_observed", "after_other_signs", "not_testable"}
@@ -186,6 +187,11 @@ def make_record(code, rid, sign, quotes, run, edits):
         for host, claim in edits.get("evidence_claims", {}).items():
             if host in e["url"]:
                 e["claim"] = claim
+        if e["url"] in edits.get("evidence_urls", {}):
+            target = edits["evidence_urls"][e["url"]]
+            if not isinstance(target, str) or not target.startswith(("https://", "http://")):
+                raise ValueError(f"{rid}: evidence URL override must be an HTTP(S) URL")
+            e["url"] = target
     record = {
         "id": rid, "tradition": code, "title": (sign.get("title") or sign.get("key") or "Untitled")[:120],
         "summary": (sign.get("summary") or "")[:600], "quotes": quotes,
@@ -208,19 +214,6 @@ def passage_keys(q):
             yield (q["corpus_locator"].split("#", 1)[0], loc)
         else:
             yield (sid, words(q["corpus_locator"]))
-
-
-def qualify_locators(records):
-    # Verbatim text selectors distinguish distinct clauses actually stated at the same verse/hadith.
-    groups = defaultdict(set)
-    for rec in records:
-        for q in rec["quotes"]:
-            for key in passage_keys(q):
-                groups[key].add(rec["id"])
-    for rec in records:
-        for q in rec["quotes"]:
-            if any(len(groups[k]) > 1 for k in passage_keys(q)):
-                q["locator"] += f' · “{q["text"]}”'
 
 
 def apply_audits(code, records):
@@ -294,7 +287,7 @@ def apply_event_dates(code, records, flags):
 
 def build(code):
     catalog = ROOT / "data" / "signs" / f"{code}.json"
-    existing = read(catalog) if catalog.exists() else []
+    existing = [member for rec in read(catalog) for member in events(rec)] if catalog.exists() else []
     old_by_title = {words(r["title"]): r for r in existing}
     next_number = max((int(r["id"].rsplit("-", 1)[1]) for r in existing), default=0)
     ov_file = ROOT / "data" / "overrides" / f"{code}.json"
@@ -329,8 +322,10 @@ def build(code):
                 matches.add(titles[title])
             if event_key in event_keys:
                 matches.add(event_keys[event_key])
-            if edits.get("merge_into"):
-                matches.add(edits["merge_into"])
+            # A newly available source may establish overlap between two already published IDs.
+            # Preserve both original assessments, then consolidate their passages after applying audits.
+            if old and rid not in records:
+                matches.clear()
             if len(matches) > 1:
                 raise ValueError(f"{path.name}: ambiguous overlap for {sign.get('title')!r}: {sorted(matches)}")
             is_duplicate = bool(matches)
@@ -364,12 +359,14 @@ def build(code):
                 event_keys[key] = rid
             excerpts.update(dict.fromkeys(selected, rid))
     result = sorted(records.values(), key=lambda r: r["id"])
+    missing = {r["id"] for r in existing} - set(records)
+    if missing:
+        raise ValueError(f"{code}: published IDs missing from the import: {', '.join(sorted(missing))}")
     for rec in result:
         rec["verification"] = verification(rec["quotes"])
-    qualify_locators(result)
     apply_audits(code, result)
     apply_event_dates(code, result, flags)
-    return result, flags
+    return consolidate(result, overrides), flags
 
 
 def main(code: str) -> int:

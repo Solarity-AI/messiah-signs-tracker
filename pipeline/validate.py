@@ -19,6 +19,7 @@ from jsonschema import Draft202012Validator
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from event_dates import check_event_date  # noqa: E402
+from sign_groups import bibliographic_keys, combined_record, events, plain_locator  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 G, R, X = "\x1b[32m", "\x1b[31m", "\x1b[0m"
@@ -67,10 +68,19 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
     corpus_cache: dict[str, dict] = {}
     seen: set[str] = set()
     for fname, records in records_by_file.items():
+        originals = []
         for rec in records:
             rid = rec.get("id", "?")
-            for e in sign_schema.iter_errors(rec):
-                errors.append(f"{fname} {rid}: schema: {e.message}")
+            problems = list(sign_schema.iter_errors(rec))
+            if problems:
+                errors.extend(f"{fname} {rid}: schema: {e.message}" for e in problems)
+                continue
+            members = events(rec)
+            if "related_signs" in rec and combined_record(members) != rec:
+                errors.append(f"{fname} {rid}: group summary, review coverage or evidence differs from its members")
+            originals.extend(members)
+        for rec in originals:
+            rid = rec["id"]
             if rid in seen:
                 errors.append(f"{fname} {rid}: duplicate id")
             seen.add(rid)
@@ -115,16 +125,18 @@ def check(records_by_file: dict[str, list[dict]], traditions: dict, corpus_dir: 
 
 
 def check_unique_locators(records_by_file):
-    """Check locations within their cited work; distinct clauses may identify separate events."""
+    """A bibliographic passage can belong to only one top-level record within a tradition."""
     errors = []
     for name, records in records_by_file.items():
         owners = {}
         for rec in records:
             for quote in rec["quotes"]:
-                key = tuple(normalize(quote[field]).casefold() for field in ("work", "locator"))
-                other = owners.setdefault(key, rec["id"])
-                if other != rec["id"]:
-                    errors.append(f"{name}: {other} and {rec['id']} cite the same location in {quote['work']}")
+                if plain_locator(quote) != quote["locator"]:
+                    errors.append(f"{name} {rec['id']}: use the original bibliographic location in {quote['work']}")
+                for key in bibliographic_keys(quote):
+                    other = owners.setdefault(key, rec["id"])
+                    if other != rec["id"]:
+                        errors.append(f"{name}: {other} and {rec['id']} share {plain_locator(quote)} in {quote['work']}")
     return errors
 
 
@@ -132,7 +144,8 @@ def check_audits(audits_by_file: dict[str, list], records_by_file: dict[str, lis
     """data/audit/<CODE>.json: schema, ids of that tradition only, once each, and every id a real sign."""
     errors: list[str] = []
     schema = load_schema("audit.schema.json")
-    known = {r["id"]: r for recs in records_by_file.values() for r in recs if isinstance(r.get("id"), str)}
+    known = {m["id"]: m for recs in records_by_file.values() for r in recs for m in events(r)
+             if isinstance(m, dict) and isinstance(m.get("id"), str)}
     for fname, entries in audits_by_file.items():
         code = fname.removesuffix(".json")
         for e in schema.iter_errors(entries):

@@ -6,7 +6,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 import import_research as importer
-from validate import check_unique_locators, load_schema
+from sign_groups import consolidate, events
+from validate import check_audits, check_unique_locators, load_schema
 
 
 class RepeatedPassTest(unittest.TestCase):
@@ -30,12 +31,12 @@ class RepeatedPassTest(unittest.TestCase):
         self.write("data/traditions.yaml", {"traditions": [{"code": "CHR", "sources": [
             {"id": "book", "commit": "edition"}, {"id": "web-chr", "commit": "dated-copy"}]}]})
         self.write("corpus/book.json", {"entries": {"1:3": ["The sun rises. The moon sets."],
-            "1:4": ["The stars shine."], "2:1": ["A different passage."]}})
+            "1:4": ["The stars shine."], "1:5": ["The moon sets."], "2:1": ["A different passage."]}})
         self.write("corpus/web-chr.json", {"entries": {
             "https://example.org/book": ["The sun rises. The moon sets. The stars shine."],
             "https://example.org/other": ["A different passage."]}})
         self.write("research/CHR-stage-full.json", {"signs": [
-            self.sign("Sunrise", "The sun rises."), self.sign("Moonset", "The moon sets.")]})
+            self.sign("Sunrise", "The sun rises."), self.sign("Moonset", "The moon sets.", "1:5")]})
         (self.root / "research/ledger.csv").write_text(
             "submitted_at,run,response_id,status\n1,CHR-stage-full,first,completed\n"
             "2,CHR-stage-more-cosmic,second,completed\n", encoding="utf-8")
@@ -59,14 +60,66 @@ class RepeatedPassTest(unittest.TestCase):
                                                    "event_date": {"not_stated": True, "checked": []}}])
         self.assertEqual(len(records[0]["quotes"]), 2)
         self.assertEqual(records[0]["quotes"][0]["corpus_locator"], "1:3")
-        self.assertIn("The sun rises.", records[0]["quotes"][0]["locator"])
-        self.assertIn("The moon sets.", records[1]["quotes"][0]["locator"])
+        self.assertEqual(records[0]["quotes"][0]["locator"], "1:3")
+        self.assertEqual(records[1]["quotes"][0]["locator"], "1:5")
         self.assertFalse(check_unique_locators({"CHR": records}))
         self.assertEqual(records[2]["review"]["research_run"], "second")
         self.assertEqual(records[2]["review"]["claude_audit"], "2026-12-12")
         self.assertEqual(records[2]["status"], "not_observed")
         self.write("data/signs/CHR.json", records)
         self.assertEqual(importer.build("CHR")[0], records)
+
+    def test_shared_passages_consolidate_transitively_after_individual_audits(self):
+        sun = self.sign("Sunrise", "The sun rises.")
+        moon = self.sign("Moonset", "The moon sets.")
+        star = self.sign("Starlight", "The stars shine.", "1:4")
+        moon["passages"].append(star["passages"][0])
+        root = self.root
+        old = importer.build("CHR")[0]
+        for r in old:
+            r["review"]["owner_signoff"] = "2026-12-11"
+        self.write("data/signs/CHR.json", old)
+        self.write("research/CHR-stage-full.json", {"signs": [sun, moon, star]})
+        # This third event has its own established ID; sharing a quotation must preserve it.
+        self.write("data/signs/CHR.json", [*old, {**old[1], "id": "CHR-003", "title": "Starlight"}])
+        self.write("data/audit/CHR.json", [
+            {"id": "CHR-002", "audit_date": "2026-12-13", "new_status": "not_observed",
+             "reason": "The source gives no independently documented date."}])
+        records, _ = importer.build("CHR")
+        self.assertEqual(len(records), 1)
+        group = records[0]
+        originals = events(group)
+        self.assertEqual([m["id"] for m in originals], ["CHR-001", "CHR-002", "CHR-003"])
+        self.assertEqual(group["title"], sun["title"])
+        self.assertEqual(group["status"], "not_testable")
+        self.assertEqual(originals[1]["status"], "not_observed")
+        self.assertIsNone(group["review"]["claude_audit"])
+        self.assertEqual(group["review"]["owner_signoff"], "2026-12-11")
+        self.assertFalse(check_audits({"CHR.json": importer.read(root / "data/audit/CHR.json")}, {"CHR": records}))
+        self.assertEqual(len(group["quotes"]), 3)
+        self.assertFalse(check_unique_locators({"CHR": records}))
+        load_schema("sign.schema.json").validate(group)
+        self.write("data/signs/CHR.json", records)
+        self.assertEqual(importer.build("CHR")[0], records)
+        stamps = [{"id": m["id"], "audit_date": f"2026-12-{12+i}", "reason": "The review confirms this assessment."}
+                  for i, m in enumerate(originals)]
+        self.write("data/audit/CHR.json", stamps)
+        self.assertEqual(importer.build("CHR")[0][0]["review"]["claude_audit"], "2026-12-14")
+
+    def test_separate_page_verses_and_reviewed_equivalent_events(self):
+        records, _ = importer.build("CHR")
+        for i, r in enumerate(records, 1):
+            q = r["quotes"][0]
+            q.update(source_id="web-chr", corpus_locator="https://example.org/book", locator=f"1:{i}")
+        self.assertEqual(len(consolidate(records, {})), 2)
+        merged = consolidate(records, {"CHR-002": {"merge_into": "CHR-001", "merge_reason": "Same reviewed event."}})
+        self.assertEqual([m["id"] for m in merged[0]["related_signs"]], ["CHR-001", "CHR-002"])
+        self.assertEqual(len(merged[0]["quotes"]), 2)
+        with self.assertRaisesRegex(ValueError, "Unknown related sign"):
+            consolidate(records, {"CHR-002": {"merge_into": "CHR-099"}})
+        for r in records:
+            r["quotes"][0]["locator"] = "1:1 · “" + r["quotes"][0]["text"] + "”"
+        self.assertTrue(any("share" in e for e in check_unique_locators({"CHR": records})))
 
     def test_overrides_cannot_verify_text_on_another_page(self):
         self.write("data/overrides/CHR.json", {"CHR-001": {
@@ -80,16 +133,20 @@ class RepeatedPassTest(unittest.TestCase):
 
     def test_event_dates_survive_reimport_and_reject_guesses(self):
         url = "https://example.org/history"
-        signs = [self.sign("Sunrise", "The sun rises."), self.sign("Moonset", "The moon sets.")]
+        signs = [self.sign("Sunrise", "The sun rises."), self.sign("Moonset", "The moon sets.", "1:5")]
         signs[0]["evidence"] = [{"source": "Archive", "url": url, "claim": "The archive records a sunrise in 1910."}]
         signs[1]["evidence"] = [{"source": "Archive", "url": url, "claim": "The archive records a moonset.",
                                  "event_date": {"start": "1911", "precision": "year", "circa": False, "from": url,
                                                 "stated_as": "a moonset recorded in 1910"}}]
         self.write("research/CHR-stage-full.json", {"signs": signs})
-        self.write("data/event-dates/CHR.json", {"CHR-001": {url: {
+        corrected = url + "/edition"
+        self.write("data/overrides/CHR.json", {"CHR-001": {"evidence_urls": {url: corrected}}})
+        self.write("data/event-dates/CHR.json", {"CHR-001": {corrected: {
             "start": "1910", "precision": "year", "circa": True, "from": "note",
             "stated_as": "a sunrise in 1910"}}, "CHR-009": {url: {"not_stated": True, "checked": ["note"]}}})
         records, flags = importer.build("CHR")
+        self.assertEqual(records[0]["evidence"][0]["url"], corrected)
+        self.assertEqual(records[1]["evidence"][0]["url"], url)
         self.assertEqual(records[0]["evidence"][0]["event_date"]["start"], "1910")
         # A research date whose year is not in its quoted words is dropped, never published.
         self.assertEqual(records[1]["evidence"][0]["event_date"], {"not_stated": True, "checked": []})
