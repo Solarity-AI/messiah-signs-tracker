@@ -16,9 +16,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 60, Hadith 118",
+        "locator": "3305",
         "text": "the son of Mary will soon descend amongst you and will judge mankind justly",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:3448"
       }
@@ -33,7 +33,7 @@
         "date": "2020"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -58,9 +58,9 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 134",
+        "locator": "7189",
         "text": "they would swarm down from every slope.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2937a"
       }
@@ -75,7 +75,7 @@
         "date": "2009"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -100,9 +100,9 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 52",
+        "locator": "303",
         "text": "the beast of the earth",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2901b"
       }
@@ -117,7 +117,7 @@
         "date": "2020"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -142,9 +142,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 65, Hadith 343",
+        "locator": "4615",
         "text": "imagine seeing something like smoke between him and the sky because of extreme fatigue.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih; interpretation attributed to Ibn Masud",
         "url": "https://sunnah.com/bukhari:4821"
       }
@@ -159,7 +159,7 @@
         "date": "2006"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -184,9 +184,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 65, Hadith 385",
+        "locator": "3481",
         "text": "the moon was split into two parts",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:4864"
       }
@@ -207,7 +207,7 @@
         "date": "2022"
       }
     ],
-    "verification": "partly_matched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -224,18 +224,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 92, Hadith 78",
+        "locator": "6862",
         "text": "the one-eyed liar (Ad-Dajjal)",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:7131"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 51",
+        "locator": "7106",
         "text": "the smoke, Dajjal, the beast",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2901a"
       }
@@ -256,7 +256,7 @@
         "date": "2026"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -273,18 +273,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 92, Hadith 68",
+        "locator": "6852",
         "text": "till the sun rises from the West.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:7121"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 144",
+        "locator": "7199",
         "text": "the appearance of the sun from the west",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2941a"
       }
@@ -299,7 +299,7 @@
         "date": "2024-04-01"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -316,18 +316,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 60, Hadith 119",
+        "locator": "3306",
         "text": "your imam is among you.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:3449"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 1, Hadith 300",
+        "locator": "300",
         "text": "their (Muslims') commander would invite him to come and lead them in prayer, but he would say: No",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:156"
       }
@@ -342,7 +342,7 @@
         "date": "2004"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -359,18 +359,18 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 134",
+        "locator": "7189",
         "text": "at the white minaret in the eastern side of Damascus",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2937a"
       },
       {
         "source_id": "hadith-tirmidhi",
         "work": "Jami at-Tirmidhi",
-        "locator": "Book 33, Hadith 87",
+        "locator": "2312",
         "text": "Eisa bin Maryam will kill the Dajjal at the gate of Ludd.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Hasan sahih (al-Tirmidhi); Hasan (Darussalam)",
         "url": "https://sunnah.com/tirmidhi:2244"
       }
@@ -385,7 +385,7 @@
         "date": "2004"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -402,18 +402,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 2, Hadith 43",
+        "locator": "50",
         "text": "competing with others in the construction of higher buildings.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:50"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 1, Hadith 1",
+        "locator": "1",
         "text": "barefooted, destitute goat-herds vying with one another in the construction of magnificent buildings.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:8a"
       }
@@ -428,7 +428,7 @@
         "date": "2024-10-25"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -445,18 +445,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 2, Hadith 43",
+        "locator": "50",
         "text": "When a slave (lady) gives birth to her master.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:50"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 1, Hadith 1",
+        "locator": "1",
         "text": "the slave-girl will give birth to her mistress and master",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:8a"
       }
@@ -471,7 +471,7 @@
         "date": "2020"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -488,18 +488,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 92, Hadith 65",
+        "locator": "6849",
         "text": "it will throw light on the necks of the camels at Busra.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:7118"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 55",
+        "locator": "7110",
         "text": "fire emits from the earth of Hijaz",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2902"
       }
@@ -514,7 +514,7 @@
         "date": "2023"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -531,18 +531,18 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 92, Hadith 66",
+        "locator": "6850",
         "text": "It (Euphrates) will uncover a mountain of gold",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:7119"
       },
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 38",
+        "locator": "7093",
         "text": "the Euphrates uncovers a mountain of gold, for which people would fight.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2894a"
       }
@@ -557,7 +557,7 @@
         "date": "2021"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -574,18 +574,18 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 52",
+        "locator": "7107",
         "text": "land-sliding in the east, and land-sliding in the west, and land-sliding in the peninsula of Arabia",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2901b"
       },
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "Book 39, Hadith 21",
+        "locator": "4313",
         "text": "three collapses of the earth",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih (al-Albani)",
         "url": "https://sunnah.com/abudawud:4311"
       }
@@ -600,7 +600,7 @@
         "date": "2019"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -617,18 +617,18 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 54, Hadith 51",
+        "locator": "7106",
         "text": "fire would burn forth from the Yemen, and would drive people to the place of their assembly.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:2901a"
       },
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "Book 39, Hadith 21",
+        "locator": "4313",
         "text": "a fire from Yemen, from the lowest part of Aden",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih (al-Albani)",
         "url": "https://sunnah.com/abudawud:4311"
       }
@@ -643,7 +643,7 @@
         "date": "2004"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -660,18 +660,18 @@
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "Book 38, Hadith 6",
+        "locator": "4285",
         "text": "The Mahdi will be of my family, of the descendants of Fatimah.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih (al-Albani)",
         "url": "https://sunnah.com/abudawud:4284"
       },
       {
         "source_id": "hadith-tirmidhi",
         "work": "Jami at-Tirmidhi",
-        "locator": "Book 33, Hadith 73",
+        "locator": "2298",
         "text": "a man from the people of my family rules the Arabs whose name agrees with my name.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Hasan (Darussalam)",
         "url": "https://sunnah.com/tirmidhi:2230"
       }
@@ -686,7 +686,7 @@
         "date": "2004"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -703,18 +703,18 @@
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "Book 38, Hadith 5",
+        "locator": "4284",
         "text": "fill this earth with justice as it has been filled with oppression.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih (al-Albani)",
         "url": "https://sunnah.com/abudawud:4283"
       },
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "Book 38, Hadith 7",
+        "locator": "4286",
         "text": "he will rule for seven years.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Hasan (al-Albani)",
         "url": "https://sunnah.com/abudawud:4285"
       }
@@ -729,7 +729,7 @@
         "date": "2004"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -746,9 +746,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 58, Hadith 18",
+        "locator": "3044",
         "text": "Count six signs that indicate the approach of the Hour: my death",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:3176"
       }
@@ -763,7 +763,7 @@
         "date": "2001"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -780,9 +780,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 58, Hadith 18",
+        "locator": "3044",
         "text": "the conquest of Jerusalem",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:3176"
       }
@@ -797,7 +797,7 @@
         "date": "2021"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -814,9 +814,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 58, Hadith 18",
+        "locator": "3044",
         "text": "as the plague that afflicts sheep",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:3176"
       }
@@ -831,7 +831,7 @@
         "date": "1977"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -848,9 +848,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 3, Hadith 22",
+        "locator": "80",
         "text": "Religious knowledge will be taken away (by the death of Religious learned men).",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:80"
       }
@@ -865,7 +865,7 @@
         "date": "2004"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -882,9 +882,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 3, Hadith 22",
+        "locator": "80",
         "text": "Drinking of Alcoholic drinks (will be very common).",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:80"
       }
@@ -899,7 +899,7 @@
         "date": "2024"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -916,9 +916,9 @@
       {
         "source_id": "hadith-bukhari",
         "work": "Sahih al-Bukhari",
-        "locator": "Book 92, Hadith 68",
+        "locator": "6852",
         "text": "earthquakes will increase in number",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in al-Bukhari's Sahih",
         "url": "https://sunnah.com/bukhari:7121"
       }
@@ -933,7 +933,7 @@
         "date": "2002-03-14"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -950,9 +950,9 @@
       {
         "source_id": "hadith-muslim",
         "work": "Sahih Muslim",
-        "locator": "Book 12, Hadith 76",
+        "locator": "2223",
         "text": "the land of Arabia reverts to meadows and rivers.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Sahih by inclusion in Muslim ibn al-Hajjaj's Sahih",
         "url": "https://sunnah.com/muslim:157c"
       }
@@ -973,7 +973,7 @@
         "date": "2025"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,
@@ -990,9 +990,9 @@
       {
         "source_id": "hadith-abudawud",
         "work": "Sunan Abi Dawud",
-        "locator": "Book 38, Hadith 8",
+        "locator": "4287",
         "text": "swear allegiance to him between the Corner and the Maqam.",
-        "verification": "unmatched",
+        "verification": "matched",
         "grading": "Da'if (al-Albani)",
         "url": "https://sunnah.com/abudawud:4286"
       }
@@ -1007,7 +1007,7 @@
         "date": "2007"
       }
     ],
-    "verification": "unmatched",
+    "verification": "matched",
     "review": {
       "research_run": "resp_013d96a9cbdf97bd006b1ddff027c887d194f6eb32d59a7950",
       "claude_audit": null,

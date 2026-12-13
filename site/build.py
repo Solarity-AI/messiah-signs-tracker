@@ -108,7 +108,7 @@ def tradition_card(t: dict, signs: list[dict]) -> str:
   <summary>
     <span class="emblem" aria-hidden="true">{t['order']}</span>
     <span class="world-head"><span class="world-name">{e(t['name'])}</span><span class="world-figure">{e(t['figure'])}</span></span>
-    <span class="tiles"><span class="tile"><b>{len(signs)}</b><small>signs</small></span><span class="tile"><b>{pinned}/{len(t['sources'])}</b><small>texts pinned</small></span></span>
+    <span class="tiles"><span class="tile"><b>{counts.get("documented", 0)}</b><small>documented</small></span><span class="tile"><b>{counts.get("partial", 0)}</b><small>partial</small></span><span class="tile"><b>{len(signs)}</b><small>signs</small></span><span class="tile"><b>{pinned}/{len(t['sources'])}</b><small>texts pinned</small></span></span>
     {state}
   </summary>
   <div class="world-body">

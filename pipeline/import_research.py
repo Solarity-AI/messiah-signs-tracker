@@ -55,6 +55,11 @@ def main(code: str) -> int:
                     if texts and quote_matches(text, texts):
                         verification, locator = "matched", loc
                         break
+                else:
+                    # Numbering differs between editions: find the quote anywhere in the same pinned work and use that locator.
+                    found = next((loc for loc, texts in corpus[sid]["entries"].items() if quote_matches(text, texts)), None)
+                    if found:
+                        verification, locator = "matched", found
             counts[verification] += 1
             q = {"source_id": sid, "work": p.get("work") or sid or "", "locator": locator or "?", "text": text, "verification": verification}
             if p.get("grading"):
