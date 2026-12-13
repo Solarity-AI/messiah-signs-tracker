@@ -2,6 +2,10 @@
 
 # Messiah Signs Tracker
 
+<!-- solarity-loc:start -->
+![~2,800 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 A neutral, source-checked comparison of the end-times signs of 7 religious traditions: Sunni Islam, Christianity, Judaism, Shia Islam, Hinduism, Buddhism and Zoroastrianism.
 
 Every sign quotes its primary text word for word, and every quote is checked by a script against a pinned copy of that text. Each sign gets 1 of 7 evidence-based statuses. The site never states or implies that any religion is true or false.
