@@ -50,19 +50,38 @@ h4 { font-size: 20px; margin: 32px 0 12px; }
 .hint { color: var(--muted); margin: 0 0 28px; }
 .worlds { display: grid; gap: 20px; }
 .world { border-radius: var(--r); background: linear-gradient(120deg, var(--deep), var(--mid)); border: 1px solid var(--line); overflow: hidden; }
-.world > summary { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 24px; padding: 26px 30px; cursor: pointer; list-style: none; }
-.world > summary::-webkit-details-marker { display: none; }
+.world > details > summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center;
+  grid-template-areas: "emblem heading tiles toggle" "emblem state tiles toggle"; gap: 8px 24px;
+  padding: 22px 30px; cursor: pointer; list-style: none; }
+.world > details > summary::-webkit-details-marker { display: none; }
+.world > details > summary::after { content: ""; grid-area: toggle; width: 10px; height: 10px; margin: 0 3px 4px;
+  border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.world > details[open] > summary::after { transform: rotate(225deg); margin: 4px 3px 0; }
+.world > details > summary:focus-visible { outline: 3px solid var(--sun); outline-offset: -4px; }
+.world-head { grid-area: heading; }
+.world .emblem { grid-area: emblem; }
 .emblem { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font: 700 24px var(--serif);
   color: var(--deep); background: var(--accent); box-shadow: 0 0 0 6px rgba(255, 255, 255, .08); }
 .world-name { display: block; font: 700 26px/1.2 var(--serif); }
 .world-figure { display: block; color: rgba(255, 255, 255, .78); }
-.tiles { display: flex; gap: 12px; flex-wrap: wrap; }
+.tiles { grid-area: tiles; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .tile { background: rgba(0, 0, 0, .22); border-radius: 14px; padding: 10px 16px; text-align: center; min-width: 96px; }
 .tile b { font-size: 28px; color: var(--accent); }
-.state { padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: 14px; white-space: nowrap; background: rgba(0, 0, 0, .25); }
+.state { grid-area: state; justify-self: start; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 14px; background: rgba(0, 0, 0, .25); }
 .state-wait { color: var(--sun); }
 .state-live { color: var(--accent); }
 .world-body { padding: 8px 30px 30px; background: rgba(0, 0, 0, .18); }
+.main-sign { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px;
+  padding: 16px 30px; background: rgba(0, 0, 0, .19); border-top: 1px solid var(--line); }
+.main-sign-heading { flex: 1 1 260px; min-width: 0; display: grid; justify-items: start; gap: 4px; }
+.main-sign-heading > span { font: 800 12px/1.3 var(--sans); color: var(--accent); text-transform: uppercase; letter-spacing: .08em; }
+.main-sign a { color: var(--ink); font: 700 20px/1.3 var(--serif); overflow-wrap: anywhere;
+  text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.main-sign a:hover { color: var(--accent); }
+.main-sign-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+.main-sign .dchip { display: block; max-width: 100%; white-space: normal; line-height: 1.45; }
+.main-sign .dchip span { white-space: normal; overflow-wrap: anywhere; }
+.main-sign .dchip .sep { display: inline; }
 .empty { color: rgba(255, 255, 255, .82); margin: 20px 0 0; }
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -86,11 +105,22 @@ cite { color: var(--muted); font-size: 14px; }
 .card { background: rgba(255, 255, 255, .06); border: 1px solid var(--line); border-radius: var(--r); padding: 8px 28px 20px; }
 .card > summary { font: 700 22px var(--serif); padding: 16px 0; cursor: pointer; }
 footer { max-width: 1240px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 72px) 64px; color: var(--muted); border-top: 1px solid var(--line); font-size: 15px; }
+@media (max-width: 980px) {
+  .world > details > summary { grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "emblem heading toggle" "state state state" "tiles tiles tiles"; gap: 14px; }
+}
 @media (max-width: 760px) {
-  .world > summary { grid-template-columns: auto 1fr; gap: 16px; padding: 22px 20px; }
-  .tiles, .state { grid-column: 1 / -1; }
+  .world > details > summary { padding: 20px; }
+  .world .emblem { width: 44px; height: 44px; font-size: 21px; }
+  .world-name { font-size: 23px; }
+  .world-figure { font-size: 15px; }
+  .tile { min-width: 0; padding: 10px 8px; }
+  .main-sign { padding: 16px 20px; }
   .world-body { padding: 8px 20px 24px; }
   th, td { padding: 10px 8px; }
+}
+@media (max-width: 540px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .vchip { display: inline-block; margin-top: 10px; padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 700; }
 .v-ok { background: #1f6b4a; } .v-part { background: #2d5f8f; } .v-bad { background: #8a3a1e; } .v-wait { background: #3b4470; }
