@@ -10,6 +10,7 @@ import sys
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -17,6 +18,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from validate import normalize, quote_matches  # noqa: E402
+from research_sources import page_passages, page_work_names  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STATUSES = {"documented", "partial", "trend", "disputed", "not_observed", "after_other_signs", "not_testable"}
@@ -48,29 +50,41 @@ def research_passes(code):
         yield path, data, ledger.get(path.stem, {}).get("response_id")
 
 
-def passage_page(url, locator):
-    """Recognize snapshots that identify one verse (or verse range) or one numbered hadith."""
+def title_words(name):
+    text = unicodedata.normalize("NFKD", name).replace("ʿ", "'").replace("ʾ", "'")
+    return words("".join(c for c in text if not unicodedata.combining(c)))
+
+
+@lru_cache(maxsize=32)
+def page_index(url, body):
+    """Index publisher-printed locators once per dated snapshot, keyed by its actual text."""
+    names = page_work_names(url, body)
+    sections = defaultdict(list)
+    for reference, excerpt in page_passages(url, body):
+        sections[words(reference)].append(excerpt)
     address = urlsplit(url)
-    host = (address.hostname or "").removeprefix("www.")
-    if host == "sefaria.org":
-        # The snapshot downloader requests this precise Sefaria reference from its text API.
+    if address.hostname in {"sefaria.org", "www.sefaria.org"}:
+        # The download pipeline fetches this precise two-level reference from the Sefaria texts API.
         reference = unquote(address.path).strip("/").replace("_", " ")
-        levels = re.search(r"\.(\d+[ab]?)\.(\d+)$", reference)
-        if levels:
-            return bool(re.search(rf"(?<!\w){levels[1]}\s*[:.]\s*{levels[2]}(?!\w)", locator))
-    patterns = {
-        "vedabase.io": r"/[^/]+/library/sb/(\d+)/(\d+)/(\d+(?:-\d+)?)/?",
-        "thaqalayn.net": r"/hadith/(\d+)/(\d+)/(\d+)/(\d+)/?",
-        "thaqalayn.com": r"/hadith/(\d+)/(\d+)/(\d+)/(\d+)/?",
-    }
-    if host not in patterns:
-        return False
-    found = re.fullmatch(patterns[host], address.path)
-    if not found:
-        return False
-    numbers = re.findall(r"\d+", locator)
-    expected = re.findall(r"\d+", " ".join(found.groups()))
-    return numbers[:len(expected)] == expected
+        match = re.fullmatch(r"(.+)\.(\d+[ab]?)\.(\d+)", reference)
+        if match:
+            book, chapter, verse = match.groups()
+            names = (book,)
+            for label in (f"{chapter}:{verse}", f"{book} {chapter}:{verse}"):
+                sections[words(label)].append(body)
+    identities = [tuple(title_words(part) for part in name.split(",") if part.strip()) for name in names]
+    return identities, sections
+
+
+def verified_page_segment(url, work, locator, quote, entries):
+    cited_work = f" {title_words(work)} "
+    for body in entries.get(url, []):
+        names, sections = page_index(url, body)
+        if not any(identity and all(f" {part} " in cited_work for part in identity) for identity in names):
+            continue
+        if quote_matches(quote, sections.get(words(locator), [])):
+            return True
+    return False
 
 
 def bible_range(work, locator, text, entries):
@@ -112,8 +126,8 @@ def verify(p, pinned, corpus, strict=False, previous_quotes=()):
             corpus[sid] = read(ROOT / "corpus" / f"{sid}.json")["entries"]
         entries = corpus[sid]
         if sid.startswith("web-"):
-            # A page snapshot may contain an entire book. Never verify against another URL.
-            candidates = [url] if not strict or passage_page(url, loc) else []
+            # Whole pages may carry several works, chapters, and editorial notes.
+            candidates = [url] if not strict or verified_page_segment(url, work, loc, text, entries) else []
         else:
             candidates = [loc, f"{work} {loc}", f"{work.split(',')[0]} {loc}"]
             if sid == "dn26-sujato":
