@@ -18,6 +18,8 @@ Each tradition is its own color world: a gradient panel, a round emblem, big num
 
 - Generous spacing: 88 px between sections, 20 px between cards.
 
+- Data pages: a page whose list or table can grow past about 20 items ships with every data operation that fits its data: search, filters, sorting, grouping, paging or "show more", a count ("12 of 340"), bulk actions and filter state kept in the address; check this whenever such a page is built or changed.
+
 ## Pages
 
 | Page | What it holds |
