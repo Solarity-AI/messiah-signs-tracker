@@ -4,7 +4,7 @@ This page is the rule book for every record on the site. Every record shows how 
 
 ## 1. Stance
 
-The site is a neutral evidence audit. It reports what each tradition's own texts say and what the historical record shows.
+The site is an evidence audit that aims to be neutral. It reports what each tradition's own texts say and what the historical record shows.
 
 It never states or implies that any religion, prophecy or messianic claim is true or false. It names claimants, living or dead, and always presents their identification as a claim.
 

@@ -4,7 +4,7 @@
 name: validate
 on:
   pull_request:
-    paths: ["data/**", "schemas/**", "corpus/**", "pipeline/**", "site/**", ".github/workflows/validate.yml"]
+    paths: ["data/**", "schemas/**", "corpus/**", "pipeline/**", "site/**", "start.sh", "requirements.txt", ".github/workflows/validate.yml"]
 permissions:
   contents: read
 jobs:
@@ -19,3 +19,6 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python pipeline/validate.py --selftest
       - run: python site/build.py
+      - run: pipx install uv
+      - name: 1-command start
+        run: ./start.sh --check

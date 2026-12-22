@@ -264,7 +264,7 @@ def page(title: str, main: str, desc: str, path: str, root: str = "", script: st
 <body><header class="top"><a class="brand" href="{root or './'}"><span class="mark" aria-hidden="true">✦</span> Messiah Signs Tracker</a>
 <nav><a href="{root or './'}">Traditions</a><a href="{root}signs.html">All signs</a><a href="{root}compare.html">Compare</a><a href="{root}method.html">Method</a><a href="https://github.com/Solarity-AI/messiah-signs-tracker">Data</a></nav></header>
 <main>{main}</main>
-<footer><p>A neutral evidence audit. It reports what each tradition's texts say and what the historical record shows; it never says whether any religion is true.</p>
+<footer><p>An evidence audit. It reports what each tradition's texts say and what the historical record shows; it never says whether any religion is true.</p>
 <p>Made by <a href="https://solarityai.com">Solarity AI</a> · Always Better. © 2026 Solarity AI LLC. Free to use under the <a href="https://github.com/Solarity-AI/messiah-signs-tracker/blob/main/LICENSE">Solarity AI Use License</a>.</p></footer>
 {f'<script src="{root}{script}" defer></script>' if script else ""}
 </body></html>"""
@@ -284,7 +284,7 @@ def index(trads: list[dict], signs: dict[str, list[dict]]) -> str:
 <section class="hero">
   <p class="eyebrow">7 traditions · 1 method</p>
   <h1>What do the world's religions say comes before the end?</h1>
-  <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes every sign word for word from its source, and rates each one against the historical record.</p>
+  <p class="lede">Each tradition's own texts name signs of the end times and of a coming figure. This site lists them side by side, quotes each sign from its source, shows whether the wording was checked, and rates each one against the historical record.</p>
   <p class="cta"><a class="button" href="signs.html">Search all {total} signs →</a></p>
   <div class="stats home-stats">
     <div><b>{len(trads)}</b><small>traditions</small></div>
@@ -566,7 +566,7 @@ def method() -> str:
 <section class="hero small"><p class="eyebrow">Method</p><h1>How a sign gets its status</h1>
 <p class="lede">The rules every record follows, and how each quote is checked.</p></section>
 <section class="prose">
-<details class="card" open><summary>Stance: a neutral evidence audit</summary><p>The site reports what each tradition's texts say and what historians record. It never states or implies that any religion, prophecy or messianic claim is true or false. It names claimants, living or dead, and always presents their identification as a claim.</p></details>
+<details class="card" open><summary>Stance: an evidence audit</summary><p>The site reports what each tradition's texts say and what historians record. It never states or implies that any religion, prophecy or messianic claim is true or false. It names claimants, living or dead, and always presents their identification as a claim.</p></details>
 <details class="card" open><summary>The 7 statuses</summary><table><thead><tr><th>Status</th><th>When it applies</th></tr></thead><tbody>{rows}</tbody></table></details>
 <details class="card" open><summary>Every quote is checked by a script</summary><table><thead><tr><th>Step</th><th>Rule</th></tr></thead><tbody>
 <tr><td>Find</td><td>AI deep research proposes each sign, its passages, its status and its evidence</td></tr>
